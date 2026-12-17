@@ -8,8 +8,8 @@ thumbnail: "/img/noimage.webp"
 images: ["/img/noimage.webp"]
 tags: ['java', 'spring-boot']
 published: true
-desc: "Phần mềm quản lý phòng gym và PT theo dõi tiến độ hội viên. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Thẻ hội viên và biểu đồ tiến độ. Trạng thái kiểm thử: Chưa kiểm thử runtime."
-testStatus: "Chưa kiểm thử runtime"
+desc: "Phần mềm quản lý phòng gym và PT theo dõi tiến độ hội viên. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Thẻ hội viên và biểu đồ tiến độ. Trạng thái kiểm thử: Đã chạy runtime Linux, đang sửa lỗi trùng lịch PT."
+testStatus: "Đã chạy runtime Linux, đang sửa lỗi trùng lịch PT"
 setup:
   - title: "Đọc tài liệu đi kèm"
     description: "Đọc README, báo cáo và hướng dẫn cài đặt trong gói source trước khi chạy."
@@ -27,8 +27,8 @@ require: ["Java Spring Boot", "Xem yêu cầu chi tiết trong tài liệu đi k
 - Công nghệ: Java Spring Boot
 - Điểm nổi bật giao diện: Thẻ hội viên và biểu đồ tiến độ
 - Giá: 139,000đ
-- Trạng thái kiểm thử: **Chưa kiểm thử runtime**
+- Trạng thái kiểm thử: **Đã chạy runtime Linux, đang sửa lỗi trùng lịch PT**
 
-Chưa kiểm thử runtime do môi trường xây dựng thiếu công cụ tương ứng, mới kiểm tra cấu trúc và tĩnh. Sản phẩm đang được cài môi trường kiểm thử bổ sung, khách nên trao đổi kỹ trước khi mua.
+Đã chạy runtime trên Linux và phát hiện tạo lịch PT trùng giờ trả HTTP 500. Đang sửa exception handler và kiểm thử lại, khách nên trao đổi kỹ trước khi mua.
 
 Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh giữ chỗ, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
