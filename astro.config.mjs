@@ -9,7 +9,7 @@ import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://laptrinh.site",
+  site: "https://hotrolaptrinh.github.io",
   base: "/",
   integrations: [mdx(), sitemap(), react()],
 

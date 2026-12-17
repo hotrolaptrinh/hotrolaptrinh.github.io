@@ -1,7 +1,13 @@
-// Place any global data in this file.
-// You can import this data from anywhere in your site by using the `import` keyword.
-
-export const SITE_TITLE = 'Astro Blog';
-export const SITE_DESCRIPTION = 'Welcome to my website!';
-// Number of projects per page on listings
+export const SITE_URL = 'https://hotrolaptrinh.github.io';
+export const SITE_TITLE = 'Hỗ Trợ Lập Trình - Source code và sửa code vibe code';
+export const SITE_DESCRIPTION = 'Mua source code đã kiểm thử kèm hướng dẫn cài đặt, hoặc gửi dự án vibe code đang lỗi để được chẩn đoán, sửa, hoàn thiện và hỗ trợ deploy.';
 export const PROJECTS_PER_PAGE = 8;
+
+export const CONTACT = {
+  zaloDisplay: '0358 993 264',
+  zaloUrl: 'https://zalo.me/0358993264',
+  messengerUrl: 'https://m.me/kha1999',
+  facebookUrl: 'https://fb.me/kha1999',
+  telegramUrl: 'https://t.me/hkit9x',
+  email: 'hkhadev@gmail.com',
+};

@@ -138,29 +138,29 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
                     <ShieldCheck className="text-green-500 w-8 h-8" />
                     <div>
-                      <p className="font-bold text-gray-900 text-sm">Đã kiểm duyệt</p>
-                      <p className="text-xs text-gray-500">Code chạy 100%</p>
+                      <p className="font-bold text-gray-900 text-sm">Đã kiểm thử</p>
+                      <p className="text-xs text-gray-500">Kiểm thử luồng chính</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
                     <BrushCleaning className="text-green-500 w-8 h-8" />
                     <div>
-                      <p className="font-bold text-gray-900 text-sm">Không có mã độc</p>
-                      <p className="text-xs text-gray-500">Source code sạch, rõ ràng</p>
+                      <p className="font-bold text-gray-900 text-sm">Source rõ cấu trúc</p>
+                      <p className="text-xs text-gray-500">Xem kỹ mô tả và ảnh demo</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
                     <LifeBuoy className="text-green-500 w-8 h-8" />
                     <div>
                       <p className="font-bold text-gray-900 text-sm">Cam kết hỗ trợ</p>
-                      <p className="text-xs text-gray-500">Ultraview, 24/7</p>
+                      <p className="text-xs text-gray-500">Trao đổi qua Zalo</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
                     <BookOpenCheck className="text-green-500 w-8 h-8" />
                     <div>
-                      <p className="font-bold text-gray-900 text-sm">Đầy đủ báo cáo</p>
-                      <p className="text-xs text-gray-500">Word, PowerPoint, Sơ đồ</p>
+                      <p className="font-bold text-gray-900 text-sm">Tài liệu đi kèm</p>
+                      <p className="text-xs text-gray-500">Ghi rõ trong mô tả sản phẩm</p>
                     </div>
                   </div>
                 </div>

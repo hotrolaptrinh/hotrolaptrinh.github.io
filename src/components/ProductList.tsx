@@ -23,8 +23,8 @@ const ProductList: React.FC<ProductListProps> = ({ products }) => {
                 {/* Header & Filter */}
                 <div className="flex flex-col md:flex-row justify-between items-center mb-10 gap-6">
                     <div className="text-center md:text-left">
-                        <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Kho Source Code Nổi Bật</h2>
-                        <p className="text-gray-500">Các dự án được sinh viên tìm mua nhiều nhất tuần qua</p>
+                        <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Source Code Đang Bán</h2>
+                        <p className="text-gray-500">Xem ảnh thật, công nghệ, giá và tài liệu đi kèm trước khi liên hệ mua</p>
                     </div>
 
                     <div className="flex overflow-x-auto pb-2 md:pb-0 gap-2 w-full md:w-auto scrollbar-hide">

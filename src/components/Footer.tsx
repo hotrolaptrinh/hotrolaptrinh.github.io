@@ -1,80 +1,70 @@
 import React from 'react';
-import { Code2, MessageCircle, Facebook, Send,  Mail, Phone, MapPin } from 'lucide-react';
+import { Code2, Facebook, Mail, MessageCircle, Phone, Send } from 'lucide-react';
+import { CONTACT } from '../consts';
 
-const Footer: React.FC = () => {
-  return (
-    <footer className="bg-white border-t border-gray-100 pt-16 pb-8">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-          
-          <div className="space-y-4">
-            <div className="flex items-center gap-2">
-              <div className="bg-indigo-600 p-1.5 rounded-lg text-white">
-                <Code2 size={20} />
-              </div>
-              <span className="font-bold text-xl text-slate-800">Dev<span className="text-indigo-600">Student</span></span>
-            </div>
-            <p className="text-gray-500 text-sm leading-relaxed">
-              Nền tảng cung cấp mã nguồn đồ án, bài tập lớn chất lượng cao cho sinh viên CNTT. Giúp bạn học code nhanh hơn, hiệu quả hơn.
-            </p>
-            <div className="flex space-x-4">
-
-              <a href="https://fb.me/kha1999" className="text-gray-400 hover:text-blue-600" target="_blank" title='Xem facebook của tôi'><Facebook size={20} /></a>
-              <a href="https://zalo.me/358993264" className="text-gray-400 hover:text-black" target="_blank" title='Xem zalo của tôi'><MessageCircle size={20} /></a>
-              <a href="http://t.me/hkit9x" className="text-gray-400 hover:text-red-600" target="_blank" title='Xem telegram của tôi'><Send size={20} /></a>
-            </div>
+const Footer: React.FC = () => (
+  <footer className="border-t border-gray-100 bg-white pb-8 pt-16">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mb-12 grid grid-cols-1 gap-12 md:grid-cols-4">
+        <div className="space-y-4">
+          <div className="flex items-center gap-2">
+            <div className="rounded-lg bg-indigo-600 p-1.5 text-white"><Code2 size={20} /></div>
+            <span className="text-xl font-bold text-slate-800">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
           </div>
-
-          <div className="hidden md:block">
-            <h4 className="font-bold text-gray-900 mb-4">Danh mục Code</h4>
-            <ul className="space-y-2 text-sm text-gray-500">
-              <li><a href="#" className="hover:text-indigo-600">Source Web Bán Hàng</a></li>
-              <li><a href="#" className="hover:text-indigo-600">Source App Chat</a></li>
-              <li><a href="#" className="hover:text-indigo-600">Source App Booking</a></li>
-              <li><a href="#" className="hover:text-indigo-600">Source Quản Lý Kho</a></li>
-            </ul>
+          <p className="text-sm leading-relaxed text-gray-500">
+            Bán source code đã kiểm thử kèm hướng dẫn cài đặt, đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
+          </p>
+          <div className="flex space-x-4">
+            <a href={CONTACT.facebookUrl} className="text-gray-400 hover:text-blue-600" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={20} /></a>
+            <a href={CONTACT.zaloUrl} className="text-gray-400 hover:text-blue-600" target="_blank" rel="noreferrer" aria-label="Zalo"><MessageCircle size={20} /></a>
+            <a href={CONTACT.telegramUrl} className="text-gray-400 hover:text-sky-600" target="_blank" rel="noreferrer" aria-label="Telegram"><Send size={20} /></a>
           </div>
-
-          <div className="hidden md:block">
-            <h4 className="font-bold text-gray-900 mb-4">Hỗ trợ sinh viên</h4>
-            <ul className="space-y-2 text-sm text-gray-500">
-              <li><a href="#" className="hover:text-indigo-600">Hướng dẫn cài đặt</a></li>
-              <li><a href="#" className="hover:text-indigo-600">Câu hỏi thường gặp</a></li>
-              <li><a href="#" className="hover:text-indigo-600">Chính sách bảo hành</a></li>
-              <li><a href="#" className="hover:text-indigo-600">Blog công nghệ</a></li>
-            </ul>
-          </div>
-
-          <div className="hidden md:block">
-            <h4 className="font-bold text-gray-900 mb-4">Liên hệ Admin</h4>
-            <ul className="space-y-3 text-sm text-gray-500">
-              <li className="flex items-center gap-3">
-                <Phone size={18} className="text-indigo-600" />
-                <a href="https://zalo.me/358993264" className="hover:text-indigo-600" target="_blank" title='Gọi cho 0358 993 264'>0358 993 264 (Zalo)</a>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail size={18} className="text-indigo-600" />
-                <a href="mailto:hkhadev@gmail.com" className="hover:text-indigo-600" target="_blank" title='Gửi mail cho hkhadev@gmail.com'>hkhadev@gmail.com</a>
-              </li>
-              <li className="flex items-center gap-3">
-                <Facebook size={18} className="text-indigo-600" />
-                <a href="https://fb.me/kha1999" className="hover:text-indigo-600" target="_blank" title='Đến Facebook của tôi'>fb.me/kha1999</a>
-              </li>
-            </ul>
-          </div>
-
         </div>
 
-        <div className="border-t border-gray-100 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
-          <p>© 2025 LapTrinh.Site. Hỗ trợ đồ án sinh viên</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="hover:text-gray-600">Điều khoản sử dụng</a>
-            <a href="#" className="hover:text-gray-600">Bảo mật thông tin</a>
-          </div>
+        <div>
+          <h4 className="mb-4 font-bold text-gray-900">Source code</h4>
+          <ul className="space-y-2 text-sm text-gray-500">
+            <li><a href="/products/" className="hover:text-indigo-600">Tất cả sản phẩm</a></li>
+            <li><a href="/products/?category=Website" className="hover:text-indigo-600">Website</a></li>
+            <li><a href="/products/?category=Desktop" className="hover:text-indigo-600">Desktop</a></li>
+            <li><a href="/products/?category=AI%2FData" className="hover:text-indigo-600">AI và dữ liệu</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="mb-4 font-bold text-gray-900">Dịch vụ</h4>
+          <ul className="space-y-2 text-sm text-gray-500">
+            <li><a href="/dich-vu-sua-code/" className="hover:text-indigo-600">Sửa code vibe code</a></li>
+            <li><a href="/dich-vu-sua-code/#gui-yeu-cau" className="hover:text-indigo-600">Gửi yêu cầu chẩn đoán</a></li>
+            <li><a href="/products/" className="hover:text-indigo-600">Mua source code</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="mb-4 font-bold text-gray-900">Liên hệ</h4>
+          <ul className="space-y-3 text-sm text-gray-500">
+            <li className="flex items-center gap-3">
+              <Phone size={18} className="text-indigo-600" />
+              <a href={CONTACT.zaloUrl} className="hover:text-indigo-600" target="_blank" rel="noreferrer">{CONTACT.zaloDisplay} (Zalo)</a>
+            </li>
+            <li className="flex items-center gap-3">
+              <Mail size={18} className="text-indigo-600" />
+              <a href={`mailto:${CONTACT.email}`} className="hover:text-indigo-600">{CONTACT.email}</a>
+            </li>
+            <li className="flex items-center gap-3">
+              <Facebook size={18} className="text-indigo-600" />
+              <a href={CONTACT.messengerUrl} className="hover:text-indigo-600" target="_blank" rel="noreferrer">Nhắn qua Messenger</a>
+            </li>
+          </ul>
         </div>
       </div>
-    </footer>
-  );
-};
+
+      <div className="flex flex-col items-center justify-between gap-3 border-t border-gray-100 pt-8 text-sm text-gray-400 md:flex-row">
+        <p>© {new Date().getFullYear()} Hỗ Trợ Lập Trình.</p>
+        <p>Giá và phạm vi hỗ trợ được xác nhận trước khi thanh toán.</p>
+      </div>
+    </div>
+  </footer>
+);
 
 export default Footer;

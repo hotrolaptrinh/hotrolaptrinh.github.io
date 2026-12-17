@@ -1,7 +1,7 @@
-import React, { useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo } from 'react';
 import ProductCard from './ProductCard';
 import type { Product } from '../types';
-import { Filter, SlidersHorizontal, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { Filter, Search, SlidersHorizontal, ChevronLeft, ChevronRight, X } from 'lucide-react';
 
 interface AllProductsProps {
     products: Product[];
@@ -13,6 +13,16 @@ const AllProducts: React.FC<AllProductsProps> = ({ products }) => {
     const [minRating, setMinRating] = useState<number>(0);
     const [currentPage, setCurrentPage] = useState(1);
     const [showMobileFilter, setShowMobileFilter] = useState(false);
+    const [query, setQuery] = useState('');
+
+    useEffect(() => {
+        const params = new URLSearchParams(window.location.search);
+        const category = params.get('category');
+        if (category && ['Website', 'Mobile App', 'Desktop', 'AI/Data'].includes(category)) {
+            setActiveCategory(category);
+        }
+        setQuery(params.get('q') || '');
+    }, []);
 
     const itemsPerPage = 9;
 
@@ -22,9 +32,14 @@ const AllProducts: React.FC<AllProductsProps> = ({ products }) => {
             const matchCategory = activeCategory === 'Tất cả' || product.category === activeCategory;
             const matchPrice = product.price <= priceRange;
             const matchRating = product.rating >= minRating;
-            return matchCategory && matchPrice && matchRating;
+            const normalizedQuery = query.trim().toLocaleLowerCase('vi-VN');
+            const searchable = [product.title, product.desc, product.category, ...product.techStack]
+                .join(' ')
+                .toLocaleLowerCase('vi-VN');
+            const matchQuery = !normalizedQuery || searchable.includes(normalizedQuery);
+            return matchCategory && matchPrice && matchRating && matchQuery;
         });
-    }, [products, activeCategory, priceRange, minRating]);
+    }, [products, activeCategory, priceRange, minRating, query]);
 
     // Pagination Logic
     const totalPages = Math.ceil(filteredProducts.length / itemsPerPage);
@@ -48,6 +63,20 @@ const AllProducts: React.FC<AllProductsProps> = ({ products }) => {
                         <h1 className="text-3xl font-bold text-gray-900">Tất cả Source Code</h1>
                         <p className="text-gray-500 mt-1">Hiển thị {filteredProducts.length} kết quả</p>
                     </div>
+
+                    <label className="relative w-full md:max-w-sm">
+                        <Search className="absolute left-3.5 top-3 text-gray-400" size={18} />
+                        <input
+                            type="search"
+                            value={query}
+                            onChange={(event) => {
+                                setQuery(event.target.value);
+                                setCurrentPage(1);
+                            }}
+                            placeholder="Tìm theo tên, công nghệ..."
+                            className="w-full rounded-xl border border-gray-200 bg-white py-2.5 pl-10 pr-4 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10"
+                        />
+                    </label>
 
                     <button
                         className="md:hidden flex items-center gap-2 bg-white px-4 py-2 rounded-lg border border-gray-200 shadow-sm"
@@ -179,6 +208,7 @@ const AllProducts: React.FC<AllProductsProps> = ({ products }) => {
                                         setActiveCategory('Tất cả');
                                         setPriceRange(10000000);
                                         setMinRating(0);
+                                        setQuery('');
                                     }}
                                     className="mt-4 text-indigo-600 font-medium hover:underline"
                                 >

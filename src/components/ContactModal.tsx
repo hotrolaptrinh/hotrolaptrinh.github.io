@@ -69,7 +69,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
                     </div>
 
                     <div className="mt-6 pt-4 border-t border-gray-50 text-xs text-gray-400">
-                        Hỗ trợ cài đặt & hướng dẫn 24/7
+                        Nhắn mã hoặc tên sản phẩm để được xác nhận giá và cách bàn giao
                     </div>
                 </div>
             </div>

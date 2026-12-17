@@ -18,19 +18,22 @@ const Navbar: React.FC = () => {
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-xl tracking-tight text-slate-800 leading-none group-hover:text-indigo-600 transition-colors">LapTrinh<span className="text-indigo-600">Site</span></span>
-              <span className="text-[10px] text-gray-500 font-medium tracking-wider uppercase">Code đồ án CNTT</span>
+              <span className="text-[10px] text-gray-500 font-medium tracking-wider uppercase">Source code + sửa code AI</span>
             </div>
           </a>
 
           {/* Search Bar - Desktop */}
-          <div className="hidden md:flex flex-1 max-w-md mx-4 relative group">
+          <form action="/products/" method="get" className="hidden md:flex flex-1 max-w-md mx-4 relative group">
             <input
-              type="text"
+              type="search"
+              name="q"
               placeholder="Tìm kiếm source code..."
               className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 rounded-full text-sm outline-none transition-all duration-300"
             />
-            <Search className="absolute left-3.5 top-2.5 text-gray-400 group-focus-within:text-indigo-500 transition-colors" size={18} />
-          </div>
+            <button type="submit" aria-label="Tìm kiếm" className="absolute left-3.5 top-2.5 text-gray-400 group-focus-within:text-indigo-500 transition-colors">
+              <Search size={18} />
+            </button>
+          </form>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
@@ -47,9 +50,9 @@ const Navbar: React.FC = () => {
                 Mobile App
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 transition-all duration-300 group-hover:w-full"></span>
               </a>
-              <a href="/products?category=Other" className="hover:text-indigo-600 transition-colors relative group py-2">
-                Đồ án mẫu
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 transition-all duration-300 group-hover:w-full"></span>
+              <a href="/dich-vu-sua-code/" className="font-bold text-cyan-700 hover:text-cyan-600 transition-colors relative group py-2">
+                Sửa code vibe code
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-600 transition-all duration-300 group-hover:w-full"></span>
               </a>
             </div>
           </div>
@@ -81,6 +84,12 @@ const Navbar: React.FC = () => {
       >
         <div className="p-4 space-y-2">
           <a
+            href="/dich-vu-sua-code/"
+            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-cyan-800 bg-cyan-50 hover:bg-cyan-100 transition-colors"
+          >
+            Sửa code vibe code
+          </a>
+          <a
             href="/products"
             className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-gray-800 bg-gray-50 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
           >
@@ -106,14 +115,17 @@ const Navbar: React.FC = () => {
           </a>
 
           <div className="pt-4 border-t border-gray-100 mt-4">
-            <div className="relative">
+            <form action="/products/" method="get" className="relative">
               <input
-                type="text"
-                placeholder="Tìm kiếm..."
+                type="search"
+                name="q"
+                placeholder="Tìm kiếm source code..."
                 className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 transition-all"
               />
-              <Search className="absolute left-3.5 top-3.5 text-gray-400" size={18} />
-            </div>
+              <button type="submit" aria-label="Tìm kiếm" className="absolute left-3.5 top-3.5 text-gray-400">
+                <Search size={18} />
+              </button>
+            </form>
           </div>
         </div>
       </div>

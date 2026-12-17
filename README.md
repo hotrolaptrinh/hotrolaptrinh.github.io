@@ -1,62 +1,37 @@
-# Astro Starter Kit: Blog
+# Hỗ Trợ Lập Trình
+
+Trang bán source code và nhận sửa dự án vibe code tại https://hotrolaptrinh.github.io/.
+
+## Vận hành
+
+- `src/content/projects/`: mỗi file Markdown là một sản phẩm đang bán.
+- `src/pages/dich-vu-sua-code/`: trang dịch vụ chẩn đoán, sửa lỗi, hoàn thiện và deploy dự án vibe code.
+- `src/consts.ts`: địa chỉ trang và thông tin liên hệ dùng chung.
+- Push lên nhánh `main` sẽ kích hoạt GitHub Actions build và deploy GitHub Pages.
+
+## Quy tắc đăng sản phẩm
+
+1. Chỉ đăng sản phẩm đã chạy thật qua đăng nhập và các luồng chính, hoặc ghi rõ phần chưa kiểm thử.
+2. Ảnh phải là ảnh thật của sản phẩm; không dùng ảnh mockup mà không ghi chú.
+3. Ghi rõ giá, công nghệ, yêu cầu môi trường, tài liệu đi kèm và phạm vi hỗ trợ.
+4. Không bịa lượt mua, đánh giá, khuyến mãi, số lượng kho hoặc cam kết 24/7.
+5. Không đưa mật khẩu, API key, token, dữ liệu cá nhân thật hoặc link tải riêng tư vào repo public.
+6. Sản phẩm mới cần khác sản phẩm gần đây về chủ đề, giao diện và công nghệ; tránh đăng nhiều bản gần giống nhau.
+
+## Quy tắc nhận sửa code
+
+1. Khách gửi repo hoặc zip đã bỏ secret, mô tả lỗi, cách tái hiện, kết quả mong muốn và thời hạn.
+2. Chẩn đoán trước, chốt phạm vi, giá và thời gian dự kiến; chỉ sửa khi khách đồng ý.
+3. Không yêu cầu khách gửi mật khẩu hoặc API key thật qua chat.
+4. Bàn giao code kèm tóm tắt thay đổi, cách chạy/kiểm tra và phần còn lại nếu có.
+5. Bảo hành 7 ngày cho lỗi thuộc phạm vi đã sửa, trừ khi báo giá ghi khác.
+6. Từ chối yêu cầu xâm nhập hệ thống của người khác, gian lận thi cử hoặc hành vi trái pháp luật.
+
+## Lệnh phát triển
 
 ```sh
-npm create astro@latest -- --template blog
+npm install
+npm run dev
+npm run build
+npm run preview
 ```
-
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-Features:
-
-- ✅ Minimal styling (make it your own!)
-- ✅ 100/100 Lighthouse performance
-- ✅ SEO-friendly with canonical URLs and OpenGraph data
-- ✅ Sitemap support
-- ✅ RSS Feed support
-- ✅ Markdown & MDX support
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-├── public/
-├── src/
-│   ├── components/
-│   ├── content/
-│   ├── layouts/
-│   └── pages/
-├── astro.config.mjs
-├── README.md
-├── package.json
-└── tsconfig.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-The `src/content/` directory contains "collections" of related Markdown and MDX documents. Use `getCollection()` to retrieve posts from `src/content/blog/`, and type-check your frontmatter using an optional schema. See [Astro's Content Collections docs](https://docs.astro.build/en/guides/content-collections/) to learn more.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Check out [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
-
-## Credit
-
-This theme is based off of the lovely [Bear Blog](https://github.com/HermanMartinus/bearblog/).

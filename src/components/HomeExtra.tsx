@@ -1,71 +1,34 @@
 import React from 'react';
+import { ArrowRight, MessageCircle, Search } from 'lucide-react';
+import { CONTACT } from '../consts';
 
-const HomeExtra: React.FC = () => {
-    return (
-        <>
-            {/* Banner Khuyến mãi */}
-            <section className="py-12 md:py-16 bg-gradient-to-r from-indigo-900 to-purple-900 text-white relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
-                    <div className="text-center md:text-left">
-                        <h2 className="text-2xl md:text-3xl font-bold mb-4">Combo Đồ Án + Báo Cáo + Slide</h2>
-                        <p className="text-indigo-200 text-base md:text-lg mb-6">Mua trọn bộ để được giảm giá 30% hôm nay. Dành riêng cho sinh viên năm cuối.</p>
-                        <div className="flex flex-wrap gap-4 justify-center md:justify-start">
-                            <a
-                                href="/products"
-                                className="bg-white text-indigo-900 px-6 py-3 rounded-xl font-bold hover:bg-gray-100 transition-colors inline-block"
-                            >
-                                Xem gói Combo
-                            </a>
-                            <button className="bg-indigo-800 border border-indigo-700 text-white px-6 py-3 rounded-xl font-medium hover:bg-indigo-700 transition-colors">
-                                Tư vấn miễn phí
-                            </button>
-                        </div>
-                    </div>
-                    <div className="relative hidden md:block">
-                        {/* Decorative code block visual */}
-                        <div className="w-80 h-48 bg-gray-900 rounded-xl border border-gray-700 p-4 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
-                            <div className="flex gap-2 mb-3">
-                                <div className="w-3 h-3 rounded-full bg-red-500"></div>
-                                <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
-                                <div className="w-3 h-3 rounded-full bg-green-500"></div>
-                            </div>
-                            <div className="space-y-2">
-                                <div className="h-2 w-3/4 bg-gray-700 rounded"></div>
-                                <div className="h-2 w-1/2 bg-gray-700 rounded"></div>
-                                <div className="h-2 w-5/6 bg-gray-700 rounded"></div>
-                                <div className="h-2 w-full bg-gray-700 rounded"></div>
-                                <div className="h-2 w-2/3 bg-gray-700 rounded"></div>
-                            </div>
-                            <div className="absolute -bottom-4 -left-4 bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded shadow-lg transform -rotate-6">
-                                SALE 30%
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
+const HomeExtra: React.FC = () => (
+  <section className="bg-gray-50 py-16 md:py-20">
+    <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+      <article className="rounded-3xl bg-indigo-700 p-8 text-white">
+        <Search size={32} className="text-indigo-200" />
+        <h2 className="mt-5 text-2xl font-extrabold md:text-3xl">Chưa thấy code đúng nhu cầu?</h2>
+        <p className="mt-4 leading-relaxed text-indigo-100">
+          Nhắn chủ đề, công nghệ và thời hạn. Nếu kho hiện tại chưa có bản phù hợp, bạn sẽ được báo rõ thay vì nhận một sản phẩm gần giống nhưng không dùng được.
+        </p>
+        <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-indigo-800 transition hover:bg-indigo-50">
+          <MessageCircle size={18} /> Hỏi qua Zalo
+        </a>
+      </article>
 
-            {/* Newsletter / Contact form reused */}
-            <section id="contact" className="py-16 md:py-20 bg-gray-50">
-                <div className="max-w-4xl mx-auto px-4 text-center">
-                    <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">Nhận thông báo code mới</h2>
-                    <p className="text-gray-600 mb-8">
-                        Để lại email để nhận mã giảm giá 10% cho đơn hàng đầu tiên.
-                    </p>
-                    <form className="max-w-md mx-auto flex flex-col sm:flex-row gap-3">
-                        <input
-                            type="email"
-                            placeholder="Email của bạn..."
-                            className="flex-1 px-5 py-3 rounded-xl border border-gray-300 focus:ring-2 focus:ring-indigo-500 focus:border-transparent outline-none bg-white"
-                        />
-                        <button className="bg-gray-900 hover:bg-black text-white px-8 py-3 rounded-xl font-bold shadow-lg transition-transform hover:-translate-y-1">
-                            Đăng ký
-                        </button>
-                    </form>
-                </div>
-            </section>
-        </>
-    );
-};
+      <article className="rounded-3xl border border-slate-200 bg-white p-8">
+        <h2 className="text-2xl font-extrabold text-slate-900 md:text-3xl">Mua code thế nào?</h2>
+        <ol className="mt-5 space-y-3 leading-relaxed text-slate-600">
+          <li><strong className="text-slate-900">1.</strong> Chọn sản phẩm và xem kỹ ảnh, công nghệ, yêu cầu môi trường.</li>
+          <li><strong className="text-slate-900">2.</strong> Nhắn mã sản phẩm qua Zalo hoặc Messenger để xác nhận giá và tài liệu đi kèm.</li>
+          <li><strong className="text-slate-900">3.</strong> Thống nhất cách thanh toán, bàn giao và phạm vi hỗ trợ cài đặt trước khi chuyển tiền.</li>
+        </ol>
+        <a href="/products/" className="mt-7 inline-flex items-center gap-2 font-bold text-indigo-700 hover:text-indigo-900">
+          Xem source code đang bán <ArrowRight size={18} />
+        </a>
+      </article>
+    </div>
+  </section>
+);
 
 export default HomeExtra;

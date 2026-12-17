@@ -5,6 +5,7 @@ import Hero from "../components/Hero.tsx";
 import Features from "../components/Features.tsx";
 import ProductList from "../components/ProductList.tsx";
 import HomeExtra from "../components/HomeExtra.tsx";
+import VibeCodeService from "../components/VibeCodeService.tsx";
 import Footer from "../components/Footer.tsx";
 import { getCollection } from "astro:content";
 import type { Product } from "../types";
@@ -39,7 +40,7 @@ const products: Product[] = projects.map((project) => ({
 }));
 ---
 
-<Base title="Lap Trinh Site - Hỗ trợ lập trình">
+<Base>
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />
         <main>
@@ -50,6 +51,7 @@ const products: Product[] = projects.map((project) => ({
             <div class="pt-24 md:pt-0">
                 <ProductList client:load products={products} />
             </div>
+            <VibeCodeService client:load />
             <HomeExtra client:load />
         </main>
         <Footer client:load />

@@ -47,7 +47,7 @@ const rawDescription = product.desc || product.description || "Khám phá chi ti
 const normalizedDescription = rawDescription.replace(/\s+/g, " ").trim();
 const seoDescription = normalizedDescription.slice(0, 160) || "Khám phá chi tiết sản phẩm tại LapTrinh.Site";
 
-const canonicalUrl = new URL(`/products/${project.slug}/`, Astro.site ?? "https://laptrinh.site").toString();
+const canonicalUrl = new URL(`/products/${project.slug}/`, Astro.site ?? "https://hotrolaptrinh.github.io").toString();
 ---
 
 <Base
