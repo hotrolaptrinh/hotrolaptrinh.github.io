@@ -21,6 +21,7 @@ type ProjectEntry = {
     changelog?: string[];
     require?: string[];
     testStatus?: string;
+    imageNote?: string;
   };
 };
 
@@ -57,6 +58,7 @@ export function toProduct(project: ProjectEntry): Product {
     changelog: project.data.changelog || [],
     require: project.data.require || [],
     testStatus: project.data.testStatus || TEST_UNKNOWN,
+    imageNote: project.data.imageNote || "",
   };
 }
 

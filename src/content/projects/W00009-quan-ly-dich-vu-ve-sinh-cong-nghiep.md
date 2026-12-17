@@ -4,11 +4,12 @@ date: 2026-12-17
 category: "web"
 price: 99000
 sale: 0
-thumbnail: "/img/covers/W00009-1.webp"
-images: ["/img/covers/W00009-1.webp", "/img/covers/W00009-2.webp", "/img/covers/W00009-3.webp"]
+thumbnail: "/img/ui/W00009-1.webp"
+images: ["/img/ui/W00009-1.webp", "/img/ui/W00009-2.webp"]
 tags: ['python', 'sqlite']
 published: true
 desc: "Phần mềm quản lý dịch vụ vệ sinh công nghiệp theo ca và checklist. Công nghệ Python 3, SQLite. Điểm nổi bật giao diện: Tuyến việc và checklist theo ca. Trạng thái kiểm thử: Đã smoke test thật."
+imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã smoke test thật"
 setup:
   - title: "Đọc tài liệu đi kèm"
@@ -31,4 +32,4 @@ require: ["Python 3, SQLite", "Xem yêu cầu chi tiết trong tài liệu đi k
 
 Đã smoke test thật khi xây dựng. Khách nên xem mô tả, ảnh minh họa và trao đổi trước khi mua.
 
-Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh minh họa theo chức năng, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
+Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh chụp giao diện thật, dữ liệu demo hư cấu. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.

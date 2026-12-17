@@ -24,6 +24,7 @@ const projects = defineCollection({
     changelog: z.array(z.string()).optional(),
     require: z.array(z.string()).optional(),
     testStatus: z.string().optional(),
+    imageNote: z.string().optional(),
   })
 });
 
