@@ -10,6 +10,12 @@ Trang bán source code và nhận sửa dự án vibe code tại https://hotrola
 - Push lên nhánh `main` sẽ kích hoạt GitHub Actions build và deploy GitHub Pages.
 - Nếu bước deploy lỗi dù build thành công, ưu tiên push một commit mới để tạo workflow run mới. Tránh dùng “Re-run failed jobs” cho workflow này vì lần chạy lại có thể tạo artifact `github-pages` thứ hai trong cùng run, khiến `actions/deploy-pages` báo trùng artifact; sau deploy phải kiểm tra hash/kích thước file live, không chỉ nhìn trạng thái push.
 
+## Nguyên tắc giao diện
+
+- Ưu tiên ảnh giao diện thật hoặc ảnh mô phỏng được ghi nhãn rõ; không dùng ảnh trang trí thay cho bằng chứng sản phẩm.
+- Trạng thái kiểm thử, giá và caveat phải nhìn thấy trước khi khách liên hệ mua.
+- Trang chủ, danh sách, chi tiết sản phẩm và dịch vụ sửa code dùng cùng hệ màu slate/teal, kiểm tra desktop và mobile trước khi deploy.
+
 ## Quy tắc đăng sản phẩm
 
 1. Chỉ đăng sản phẩm đã chạy thật qua đăng nhập và các luồng chính, hoặc ghi rõ phần chưa kiểm thử.
