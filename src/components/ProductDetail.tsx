@@ -20,6 +20,7 @@ interface ProductDetailProps {
 const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) => {
   const statusKind = testStatusKind(product.testStatus);
   const isPlaceholder = product.image.includes('noimage');
+  const isIllustration = product.image.includes('/img/covers/');
   const code = product.id.split('-')[0].toUpperCase();
   const [activeTab, setActiveTab] = useState<'desc' | 'setup' | 'changelog'>('desc');
   const [selectedImage, setSelectedImage] = useState(product.image);
@@ -71,7 +72,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <div className="relative aspect-video rounded-2xl overflow-hidden shadow-lg border border-gray-100 mb-4 group bg-gray-100">
                   <img
                     src={selectedImage}
-                    alt={isPlaceholder ? `Ảnh giữ chỗ cho ${product.title}, không phải ảnh chụp giao diện thật` : product.title}
+                    alt={isPlaceholder ? `Ảnh giữ chỗ cho ${product.title}, không phải ảnh chụp giao diện thật` : isIllustration ? `Ảnh minh họa cho ${product.title}, không phải ảnh chụp giao diện thật` : product.title}
                     className={`w-full h-full object-contain transition-transform duration-500 ${isZoomed ? 'scale-150 cursor-zoom-out' : 'cursor-zoom-in'}`}
                     onClick={() => setIsZoomed(!isZoomed)}
                   />
@@ -80,9 +81,9 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       {product.category}
                     </span>
                   </div>
-                  {isPlaceholder && (
+                  {(isPlaceholder || isIllustration) && (
                     <div className="absolute bottom-4 left-4 rounded-md bg-slate-900/85 px-3 py-1.5 text-xs font-semibold text-white">
-                      Ảnh giữ chỗ, chưa phải ảnh chụp giao diện thật
+                      {isIllustration ? 'Ảnh minh họa, không phải ảnh chụp giao diện thật' : 'Ảnh giữ chỗ, chưa phải ảnh chụp giao diện thật'}
                     </div>
                   )}
 

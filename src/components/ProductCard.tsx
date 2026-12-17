@@ -10,6 +10,7 @@ interface ProductCardProps {
 const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
     const code = product.id.split('-')[0].toUpperCase();
     const isPlaceholder = product.image.includes('noimage');
+    const isIllustration = product.image.includes('/img/covers/');
     return (
         <a
             href={`/products/${product.id}/`}
@@ -18,7 +19,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             <div className="relative aspect-video overflow-hidden bg-gray-100">
                 <img
                     src={product.image}
-                    alt={isPlaceholder ? `Ảnh giữ chỗ cho ${product.title}, không phải ảnh chụp giao diện thật` : product.title}
+                    alt={isPlaceholder ? `Ảnh giữ chỗ cho ${product.title}, không phải ảnh chụp giao diện thật` : isIllustration ? `Ảnh minh họa cho ${product.title}, không phải ảnh chụp giao diện thật` : product.title}
                     loading="lazy"
                     decoding="async"
                     width="800"
@@ -28,9 +29,9 @@ const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                 <div className="absolute left-3 top-3 rounded-md bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wide text-indigo-600 backdrop-blur">
                     {product.category} · {code}
                 </div>
-                {isPlaceholder && (
+                {(isPlaceholder || isIllustration) && (
                     <div className="absolute bottom-3 left-3 rounded-md bg-slate-900/80 px-2 py-1 text-xs font-semibold text-white">
-                        Ảnh giữ chỗ, chưa phải ảnh giao diện thật
+                        {isIllustration ? 'Ảnh minh họa, không phải ảnh chụp giao diện thật' : 'Ảnh giữ chỗ, chưa phải ảnh giao diện thật'}
                     </div>
                 )}
             </div>

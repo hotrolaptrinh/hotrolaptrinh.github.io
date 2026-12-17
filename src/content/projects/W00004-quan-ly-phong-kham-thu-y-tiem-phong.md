@@ -4,8 +4,8 @@ date: 2026-12-17
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/noimage.webp"
-images: ["/img/noimage.webp"]
+thumbnail: "/img/covers/W00004-1.webp"
+images: ["/img/covers/W00004-1.webp", "/img/covers/W00004-2.webp", "/img/covers/W00004-3.webp"]
 tags: ['nodejs']
 published: true
 desc: "Phần mềm quản lý phòng khám thú y và lịch tiêm phòng. Công nghệ Node.js. Điểm nổi bật giao diện: Lịch tuần 7 ngày. Trạng thái kiểm thử: Đã smoke test thật."
@@ -31,4 +31,4 @@ require: ["Node.js", "Xem yêu cầu chi tiết trong tài liệu đi kèm"]
 
 Đã smoke test thật khi xây dựng. Khách nên xem mô tả, ảnh minh họa và trao đổi trước khi mua.
 
-Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh giữ chỗ, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
+Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh minh họa theo chức năng, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.

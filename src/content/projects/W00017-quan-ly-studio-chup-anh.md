@@ -4,8 +4,8 @@ date: 2026-12-17
 category: "web"
 price: 99000
 sale: 0
-thumbnail: "/img/noimage.webp"
-images: ["/img/noimage.webp"]
+thumbnail: "/img/covers/W00017-1.webp"
+images: ["/img/covers/W00017-1.webp", "/img/covers/W00017-2.webp", "/img/covers/W00017-3.webp"]
 tags: ['csharp', 'aspnet']
 published: true
 desc: "Phần mềm quản lý studio chụp ảnh và lịch đặt gói chụp. Công nghệ C# ASP.NET. Điểm nổi bật giao diện: Lịch đặt gói chụp theo khung giờ. Trạng thái kiểm thử: Đã chạy runtime Linux."
@@ -31,4 +31,4 @@ require: ["C# ASP.NET", "Xem yêu cầu chi tiết trong tài liệu đi kèm"]
 
 Đã cài môi trường và chạy runtime trên Linux, đăng nhập demo và kiểm tra luồng chính đạt.
 
-Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh giữ chỗ, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
+Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh minh họa theo chức năng, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.

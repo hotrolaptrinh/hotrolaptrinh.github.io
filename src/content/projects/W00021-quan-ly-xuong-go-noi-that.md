@@ -4,8 +4,8 @@ date: 2026-12-17
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/noimage.webp"
-images: ["/img/noimage.webp"]
+thumbnail: "/img/covers/W00021-1.webp"
+images: ["/img/covers/W00021-1.webp", "/img/covers/W00021-2.webp", "/img/covers/W00021-3.webp"]
 tags: ['java', 'spring-boot']
 published: true
 desc: "Phần mềm quản lý xưởng gỗ nội thất. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Đơn tùy chỉnh và định mức vật liệu. Trạng thái kiểm thử: Đã chạy runtime Linux."
@@ -31,4 +31,4 @@ require: ["Java Spring Boot", "Xem yêu cầu chi tiết trong tài liệu đi k
 
 Đã cài môi trường và chạy runtime trên Linux, đăng nhập demo và kiểm tra luồng chính đạt.
 
-Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh giữ chỗ, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
+Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh minh họa theo chức năng, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
