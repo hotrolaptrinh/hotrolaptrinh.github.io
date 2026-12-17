@@ -62,7 +62,7 @@ export function toProduct(project: ProjectEntry): Product {
 
 /** Ưu tiên hiển thị: đã smoke test, rồi bản có demo/ảnh thật, cuối cùng chưa kiểm thử. */
 export function testRank(product: Product): number {
-  if (product.testStatus === TEST_SMOKE) return 0;
+  if (product.testStatus?.startsWith('Đã smoke test') || product.testStatus?.startsWith('Đã chạy runtime')) return 0;
   if (product.testStatus === TEST_UNKNOWN) return 1;
   return 2;
 }
@@ -76,8 +76,8 @@ export function sortByTrust(products: Product[]): Product[] {
 export function productCounts(products: Product[]) {
   return {
     total: products.length,
-    smoke: products.filter((p) => p.testStatus === TEST_SMOKE).length,
-    untested: products.filter((p) => p.testStatus === TEST_UNTESTED).length,
+    smoke: products.filter((p) => p.testStatus?.startsWith('Đã smoke test') || p.testStatus?.startsWith('Đã chạy runtime')).length,
+    untested: products.filter((p) => p.testStatus?.includes('đang sửa') || p.testStatus?.includes('GUI cần test') || p.testStatus?.startsWith('Chưa kiểm thử')).length,
     unknown: products.filter((p) => p.testStatus === TEST_UNKNOWN).length,
     minPrice: Math.min(...products.map((p) => p.price).filter((p) => p > 0)),
   };
