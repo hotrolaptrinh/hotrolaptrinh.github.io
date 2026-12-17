@@ -9,8 +9,8 @@ type SortMode = 'trust' | 'price-asc' | 'price-desc';
 
 const testOptions: { value: TestFilter; label: string }[] = [
   { value: 'all', label: 'Tất cả trạng thái' },
-  { value: 'smoke', label: 'Đã smoke test thật' },
-  { value: 'untested', label: 'Chưa kiểm thử runtime' },
+  { value: 'smoke', label: 'Đã kiểm thử runtime' },
+  { value: 'untested', label: 'Cần kiểm thử hoặc sửa thêm' },
   { value: 'unknown', label: 'Chưa ghi trạng thái' },
 ];
 
@@ -90,7 +90,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
           ))}
         </div>
         <p className="mt-3 text-xs leading-relaxed text-gray-500">
-          Bản chưa kiểm thử runtime mới kiểm tra cấu trúc và tĩnh; hãy trao đổi kỹ trước khi mua.
+          Nhãn từng sản phẩm ghi rõ caveat như chưa test MySQL thật, GUI cần test Windows hoặc đang sửa lỗi.
         </p>
       </div>
 
