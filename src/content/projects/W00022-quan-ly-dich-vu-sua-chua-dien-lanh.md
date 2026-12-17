@@ -8,8 +8,8 @@ thumbnail: "/img/noimage.webp"
 images: ["/img/noimage.webp"]
 tags: ['csharp', 'winforms']
 published: true
-desc: "Phần mềm quản lý dịch vụ sửa chữa điện lạnh. Công nghệ C# WinForms. Điểm nổi bật giao diện: Phiếu kỹ thuật viên theo trạng thái. Trạng thái kiểm thử: Chưa kiểm thử runtime."
-testStatus: "Chưa kiểm thử runtime"
+desc: "Phần mềm quản lý dịch vụ sửa chữa điện lạnh. Công nghệ C# WinForms. Điểm nổi bật giao diện: Phiếu kỹ thuật viên theo trạng thái. Trạng thái kiểm thử: Đã kiểm tra logic Linux, GUI cần test Windows."
+testStatus: "Đã kiểm tra logic Linux, GUI cần test Windows"
 setup:
   - title: "Đọc tài liệu đi kèm"
     description: "Đọc README, báo cáo và hướng dẫn cài đặt trong gói source trước khi chạy."
@@ -27,8 +27,8 @@ require: ["C# WinForms", "Xem yêu cầu chi tiết trong tài liệu đi kèm"]
 - Công nghệ: C# WinForms
 - Điểm nổi bật giao diện: Phiếu kỹ thuật viên theo trạng thái
 - Giá: 99,000đ
-- Trạng thái kiểm thử: **Chưa kiểm thử runtime**
+- Trạng thái kiểm thử: **Đã kiểm tra logic Linux, GUI cần test Windows**
 
-Chưa kiểm thử runtime do môi trường xây dựng thiếu công cụ tương ứng, mới kiểm tra cấu trúc và tĩnh. Sản phẩm đang được cài môi trường kiểm thử bổ sung, khách nên trao đổi kỹ trước khi mua.
+Đã kiểm tra biên dịch và logic trên Linux trong phạm vi chạy được. Giao diện WinForms cần kiểm thử trực tiếp trên Windows.
 
 Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh giữ chỗ, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
