@@ -23,6 +23,7 @@ const projects = defineCollection({
     ).optional(),
     changelog: z.array(z.string()).optional(),
     require: z.array(z.string()).optional(),
+    testStatus: z.string().optional(),
   })
 });
 

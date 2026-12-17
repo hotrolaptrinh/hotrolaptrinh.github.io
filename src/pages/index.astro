@@ -28,7 +28,7 @@ const products: Product[] = projects.map((project) => ({
                 : "Desktop",
     techStack: project.data.tags || [],
     image: project.data.thumbnail || "/img/noimage.webp",
-    rating: 4.5,
+    rating: 0,
     sales: 0,
     author: "Admin",
     desc: project.data.desc || "Mô tả đang cập nhật...",
@@ -37,6 +37,7 @@ const products: Product[] = projects.map((project) => ({
     setup: project.data.setup || [],
     changelog: project.data.changelog || [],
     require: project.data.require || [],
+    testStatus: project.data.testStatus || "Chưa ghi trạng thái kiểm thử",
 }));
 ---
 

@@ -25,6 +25,7 @@ export interface Product {
   require: string[];
   setup: { title: string; description: string }[];
   changelog: string[];
+  testStatus?: string;
 }
 
 export interface Feature {

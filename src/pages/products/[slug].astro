@@ -32,7 +32,7 @@ const product: Product = {
                 : "Desktop",
     techStack: project.data.tags || [],
     image: project.data.thumbnail || "https://via.placeholder.com/800x450",
-    rating: 4.5,
+    rating: 0,
     sales: 0,
     author: "Admin",
     desc: project.data.desc || "Mô tả đang cập nhật...",
@@ -41,6 +41,7 @@ const product: Product = {
     setup: project.data.setup || [],
     changelog: project.data.changelog || [],
     require: project.data.require || [],
+    testStatus: project.data.testStatus || "Chưa ghi trạng thái kiểm thử",
 };
 
 const rawDescription = product.desc || product.description || "Khám phá chi tiết sản phẩm tại LapTrinh.Site";

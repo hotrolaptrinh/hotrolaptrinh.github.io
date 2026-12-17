@@ -138,8 +138,8 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
                     <ShieldCheck className="text-green-500 w-8 h-8" />
                     <div>
-                      <p className="font-bold text-gray-900 text-sm">Đã kiểm thử</p>
-                      <p className="text-xs text-gray-500">Kiểm thử luồng chính</p>
+                      <p className="font-bold text-gray-900 text-sm">Trạng thái kiểm thử</p>
+                      <p className="text-xs text-gray-500">{product.testStatus || "Chưa ghi trạng thái kiểm thử"}</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
