@@ -12,7 +12,7 @@ const products = sortByTrust(projects.map(toProduct));
 const counts = productCounts(products);
 
 const title = `${counts.total} source code đang bán từ ${formatPrice(counts.minPrice)} | Hỗ Trợ Lập Trình`;
-const description = `Danh sách ${counts.total} source code kèm giá, công nghệ và trạng thái kiểm thử rõ ràng: ${counts.smoke} bản đã smoke test thật, ${counts.untested} bản chưa kiểm thử runtime. Lọc theo công nghệ, giá và trạng thái kiểm thử.`;
+const description = `Danh sách ${counts.total} source code kèm giá, công nghệ và trạng thái kiểm thử rõ ràng: ${counts.smoke} bản đã kiểm thử runtime, ${counts.untested} bản cần kiểm thử hoặc sửa thêm. Lọc theo công nghệ, giá và trạng thái kiểm thử.`;
 
 const itemList = {
   "@type": "ItemList",
