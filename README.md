@@ -8,7 +8,7 @@ Trang bán source code và nhận sửa dự án vibe code tại https://hotrola
 - `src/pages/dich-vu-sua-code/`: trang dịch vụ chẩn đoán, sửa lỗi, hoàn thiện và deploy dự án vibe code.
 - `src/consts.ts`: địa chỉ trang và thông tin liên hệ dùng chung.
 - Push lên nhánh `main` sẽ kích hoạt GitHub Actions build và deploy GitHub Pages.
-- Nếu bước deploy báo không tìm thấy artifact `github-pages` dù build thành công, đó thường là lỗi tạm thời của GitHub: chạy lại workflow hoặc push một commit mới rồi kiểm tra bản live đã hết ảnh giữ chỗ.
+- Nếu bước deploy lỗi dù build thành công, ưu tiên push một commit mới để tạo workflow run mới. Tránh dùng “Re-run failed jobs” cho workflow này vì lần chạy lại có thể tạo artifact `github-pages` thứ hai trong cùng run, khiến `actions/deploy-pages` báo trùng artifact; sau deploy phải kiểm tra hash/kích thước file live, không chỉ nhìn trạng thái push.
 
 ## Quy tắc đăng sản phẩm
 
