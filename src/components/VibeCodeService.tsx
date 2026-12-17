@@ -9,10 +9,10 @@ const painPoints = [
 ];
 
 const VibeCodeService: React.FC = () => (
-  <section className="bg-slate-950 py-16 text-white md:py-20">
+  <section className="bg-slate-900 py-16 text-white md:py-20">
     <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
       <div>
-        <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-teal-300/30 bg-teal-300/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-teal-300">
+        <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan-300">
           <Wrench size={15} /> Ưu đãi mở dịch vụ cho 5 khách đầu tiên
         </div>
         <h2 className="text-3xl font-extrabold leading-tight md:text-4xl">
@@ -22,10 +22,10 @@ const VibeCodeService: React.FC = () => (
           Nhận dự án làm bằng ChatGPT, Claude, Cursor, Lovable, v0, Bolt, Replit, AI Studio và các công cụ tương tự. Báo phạm vi và giá trước khi sửa, bàn giao kèm phần đã thay đổi để bạn hiểu và tự vận hành tiếp.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
-          <a href="/dich-vu-sua-code/" className="inline-flex items-center gap-2 rounded-xl bg-teal-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-teal-300">
+          <a href="/dich-vu-sua-code/" className="inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-cyan-300">
             Xem gói sửa code <ArrowRight size={18} />
           </a>
-          <a href="/dich-vu-sua-code/#gui-yeu-cau" className="inline-flex items-center gap-2 rounded-xl border border-slate-600 px-6 py-3 font-bold text-white transition hover:border-teal-300 hover:text-teal-200">
+          <a href="/dich-vu-sua-code/#gui-yeu-cau" className="inline-flex items-center gap-2 rounded-xl border border-slate-600 px-6 py-3 font-bold text-white transition hover:border-cyan-300 hover:text-cyan-200">
             Gửi tình trạng dự án
           </a>
         </div>
@@ -60,7 +60,7 @@ const VibeCodeService: React.FC = () => (
           </div>
         </div>
         <p className="mt-5 flex items-center gap-2 text-sm text-slate-400">
-          <Rocket size={17} className="text-teal-300" /> Giá ưu đãi áp dụng cho 5 khách đầu tiên xác nhận suất. Phí chẩn đoán được trừ vào phí sửa nếu bạn làm tiếp.
+          <Rocket size={17} className="text-cyan-300" /> Giá ưu đãi áp dụng cho 5 khách đầu tiên xác nhận suất. Phí chẩn đoán được trừ vào phí sửa nếu bạn làm tiếp.
         </p>
       </div>
     </div>

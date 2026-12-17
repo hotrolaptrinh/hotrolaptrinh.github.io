@@ -4,8 +4,8 @@
   --ink: #0f172a;
   --muted: #64748b;
   --line: #e2e8f0;
-  --brand: #0f766e;
-  --brand-dark: #115e59;
+  --brand: #4f46e5;
+  --brand-dark: #4338ca;
   --accent: #f59e0b;
   --paper: #f8fafc;
 }
@@ -23,13 +23,13 @@ body {
 }
 
 ::selection {
-  background: #99f6e4;
-  color: #042f2e;
+  background: #c7d2fe;
+  color: #1e1b4b;
 }
 
 /* Giữ focus rõ cho bàn phím thay vì xóa outline như bản cũ. */
 :focus-visible {
-  outline: 3px solid rgb(20 184 166 / 0.45);
+  outline: 3px solid rgb(99 102 241 / 0.45);
   outline-offset: 3px;
 }
 
@@ -40,7 +40,7 @@ select:focus-visible {
 }
 
 .gradient-text {
-  background: linear-gradient(to right, #0f766e, #0891b2);
+  background: linear-gradient(to right, #4f46e5, #06b6d4);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -75,7 +75,7 @@ select:focus-visible {
 #desc ul { list-style: disc; }
 #desc ol { list-style: decimal; }
 #desc li { margin: 0.35rem 0; padding-left: 0.2rem; }
-#desc a { color: #0f766e; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+#desc a { color: #4f46e5; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 #desc strong { color: var(--ink); }
 #desc code {
   display: inline;

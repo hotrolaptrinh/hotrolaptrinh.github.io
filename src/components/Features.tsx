@@ -30,8 +30,8 @@ const Features: React.FC = () => (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {features.map((feature) => (
-          <article key={feature.title} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:-translate-y-0.5 hover:border-teal-200 hover:bg-teal-50/50 hover:shadow-lg hover:shadow-slate-200/60">
-            <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-slate-950 text-teal-300">
+          <article key={feature.title} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:-translate-y-0.5 hover:border-indigo-200 hover:bg-indigo-50/60 hover:shadow-lg hover:shadow-slate-200/60">
+            <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
               {feature.icon}
             </div>
             <h2 className="font-extrabold leading-snug text-slate-950">{feature.title}</h2>

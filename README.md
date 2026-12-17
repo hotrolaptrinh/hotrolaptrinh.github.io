@@ -14,7 +14,7 @@ Trang bán source code và nhận sửa dự án vibe code tại https://hotrola
 
 - Ưu tiên ảnh giao diện thật hoặc ảnh mô phỏng được ghi nhãn rõ; không dùng ảnh trang trí thay cho bằng chứng sản phẩm.
 - Trạng thái kiểm thử, giá và caveat phải nhìn thấy trước khi khách liên hệ mua.
-- Trang chủ, danh sách, chi tiết sản phẩm và dịch vụ sửa code dùng cùng hệ màu slate/teal, kiểm tra desktop và mobile trước khi deploy.
+- Trang chủ, danh sách, chi tiết sản phẩm và dịch vụ sửa code dùng cùng hệ màu indigo/cyan, kiểm tra desktop và mobile trước khi deploy.
 
 ## Quy tắc đăng sản phẩm
 

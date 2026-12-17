@@ -17,7 +17,7 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
   return (
     <a
       href={`/products/${product.id}/`}
-      className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-teal-200 hover:shadow-xl hover:shadow-slate-300/40"
+      className="group flex h-full flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl hover:shadow-slate-300/40"
     >
       <div className="relative aspect-video overflow-hidden bg-slate-100">
         <img
@@ -49,7 +49,7 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
         <div className="mb-3">
           <TestStatusBadge status={product.testStatus} />
         </div>
-        <h3 className="line-clamp-2 min-h-[3.5rem] text-lg font-extrabold leading-7 text-slate-950 transition group-hover:text-teal-800">
+        <h3 className="line-clamp-2 min-h-[3.5rem] text-lg font-extrabold leading-7 text-slate-950 transition group-hover:text-indigo-700">
           {product.title}
         </h3>
 
@@ -70,7 +70,7 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-slate-400">Giá niêm yết</p>
             <p className="mt-1 flex flex-wrap items-baseline gap-x-2">
-              <span className="text-2xl font-extrabold tracking-tight text-slate-950">
+              <span className="text-2xl font-extrabold tracking-tight text-indigo-600">
                 {product.price.toLocaleString('vi-VN')}đ
               </span>
               {product.originalPrice > product.price && (
@@ -80,7 +80,7 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
               )}
             </p>
           </div>
-          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-teal-50 px-3 py-2 text-sm font-bold text-teal-800 transition group-hover:bg-teal-700 group-hover:text-white">
+          <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-indigo-50 px-3 py-2 text-sm font-bold text-indigo-700 transition group-hover:bg-indigo-600 group-hover:text-white">
             Chi tiết <ArrowRight size={15} aria-hidden="true" />
           </span>
         </div>

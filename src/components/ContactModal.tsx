@@ -39,7 +39,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product })
                 </button>
 
                 <div className="p-6 text-center">
-                    <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-teal-50 text-teal-700">
+                    <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo-50 text-indigo-600">
                         <MessageCircle size={24} />
                     </div>
                     <h3 className="mb-1 text-xl font-bold text-gray-900">Liên hệ mua code</h3>
@@ -62,7 +62,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product })
                         <button
                             type="button"
                             onClick={copyMessage}
-                            className="flex w-full items-center justify-center gap-2 rounded-xl border border-teal-200 bg-teal-50 py-3 px-6 text-base font-bold text-teal-800 transition hover:bg-indigo-100"
+                            className="flex w-full items-center justify-center gap-2 rounded-xl border border-cyan-200 bg-indigo-50 py-3 px-6 text-base font-bold text-indigo-700 transition hover:bg-indigo-100"
                         >
                             <Copy size={18} aria-hidden="true" /> {copied ? 'Đã sao chép tin nhắn mẫu' : 'Sao chép tin nhắn mẫu'}
                         </button>

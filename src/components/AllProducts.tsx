@@ -78,11 +78,11 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
               <input
                 type="radio"
                 name="test-status"
-                className="h-4 w-4 accent-teal-700"
+                className="h-4 w-4 accent-indigo-600"
                 checked={testFilter === option.value}
                 onChange={() => setTestFilter(option.value)}
               />
-              <span className={`text-sm ${testFilter === option.value ? 'font-semibold text-teal-800' : 'text-gray-600'}`}>
+              <span className={`text-sm ${testFilter === option.value ? 'font-semibold text-indigo-700' : 'text-gray-600'}`}>
                 {option.label}
                 {option.value !== 'all' && ` (${counts[option.value]})`}
               </span>
@@ -102,11 +102,11 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
               <input
                 type="radio"
                 name="category"
-                className="h-4 w-4 accent-teal-700"
+                className="h-4 w-4 accent-indigo-600"
                 checked={activeCategory === cat}
                 onChange={() => setActiveCategory(cat)}
               />
-              <span className={`text-sm ${activeCategory === cat ? 'font-semibold text-teal-800' : 'text-gray-600'}`}>{cat}</span>
+              <span className={`text-sm ${activeCategory === cat ? 'font-semibold text-indigo-700' : 'text-gray-600'}`}>{cat}</span>
             </label>
           ))}
         </div>
@@ -121,12 +121,12 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
           step="10000"
           value={priceRange}
           onChange={(e) => setPriceRange(Number(e.target.value))}
-          className="h-2 w-full cursor-pointer appearance-none rounded-lg bg-gray-200 accent-teal-700"
+          className="h-2 w-full cursor-pointer appearance-none rounded-lg bg-gray-200 accent-indigo-600"
           aria-label="Giá tối đa"
         />
         <div className="mt-2 flex justify-between text-sm text-gray-500">
           <span>99.000đ</span>
-          <span className="font-semibold text-teal-700">{priceRange.toLocaleString('vi-VN')}đ</span>
+          <span className="font-semibold text-indigo-600">{priceRange.toLocaleString('vi-VN')}đ</span>
         </div>
       </div>
     </div>
@@ -136,7 +136,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
     <div className="min-h-screen bg-[#f6f8f7] py-8 md:py-12">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav aria-label="Breadcrumb" className="mb-4 text-sm text-gray-500">
-          <a href="/" className="hover:text-teal-700">Trang chủ</a>
+          <a href="/" className="hover:text-indigo-600">Trang chủ</a>
           <span className="mx-2" aria-hidden="true">/</span>
           <span aria-current="page" className="font-medium text-gray-700">Source code</span>
         </nav>
@@ -159,7 +159,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="Tìm theo tên, công nghệ..."
-                className="w-full rounded-xl border border-gray-200 bg-white py-2.5 pl-10 pr-4 text-sm outline-none transition focus:border-teal-600 focus:ring-4 focus:ring-teal-600/10"
+                className="w-full rounded-xl border border-gray-200 bg-white py-2.5 pl-10 pr-4 text-sm outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10"
               />
             </label>
             <label className="flex items-center gap-2 text-sm text-gray-600">
@@ -167,7 +167,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
               <select
                 value={sortMode}
                 onChange={(event) => setSortMode(event.target.value as SortMode)}
-                className="rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-teal-600"
+                className="rounded-xl border border-gray-200 bg-white px-3 py-2.5 text-sm outline-none focus:border-indigo-500"
               >
                 <option value="trust">Ưu tiên đã kiểm thử</option>
                 <option value="price-asc">Giá thấp đến cao</option>
@@ -199,7 +199,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
               <button
                 type="button"
                 onClick={() => setShowMobileFilter(false)}
-                className="mt-8 w-full rounded-xl bg-slate-950 py-3 font-bold text-white"
+                className="mt-8 w-full rounded-xl bg-indigo-600 py-3 font-bold text-white"
               >
                 Xem {filteredProducts.length} kết quả
               </button>
@@ -213,7 +213,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
               {testFilter !== 'all' && <span className="rounded-full bg-white px-3 py-1 ring-1 ring-slate-200">{testOptions.find((o) => o.value === testFilter)?.label}</span>}
               {query && <span className="rounded-full bg-white px-3 py-1 ring-1 ring-slate-200">“{query}”</span>}
               {(activeCategory !== 'Tất cả' || testFilter !== 'all' || query || priceRange < maxPrice) && (
-                <button type="button" onClick={resetFilters} className="font-bold text-teal-700 hover:underline">Xóa bộ lọc</button>
+                <button type="button" onClick={resetFilters} className="font-bold text-indigo-600 hover:underline">Xóa bộ lọc</button>
               )}
             </div>
             {filteredProducts.length > 0 ? (
@@ -227,7 +227,7 @@ const AllProducts: React.FC<{ products: Product[] }> = ({ products }) => {
                 <Filter size={32} className="mx-auto mb-4 text-gray-400" aria-hidden="true" />
                 <h2 className="text-lg font-bold text-gray-900">Không tìm thấy sản phẩm</h2>
                 <p className="mt-1 text-gray-500">Thử đổi trạng thái kiểm thử, khoảng giá hoặc từ khóa khác.</p>
-                <button type="button" onClick={resetFilters} className="mt-4 font-semibold text-teal-700 hover:underline">
+                <button type="button" onClick={resetFilters} className="mt-4 font-semibold text-indigo-600 hover:underline">
                   Xóa bộ lọc
                 </button>
               </div>
