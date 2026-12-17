@@ -1,78 +1,74 @@
 import React from 'react';
 import type { Product } from '../types';
-import { ShoppingCart, Eye } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import TestStatusBadge from './TestStatusBadge';
 
 interface ProductCardProps {
     product: Product;
 }
 
 const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
+    const code = product.id.split('-')[0].toUpperCase();
+    const isPlaceholder = product.image.includes('noimage');
     return (
         <a
-            href={`/products/${product.id}`}
-            className="group bg-white border border-gray-100 rounded-2xl overflow-hidden hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col h-full cursor-pointer block"
+            href={`/products/${product.id}/`}
+            className="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-100 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
         >
-            {/* Image Container */}
-            <div className="relative aspect-video bg-gray-100 overflow-hidden">
+            <div className="relative aspect-video overflow-hidden bg-gray-100">
                 <img
                     src={product.image}
-                    alt={product.title}
-                    />
-
-                <div className="absolute top-3 left-3 bg-white/90 backdrop-blur px-2 py-1 rounded-md text-xs font-bold text-indigo-600 uppercase tracking-wide">
-                    {product.category}
+                    alt={isPlaceholder ? `Ảnh giữ chỗ cho ${product.title}, không phải ảnh chụp giao diện thật` : product.title}
+                    loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="450"
+                    className="h-full w-full object-cover"
+                />
+                <div className="absolute left-3 top-3 rounded-md bg-white/90 px-2 py-1 text-xs font-bold uppercase tracking-wide text-indigo-600 backdrop-blur">
+                    {product.category} · {code}
                 </div>
-                {/* Overlay Actions */}
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-3">
-                    <button
-                        className="bg-white text-gray-900 p-2.5 rounded-full hover:bg-indigo-600 hover:text-white transition-colors"
-                        title="Xem chi tiết"
-                    >
-                        <Eye size={20} />
-                    </button>
-                </div>
+                {isPlaceholder && (
+                    <div className="absolute bottom-3 left-3 rounded-md bg-slate-900/80 px-2 py-1 text-xs font-semibold text-white">
+                        Ảnh giữ chỗ, chưa phải ảnh giao diện thật
+                    </div>
+                )}
             </div>
 
-            {/* Content */}
-            <div className="p-5 flex-1 flex flex-col">
-                <div className="flex items-start justify-between mb-2">
-                    <h3 className="font-bold text-gray-900 line-clamp-2 group-hover:text-indigo-600 transition-colors text-lg">
-                        {product.title}
-                    </h3>
+            <div className="flex flex-1 flex-col p-5">
+                <h3 className="mb-3 line-clamp-2 text-lg font-bold text-gray-900 transition-colors group-hover:text-indigo-600">
+                    {product.title}
+                </h3>
+
+                <div className="mb-3">
+                    <TestStatusBadge status={product.testStatus} />
                 </div>
 
-                {/* Tech Stack Tags */}
-                <div className="flex flex-wrap gap-2 mb-4">
-                    {product.techStack.slice(0, 3).map((tech, index) => (
-                        <span key={index} className="bg-gray-50 border border-gray-200 text-gray-600 px-2 py-1 rounded text-xs">
+                <div className="mb-4 flex flex-wrap gap-2">
+                    {product.techStack.slice(0, 3).map((tech) => (
+                        <span key={tech} className="rounded border border-gray-200 bg-gray-50 px-2 py-1 text-xs text-gray-600">
                             {tech}
                         </span>
                     ))}
                     {product.techStack.length > 3 && (
-                        <span className="bg-gray-50 border border-gray-200 text-gray-600 px-2 py-1 rounded text-xs">+{product.techStack.length - 3}</span>
+                        <span className="rounded border border-gray-200 bg-gray-50 px-2 py-1 text-xs text-gray-600">+{product.techStack.length - 3}</span>
                     )}
                 </div>
 
-                <div className="mt-auto pt-4 border-t border-gray-100 flex items-center justify-between">
+                <div className="mt-auto flex items-center justify-between border-t border-gray-100 pt-4">
                     <div>
                         <span className="text-xl font-bold text-indigo-600">
                             {product.price.toLocaleString('vi-VN')}đ
                         </span>
-                        <span className="mx-2 text-xs text-gray-700 line-through">
-                            {product.originalPrice.toLocaleString('vi-VN')}đ
-                        </span>
+                        {product.originalPrice > product.price && (
+                            <span className="mx-2 text-xs text-gray-500 line-through">
+                                {product.originalPrice.toLocaleString('vi-VN')}đ
+                            </span>
+                        )}
                     </div>
-                    <button
-                        title='Xem code'
-                        className="bg-indigo-50 hover:bg-indigo-100 text-indigo-700 p-2.5 rounded-xl transition-colors z-10 relative"
-                        onClick={(e) => {
-                            e.preventDefault(); // Prevent navigation when clicking add to cart
-                            e.stopPropagation();
-                            // Add to cart logic here
-                        }}
-                    >
-                        <ShoppingCart size={20} />
-                    </button>
+                    <span className="inline-flex items-center gap-1 text-sm font-bold text-indigo-700">
+                        Xem chi tiết <ArrowRight size={16} aria-hidden="true" />
+                    </span>
                 </div>
             </div>
         </a>

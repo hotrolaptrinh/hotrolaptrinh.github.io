@@ -4,44 +4,41 @@ import AllProducts from "../../components/AllProducts.tsx";
 import Navbar from "../../components/Navbar.tsx";
 import Footer from "../../components/Footer.tsx";
 import { getCollection } from "astro:content";
-import type { Product } from "../../types";
+import { SITE_URL } from "../../consts";
+import { toProduct, sortByTrust, productCounts, formatPrice, slimProduct } from "../../lib/products";
 
 const projects = await getCollection("projects");
+const products = sortByTrust(projects.map(toProduct));
+const counts = productCounts(products);
 
-const products: Product[] = projects.map((project) => ({
-    id: project.slug,
-    title: project.data.title,
-    price: project.data.sale || project.data.price || 0,
-    originalPrice: project.data.price || 0,
-    description: project.body || "Mô tả đang cập nhật...",
-    category:
-        project.data.category === "web"
-            ? "Website"
-            : project.data.category === "app"
-              ? "Mobile App"
-              : project.data.category === "script"
-                ? "AI/Data"
-                : "Desktop",
-    techStack: project.data.tags || [],
-    image: project.data.thumbnail || "https://via.placeholder.com/800x450",
-    rating: 0,
-    sales: 0,
-    author: "Admin",
-    desc: project.data.desc || "Mô tả đang cập nhật...",
-    images: project.data.images || [],
-    demo: project.data.demo || "",
-    setup: project.data.setup || [],
-    changelog: project.data.changelog || [],
-    require: project.data.require || [],
-    testStatus: project.data.testStatus || "Chưa ghi trạng thái kiểm thử",
-}));
+const title = `${counts.total} source code đang bán từ ${formatPrice(counts.minPrice)} | Hỗ Trợ Lập Trình`;
+const description = `Danh sách ${counts.total} source code kèm giá, công nghệ và trạng thái kiểm thử rõ ràng: ${counts.smoke} bản đã smoke test thật, ${counts.untested} bản chưa kiểm thử runtime. Lọc theo công nghệ, giá và trạng thái kiểm thử.`;
+
+const itemList = {
+  "@type": "ItemList",
+  name: "Tất cả source code đang bán",
+  numberOfItems: counts.total,
+  itemListElement: products.map((product, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: product.title,
+    url: `${SITE_URL}/products/${product.id}/`,
+  })),
+};
+const breadcrumb = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Trang chủ", item: `${SITE_URL}/` },
+    { "@type": "ListItem", position: 2, name: "Source code", item: `${SITE_URL}/products/` },
+  ],
+};
 ---
 
-<Base title="Tất cả source code đang bán | Hỗ Trợ Lập Trình" description="Danh sách source code đang bán kèm ảnh, công nghệ, giá và hướng dẫn cài đặt." canonical="https://hotrolaptrinh.github.io/products/">
+<Base title={title} description={description} canonical={`${SITE_URL}/products/`} extraJsonLd={[itemList, breadcrumb]}>
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />
         <main class="pt-20">
-            <AllProducts client:load products={products} />
+            <AllProducts client:load products={products.map(slimProduct)} />
         </main>
         <Footer client:load />
     </div>

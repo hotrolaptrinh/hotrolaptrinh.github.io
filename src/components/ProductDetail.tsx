@@ -9,12 +9,18 @@ import {
 } from 'lucide-react';
 import Markdown from 'react-markdown';
 import ContactModal from './ContactModal';
+import ProductCard from './ProductCard';
+import TestStatusBadge, { testStatusKind } from './TestStatusBadge';
 
 interface ProductDetailProps {
   product: Product;
+  related?: Product[];
 }
 
-const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
+const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) => {
+  const statusKind = testStatusKind(product.testStatus);
+  const isPlaceholder = product.image.includes('noimage');
+  const code = product.id.split('-')[0].toUpperCase();
   const [activeTab, setActiveTab] = useState<'desc' | 'setup' | 'changelog'>('desc');
   const [selectedImage, setSelectedImage] = useState(product.image);
   const [startIndex, setStartIndex] = useState(0);
@@ -47,13 +53,15 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
       <div className="min-h-screen bg-gray-50 pt-24 pb-12 animate-fade-in">
         <div className="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8">
           {/* Breadcrumb & Back */}
-          <a
-            href="/products"
-            className="flex items-center text-gray-500 hover:text-indigo-600 mb-6 transition-colors font-medium group"
-          >
-            <ArrowLeft size={20} className="mr-2 group-hover:-translate-x-1 transition-transform" />
-            Quay lại danh sách
-          </a>
+          <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 px-4 text-sm text-gray-500 sm:px-0">
+            <a href="/" className="hover:text-indigo-600">Trang chủ</a>
+            <span aria-hidden="true">/</span>
+            <a href="/products/" className="inline-flex items-center hover:text-indigo-600">
+              <ArrowLeft size={16} className="mr-1" aria-hidden="true" /> Source code
+            </a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page" className="font-semibold text-gray-700">{code}</span>
+          </nav>
 
           <div className="bg-gray-50 rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
             <div className="bg-white grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-8">
@@ -63,7 +71,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                 <div className="relative aspect-video rounded-2xl overflow-hidden shadow-lg border border-gray-100 mb-4 group bg-gray-100">
                   <img
                     src={selectedImage}
-                    alt={product.title}
+                    alt={isPlaceholder ? `Ảnh giữ chỗ cho ${product.title}, không phải ảnh chụp giao diện thật` : product.title}
                     className={`w-full h-full object-contain transition-transform duration-500 ${isZoomed ? 'scale-150 cursor-zoom-out' : 'cursor-zoom-in'}`}
                     onClick={() => setIsZoomed(!isZoomed)}
                   />
@@ -72,6 +80,11 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                       {product.category}
                     </span>
                   </div>
+                  {isPlaceholder && (
+                    <div className="absolute bottom-4 left-4 rounded-md bg-slate-900/85 px-3 py-1.5 text-xs font-semibold text-white">
+                      Ảnh giữ chỗ, chưa phải ảnh chụp giao diện thật
+                    </div>
+                  )}
 
                   {/* Image Controls */}
                   <div className="absolute bottom-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
@@ -136,7 +149,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                 {/* Trust Badges */}
                 <div className="mt-8 grid grid-cols-2 gap-1 md:gap-4">
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
-                    <ShieldCheck className="text-green-500 w-8 h-8" />
+                    <ShieldCheck className={`${statusKind === 'smoke' ? 'text-emerald-500' : statusKind === 'untested' ? 'text-amber-500' : 'text-slate-400'} w-8 h-8`} />
                     <div>
                       <p className="font-bold text-gray-900 text-sm">Trạng thái kiểm thử</p>
                       <p className="text-xs text-gray-500">{product.testStatus || "Chưa ghi trạng thái kiểm thử"}</p>
@@ -146,7 +159,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                     <BrushCleaning className="text-green-500 w-8 h-8" />
                     <div>
                       <p className="font-bold text-gray-900 text-sm">Source rõ cấu trúc</p>
-                      <p className="text-xs text-gray-500">Xem kỹ mô tả và ảnh demo</p>
+                      <p className="text-xs text-gray-500">Xem kỹ mô tả, công nghệ và yêu cầu môi trường</p>
                     </div>
                   </div>
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
@@ -168,30 +181,48 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
 
               {/* Right Column: Info */}
               <div className="p-6 lg:p-10 flex flex-col">
-                <div className="mb-2 flex items-center gap-2 text-sm text-gray-500">
-                  <span>Tác giả: <span className="text-indigo-600 font-semibold underline decoration-dotted">{product.author}</span></span>
-                  <span>•</span>
-                  <span>Mã code: <span className="text-indigo-600 font-semibold">{product.id.split('-')[0].toUpperCase()}</span></span>
+                <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-gray-500">
+                  <span>Mã code: <span className="font-semibold text-indigo-600">{code}</span></span>
+                  <span aria-hidden="true">•</span>
+                  <span>{product.category}</span>
+                  <TestStatusBadge status={product.testStatus} />
                 </div>
 
                 <h1 className="text-3xl lg:text-4xl font-extrabold text-gray-900 mb-4 leading-tight">
                   {product.title}
                 </h1>
 
-                <div className="flex items-end gap-3 mb-8 pb-8 border-b border-gray-100">
+                <div className="mb-6 flex flex-wrap items-end gap-3 border-b border-gray-100 pb-6">
                   <span className="text-4xl font-extrabold text-indigo-600">
                     {product.price.toLocaleString('vi-VN')}đ
                   </span>
-                    {product.originalPrice > 0 ? (
-                    <span className="text-xl text-gray-400 line-through mb-1">
-                      {product.originalPrice.toLocaleString('vi-VN')}đ
-                    </span>
-                    ) : (
-                    <span className="text-xl text-gray-500 mb-1">Liên hệ</span>
-                    )}
-                  <span className="mb-2 bg-red-100 text-red-600 text-xs font-bold px-2 py-0.5 rounded">
-                    -{(100 - (product.price / product.originalPrice) * 100).toFixed(0)}%
-                  </span>
+                  {product.originalPrice > product.price && (
+                    <>
+                      <span className="mb-1 text-xl text-gray-400 line-through">
+                        {product.originalPrice.toLocaleString('vi-VN')}đ
+                      </span>
+                      <span className="mb-2 rounded bg-red-100 px-2 py-0.5 text-xs font-bold text-red-600">
+                        -{(100 - (product.price / product.originalPrice) * 100).toFixed(0)}%
+                      </span>
+                    </>
+                  )}
+                  <span className="mb-1.5 text-sm text-gray-500">Xác nhận lại giá và cách bàn giao qua Zalo trước khi thanh toán</span>
+                </div>
+
+                <div className={`mb-8 rounded-2xl border p-4 leading-relaxed ${statusKind === 'smoke' ? 'border-emerald-200 bg-emerald-50 text-emerald-950' : statusKind === 'untested' ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-slate-300 bg-slate-50 text-slate-800'}`} role="note">
+                  <p className="font-bold">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
+                  <p className="mt-1 text-sm">
+                    {statusKind === 'smoke'
+                      ? 'Bản này đã được chạy smoke test thật khi xây dựng. Vẫn nên xem yêu cầu môi trường và hỏi rõ tài liệu đi kèm trước khi mua.'
+                      : statusKind === 'untested'
+                        ? 'Bản này chưa được kiểm thử runtime, mới kiểm tra cấu trúc và tĩnh. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua; nếu cần bản chạy ngay, xem các sản phẩm đã smoke test thật.'
+                        : 'Sản phẩm này chưa ghi trạng thái kiểm thử trên trang. Hãy hỏi rõ tình trạng chạy, ảnh/demo thật và tài liệu đi kèm trước khi mua.'}
+                  </p>
+                  {statusKind !== 'smoke' && (
+                    <a href="/products/?test=smoke" className="mt-2 inline-block text-sm font-bold text-indigo-700 hover:underline">
+                      Xem các bản đã smoke test thật →
+                    </a>
+                  )}
                 </div>
 
                 {/* Tech Stack Chips */}
@@ -216,19 +247,29 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
                 </p>
 
                 {/* Actions */}
-                <div className="mt-auto flex flex-row gap-2 sm:gap-4">
+                <div className="mt-auto flex flex-col gap-3 sm:flex-row sm:gap-4">
                   <button
+                    type="button"
                     onClick={() => setIsContactModalOpen(true)}
-                    className="flex-1 bg-indigo-600 hover:bg-indigo-700 text-white py-2 px-2 sm:py-4 sm:px-8 rounded-xl font-bold text-lg shadow-lg shadow-indigo-600/30 transition-all hover:-translate-y-1 flex items-center justify-center gap-2"
+                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-4 text-lg font-bold text-white shadow-lg shadow-indigo-600/30 transition-all hover:-translate-y-1 hover:bg-indigo-700"
                   >
-                    <Download size={24} />
-                    Tải về
+                    <Download size={24} aria-hidden="true" />
+                    Liên hệ mua qua Zalo
                   </button>
-                  <a href={product.demo} target="_blank" className="flex-1 bg-white border-2 border-indigo-100 text-indigo-700 hover:bg-indigo-50 py-2 px-2 sm:py-4 sm:px-8 rounded-xl font-bold text-lg transition-colors flex items-center justify-center gap-2">
-                    <View size={24} />
-                    Xem demo
-                  </a>
+                  {product.demo ? (
+                    <a href={product.demo} target="_blank" rel="noreferrer" className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-indigo-100 bg-white px-4 py-4 text-lg font-bold text-indigo-700 transition-colors hover:bg-indigo-50">
+                      <View size={24} aria-hidden="true" />
+                      Xem demo
+                    </a>
+                  ) : (
+                    <a href="/dich-vu-sua-code/" className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-cyan-200 bg-cyan-50 px-4 py-4 text-center text-lg font-bold text-cyan-900 transition-colors hover:bg-cyan-100">
+                      Code của bạn đang lỗi? Xem dịch vụ sửa
+                    </a>
+                  )}
                 </div>
+                <p className="mt-3 text-sm text-gray-500">
+                  Nhắn mã {code} để xác nhận tài liệu đi kèm, cách thanh toán, bàn giao và phạm vi hỗ trợ cài đặt trước khi chuyển tiền.
+                </p>
               </div>
             </div>
 
@@ -320,6 +361,20 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
         </div>
       </div>
 
+      {related.length > 0 && (
+        <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="related-heading">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+            <h2 id="related-heading" className="text-2xl font-extrabold text-gray-900">Source code liên quan</h2>
+            <a href="/products/" className="font-bold text-indigo-700 hover:underline">Xem tất cả sản phẩm →</a>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((item) => (
+              <ProductCard key={item.id} product={item} />
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Fullscreen Modal */}
       {isFullscreen && (
         <div className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center p-4 animate-fade-in">
@@ -341,6 +396,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product }) => {
       <ContactModal
         isOpen={isContactModalOpen}
         onClose={() => setIsContactModalOpen(false)}
+        product={product}
       />
     </>
   );

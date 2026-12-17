@@ -12,7 +12,7 @@ const Footer: React.FC = () => (
             <span className="text-xl font-bold text-slate-800">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
           </div>
           <p className="text-sm leading-relaxed text-gray-500">
-            Bán source code đã kiểm thử kèm hướng dẫn cài đặt, đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
+            Bán source code ghi rõ trạng thái kiểm thử từng sản phẩm kèm hướng dẫn cài đặt, đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
           </p>
           <div className="flex space-x-4">
             <a href={CONTACT.facebookUrl} className="text-gray-400 hover:text-blue-600" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={20} /></a>
@@ -27,7 +27,8 @@ const Footer: React.FC = () => (
             <li><a href="/products/" className="hover:text-indigo-600">Tất cả sản phẩm</a></li>
             <li><a href="/products/?category=Website" className="hover:text-indigo-600">Website</a></li>
             <li><a href="/products/?category=Desktop" className="hover:text-indigo-600">Desktop</a></li>
-            <li><a href="/products/?category=AI%2FData" className="hover:text-indigo-600">AI và dữ liệu</a></li>
+            <li><a href="/products/?test=smoke" className="hover:text-indigo-600">Bản đã smoke test thật</a></li>
+            <li><a href="/products/?test=untested" className="hover:text-indigo-600">Bản chưa kiểm thử runtime</a></li>
           </ul>
         </div>
 

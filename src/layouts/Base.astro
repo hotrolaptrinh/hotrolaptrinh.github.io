@@ -1,21 +1,29 @@
 ---
 import "../styles/app.css";
-import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION } from "../consts";
+import { SITE_URL, SITE_TITLE, SITE_DESCRIPTION, CONTACT } from "../consts";
 const {
   title = SITE_TITLE,
   description = SITE_DESCRIPTION,
   canonical = `${SITE_URL}/`,
   ogImage = `${SITE_URL}/img/1/1.png`,
+  ogType = "website",
+  robots = "index,follow,max-image-preview:large",
+  extraJsonLd = [],
   siteName = "Hỗ Trợ Lập Trình",
 } = Astro.props;
+
+// og:image bắt buộc là URL tuyệt đối; nhiều sản phẩm chỉ có đường dẫn tương đối.
+const absoluteOgImage = ogImage.startsWith("http") ? ogImage : `${SITE_URL}${ogImage.startsWith("/") ? "" : "/"}${ogImage}`;
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
       name: siteName,
       url: `${SITE_URL}/`,
+      inLanguage: "vi-VN",
       potentialAction: {
         "@type": "SearchAction",
         target: `${SITE_URL}/products/?q={search_term_string}`,
@@ -24,43 +32,56 @@ const jsonLd = {
     },
     {
       "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
       name: siteName,
       url: `${SITE_URL}/`,
-      email: "hkhadev@gmail.com",
-      sameAs: ["https://github.com/hotrolaptrinh", "https://fb.me/kha1999"],
+      email: CONTACT.email,
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        url: CONTACT.zaloUrl,
+        availableLanguage: "vi",
+      },
+      sameAs: ["https://github.com/hotrolaptrinh", CONTACT.facebookUrl],
     },
+    ...extraJsonLd,
   ],
 };
 ---
 <html lang="vi" data-theme="winter">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="robots" content={robots} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
     <meta name="theme-color" content="#4f46e5" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:locale" content="vi_VN" />
     <meta property="og:site_name" content={siteName} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={absoluteOgImage} />
+    <meta property="og:image:alt" content={title} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image" content={absoluteOgImage} />
+    <meta name="twitter:image:alt" content={title} />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </head>
   <body class="min-h-dvh bg-base-100 text-base-content">
     <slot name="header" />
-    <main class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
       <slot />
-    </main>
+    </div>
     <slot name="footer" />
   </body>
 </html>

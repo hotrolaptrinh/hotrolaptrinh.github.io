@@ -8,50 +8,38 @@ import HomeExtra from "../components/HomeExtra.tsx";
 import VibeCodeService from "../components/VibeCodeService.tsx";
 import Footer from "../components/Footer.tsx";
 import { getCollection } from "astro:content";
-import type { Product } from "../types";
+import { SITE_URL } from "../consts";
+import { toProduct, sortByTrust, productCounts, formatPrice, slimProduct } from "../lib/products";
 
 const projects = await getCollection("projects");
+const products = sortByTrust(projects.map(toProduct));
+const counts = productCounts(products);
 
-const products: Product[] = projects.map((project) => ({
-    id: project.slug,
-    title: project.data.title,
-    price: project.data.sale || project.data.price || 0,
-    originalPrice: project.data.price || 0,
-    description: project.body || "Mô tả đang cập nhật...",
-    category:
-        project.data.category === "web"
-            ? "Website"
-            : project.data.category === "app"
-              ? "Mobile App"
-              : project.data.category === "script"
-                ? "AI/Data"
-                : "Desktop",
-    techStack: project.data.tags || [],
-    image: project.data.thumbnail || "/img/noimage.webp",
-    rating: 0,
-    sales: 0,
-    author: "Admin",
-    desc: project.data.desc || "Mô tả đang cập nhật...",
-    images: project.data.images || [],
-    demo: project.data.demo || "",
-    setup: project.data.setup || [],
-    changelog: project.data.changelog || [],
-    require: project.data.require || [],
-    testStatus: project.data.testStatus || "Chưa ghi trạng thái kiểm thử",
-}));
+const title = `Mua source code từ ${formatPrice(counts.minPrice)} và sửa code vibe code | Hỗ Trợ Lập Trình`;
+const description = `${counts.total} source code đang bán từ ${formatPrice(counts.minPrice)}, ghi rõ trạng thái kiểm thử từng sản phẩm (${counts.smoke} bản đã smoke test thật). Code AI đang lỗi? Chẩn đoán ${formatPrice(49000)} cho 5 khách đầu tiên, báo giá trước khi sửa.`;
+
+const itemList = {
+  "@type": "ItemList",
+  name: "Source code đang bán",
+  numberOfItems: counts.total,
+  itemListElement: products.map((product, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: product.title,
+    url: `${SITE_URL}/products/${product.id}/`,
+  })),
+};
 ---
 
-<Base>
+<Base title={title} description={description} canonical={`${SITE_URL}/`} extraJsonLd={[itemList]}>
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />
         <main>
+            <Hero client:load total={counts.total} smoke={counts.smoke} minPrice={counts.minPrice} />
             <div class="hidden md:block">
-                <Hero client:load />
                 <Features client:load />
             </div>
-            <div class="pt-24 md:pt-0">
-                <ProductList client:load products={products} />
-            </div>
+            <ProductList client:load products={products.map(slimProduct)} limit={9} total={counts.total} />
             <VibeCodeService client:load />
             <HomeExtra client:load />
         </main>

@@ -4,7 +4,8 @@ import ProductDetail from "../../components/ProductDetail.tsx";
 import Navbar from "../../components/Navbar.tsx";
 import Footer from "../../components/Footer.tsx";
 import { getCollection } from "astro:content";
-import type { Product } from "../../types";
+import { SITE_URL } from "../../consts";
+import { toProduct, sortByTrust, formatPrice, slimProduct } from "../../lib/products";
 
 export async function getStaticPaths() {
     const projects = await getCollection("projects");
@@ -15,53 +16,70 @@ export async function getStaticPaths() {
 }
 
 const { project } = Astro.props;
+const product = toProduct(project);
 
-const product: Product = {
-    id: project.slug,
-    title: project.data.title,
-    price: project.data.sale || project.data.price || 0,
-    originalPrice: project.data.price || 0,
-    description: project.body || "Mô tả đang cập nhật...",
-    category:
-        project.data.category === "web"
-            ? "Website"
-            : project.data.category === "app"
-              ? "Mobile App"
-              : project.data.category === "script"
-                ? "AI/Data"
-                : "Desktop",
-    techStack: project.data.tags || [],
-    image: project.data.thumbnail || "https://via.placeholder.com/800x450",
-    rating: 0,
-    sales: 0,
-    author: "Admin",
-    desc: project.data.desc || "Mô tả đang cập nhật...",
-    images: project.data.images || [],
-    demo: project.data.demo || "",
-    setup: project.data.setup || [],
-    changelog: project.data.changelog || [],
-    require: project.data.require || [],
-    testStatus: project.data.testStatus || "Chưa ghi trạng thái kiểm thử",
-};
+const allProjects = await getCollection("projects");
+const related = sortByTrust(
+    allProjects
+        .map(toProduct)
+        .filter((candidate) => candidate.id !== product.id)
+        .map((candidate) => ({
+            candidate,
+            score:
+                candidate.techStack.filter((tech) => product.techStack.includes(tech)).length * 2 +
+                (candidate.category === product.category ? 1 : 0),
+        }))
+        .filter(({ score }) => score > 0)
+        .sort((a, b) => b.score - a.score)
+        .map(({ candidate }) => candidate),
+).slice(0, 3).map(slimProduct);
 
-const rawDescription = product.desc || product.description || "Khám phá chi tiết sản phẩm tại LapTrinh.Site";
+const code = product.id.split("-")[0].toUpperCase();
+const rawDescription = product.desc || "Source code kèm hướng dẫn cài đặt, ghi rõ trạng thái kiểm thử.";
 const normalizedDescription = rawDescription.replace(/\s+/g, " ").trim();
-const seoDescription = normalizedDescription.slice(0, 160) || "Khám phá chi tiết sản phẩm tại LapTrinh.Site";
+const seoDescription = `${normalizedDescription} Giá ${formatPrice(product.price)}, mã ${code}.`.slice(0, 200);
+const canonicalUrl = `${SITE_URL}/products/${project.slug}/`;
+const isPlaceholderImage = product.image.includes("noimage");
 
-const canonicalUrl = new URL(`/products/${project.slug}/`, Astro.site ?? "https://hotrolaptrinh.github.io").toString();
+const productJsonLd = {
+    "@type": "Product",
+    name: product.title,
+    description: normalizedDescription,
+    sku: code,
+    category: product.category,
+    url: canonicalUrl,
+    ...(isPlaceholderImage ? {} : { image: `${SITE_URL}${product.image}` }),
+    offers: {
+        "@type": "Offer",
+        url: canonicalUrl,
+        priceCurrency: "VND",
+        price: product.price,
+        availability: "https://schema.org/InStock",
+        seller: { "@id": `${SITE_URL}/#organization` },
+    },
+};
+const breadcrumb = {
+    "@type": "BreadcrumbList",
+    itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Trang chủ", item: `${SITE_URL}/` },
+        { "@type": "ListItem", position: 2, name: "Source code", item: `${SITE_URL}/products/` },
+        { "@type": "ListItem", position: 3, name: product.title, item: canonicalUrl },
+    ],
+};
 ---
 
 <Base
-    title={`${product.title} - LapTrinh.Site`}
+    title={`${product.title} (${code}) giá ${formatPrice(product.price)} | Hỗ Trợ Lập Trình`}
     description={seoDescription}
     canonical={canonicalUrl}
-    ogImage={product.image}
-    siteName="LapTrinh.Site"
+    ogImage={isPlaceholderImage ? `${SITE_URL}/img/1/1.png` : product.image}
+    ogType="product"
+    extraJsonLd={[productJsonLd, breadcrumb]}
 >
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />
         <main>
-            <ProductDetail client:load product={product} />
+            <ProductDetail client:load product={product} related={related} />
         </main>
         <Footer client:load />
     </div>

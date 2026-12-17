@@ -1,70 +1,75 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import ProductCard from './ProductCard';
 import type { Product } from '../types';
-import { Filter, ArrowRight } from 'lucide-react';
-
-const categories = ["Tất cả", "Website", "Mobile App", "Desktop", "AI/Data"];
+import { ArrowRight } from 'lucide-react';
 
 interface ProductListProps {
     products: Product[];
+    limit?: number;
+    total?: number;
 }
 
-const ProductList: React.FC<ProductListProps> = ({ products }) => {
-    const [activeCategory, setActiveCategory] = useState("Tất cả");
+const ProductList: React.FC<ProductListProps> = ({ products, limit, total }) => {
+    const categories = useMemo(
+        () => ['Tất cả', ...Array.from(new Set(products.map((p) => p.category)))],
+        [products],
+    );
+    const [activeCategory, setActiveCategory] = useState('Tất cả');
 
-    const filteredProducts = activeCategory === "Tất cả"
+    const filtered = activeCategory === 'Tất cả'
         ? products
-        : products.filter(p => p.category === activeCategory);
+        : products.filter((p) => p.category === activeCategory);
+    const visible = limit ? filtered.slice(0, limit) : filtered;
+    const totalCount = total ?? products.length;
 
     return (
-        <section id="products" className="py-8 md:py-16 bg-gray-50">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-                {/* Header & Filter */}
-                <div className="flex flex-col md:flex-row justify-between items-center mb-10 gap-6">
+        <section id="products" className="bg-gray-50 py-10 md:py-16">
+            <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div className="mb-10 flex flex-col items-center justify-between gap-6 md:flex-row">
                     <div className="text-center md:text-left">
-                        <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Source Code Đang Bán</h2>
-                        <p className="text-gray-500">Xem ảnh thật, công nghệ, giá và tài liệu đi kèm trước khi liên hệ mua</p>
+                        <h2 className="mb-2 text-2xl font-bold text-gray-900 md:text-3xl">Source code đang bán</h2>
+                        <p className="max-w-2xl text-gray-500">
+                            Ưu tiên hiển thị bản đã smoke test thật trước. Bản chưa kiểm thử runtime vẫn ghi rõ trên thẻ sản phẩm để bạn trao đổi kỹ trước khi mua.
+                        </p>
                     </div>
 
-                    <div className="flex overflow-x-auto pb-2 md:pb-0 gap-2 w-full md:w-auto scrollbar-hide">
-                        {categories.map(cat => (
+                    <div className="flex w-full gap-2 overflow-x-auto pb-2 md:w-auto md:pb-0">
+                        {categories.map((cat) => (
                             <button
                                 key={cat}
+                                type="button"
                                 onClick={() => setActiveCategory(cat)}
-                                className={`px-5 py-2.5 rounded-full text-sm font-medium whitespace-nowrap transition-all ${activeCategory === cat
-                                    ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/20'
-                                    : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
-                                    }`}
+                                aria-pressed={activeCategory === cat}
+                                className={`whitespace-nowrap rounded-full px-5 py-2.5 text-sm font-medium transition-all ${
+                                    activeCategory === cat
+                                        ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/20'
+                                        : 'border border-gray-200 bg-white text-gray-600 hover:bg-gray-50'
+                                }`}
                             >
                                 {cat}
                             </button>
                         ))}
-                        <a
-                            href="/products"
-                            className="px-3 py-2.5 rounded-full bg-white border border-gray-200 text-gray-500 hover:text-indigo-600 flex items-center justify-center"
-                        >
-                            <Filter size={18} />
-                        </a>
                     </div>
                 </div>
 
-                {/* Product Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-                    {filteredProducts.map(product => (
-                        <ProductCard
-                            key={product.id}
-                            product={product}
-                        />
+                <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:gap-8 lg:grid-cols-3">
+                    {visible.map((product) => (
+                        <ProductCard key={product.id} product={product} />
                     ))}
                 </div>
 
-                <div className="mt-12 text-center">
+                <div className="mt-12 flex flex-wrap justify-center gap-3 text-center">
                     <a
-                        href="/products"
-                        className="inline-flex px-8 py-3 bg-white border border-gray-300 text-gray-700 font-medium rounded-xl hover:bg-gray-50 transition-colors items-center gap-2 mx-auto"
+                        href="/products/"
+                        className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-8 py-3 font-bold text-white transition-colors hover:bg-indigo-700"
                     >
-                        Xem tất cả sản phẩm <ArrowRight size={18} />
+                        Xem tất cả {totalCount} sản phẩm <ArrowRight size={18} aria-hidden="true" />
+                    </a>
+                    <a
+                        href="/products/?test=smoke"
+                        className="inline-flex items-center gap-2 rounded-xl border border-emerald-300 bg-white px-8 py-3 font-bold text-emerald-800 transition-colors hover:bg-emerald-50"
+                    >
+                        Chỉ xem bản đã smoke test thật
                     </a>
                 </div>
             </div>

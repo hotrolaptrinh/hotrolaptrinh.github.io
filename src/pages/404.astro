@@ -1,0 +1,30 @@
+---
+import Base from "../layouts/Base.astro";
+import Navbar from "../components/Navbar.tsx";
+import Footer from "../components/Footer.tsx";
+import { CONTACT, SITE_URL } from "../consts";
+---
+
+<Base
+  title="Không tìm thấy trang | Hỗ Trợ Lập Trình"
+  description="Trang bạn tìm không tồn tại. Xem source code đang bán hoặc gửi dự án vibe code đang lỗi để được chẩn đoán."
+  canonical={`${SITE_URL}/404.html`}
+  robots="noindex,follow"
+>
+  <div class="min-h-screen bg-white font-sans text-gray-900">
+    <Navbar client:load />
+    <main class="mx-auto max-w-3xl px-4 pb-20 pt-36 text-center sm:px-6">
+      <p class="text-sm font-bold uppercase tracking-widest text-indigo-600">Lỗi 404</p>
+      <h1 class="mt-4 text-4xl font-extrabold">Trang này không tồn tại</h1>
+      <p class="mt-4 text-lg text-slate-600">
+        Link có thể đã đổi hoặc sản phẩm đã gỡ. Bạn vẫn xem được toàn bộ source code đang bán và dịch vụ sửa code vibe code.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="/products/" class="rounded-xl bg-indigo-600 px-6 py-3 font-bold text-white transition hover:bg-indigo-700">Xem source code đang bán</a>
+        <a href="/dich-vu-sua-code/" class="rounded-xl border border-slate-300 px-6 py-3 font-bold transition hover:border-indigo-300 hover:text-indigo-700">Sửa code vibe code</a>
+        <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" class="rounded-xl border border-slate-300 px-6 py-3 font-bold transition hover:border-indigo-300 hover:text-indigo-700">Hỏi qua Zalo</a>
+      </div>
+    </main>
+    <Footer client:load />
+  </div>
+</Base>

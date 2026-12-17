@@ -17,7 +17,7 @@ const Navbar: React.FC = () => {
               <Code2 size={24} strokeWidth={2.5} />
             </div>
             <div className="flex flex-col">
-              <span className="font-bold text-xl tracking-tight text-slate-800 leading-none group-hover:text-indigo-600 transition-colors">LapTrinh<span className="text-indigo-600">Site</span></span>
+              <span className="font-bold text-xl tracking-tight text-slate-800 leading-none group-hover:text-indigo-600 transition-colors">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
               <span className="text-[10px] text-gray-500 font-medium tracking-wider uppercase">Source code + sửa code AI</span>
             </div>
           </a>
@@ -38,16 +38,16 @@ const Navbar: React.FC = () => {
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-8">
             <div className="flex gap-6 text-sm font-medium text-gray-600">
-              <a href="/products" className="hover:text-indigo-600 transition-colors relative group py-2">
+              <a href="/products/" className="hover:text-indigo-600 transition-colors relative group py-2">
                 Tất cả Source
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 transition-all duration-300 group-hover:w-full"></span>
               </a>
-              <a href="/products?category=Website" className="hover:text-indigo-600 transition-colors relative group py-2">
-                Website
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 transition-all duration-300 group-hover:w-full"></span>
+              <a href="/products/?test=smoke" className="hover:text-emerald-700 transition-colors relative group py-2 font-semibold text-emerald-700">
+                Đã smoke test
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 transition-all duration-300 group-hover:w-full"></span>
               </a>
-              <a href="/products?category=Mobile App" className="hover:text-indigo-600 transition-colors relative group py-2">
-                Mobile App
+              <a href="/products/?category=Desktop" className="hover:text-indigo-600 transition-colors relative group py-2">
+                Desktop
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-600 transition-all duration-300 group-hover:w-full"></span>
               </a>
               <a href="/dich-vu-sua-code/" className="font-bold text-cyan-700 hover:text-cyan-600 transition-colors relative group py-2">
@@ -59,16 +59,17 @@ const Navbar: React.FC = () => {
 
           {/* Mobile Actions */}
           <div className="md:hidden flex items-center gap-3">
-            <button
+            <a
+              href="/products/"
               className="p-2 text-gray-600 hover:text-indigo-600 hover:bg-gray-100 rounded-full transition-colors"
-              aria-label="Search"
+              aria-label="Tìm source code"
             >
               <Search size={24} />
-            </button>
+            </a>
             <button
               onClick={() => setIsOpen(!isOpen)}
               className="p-2 text-gray-600 hover:text-indigo-600 hover:bg-gray-100 rounded-full transition-colors focus:outline-none"
-              aria-label="Menu"
+              aria-label="Menu" aria-expanded={isOpen}
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -90,28 +91,28 @@ const Navbar: React.FC = () => {
             Sửa code vibe code
           </a>
           <a
-            href="/products"
+            href="/products/"
             className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-gray-800 bg-gray-50 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
           >
             Tất cả Source Code
           </a>
           <a
-            href="/products?category=Website"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
+            href="/products/?test=smoke"
+            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition-colors"
           >
-            Website (React/Node/PHP)
+            Bản đã smoke test thật
           </a>
           <a
-            href="/products?category=Mobile App"
+            href="/products/?category=Website"
             className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
           >
-            Mobile App (Flutter/Android)
+            Website
           </a>
           <a
-            href="/products?category=AI/Data"
+            href="/products/?category=Desktop"
             className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
           >
-            AI / Machine Learning
+            Desktop (WinForms)
           </a>
 
           <div className="pt-4 border-t border-gray-100 mt-4">

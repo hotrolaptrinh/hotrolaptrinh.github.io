@@ -1,76 +1,92 @@
-import React from 'react';
-import { X, MessageCircle, Facebook } from 'lucide-react';
+import React, { useState } from 'react';
+import { X, MessageCircle, Facebook, Copy } from 'lucide-react';
+import { CONTACT } from '../consts';
+import type { Product } from '../types';
 
 interface ContactModalProps {
     isOpen: boolean;
     onClose: () => void;
+    product?: Product;
 }
 
-const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose }) => {
+const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product }) => {
+    const [copied, setCopied] = useState(false);
     if (!isOpen) return null;
 
+    const code = product ? product.id.split('-')[0].toUpperCase() : '';
+    const message = product
+        ? `Chào bạn, mình muốn hỏi mua source code ${code} - ${product.title}, giá niêm yết ${product.price.toLocaleString('vi-VN')}đ, trạng thái kiểm thử: ${product.testStatus || 'chưa ghi'}. Bạn xác nhận giúp mình tài liệu đi kèm, cách bàn giao và phạm vi hỗ trợ cài đặt nhé.`
+        : 'Chào bạn, mình muốn hỏi mua source code.';
+
+    const copyMessage = async () => {
+        await navigator.clipboard.writeText(message);
+        setCopied(true);
+        window.setTimeout(() => setCopied(false), 2500);
+    };
+
     return (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in">
-            {/* Backdrop click to close */}
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Liên hệ mua code">
             <div className="absolute inset-0" onClick={onClose}></div>
 
-            <div className="bg-white rounded-2xl shadow-2xl w-full max-w-sm relative overflow-hidden animate-slide-up z-10">
-                {/* Close Button */}
+            <div className="relative z-10 w-full max-w-sm overflow-hidden rounded-2xl bg-white shadow-2xl">
                 <button
+                    type="button"
                     onClick={onClose}
-                    className="absolute top-4 right-4 text-gray-400 hover:text-gray-600 p-1 rounded-full hover:bg-gray-100 transition-colors z-20"
+                    aria-label="Đóng"
+                    className="absolute right-4 top-4 z-20 rounded-full p-1 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-600"
                 >
                     <X size={24} />
                 </button>
 
                 <div className="p-6 text-center">
-                    <div className="mb-2 inline-flex items-center justify-center w-12 h-12 bg-indigo-50 rounded-full text-indigo-600 mb-4">
+                    <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo-50 text-indigo-600">
                         <MessageCircle size={24} />
                     </div>
-                    <h3 className="text-xl font-bold text-gray-900 mb-1">Liên hệ mua Code</h3>
-                    <p className="text-gray-500 text-sm mb-6">Gửi tin nhắn để nhận báo giá & demo chi tiết</p>
+                    <h3 className="mb-1 text-xl font-bold text-gray-900">Liên hệ mua code</h3>
+                    {product ? (
+                        <p className="mb-4 text-sm text-gray-600">
+                            <strong>{code}</strong> · {product.price.toLocaleString('vi-VN')}đ · {product.testStatus}
+                        </p>
+                    ) : (
+                        <p className="mb-4 text-sm text-gray-500">Gửi tin nhắn để xác nhận giá, tài liệu và cách bàn giao</p>
+                    )}
 
-                    {/* QR Code */}
-                    <div className="mb-6 flex justify-center">
-                        <div className="p-2 bg-white border border-gray-100 rounded-xl shadow-sm">
-                            {/* QR Code pointing to Zalo */}
-                            <img
-                                src="/img/qrzalo.jpg"
-                                alt="Zalo QR Code"
-                                className="w-32 h-32 object-contain"
-                            />
-                            <p className="text-[10px] text-gray-400 mt-2 font-medium uppercase tracking-wide">Quét mã Zalo</p>
+                    <div className="mb-5 flex justify-center">
+                        <div className="rounded-xl border border-gray-100 bg-white p-2 shadow-sm">
+                            <img src="/img/qrzalo.jpg" alt="Mã QR Zalo" className="h-32 w-32 object-contain" />
+                            <p className="mt-2 text-[10px] font-medium uppercase tracking-wide text-gray-400">Quét mã Zalo {CONTACT.zaloDisplay}</p>
                         </div>
                     </div>
 
-                    {/* Action Buttons */}
                     <div className="space-y-3">
+                        <button
+                            type="button"
+                            onClick={copyMessage}
+                            className="flex w-full items-center justify-center gap-2 rounded-xl border border-indigo-200 bg-indigo-50 py-3 px-6 text-base font-bold text-indigo-800 transition hover:bg-indigo-100"
+                        >
+                            <Copy size={18} aria-hidden="true" /> {copied ? 'Đã sao chép tin nhắn mẫu' : 'Sao chép tin nhắn mẫu'}
+                        </button>
                         <a
-                            href="https://zalo.me/0358993264"
+                            href={CONTACT.zaloUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center justify-center gap-3 w-full bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-xl font-bold text-base shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-0.5"
+                            className="flex w-full items-center justify-center gap-3 rounded-xl bg-blue-600 py-3 px-6 text-base font-bold text-white shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-0.5 hover:bg-blue-700"
                         >
-                            <span className="bg-white/20 p-1 rounded-full">
-                                <MessageCircle size={16} fill="currentColor" className="text-white" />
-                            </span>
-                            Chat qua Zalo
+                            <MessageCircle size={18} aria-hidden="true" /> Chat qua Zalo
                         </a>
-
                         <a
-                            href="https://m.me/kha1999"
+                            href={CONTACT.messengerUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center justify-center gap-3 w-full bg-white border border-gray-200 text-gray-700 hover:bg-gray-50 hover:text-blue-600 hover:border-blue-200 py-3 px-6 rounded-xl font-bold text-base transition-all"
+                            className="flex w-full items-center justify-center gap-3 rounded-xl border border-gray-200 bg-white py-3 px-6 text-base font-bold text-gray-700 transition-all hover:border-blue-200 hover:bg-gray-50 hover:text-blue-600"
                         >
-                            <Facebook size={20} className="text-blue-600" />
-                            Chat Messenger
+                            <Facebook size={20} className="text-blue-600" aria-hidden="true" /> Chat Messenger
                         </a>
                     </div>
 
-                    <div className="mt-6 pt-4 border-t border-gray-50 text-xs text-gray-400">
-                        Nhắn mã hoặc tên sản phẩm để được xác nhận giá và cách bàn giao
-                    </div>
+                    <p className="mt-5 border-t border-gray-50 pt-4 text-xs text-gray-500">
+                        Giá, tài liệu đi kèm, cách thanh toán và phạm vi hỗ trợ được xác nhận trước khi chuyển tiền.
+                    </p>
                 </div>
             </div>
         </div>

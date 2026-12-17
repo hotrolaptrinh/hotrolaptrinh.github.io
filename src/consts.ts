@@ -1,6 +1,6 @@
 export const SITE_URL = 'https://hotrolaptrinh.github.io';
 export const SITE_TITLE = 'Hỗ Trợ Lập Trình - Source code và sửa code vibe code';
-export const SITE_DESCRIPTION = 'Mua source code đã kiểm thử kèm hướng dẫn cài đặt, hoặc gửi dự án vibe code đang lỗi để được chẩn đoán, sửa, hoàn thiện và hỗ trợ deploy.';
+export const SITE_DESCRIPTION = 'Source code ghi rõ trạng thái kiểm thử từng sản phẩm kèm hướng dẫn cài đặt, hoặc gửi dự án vibe code đang lỗi để được chẩn đoán, báo giá trước rồi mới sửa.';
 export const PROJECTS_PER_PAGE = 8;
 
 export const CONTACT = {
