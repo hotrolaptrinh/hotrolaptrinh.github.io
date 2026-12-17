@@ -25,7 +25,8 @@ Trang bán source code và nhận sửa dự án vibe code tại https://hotrola
 3. Không yêu cầu khách gửi mật khẩu hoặc API key thật qua chat.
 4. Bàn giao code kèm tóm tắt thay đổi, cách chạy/kiểm tra và phần còn lại nếu có.
 5. Bảo hành 7 ngày cho lỗi thuộc phạm vi đã sửa, trừ khi báo giá ghi khác.
-6. Từ chối yêu cầu xâm nhập hệ thống của người khác, gian lận thi cử hoặc hành vi trái pháp luật.
+6. Ưu đãi mở dịch vụ: 5 khách đầu tiên xác nhận suất được giá chẩn đoán 49.000đ, gỡ lỗi tập trung từ 149.000đ, cứu dự án từ 399.000đ; đủ 5 suất thì cập nhật trang về giá thường 99.000đ, từ 199.000đ và từ 499.000đ.
+7. Từ chối yêu cầu xâm nhập hệ thống của người khác, gian lận thi cử hoặc hành vi trái pháp luật.
 
 ## Lệnh phát triển
 

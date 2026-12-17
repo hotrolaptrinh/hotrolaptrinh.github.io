@@ -16,7 +16,7 @@ const ServiceIntakeForm: React.FC = () => {
   const [copied, setCopied] = useState(false);
 
   const message = useMemo(() => [
-    'Chào bạn, mình cần hỗ trợ sửa code vibe code.',
+    'Chào bạn, mình cần hỗ trợ sửa code vibe code và muốn kiểm tra suất ưu đãi 5 khách đầu tiên.',
     '',
     `Tên: ${form.name || '(chưa ghi)'}`,
     `Liên hệ lại: ${form.contact || '(chưa ghi)'}`,
@@ -78,9 +78,9 @@ const ServiceIntakeForm: React.FC = () => {
           <label className={labelClass} htmlFor="service-budget">Ngân sách dự kiến</label>
           <select id="service-budget" className={inputClass} value={form.budget} onChange={update('budget')}>
             <option value="">Nhờ báo giá sau khi xem</option>
-            <option>Dưới 200.000đ</option>
-            <option>200.000đ đến 500.000đ</option>
-            <option>500.000đ đến 1.500.000đ</option>
+            <option>Dưới 150.000đ</option>
+            <option>150.000đ đến 400.000đ</option>
+            <option>400.000đ đến 1.500.000đ</option>
             <option>Trên 1.500.000đ</option>
           </select>
         </div>

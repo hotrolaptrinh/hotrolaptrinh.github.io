@@ -13,7 +13,7 @@ const VibeCodeService: React.FC = () => (
     <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
       <div>
         <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan-300">
-          <Wrench size={15} /> Dịch vụ mới cho dân vibe code
+          <Wrench size={15} /> Ưu đãi mở dịch vụ cho 5 khách đầu tiên
         </div>
         <h2 className="text-3xl font-extrabold leading-tight md:text-4xl">
           Code AI viết đang kẹt? Gửi qua, mình chẩn đoán và sửa tới khi chạy được luồng chính.
@@ -48,19 +48,19 @@ const VibeCodeService: React.FC = () => (
         <div className="mt-8 grid gap-3 sm:grid-cols-3">
           <div className="rounded-2xl bg-slate-800 p-4">
             <p className="text-sm text-slate-400">Chẩn đoán</p>
-            <p className="mt-1 text-xl font-extrabold">99.000đ</p>
+            <p className="mt-1 text-xl font-extrabold">49.000đ <span className="text-sm font-medium text-slate-500 line-through">99.000đ</span></p>
           </div>
           <div className="rounded-2xl bg-slate-800 p-4">
             <p className="text-sm text-slate-400">Gỡ lỗi tập trung</p>
-            <p className="mt-1 text-xl font-extrabold">từ 199.000đ</p>
+            <p className="mt-1 text-xl font-extrabold">từ 149.000đ <span className="text-sm font-medium text-slate-500 line-through">199.000đ</span></p>
           </div>
           <div className="rounded-2xl bg-slate-800 p-4">
             <p className="text-sm text-slate-400">Cứu dự án</p>
-            <p className="mt-1 text-xl font-extrabold">từ 499.000đ</p>
+            <p className="mt-1 text-xl font-extrabold">từ 399.000đ <span className="text-sm font-medium text-slate-500 line-through">499.000đ</span></p>
           </div>
         </div>
         <p className="mt-5 flex items-center gap-2 text-sm text-slate-400">
-          <Rocket size={17} className="text-cyan-300" /> Phí chẩn đoán được trừ vào phí sửa nếu bạn làm tiếp.
+          <Rocket size={17} className="text-cyan-300" /> Giá ưu đãi áp dụng cho 5 khách đầu tiên xác nhận suất. Phí chẩn đoán được trừ vào phí sửa nếu bạn làm tiếp.
         </p>
       </div>
     </div>
