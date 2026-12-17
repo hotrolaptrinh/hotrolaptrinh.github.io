@@ -5,13 +5,13 @@ import { CONTACT } from '../consts';
 const HomeExtra: React.FC = () => (
   <section className="bg-gray-50 py-16 md:py-20">
     <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-      <article className="rounded-3xl bg-indigo-700 p-8 text-white">
-        <Search size={32} className="text-indigo-200" />
+      <article className="rounded-3xl bg-slate-950 p-8 text-white shadow-xl shadow-slate-300/50">
+        <Search size={32} className="text-teal-300" />
         <h2 className="mt-5 text-2xl font-extrabold md:text-3xl">Chưa thấy code đúng nhu cầu?</h2>
-        <p className="mt-4 leading-relaxed text-indigo-100">
+        <p className="mt-4 leading-relaxed text-slate-300">
           Nhắn chủ đề, công nghệ và thời hạn. Nếu kho hiện tại chưa có bản phù hợp, bạn sẽ được báo rõ thay vì nhận một sản phẩm gần giống nhưng không dùng được.
         </p>
-        <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-indigo-800 transition hover:bg-indigo-50">
+        <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" className="mt-7 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-3 font-bold text-teal-800 transition hover:bg-teal-50">
           <MessageCircle size={18} /> Hỏi qua Zalo
         </a>
       </article>
@@ -23,7 +23,7 @@ const HomeExtra: React.FC = () => (
           <li><strong className="text-slate-900">2.</strong> Nhắn mã sản phẩm qua Zalo hoặc Messenger để xác nhận giá và tài liệu đi kèm.</li>
           <li><strong className="text-slate-900">3.</strong> Thống nhất cách thanh toán, bàn giao và phạm vi hỗ trợ cài đặt trước khi chuyển tiền.</li>
         </ol>
-        <a href="/products/" className="mt-7 inline-flex items-center gap-2 font-bold text-indigo-700 hover:text-indigo-900">
+        <a href="/products/" className="mt-7 inline-flex items-center gap-2 font-bold text-teal-700 hover:text-teal-900">
           Xem source code đang bán <ArrowRight size={18} />
         </a>
       </article>

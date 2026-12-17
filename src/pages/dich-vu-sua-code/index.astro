@@ -103,19 +103,48 @@ const breadcrumb = {
   <div class="min-h-screen bg-white font-sans text-gray-900">
     <Navbar client:load />
     <main>
-      <section class="bg-slate-950 px-4 pb-16 pt-32 text-white sm:px-6 md:pb-20 lg:px-8">
-        <div class="mx-auto max-w-7xl">
-          <p class="mb-4 text-sm font-bold uppercase tracking-widest text-cyan-300">Ưu đãi mở dịch vụ cho 5 khách đầu tiên</p>
-          <h1 class="max-w-4xl text-4xl font-extrabold leading-tight md:text-6xl">
-            AI viết gần xong nhưng chưa chạy? Đừng prompt vòng vòng nữa.
-          </h1>
-          <p class="mt-6 max-w-3xl text-lg leading-relaxed text-slate-300">
-            Gửi dự án đang kẹt để được chẩn đoán nguyên nhân, báo phạm vi và giá rõ ràng, sửa các luồng chính, kiểm thử lại và bàn giao phần đã thay đổi. Giá ưu đãi chỉ áp dụng cho 5 khách đầu tiên xác nhận suất, sau đó quay về giá thường.
-          </p>
-          <div class="mt-8 flex flex-wrap gap-3">
-            <a href="#gui-yeu-cau" class="rounded-xl bg-cyan-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-cyan-300">Gửi yêu cầu chẩn đoán</a>
-            <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" class="rounded-xl border border-slate-600 px-6 py-3 font-bold transition hover:border-cyan-300 hover:text-cyan-200">Chat Zalo {CONTACT.zaloDisplay}</a>
+      <section class="relative overflow-hidden bg-slate-950 px-4 pb-16 pt-32 text-white sm:px-6 md:pb-20 lg:px-8">
+        <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(circle_at_88%_8%,rgba(20,184,166,0.24),transparent_34%),radial-gradient(circle_at_8%_95%,rgba(245,158,11,0.14),transparent_30%)]"></div>
+        <div class="relative mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.08fr_0.92fr]">
+          <div>
+            <p class="mb-4 inline-flex rounded-full border border-teal-300/25 bg-teal-300/10 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-teal-200">Ưu đãi mở dịch vụ cho 5 khách đầu tiên</p>
+            <h1 class="max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-tight md:text-6xl">
+              AI viết gần xong nhưng chưa chạy? Đừng prompt vòng vòng nữa.
+            </h1>
+            <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
+              Gửi dự án đang kẹt để được chẩn đoán nguyên nhân, báo phạm vi và giá rõ ràng, sửa các luồng chính, kiểm thử lại và bàn giao phần đã thay đổi. Giá ưu đãi chỉ áp dụng cho 5 khách đầu tiên xác nhận suất, sau đó quay về giá thường.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
+              <a href="#gui-yeu-cau" class="rounded-xl bg-teal-400 px-6 py-3.5 font-bold text-slate-950 transition hover:bg-teal-300">Gửi yêu cầu chẩn đoán</a>
+              <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" class="rounded-xl border border-slate-600 px-6 py-3.5 font-bold transition hover:border-teal-300 hover:text-teal-200">Chat Zalo {CONTACT.zaloDisplay}</a>
+            </div>
+            <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-400">
+              <li>✓ Báo giá trước khi sửa</li>
+              <li>✓ Không gửi mật khẩu/API key thật</li>
+              <li>✓ Bàn giao tóm tắt thay đổi</li>
+            </ul>
           </div>
+
+          <aside class="rounded-[1.75rem] border border-slate-700 bg-slate-900/90 p-6 shadow-2xl shadow-black/35 backdrop-blur md:p-8" aria-label="Tóm tắt gói chẩn đoán">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-bold uppercase tracking-[0.14em] text-teal-300">Bước đầu tiên</p>
+                <h2 class="mt-2 text-2xl font-extrabold">Chẩn đoán dự án</h2>
+              </div>
+              <span class="rounded-full bg-amber-400 px-3 py-1 text-xs font-extrabold text-slate-950">5 suất đầu</span>
+            </div>
+            <p class="mt-6 flex flex-wrap items-baseline gap-x-3">
+              <span class="text-5xl font-extrabold tracking-tight">49.000đ</span>
+              <span class="text-lg font-semibold text-slate-500 line-through">99.000đ</span>
+            </p>
+            <p class="mt-2 text-sm text-slate-400">Phí chẩn đoán được trừ vào phí sửa nếu bạn làm tiếp.</p>
+            <ol class="mt-7 space-y-4 border-t border-slate-800 pt-6 text-slate-200">
+              <li class="flex gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-400 font-extrabold text-slate-950">1</span><span>Chạy thử hoặc đọc cấu trúc dự án</span></li>
+              <li class="flex gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-400 font-extrabold text-slate-950">2</span><span>Chỉ rõ nguyên nhân, phần nên giữ và phần nên bỏ</span></li>
+              <li class="flex gap-3"><span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-teal-400 font-extrabold text-slate-950">3</span><span>Chốt phạm vi, giá và thời gian trước khi sửa</span></li>
+            </ol>
+            <a href="#gui-yeu-cau" class="mt-8 block rounded-xl bg-white px-5 py-3.5 text-center font-extrabold text-slate-950 transition hover:bg-teal-100">Kiểm tra suất ưu đãi</a>
+          </aside>
         </div>
       </section>
 
@@ -145,14 +174,14 @@ const breadcrumb = {
           <p class="mt-3 max-w-3xl text-lg text-slate-600">Giá ưu đãi dưới đây dành cho 5 khách đầu tiên xác nhận suất. Báo giá cuối cùng phụ thuộc độ rối của code, số luồng cần sửa và thời hạn; nhắn trước để kiểm tra suất còn lại.</p>
           <div class="mt-10 grid gap-6 lg:grid-cols-3">
             {packages.map((item) => (
-              <article class:list={["rounded-3xl border p-7", item.featured ? "border-indigo-600 bg-indigo-600 text-white shadow-2xl shadow-indigo-600/20" : "border-slate-200 bg-white"]}>
+              <article class:list={["rounded-3xl border p-7", item.featured ? "border-indigo-600 bg-teal-700 text-white shadow-2xl shadow-slate-950/20" : "border-slate-200 bg-white"]}>
                 <h3 class="text-xl font-bold">{item.name}</h3>
-                <p class="mt-5 text-4xl font-extrabold">{item.price} <span class:list={["text-lg font-semibold line-through", item.featured ? "text-indigo-200" : "text-slate-400"]}>{item.oldPrice}</span></p>
-                <p class:list={["mt-2 text-sm", item.featured ? "text-indigo-100" : "text-slate-500"]}>{item.note}</p>
+                <p class="mt-5 text-4xl font-extrabold">{item.price} <span class:list={["text-lg font-semibold line-through", item.featured ? "text-teal-300" : "text-slate-400"]}>{item.oldPrice}</span></p>
+                <p class:list={["mt-2 text-sm", item.featured ? "text-slate-300" : "text-slate-500"]}>{item.note}</p>
                 <ul class="mt-7 space-y-3">
                   {item.features.map((feature) => <li class="flex gap-3"><span aria-hidden="true">✓</span><span>{feature}</span></li>)}
                 </ul>
-                <a href="#gui-yeu-cau" class:list={["mt-8 block rounded-xl px-5 py-3 text-center font-bold transition", item.featured ? "bg-white text-indigo-700 hover:bg-indigo-50" : "bg-slate-900 text-white hover:bg-slate-700"]}>Gửi dự án để báo giá</a>
+                <a href="#gui-yeu-cau" class:list={["mt-8 block rounded-xl px-5 py-3 text-center font-bold transition", item.featured ? "bg-white text-teal-700 hover:bg-teal-50" : "bg-slate-900 text-white hover:bg-slate-700"]}>Gửi dự án để báo giá</a>
               </article>
             ))}
           </div>
@@ -169,14 +198,14 @@ const breadcrumb = {
             ["4. Bàn giao", "Nhận code, tóm tắt thay đổi, cách chạy và lưu ý vận hành."],
           ].map(([title, text]) => (
             <li class="rounded-3xl border border-slate-200 p-6">
-              <h3 class="font-bold text-indigo-700">{title}</h3>
+              <h3 class="font-bold text-teal-700">{title}</h3>
               <p class="mt-3 leading-relaxed text-slate-600">{text}</p>
             </li>
           ))}
         </ol>
       </section>
 
-      <section id="gui-yeu-cau" class="scroll-mt-24 bg-indigo-50 px-4 py-16 sm:px-6 lg:px-8">
+      <section id="gui-yeu-cau" class="scroll-mt-24 bg-teal-50 px-4 py-16 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-5xl">
           <h2 class="text-3xl font-extrabold">Gửi yêu cầu sửa code</h2>
           <p class="mb-8 mt-3 text-lg text-slate-600">Điền ngắn gọn cũng được. Thông tin càng rõ, báo giá càng sát và đỡ phải hỏi lại.</p>
@@ -190,7 +219,7 @@ const breadcrumb = {
           <p class="mt-3 max-w-3xl leading-relaxed text-slate-300">Xem danh sách source code đang bán, ưu tiên các bản đã smoke test thật và ghi rõ trạng thái kiểm thử trên từng sản phẩm.</p>
           <div class="mt-6 flex flex-wrap gap-3">
             <a href="/products/?test=smoke" class="rounded-xl bg-emerald-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-emerald-300">Bản đã smoke test thật</a>
-            <a href="/products/" class="rounded-xl border border-slate-600 px-6 py-3 font-bold transition hover:border-cyan-300 hover:text-cyan-200">Tất cả source code</a>
+            <a href="/products/" class="rounded-xl border border-slate-600 px-6 py-3 font-bold transition hover:border-teal-300 hover:text-teal-200">Tất cả source code</a>
           </div>
         </div>
       </section>

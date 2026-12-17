@@ -51,24 +51,24 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
   return (
     <>
-      <div className="min-h-screen bg-gray-50 pt-24 pb-12 animate-fade-in">
+      <div className="min-h-screen bg-[#f6f8f7] pt-24 pb-12 animate-fade-in">
         <div className="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8">
           {/* Breadcrumb & Back */}
           <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 px-4 text-sm text-gray-500 sm:px-0">
-            <a href="/" className="hover:text-indigo-600">Trang chủ</a>
+            <a href="/" className="hover:text-teal-700">Trang chủ</a>
             <span aria-hidden="true">/</span>
-            <a href="/products/" className="inline-flex items-center hover:text-indigo-600">
+            <a href="/products/" className="inline-flex items-center hover:text-teal-700">
               <ArrowLeft size={16} className="mr-1" aria-hidden="true" /> Source code
             </a>
             <span aria-hidden="true">/</span>
             <span aria-current="page" className="font-semibold text-gray-700">{code}</span>
           </nav>
 
-          <div className="bg-gray-50 rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="bg-white grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-8">
+          <div className="bg-white rounded-[2rem] shadow-xl shadow-slate-200/60 border border-slate-200 overflow-hidden">
+            <div className="flex flex-col lg:grid lg:grid-cols-[1.05fr_0.95fr] gap-0">
 
               {/* Left Column: Images */}
-              <div className="p-6 lg:p-10 bg-gray-50/50">
+              <div className="order-2 p-4 sm:p-6 lg:order-1 lg:p-10 lg:bg-slate-50/70">
                 <div className="relative aspect-video rounded-2xl overflow-hidden shadow-lg border border-gray-100 mb-4 group bg-gray-100">
                   <img
                     src={selectedImage}
@@ -77,7 +77,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     onClick={() => setIsZoomed(!isZoomed)}
                   />
                   <div className="absolute top-4 left-4">
-                    <span className="bg-indigo-600 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">
+                    <span className="bg-slate-950 text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-lg">
                       {product.category}
                     </span>
                   </div>
@@ -113,7 +113,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       <button
                         onClick={handlePrev}
                         disabled={startIndex === 0}
-                        className={`p-1.5 rounded-full bg-white shadow-md border border-gray-200 text-gray-600 hover:text-indigo-600 transition-colors ${startIndex === 0 ? 'opacity-50 cursor-not-allowed' : 'hover:bg-gray-50'}`}
+                        className={`p-1.5 rounded-full bg-white shadow-md border border-gray-200 text-gray-600 hover:text-teal-700 transition-colors ${startIndex === 0 ? 'opacity-50 cursor-not-allowed' : 'hover:bg-gray-50'}`}
                       >
                         <ChevronLeft size={20} />
                       </button>
@@ -124,7 +124,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         <div
                           key={startIndex + index}
                           onClick={() => setSelectedImage(thumbnail)}
-                          className={`aspect-video rounded-lg overflow-hidden border-2 cursor-pointer transition-all ${selectedImage === thumbnail ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-transparent opacity-70 hover:opacity-100'}`}
+                          className={`aspect-video rounded-lg overflow-hidden border-2 cursor-pointer transition-all ${selectedImage === thumbnail ? 'border-teal-700 ring-2 ring-teal-100' : 'border-transparent opacity-70 hover:opacity-100'}`}
                         >
                           <img
                             src={thumbnail}
@@ -139,7 +139,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       <button
                         onClick={handleNext}
                         disabled={startIndex + 4 >= thumbnails.length}
-                        className={`p-1.5 rounded-full bg-white shadow-md border border-gray-200 text-gray-600 hover:text-indigo-600 transition-colors ${startIndex + 4 >= thumbnails.length ? 'opacity-50 cursor-not-allowed' : 'hover:bg-gray-50'}`}
+                        className={`p-1.5 rounded-full bg-white shadow-md border border-gray-200 text-gray-600 hover:text-teal-700 transition-colors ${startIndex + 4 >= thumbnails.length ? 'opacity-50 cursor-not-allowed' : 'hover:bg-gray-50'}`}
                       >
                         <ChevronRight size={20} />
                       </button>
@@ -148,7 +148,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 )}
 
                 {/* Trust Badges */}
-                <div className="mt-8 grid grid-cols-2 gap-1 md:gap-4">
+                <div className="mt-8 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2">
                   <div className="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-100">
                     <ShieldCheck className={`${statusKind === 'smoke' ? 'text-emerald-500' : statusKind === 'untested' ? 'text-amber-500' : 'text-slate-400'} w-8 h-8`} />
                     <div>
@@ -181,9 +181,9 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
               </div>
 
               {/* Right Column: Info */}
-              <div className="p-6 lg:p-10 flex flex-col">
+              <div className="order-1 flex flex-col p-5 sm:p-6 lg:order-2 lg:p-10">
                 <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-gray-500">
-                  <span>Mã code: <span className="font-semibold text-indigo-600">{code}</span></span>
+                  <span>Mã code: <span className="font-semibold text-teal-700">{code}</span></span>
                   <span aria-hidden="true">•</span>
                   <span>{product.category}</span>
                   <TestStatusBadge status={product.testStatus} />
@@ -194,7 +194,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 </h1>
 
                 <div className="mb-6 flex flex-wrap items-end gap-3 border-b border-gray-100 pb-6">
-                  <span className="text-4xl font-extrabold text-indigo-600">
+                  <span className="text-4xl font-extrabold tracking-tight text-slate-950">
                     {product.price.toLocaleString('vi-VN')}đ
                   </span>
                   {product.originalPrice > product.price && (
@@ -220,7 +220,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         : 'Sản phẩm này chưa ghi trạng thái kiểm thử trên trang. Hãy hỏi rõ tình trạng chạy, ảnh/demo thật và tài liệu đi kèm trước khi mua.'}
                   </p>
                   {statusKind !== 'smoke' && (
-                    <a href="/products/?test=smoke" className="mt-2 inline-block text-sm font-bold text-indigo-700 hover:underline">
+                    <a href="/products/?test=smoke" className="mt-2 inline-block text-sm font-bold text-teal-700 hover:underline">
                       Xem các bản đã smoke test thật →
                     </a>
                   )}
@@ -252,13 +252,13 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                   <button
                     type="button"
                     onClick={() => setIsContactModalOpen(true)}
-                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-indigo-600 px-4 py-4 text-lg font-bold text-white shadow-lg shadow-indigo-600/30 transition-all hover:-translate-y-1 hover:bg-indigo-700"
+                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-teal-700 px-4 py-4 text-lg font-bold text-white shadow-lg shadow-teal-700/25 transition-all hover:-translate-y-0.5 hover:bg-teal-800"
                   >
                     <Download size={24} aria-hidden="true" />
                     Liên hệ mua qua Zalo
                   </button>
                   {product.demo ? (
-                    <a href={product.demo} target="_blank" rel="noreferrer" className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-indigo-100 bg-white px-4 py-4 text-lg font-bold text-indigo-700 transition-colors hover:bg-indigo-50">
+                    <a href={product.demo} target="_blank" rel="noreferrer" className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-slate-200 bg-white px-4 py-4 text-lg font-bold text-slate-800 transition-colors hover:border-teal-300 hover:bg-teal-50">
                       <View size={24} aria-hidden="true" />
                       Xem demo
                     </a>
@@ -276,24 +276,24 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
             {/* Detailed Tabs */}
             <div className="border-t border-gray-100">
-              <div className="flex border-b border-gray-200">
+              <div className="flex overflow-x-auto border-b border-slate-200" role="tablist" aria-label="Thông tin sản phẩm">
                 <button
                   onClick={() => setActiveTab('desc')}
-                  className={`px-8 py-4 font-medium text-sm focus:outline-none border-b-2 transition-colors ${activeTab === 'desc' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+                  className={`shrink-0 px-5 py-4 font-bold text-sm sm:px-8 focus:outline-none border-b-2 transition-colors ${activeTab === 'desc' ? 'border-teal-700 text-teal-800' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
                 >
                   <span className="hidden md:inline">Mô tả chi tiết</span>
                   <span className="md:hidden">Mô tả</span>
                 </button>
                 <button
                   onClick={() => setActiveTab('setup')}
-                  className={`px-8 py-4 font-medium text-sm focus:outline-none border-b-2 transition-colors ${activeTab === 'setup' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+                  className={`shrink-0 px-5 py-4 font-bold text-sm sm:px-8 focus:outline-none border-b-2 transition-colors ${activeTab === 'setup' ? 'border-teal-700 text-teal-800' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
                 >
                   <span className="hidden md:inline">Hướng dẫn cài đặt</span>
                   <span className="md:hidden">Cài đặt</span>
                 </button>
                 <button
                   onClick={() => setActiveTab('changelog')}
-                  className={`px-8 py-4 font-medium text-sm focus:outline-none border-b-2 transition-colors ${activeTab === 'changelog' ? 'border-indigo-600 text-indigo-600' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
+                  className={`shrink-0 px-5 py-4 font-bold text-sm sm:px-8 focus:outline-none border-b-2 transition-colors ${activeTab === 'changelog' ? 'border-teal-700 text-teal-800' : 'border-transparent text-gray-500 hover:text-gray-700'}`}
                 >
                   <span className="hidden md:inline">Change log</span>
                   <span className="md:hidden">Log</span>
@@ -329,8 +329,8 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     <ol className="relative border-l border-gray-200 ml-3 space-y-8 mt-6">
                       {product.setup.map((setup, i) => (
                         <li className="mb-10 ml-6" key={i}>
-                          <span className="absolute flex items-center justify-center w-8 h-8 bg-indigo-100 rounded-full -left-4 ring-4 ring-white">
-                            <span className="font-bold text-indigo-600">{i + 1}</span>
+                          <span className="absolute flex items-center justify-center w-8 h-8 bg-teal-100 rounded-full -left-4 ring-4 ring-white">
+                            <span className="font-bold text-teal-800">{i + 1}</span>
                           </span>
                           <h3 className="font-bold text-gray-900 mb-1">{setup.title}</h3>
                           <Markdown>{setup.description}</Markdown>
@@ -346,8 +346,8 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     <ul className="relative border-l border-gray-200">
                       {product.changelog.map((changelog, i) => (
                         <li className="mb-10 ml-6" key={i}>
-                          <span className="absolute flex items-center justify-center w-8 h-8 bg-indigo-100 rounded-full -left-4 ring-4 ring-white">
-                            <span className="font-bold text-indigo-600">-</span>
+                          <span className="absolute flex items-center justify-center w-8 h-8 bg-teal-100 rounded-full -left-4 ring-4 ring-white">
+                            <span className="font-bold text-teal-800">-</span>
                           </span>
                           <Markdown>{changelog}</Markdown>
                         </li>
@@ -366,7 +366,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
         <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="related-heading">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <h2 id="related-heading" className="text-2xl font-extrabold text-gray-900">Source code liên quan</h2>
-            <a href="/products/" className="font-bold text-indigo-700 hover:underline">Xem tất cả sản phẩm →</a>
+            <a href="/products/" className="font-bold text-teal-700 hover:underline">Xem tất cả sản phẩm →</a>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((item) => (

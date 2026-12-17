@@ -36,9 +36,7 @@ const itemList = {
         <Navbar client:load />
         <main>
             <Hero client:load total={counts.total} smoke={counts.smoke} minPrice={counts.minPrice} />
-            <div class="hidden md:block">
-                <Features client:load />
-            </div>
+            <Features client:load />
             <ProductList client:load products={products.map(slimProduct)} limit={9} total={counts.total} />
             <VibeCodeService client:load />
             <HomeExtra client:load />

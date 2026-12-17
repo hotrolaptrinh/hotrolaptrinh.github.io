@@ -1,52 +1,46 @@
 import React from 'react';
-import { FileCode2, ShieldCheck, Zap, Headphones } from 'lucide-react';
+import { FileCheck2, Images, MessageCircle, ShieldCheck } from 'lucide-react';
 import type { Feature } from '../types';
 
 const features: Feature[] = [
   {
-    title: "Chất lượng Code chuẩn",
-    description: "Mỗi sản phẩm ghi rõ công nghệ, yêu cầu môi trường và phạm vi chức năng để bạn chọn đúng nhu cầu.",
-    icon: <FileCode2 className="w-6 h-6 text-indigo-600" />,
+    title: 'Ảnh giao diện để đối chiếu',
+    description: 'Ảnh thật hoặc ảnh mô phỏng đều được ghi nhãn rõ, tránh mua phải sản phẩm khác hình dung.',
+    icon: <Images className="h-6 w-6" />,
   },
   {
-    title: "Hỗ trợ sau khi mua",
-    description: "Nếu bản bàn giao không chạy đúng mô tả trong môi trường đã ghi, bạn được hỗ trợ kiểm tra và xử lý theo thỏa thuận khi mua.",
-    icon: <ShieldCheck className="w-6 h-6 text-indigo-600" />,
+    title: 'Trạng thái kiểm thử minh bạch',
+    description: 'Bản đã chạy runtime, bản còn caveat MySQL/GUI hay chưa test đều ghi ngay trên sản phẩm.',
+    icon: <ShieldCheck className="h-6 w-6" />,
   },
   {
-    title: "Trao đổi trực tiếp",
-    description: "Hỏi trước qua Zalo hoặc Messenger để xác nhận code, giá, tài liệu và cách bàn giao.",
-    icon: <Headphones className="w-6 h-6 text-indigo-600" />,
+    title: 'Xác nhận trước khi thanh toán',
+    description: 'Trao đổi mã code, tài liệu đi kèm, cách bàn giao và phạm vi hỗ trợ cài đặt trước khi chuyển tiền.',
+    icon: <MessageCircle className="h-6 w-6" />,
   },
   {
-    title: "Full Tài liệu",
-    description: "Sản phẩm ghi rõ có source, database mẫu, hướng dẫn cài đặt, báo cáo hay slide hay không.",
-    icon: <Zap className="w-6 h-6 text-indigo-600" />,
-  }
+    title: 'Tài liệu ghi theo từng bản',
+    description: 'Source, database mẫu, hướng dẫn cài đặt, báo cáo hoặc slide có hay không đều nằm trong mô tả.',
+    icon: <FileCheck2 className="h-6 w-6" />,
+  },
 ];
 
-const Features: React.FC = () => {
-  return (
-    <section className="py-16 bg-white border-b border-gray-100">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {features.map((feature, index) => (
-            <div key={index} className="flex items-start gap-4 p-4 rounded-xl hover:bg-gray-50 transition-colors">
-              <div className="flex-shrink-0 w-12 h-12 bg-indigo-50 rounded-lg flex items-center justify-center">
-                {feature.icon}
-              </div>
-              <div>
-                <h4 className="text-lg font-bold text-gray-900 mb-1">{feature.title}</h4>
-                <p className="text-sm text-gray-500 leading-relaxed">
-                  {feature.description}
-                </p>
-              </div>
+const Features: React.FC = () => (
+  <section className="border-b border-slate-200 bg-white py-10 md:py-14" aria-label="Cam kết thông tin sản phẩm">
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {features.map((feature) => (
+          <article key={feature.title} className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5 transition hover:-translate-y-0.5 hover:border-teal-200 hover:bg-teal-50/50 hover:shadow-lg hover:shadow-slate-200/60">
+            <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl bg-slate-950 text-teal-300">
+              {feature.icon}
             </div>
-          ))}
-        </div>
+            <h2 className="font-extrabold leading-snug text-slate-950">{feature.title}</h2>
+            <p className="mt-2 text-sm leading-6 text-slate-600">{feature.description}</p>
+          </article>
+        ))}
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default Features;

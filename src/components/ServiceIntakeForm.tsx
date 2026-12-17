@@ -40,7 +40,7 @@ const ServiceIntakeForm: React.FC = () => {
     window.setTimeout(() => setCopied(false), 2500);
   };
 
-  const inputClass = 'w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10';
+  const inputClass = 'w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-slate-900 outline-none transition focus:border-teal-600 focus:ring-4 focus:ring-teal-600/10';
   const labelClass = 'mb-2 block text-sm font-bold text-slate-700';
 
   return (
@@ -91,16 +91,16 @@ const ServiceIntakeForm: React.FC = () => {
       </div>
 
       <div className="mt-6 flex flex-wrap gap-3">
-        <button type="button" onClick={copyMessage} className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 font-bold text-white transition hover:bg-indigo-700">
+        <button type="button" onClick={copyMessage} className="inline-flex items-center gap-2 rounded-xl bg-teal-700 px-5 py-3 font-bold text-white transition hover:bg-teal-800">
           <Copy size={18} /> {copied ? 'Đã sao chép' : 'Sao chép yêu cầu'}
         </button>
         <a href={CONTACT.zaloUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-5 py-3 font-bold text-white transition hover:bg-blue-700">
           <MessageCircle size={18} /> Mở Zalo
         </a>
-        <a href={CONTACT.messengerUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-5 py-3 font-bold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700">
+        <a href={CONTACT.messengerUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-5 py-3 font-bold text-slate-700 transition hover:border-teal-300 hover:text-teal-700">
           <Send size={18} /> Mở Messenger
         </a>
-        <a href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('Yêu cầu sửa code vibe code')}&body=${encodeURIComponent(message)}`} className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-5 py-3 font-bold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700">
+        <a href={`mailto:${CONTACT.email}?subject=${encodeURIComponent('Yêu cầu sửa code vibe code')}&body=${encodeURIComponent(message)}`} className="inline-flex items-center gap-2 rounded-xl border border-slate-300 px-5 py-3 font-bold text-slate-700 transition hover:border-teal-300 hover:text-teal-700">
           <Mail size={18} /> Gửi bằng email
         </a>
       </div>
