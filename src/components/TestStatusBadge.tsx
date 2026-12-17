@@ -2,8 +2,8 @@ import React from 'react';
 import { CheckCircle2, AlertTriangle, HelpCircle } from 'lucide-react';
 
 export function testStatusKind(status?: string): 'smoke' | 'untested' | 'unknown' {
-  if (status === 'Đã smoke test thật') return 'smoke';
-  if (status === 'Chưa kiểm thử runtime') return 'untested';
+  if (status?.startsWith('Đã smoke test') || status?.startsWith('Đã chạy runtime')) return 'smoke';
+  if (status?.includes('đang sửa') || status?.includes('GUI cần test') || status?.startsWith('Chưa kiểm thử')) return 'untested';
   return 'unknown';
 }
 
