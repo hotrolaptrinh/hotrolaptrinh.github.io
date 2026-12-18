@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00007-1.webp"
 images: ["/img/ui/W00007-1.webp", "/img/ui/W00007-2.webp"]
 tags: ['csharp', 'aspnet']
-published: true
+published: false
 desc: "Phần mềm quản lý cho thuê thiết bị sự kiện theo lịch đặt. Công nghệ C# ASP.NET. Điểm nổi bật giao diện: Timeline đặt thiết bị. Trạng thái kiểm thử: Đã chạy runtime Linux."
 imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã chạy runtime Linux"

@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00013-1.webp"
 images: ["/img/covers/W00013-1.webp", "/img/covers/W00013-2.webp", "/img/covers/W00013-3.webp"]
 tags: ['python', 'sqlite']
-published: true
+published: false
 desc: "Phần mềm quản lý nông trại rau sạch có Gantt chu kỳ cây trồng. Công nghệ Python 3, SQLite. Điểm nổi bật giao diện: Gantt chu kỳ cây trồng. Trạng thái kiểm thử: Đã smoke test thật."
 testStatus: "Đã smoke test thật"
 setup:

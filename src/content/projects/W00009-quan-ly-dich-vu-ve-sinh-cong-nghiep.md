@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00009-1.webp"
 images: ["/img/ui/W00009-1.webp", "/img/ui/W00009-2.webp"]
 tags: ['python', 'sqlite']
-published: true
+published: false
 desc: "Phần mềm quản lý dịch vụ vệ sinh công nghiệp theo ca và checklist. Công nghệ Python 3, SQLite. Điểm nổi bật giao diện: Tuyến việc và checklist theo ca. Trạng thái kiểm thử: Đã smoke test thật."
 imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã smoke test thật"

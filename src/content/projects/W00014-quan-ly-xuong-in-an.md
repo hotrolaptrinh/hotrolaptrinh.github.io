@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00014-1.webp"
 images: ["/img/covers/W00014-1.webp", "/img/covers/W00014-2.webp", "/img/covers/W00014-3.webp"]
 tags: ['nodejs']
-published: true
+published: false
 desc: "Phần mềm quản lý xưởng in ấn có pipeline đơn in và báo giá tự động. Công nghệ Node.js. Điểm nổi bật giao diện: Pipeline đơn in. Trạng thái kiểm thử: Đã smoke test thật."
 testStatus: "Đã smoke test thật"
 setup:

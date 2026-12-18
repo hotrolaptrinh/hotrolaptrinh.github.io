@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00004-1.webp"
 images: ["/img/ui/W00004-1.webp", "/img/ui/W00004-2.webp", "/img/ui/W00004-3.webp"]
 tags: ['nodejs']
-published: true
+published: false
 desc: "Phần mềm quản lý phòng khám thú y và lịch tiêm phòng. Công nghệ Node.js. Điểm nổi bật giao diện: Lịch tuần 7 ngày. Trạng thái kiểm thử: Đã smoke test thật."
 imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã smoke test thật"

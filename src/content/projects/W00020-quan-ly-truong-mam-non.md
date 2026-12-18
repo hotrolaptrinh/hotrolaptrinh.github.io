@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00020-1.webp"
 images: ["/img/covers/W00020-1.webp", "/img/covers/W00020-2.webp", "/img/covers/W00020-3.webp"]
 tags: ['php', 'laravel', 'mysql']
-published: true
+published: false
 desc: "Phần mềm quản lý trường mầm non. Công nghệ PHP Laravel. Điểm nổi bật giao diện: Thẻ lớp và điểm danh. Trạng thái kiểm thử: Đã chạy runtime Linux, chưa test MySQL thật."
 testStatus: "Đã chạy runtime Linux, chưa test MySQL thật"
 setup:

@@ -16,7 +16,7 @@ images: [
     "/img/1/7.png",
 ]
 tags: ["php","mysql","laravel"]
-published: true
+published: false
 desc: "Website thương mại điện tử bán văn phòng phẩm xây dựng bằng Laravel (PHP), MySQL, theo mô hình MVC, kèm hướng dẫn cài đặt và tài liệu tham khảo."
 demo: "https://www.youtube.com/watch?v=rKzDxkKDumw"
 

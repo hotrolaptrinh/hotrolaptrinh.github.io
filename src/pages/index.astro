@@ -1,27 +1,24 @@
 ---
 import Base from "../layouts/Base.astro";
 import Navbar from "../components/Navbar.tsx";
-import Hero from "../components/Hero.tsx";
-import Features from "../components/Features.tsx";
-import ProductList from "../components/ProductList.tsx";
-import HomeExtra from "../components/HomeExtra.tsx";
+import Marketplace from "../components/Marketplace.tsx";
 import VibeCodeService from "../components/VibeCodeService.tsx";
 import Footer from "../components/Footer.tsx";
-import { getCollection } from "astro:content";
 import { SITE_URL } from "../consts";
-import { toProduct, sortByTrust, productCounts, formatPrice, slimProduct } from "../lib/products";
+import { getPublishedProducts } from "../lib/catalog";
+import { formatPrice, slimProduct } from "../lib/products";
 
-const projects = await getCollection("projects");
-const products = sortByTrust(projects.map(toProduct));
-const counts = productCounts(products);
+// Chỉ sản phẩm published (đạt chuẩn) mới lên trang chủ và schema.
+const products = await getPublishedProducts();
+const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0;
 
-const title = `Mua source code từ ${formatPrice(counts.minPrice)} và sửa code vibe code | Hỗ Trợ Lập Trình`;
-const description = `${counts.total} source code đang bán từ ${formatPrice(counts.minPrice)}, ghi rõ trạng thái kiểm thử từng sản phẩm (${counts.smoke} bản đã smoke test thật). Code AI đang lỗi? Chẩn đoán ${formatPrice(49000)} cho 5 khách đầu tiên, báo giá trước khi sửa.`;
+const title = "Mua source code đồ án đã kiểm thử kèm tài liệu | Hỗ Trợ Lập Trình";
+const description = `Sàn source code đồ án: chỉ hiển thị sản phẩm đã kiểm thử thật, ảnh giao diện thật và tài liệu bàn giao rõ ràng, giá từ ${formatPrice(minPrice)}. Tìm theo đề tài, công nghệ hoặc chức năng. Code AI đang lỗi? Có dịch vụ chẩn đoán và sửa code vibe code.`;
 
 const itemList = {
   "@type": "ItemList",
   name: "Source code đang bán",
-  numberOfItems: counts.total,
+  numberOfItems: products.length,
   itemListElement: products.map((product, index) => ({
     "@type": "ListItem",
     position: index + 1,
@@ -35,11 +32,8 @@ const itemList = {
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />
         <main>
-            <Hero client:load total={counts.total} smoke={counts.smoke} minPrice={counts.minPrice} />
-            <Features client:load />
-            <ProductList client:load products={products.map(slimProduct)} limit={9} total={counts.total} />
+            <Marketplace client:load products={products.map(slimProduct)} variant="home" />
             <VibeCodeService client:load />
-            <HomeExtra client:load />
         </main>
         <Footer client:load />
     </div>

@@ -14,7 +14,7 @@ images: [
     "/img/2/products.png",
 ]
 tags: ["php","mysql","laravel"]
-published: true
+published: false
 desc: "Website thương mại điện tử bán phụ kiện và quà tặng xây dựng bằng Laravel 10 (PHP), MySQL, theo mô hình MVC, kèm hướng dẫn cài đặt và tài liệu tham khảo."
 demo: "https://www.youtube.com/watch?v=gkJFcilkEDw"
 

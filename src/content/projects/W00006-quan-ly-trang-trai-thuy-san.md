@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00006-1.webp"
 images: ["/img/ui/W00006-1.webp", "/img/ui/W00006-2.webp"]
 tags: ['java', 'spring-boot']
-published: true
+published: false
 desc: "Phần mềm quản lý trang trại thủy sản và chất lượng nước ao nuôi. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Thẻ ao và biểu đồ chất lượng nước. Trạng thái kiểm thử: Đã chạy runtime Linux."
 imageNote: "Ảnh mô phỏng sát giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã chạy runtime Linux"

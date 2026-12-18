@@ -1,9 +1,10 @@
-import { getCollection } from 'astro:content';
 import rss from '@astrojs/rss';
 import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
+import { getPublishedProjects } from '../lib/catalog';
 
 export async function GET(context) {
-	const posts = (await getCollection('projects')).sort(
+	// Chỉ sản phẩm published mới vào RSS.
+	const posts = (await getPublishedProjects()).sort(
 		(a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 	);
 	return rss({

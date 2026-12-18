@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00022-1.webp"
 images: ["/img/covers/W00022-1.webp", "/img/covers/W00022-2.webp", "/img/covers/W00022-3.webp"]
 tags: ['csharp', 'winforms']
-published: true
+published: false
 desc: "Phần mềm quản lý dịch vụ sửa chữa điện lạnh. Công nghệ C# WinForms. Điểm nổi bật giao diện: Phiếu kỹ thuật viên theo trạng thái. Trạng thái kiểm thử: Đã kiểm tra logic Linux, GUI cần test Windows."
 testStatus: "Đã kiểm tra logic Linux, GUI cần test Windows"
 setup:

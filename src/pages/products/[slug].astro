@@ -3,12 +3,14 @@ import Base from "../../layouts/Base.astro";
 import ProductDetail from "../../components/ProductDetail.tsx";
 import Navbar from "../../components/Navbar.tsx";
 import Footer from "../../components/Footer.tsx";
-import { getCollection } from "astro:content";
 import { SITE_URL } from "../../consts";
-import { toProduct, sortByTrust, formatPrice, slimProduct } from "../../lib/products";
+import { getPublishedProducts, getPublishedProjects } from "../../lib/catalog";
+import { formatPrice, slimProduct, toProduct } from "../../lib/products";
 
+// Chỉ generate trang chi tiết cho sản phẩm published; sản phẩm ẩn không có
+// trang nên cũng không xuất hiện trong sitemap.
 export async function getStaticPaths() {
-    const projects = await getCollection("projects");
+    const projects = await getPublishedProjects();
     return projects.map((project) => ({
         params: { slug: project.slug },
         props: { project },
@@ -18,23 +20,22 @@ export async function getStaticPaths() {
 const { project } = Astro.props;
 const product = toProduct(project);
 
-const allProjects = await getCollection("projects");
-const related = sortByTrust(
-    allProjects
-        .map(toProduct)
-        .filter((candidate) => candidate.id !== product.id)
-        .map((candidate) => ({
-            candidate,
-            score:
-                candidate.techStack.filter((tech) => product.techStack.includes(tech)).length * 2 +
-                (candidate.category === product.category ? 1 : 0),
-        }))
-        .filter(({ score }) => score > 0)
-        .sort((a, b) => b.score - a.score)
-        .map(({ candidate }) => candidate),
-).slice(0, 3).map(slimProduct);
+// Sản phẩm liên quan chỉ lấy từ danh sách published.
+const related = (await getPublishedProducts())
+    .filter((candidate) => candidate.id !== product.id)
+    .map((candidate) => ({
+        candidate,
+        score:
+            candidate.techStack.filter((tech) => product.techStack.includes(tech)).length * 2 +
+            (candidate.category === product.category ? 1 : 0),
+    }))
+    .filter(({ score }) => score > 0)
+    .sort((a, b) => b.score - a.score)
+    .map(({ candidate }) => candidate)
+    .slice(0, 3)
+    .map(slimProduct);
 
-const code = product.id.split("-")[0].toUpperCase();
+const code = product.code;
 const rawDescription = product.desc || "Source code kèm hướng dẫn cài đặt, ghi rõ trạng thái kiểm thử.";
 const normalizedDescription = rawDescription.replace(/\s+/g, " ").trim();
 const seoDescription = `${normalizedDescription} Giá ${formatPrice(product.price)}, mã ${code}.`.slice(0, 200);
@@ -66,15 +67,25 @@ const breadcrumb = {
         { "@type": "ListItem", position: 3, name: product.title, item: canonicalUrl },
     ],
 };
+const faqJsonLd = product.faq.length
+    ? [{
+        "@type": "FAQPage",
+        mainEntity: product.faq.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: { "@type": "Answer", text: item.a },
+        })),
+    }]
+    : [];
 ---
 
 <Base
     title={`${product.title} (${code}) giá ${formatPrice(product.price)} | Hỗ Trợ Lập Trình`}
     description={seoDescription}
     canonical={canonicalUrl}
-    ogImage={isPlaceholderImage ? `${SITE_URL}/img/1/1.png` : product.image}
+    ogImage={isPlaceholderImage ? `${SITE_URL}/img/ui/W00003-1.webp` : product.image}
     ogType="product"
-    extraJsonLd={[productJsonLd, breadcrumb]}
+    extraJsonLd={[productJsonLd, breadcrumb, ...faqJsonLd]}
 >
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />

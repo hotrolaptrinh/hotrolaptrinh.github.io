@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00016-1.webp"
 images: ["/img/covers/W00016-1.webp", "/img/covers/W00016-2.webp", "/img/covers/W00016-3.webp"]
 tags: ['java', 'spring-boot']
-published: true
+published: false
 desc: "Phần mềm quản lý cảng cá thu mua và đấu giá lô cá. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Bảng lô cân đấu giá. Trạng thái kiểm thử: Đã chạy runtime Linux."
 testStatus: "Đã chạy runtime Linux"
 setup:

@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00017-1.webp"
 images: ["/img/covers/W00017-1.webp", "/img/covers/W00017-2.webp", "/img/covers/W00017-3.webp"]
 tags: ['csharp', 'aspnet']
-published: true
+published: false
 desc: "Phần mềm quản lý studio chụp ảnh và lịch đặt gói chụp. Công nghệ C# ASP.NET. Điểm nổi bật giao diện: Lịch đặt gói chụp theo khung giờ. Trạng thái kiểm thử: Đã chạy runtime Linux."
 testStatus: "Đã chạy runtime Linux"
 setup:

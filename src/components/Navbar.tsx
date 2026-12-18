@@ -43,21 +43,17 @@ const Navbar: React.FC = () => {
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-500 transition-all duration-300 group-hover:w-full"></span>
               </a>
               <a href="/products/?test=smoke" className="hover:text-emerald-700 transition-colors relative group py-2 font-semibold text-emerald-700">
-                Đã smoke test
+                Đã kiểm thử thật
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 transition-all duration-300 group-hover:w-full"></span>
               </a>
-              <a href="/products/?category=Desktop" className="hover:text-indigo-600 transition-colors relative group py-2">
-                Desktop
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-500 transition-all duration-300 group-hover:w-full"></span>
-              </a>
-              <a href="/dich-vu-sua-code/" className="font-bold text-indigo-700 hover:text-indigo-600 transition-colors relative group py-2">
+              <a href="/dich-vu-sua-code/" className="font-bold text-cyan-700 hover:text-cyan-600 transition-colors relative group py-2">
                 Sửa code vibe code
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-500 transition-all duration-300 group-hover:w-full"></span>
+                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-500 transition-all duration-300 group-hover:w-full"></span>
               </a>
             </div>
           </div>
 
-          <a href="/dich-vu-sua-code/#gui-yeu-cau" className="hidden shrink-0 rounded-xl bg-indigo-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-700 lg:inline-flex">
+          <a href="/dich-vu-sua-code/#gui-yeu-cau" className="hidden shrink-0 rounded-xl bg-cyan-500 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-cyan-500/25 transition hover:bg-cyan-600 lg:inline-flex">
             Gửi code để chẩn đoán
           </a>
 
@@ -90,7 +86,7 @@ const Navbar: React.FC = () => {
         <div className="p-4 space-y-2">
           <a
             href="/dich-vu-sua-code/"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-indigo-900 bg-indigo-50 hover:bg-indigo-100 transition-colors"
+            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-cyan-900 bg-cyan-50 hover:bg-cyan-100 transition-colors"
           >
             Sửa code vibe code
           </a>
@@ -104,19 +100,7 @@ const Navbar: React.FC = () => {
             href="/products/?test=smoke"
             className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition-colors"
           >
-            Bản đã smoke test thật
-          </a>
-          <a
-            href="/products/?category=Website"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
-          >
-            Website
-          </a>
-          <a
-            href="/products/?category=Desktop"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-medium text-gray-600 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
-          >
-            Desktop (WinForms)
+            Bản đã kiểm thử thật
           </a>
 
           <div className="pt-4 border-t border-gray-100 mt-4">

@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00012-1.webp"
 images: ["/img/ui/W00012-1.webp", "/img/ui/W00012-2.webp"]
 tags: ['csharp', 'winforms']
-published: true
+published: false
 desc: "Phần mềm quản lý bán vé xe khách theo sơ đồ ghế chống trùng. Công nghệ C# WinForms. Điểm nổi bật giao diện: Sơ đồ ghế xanh đỏ. Trạng thái kiểm thử: Đã kiểm tra logic Linux, GUI cần test Windows."
 imageNote: "Ảnh mô phỏng sát giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã kiểm tra logic Linux, GUI cần test Windows"

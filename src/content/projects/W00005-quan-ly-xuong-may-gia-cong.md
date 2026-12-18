@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00005-1.webp"
 images: ["/img/ui/W00005-1.webp", "/img/ui/W00005-2.webp"]
 tags: ['php', 'mysql']
-published: true
+published: false
 desc: "Phần mềm quản lý xưởng may gia công theo đơn sản xuất. Công nghệ PHP PDO, MySQL. Điểm nổi bật giao diện: Kanban 5 công đoạn. Trạng thái kiểm thử: Đã chạy runtime Linux, chưa test MySQL thật."
 imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã chạy runtime Linux, chưa test MySQL thật"

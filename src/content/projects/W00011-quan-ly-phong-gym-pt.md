@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00011-1.webp"
 images: ["/img/ui/W00011-1.webp", "/img/ui/W00011-2.webp"]
 tags: ['java', 'spring-boot']
-published: true
+published: false
 desc: "Phần mềm quản lý phòng gym và PT theo dõi tiến độ hội viên. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Thẻ hội viên và biểu đồ tiến độ. Trạng thái kiểm thử: Đã chạy runtime Linux, đang sửa lỗi trùng lịch PT."
 imageNote: "Ảnh mô phỏng sát giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã chạy runtime Linux, đang sửa lỗi trùng lịch PT"

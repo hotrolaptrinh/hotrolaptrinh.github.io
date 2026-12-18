@@ -5,7 +5,9 @@ const {
   title = SITE_TITLE,
   description = SITE_DESCRIPTION,
   canonical = `${SITE_URL}/`,
-  ogImage = `${SITE_URL}/img/1/1.png`,
+  // Ảnh OG mặc định là ảnh thật của sản phẩm đang public (W00003),
+  // không dùng ảnh của sản phẩm đang ẩn.
+  ogImage = `${SITE_URL}/img/ui/W00003-1.webp`,
   ogType = "website",
   robots = "index,follow,max-image-preview:large",
   extraJsonLd = [],

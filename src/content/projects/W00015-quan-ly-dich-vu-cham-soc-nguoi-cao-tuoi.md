@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00015-1.webp"
 images: ["/img/covers/W00015-1.webp", "/img/covers/W00015-2.webp", "/img/covers/W00015-3.webp"]
 tags: ['php', 'mysql']
-published: true
+published: false
 desc: "Phần mềm quản lý dịch vụ chăm sóc người cao tuổi tại nhà. Công nghệ PHP PDO, MySQL. Điểm nổi bật giao diện: Lịch kế hoạch chăm sóc 7 ngày. Trạng thái kiểm thử: Đã chạy runtime Linux, chưa test MySQL thật."
 testStatus: "Đã chạy runtime Linux, chưa test MySQL thật"
 setup:

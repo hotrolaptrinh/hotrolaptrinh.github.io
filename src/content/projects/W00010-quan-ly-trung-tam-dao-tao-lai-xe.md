@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00010-1.webp"
 images: ["/img/ui/W00010-1.webp", "/img/ui/W00010-2.webp"]
 tags: ['php', 'laravel', 'mysql']
-published: true
+published: false
 desc: "Phần mềm quản lý trung tâm đào tạo lái xe lịch học và học phí. Công nghệ PHP Laravel. Điểm nổi bật giao diện: Ma trận lịch học 7 ngày. Trạng thái kiểm thử: Đã chạy runtime Linux, chưa test MySQL thật."
 imageNote: "Ảnh mô phỏng sát giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã chạy runtime Linux, chưa test MySQL thật"

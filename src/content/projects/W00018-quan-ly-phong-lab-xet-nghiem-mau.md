@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00018-1.webp"
 images: ["/img/covers/W00018-1.webp", "/img/covers/W00018-2.webp", "/img/covers/W00018-3.webp"]
 tags: ['python', 'sqlite']
-published: true
+published: false
 desc: "Phần mềm quản lý phòng lab xét nghiệm mẫu. Công nghệ Python 3, SQLite. Điểm nổi bật giao diện: Workflow mẫu theo trạng thái. Trạng thái kiểm thử: Đã smoke test thật."
 testStatus: "Đã smoke test thật"
 setup:

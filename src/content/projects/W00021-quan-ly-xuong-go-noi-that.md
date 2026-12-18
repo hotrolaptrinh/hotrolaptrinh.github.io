@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00021-1.webp"
 images: ["/img/covers/W00021-1.webp", "/img/covers/W00021-2.webp", "/img/covers/W00021-3.webp"]
 tags: ['java', 'spring-boot']
-published: true
+published: false
 desc: "Phần mềm quản lý xưởng gỗ nội thất. Công nghệ Java Spring Boot. Điểm nổi bật giao diện: Đơn tùy chỉnh và định mức vật liệu. Trạng thái kiểm thử: Đã chạy runtime Linux."
 testStatus: "Đã chạy runtime Linux"
 setup:

@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/ui/W00008-1.webp"
 images: ["/img/ui/W00008-1.webp", "/img/ui/W00008-2.webp"]
 tags: ['nodejs']
-published: true
+published: false
 desc: "Phần mềm quản lý kho lạnh thực phẩm FEFO cảnh báo nhiệt độ. Công nghệ Node.js. Điểm nổi bật giao diện: Bản đồ khu nhiệt độ kho. Trạng thái kiểm thử: Đã smoke test thật."
 imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
 testStatus: "Đã smoke test thật"

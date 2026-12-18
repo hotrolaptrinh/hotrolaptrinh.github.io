@@ -1,6 +1,6 @@
-import type { Product } from "../types";
+import type { Product, ProductDocument } from "../types";
 
-export const TEST_SMOKE = "Đã smoke test thật";
+export const TEST_SMOKE = "Đã kiểm thử thật";
 export const TEST_UNTESTED = "Chưa kiểm thử runtime";
 export const TEST_UNKNOWN = "Chưa ghi trạng thái kiểm thử";
 
@@ -9,6 +9,7 @@ type ProjectEntry = {
   body?: string;
   data: {
     title: string;
+    date?: Date;
     price?: number;
     sale?: number;
     category?: string;
@@ -16,14 +17,38 @@ type ProjectEntry = {
     thumbnail?: string;
     desc?: string;
     images?: string[];
+    imageCaptions?: string[];
     demo?: string;
     setup?: { title: string; description: string }[];
     changelog?: string[];
     require?: string[];
     testStatus?: string;
     imageNote?: string;
+    features?: string[];
+    keywords?: string[];
+    documents?: ProductDocument[];
+    faq?: { q: string; a: string }[];
   };
 };
+
+/** Nhãn công nghệ hiển thị cho khách; tags trong frontmatter giữ dạng slug. */
+const TECH_LABELS: Record<string, string> = {
+  python: "Python",
+  sqlite: "SQLite",
+  php: "PHP",
+  mysql: "MySQL",
+  laravel: "Laravel",
+  nodejs: "Node.js",
+  java: "Java",
+  "spring-boot": "Spring Boot",
+  csharp: "C#",
+  aspnet: "ASP.NET",
+  winforms: "WinForms",
+};
+
+export function techLabel(tag: string): string {
+  return TECH_LABELS[tag.toLowerCase()] || tag;
+}
 
 export function toProduct(project: ProjectEntry): Product {
   const category =
@@ -34,37 +59,46 @@ export function toProduct(project: ProjectEntry): Product {
         : project.data.category === "script"
           ? "AI/Data"
           : "Desktop";
-  // Body markdown của các sản phẩm mới bắt đầu bằng "# <title>" trùng với H1
-  // của trang chi tiết; bỏ dòng đó để mỗi trang chỉ còn một H1.
+  // Body markdown bắt đầu bằng "# <title>" trùng H1 trang chi tiết; bỏ dòng
+  // đó và hạ các heading còn lại để mỗi trang chỉ còn một H1.
   const body = (project.body || "")
     .replace(/^\s*#\s+.*\r?\n/, "")
     .replace(/^#\s+/gm, "## ");
   return {
     id: project.slug,
+    code: project.slug.split("-")[0].toUpperCase(),
     title: project.data.title,
     price: project.data.sale || project.data.price || 0,
     originalPrice: project.data.price || 0,
     description: body || "Mô tả đang cập nhật...",
     category,
-    techStack: project.data.tags || [],
+    techStack: (project.data.tags || []).map(techLabel),
     image: project.data.thumbnail || "/img/noimage.webp",
-    rating: 0,
-    sales: 0,
-    author: "Hỗ Trợ Lập Trình",
     desc: project.data.desc || "Mô tả đang cập nhật...",
     images: project.data.images || [],
+    imageCaptions: project.data.imageCaptions || [],
     demo: project.data.demo || "",
     setup: project.data.setup || [],
     changelog: project.data.changelog || [],
     require: project.data.require || [],
     testStatus: project.data.testStatus || TEST_UNKNOWN,
     imageNote: project.data.imageNote || "",
+    features: project.data.features || [],
+    keywords: project.data.keywords || [],
+    documents: project.data.documents || [],
+    faq: project.data.faq || [],
+    date: project.data.date ? new Date(project.data.date).toISOString() : "",
   };
 }
 
-/** Ưu tiên hiển thị: đã smoke test, rồi bản có demo/ảnh thật, cuối cùng chưa kiểm thử. */
+/** Ưu tiên hiển thị: đã kiểm thử thật trước, chưa ghi trạng thái, cuối cùng chưa kiểm thử. */
 export function testRank(product: Product): number {
-  if (product.testStatus?.startsWith('Đã smoke test') || product.testStatus?.startsWith('Đã chạy runtime')) return 0;
+  if (
+    product.testStatus?.startsWith("Đã kiểm thử thật") ||
+    product.testStatus?.startsWith("Đã smoke test") ||
+    product.testStatus?.startsWith("Đã chạy runtime")
+  )
+    return 0;
   if (product.testStatus === TEST_UNKNOWN) return 1;
   return 2;
 }
@@ -75,21 +109,36 @@ export function sortByTrust(products: Product[]): Product[] {
   );
 }
 
-export function productCounts(products: Product[]) {
-  return {
-    total: products.length,
-    smoke: products.filter((p) => p.testStatus?.startsWith('Đã smoke test') || p.testStatus?.startsWith('Đã chạy runtime')).length,
-    untested: products.filter((p) => p.testStatus?.includes('đang sửa') || p.testStatus?.includes('GUI cần test') || p.testStatus?.startsWith('Chưa kiểm thử')).length,
-    unknown: products.filter((p) => p.testStatus === TEST_UNKNOWN).length,
-    minPrice: Math.min(...products.map((p) => p.price).filter((p) => p > 0)),
-  };
-}
-
 export function formatPrice(value: number): string {
   return `${value.toLocaleString("vi-VN")}đ`;
 }
 
-/** Bản rút gọn cho thẻ danh sách: bỏ mô tả dài/setup/changelog khỏi HTML trang list. */
+/**
+ * Nhãn tài liệu ngắn cho thẻ sản phẩm, suy từ documents thật trong gói.
+ * Không có documents thì nói rõ chưa liệt kê, không hứa Word/PPT.
+ */
+export function documentLabel(product: Product): string {
+  const docs = product.documents;
+  if (!docs.length) return "Tài liệu: xác nhận trước khi mua";
+  const parts: string[] = [];
+  const word = docs.find((d) => d.pages || /word|docx|báo cáo/i.test(`${d.label} ${d.format || ""}`));
+  const slides = docs.find((d) => d.slides || /slide|pptx|powerpoint/i.test(`${d.label} ${d.format || ""}`));
+  if (word) parts.push(word.pages ? `Báo cáo Word ${word.pages} trang` : "Có báo cáo Word");
+  if (slides) parts.push(slides.slides ? `Slide ${slides.slides} trang` : "Có slide thuyết trình");
+  if (parts.length) return parts.join(" · ");
+  if (docs.some((d) => /hướng dẫn|readme|cài đặt/i.test(d.label))) return "Kèm hướng dẫn cài đặt";
+  return `Kèm ${docs.length} mục tài liệu`;
+}
+
+/** Bản rút gọn cho thẻ danh sách: bỏ mô tả dài/setup/changelog/faq khỏi HTML list. */
 export function slimProduct(product: Product): Product {
-  return { ...product, description: "", setup: [], changelog: [], images: [] };
+  return {
+    ...product,
+    description: "",
+    setup: [],
+    changelog: [],
+    faq: [],
+    images: [],
+    imageCaptions: [],
+  };
 }

@@ -7,7 +7,7 @@ sale: 0
 thumbnail: "/img/covers/W00019-1.webp"
 images: ["/img/covers/W00019-1.webp", "/img/covers/W00019-2.webp", "/img/covers/W00019-3.webp"]
 tags: ['nodejs']
-published: true
+published: false
 desc: "Phần mềm quản lý vận chuyển hàng hóa nội thành. Công nghệ Node.js. Điểm nổi bật giao diện: Bảng điều phối theo khu vực. Trạng thái kiểm thử: Đã smoke test thật."
 testStatus: "Đã smoke test thật"
 setup:
