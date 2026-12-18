@@ -1,11 +1,11 @@
 import React from 'react';
 import { Code2, Facebook, Mail, MessageCircle, Phone, Send } from 'lucide-react';
-import { CONTACT } from '../consts';
+import { CONTACT, GA_MEASUREMENT_ID } from '../consts';
 
 const Footer: React.FC = () => (
   <footer className="border-t border-gray-100 bg-white pb-8 pt-12">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div className="mb-9 grid grid-cols-1 gap-9 md:grid-cols-4">
+      <div className="mb-9 grid grid-cols-1 gap-9 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr_1fr]">
         <div className="space-y-4">
           <div className="flex items-center gap-2">
             <div className="rounded-lg bg-indigo-600 p-1.5 text-white shadow-lg shadow-indigo-600/20"><Code2 size={20} /></div>
@@ -26,6 +26,18 @@ const Footer: React.FC = () => (
           <ul className="space-y-2 text-sm text-gray-500">
             <li><a href="/products/" className="hover:text-indigo-600">Tất cả sản phẩm</a></li>
             <li><a href="/products/?test=smoke" className="hover:text-indigo-600">Bản đã kiểm thử thật</a></li>
+            <li><a href="/huong-dan-mua-source-code-do-an/" className="hover:text-indigo-600">Hướng dẫn mua source code</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 className="mb-4 font-bold text-gray-900">Theo công nghệ</h4>
+          <ul className="space-y-2 text-sm text-gray-500">
+            <li><a href="/source-code/python/" className="hover:text-indigo-600">Source code Python</a></li>
+            <li><a href="/source-code/php/" className="hover:text-indigo-600">Source code PHP</a></li>
+            <li><a href="/source-code/java/" className="hover:text-indigo-600">Source code Java</a></li>
+            <li><a href="/source-code/asp-net/" className="hover:text-indigo-600">Source code ASP.NET</a></li>
+            <li><a href="/source-code/nodejs/" className="hover:text-indigo-600">Source code Node.js</a></li>
           </ul>
         </div>
 
@@ -60,6 +72,9 @@ const Footer: React.FC = () => (
       <div className="flex flex-col items-center justify-between gap-3 border-t border-gray-100 pt-8 text-sm text-gray-400 md:flex-row">
         <p>© {new Date().getFullYear()} Hỗ Trợ Lập Trình.</p>
         <p>Giá và phạm vi hỗ trợ được xác nhận trước khi thanh toán.</p>
+        {GA_MEASUREMENT_ID && (
+          <p>Trang dùng Google Analytics để thống kê lượt truy cập, phục vụ cải thiện nội dung.</p>
+        )}
       </div>
     </div>
   </footer>

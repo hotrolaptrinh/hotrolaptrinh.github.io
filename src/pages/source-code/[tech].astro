@@ -1,0 +1,165 @@
+---
+import Base from "../../layouts/Base.astro";
+import Navbar from "../../components/Navbar.tsx";
+import Footer from "../../components/Footer.tsx";
+import ProductCard from "../../components/ProductCard.tsx";
+import { SITE_URL } from "../../consts";
+import { getPublishedProducts } from "../../lib/catalog";
+import { slimProduct } from "../../lib/products";
+import { TECH_PAGES } from "../../lib/techPages";
+
+// Chỉ generate trang công nghệ khi còn ít nhất một sản phẩm published
+// thuộc công nghệ đó; hết sản phẩm thì trang tự biến mất khỏi sitemap.
+export async function getStaticPaths() {
+  const products = await getPublishedProducts();
+  return TECH_PAGES.filter((tech) =>
+    products.some((product) => product.techStack.includes(tech.matchTech)),
+  ).map((tech) => ({ params: { tech: tech.slug } }));
+}
+
+const tech = TECH_PAGES.find((item) => item.slug === Astro.params.tech)!;
+const allProducts = await getPublishedProducts();
+const products = allProducts.filter((product) => product.techStack.includes(tech.matchTech));
+// Chỉ liên kết tới trang công nghệ thật sự được generate (còn sản phẩm published).
+const otherTechs = TECH_PAGES.filter(
+  (item) =>
+    item.slug !== tech.slug &&
+    allProducts.some((product) => product.techStack.includes(item.matchTech)),
+);
+const canonical = `${SITE_URL}/source-code/${tech.slug}/`;
+
+const itemList = {
+  "@type": "ItemList",
+  name: `Source code đồ án ${tech.label} đang bán`,
+  numberOfItems: products.length,
+  itemListElement: products.map((product, index) => ({
+    "@type": "ListItem",
+    position: index + 1,
+    name: product.title,
+    url: `${SITE_URL}/products/${product.id}/`,
+  })),
+};
+const breadcrumb = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Trang chủ", item: `${SITE_URL}/` },
+    { "@type": "ListItem", position: 2, name: "Source code", item: `${SITE_URL}/products/` },
+    { "@type": "ListItem", position: 3, name: `Source code ${tech.label}`, item: canonical },
+  ],
+};
+const faqJsonLd = {
+  "@type": "FAQPage",
+  mainEntity: tech.faq.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<Base title={tech.title} description={tech.description} canonical={canonical} extraJsonLd={[itemList, breadcrumb, faqJsonLd]}>
+  <div class="min-h-screen bg-white font-sans text-gray-900">
+    <Navbar client:load />
+    <main>
+      <section class="bg-[#4f46e5]">
+        <div class="mx-auto max-w-7xl px-4 pb-10 pt-24 sm:px-6 lg:px-8">
+          <nav aria-label="Breadcrumb" class="mb-3 text-sm text-indigo-200">
+            <a href="/" class="hover:text-white">Trang chủ</a>
+            <span class="mx-2" aria-hidden="true">/</span>
+            <a href="/products/" class="hover:text-white">Source code</a>
+            <span class="mx-2" aria-hidden="true">/</span>
+            <span aria-current="page" class="font-semibold text-white">{tech.label}</span>
+          </nav>
+          <h1 class="max-w-3xl text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+            {tech.h1}
+          </h1>
+          <p class="mt-3 max-w-3xl leading-7 text-indigo-100">
+            {products.length} sản phẩm {tech.label} đang mở bán. Chỉ hiển thị bản đã kiểm thử thật,
+            có ảnh giao diện thật và tài liệu bàn giao ghi rõ từng mục.
+          </p>
+        </div>
+      </section>
+
+      <section class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {products.map((product, index) => (
+            <ProductCard product={slimProduct(product)} priority={index < 4} />
+          ))}
+        </div>
+
+        <div class="mt-12 grid gap-10 lg:grid-cols-[1.15fr_0.85fr]">
+          <article>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">
+              Mua source code {tech.label} cần để ý điều gì?
+            </h2>
+            {tech.intro.map((paragraph) => (
+              <p class="mt-4 leading-7 text-slate-600">{paragraph}</p>
+            ))}
+            <p class="mt-4 leading-7 text-slate-600">
+              Chưa chắc cách kiểm tra một bản code trước khi trả tiền? Đọc
+              <a href="/huong-dan-mua-source-code-do-an/" class="font-bold text-indigo-700 hover:underline">
+                hướng dẫn mua source code đồ án
+              </a>
+              để biết cách đối chiếu ảnh giao diện, trạng thái kiểm thử và tài liệu bàn giao,
+              hoặc xem <a href="/products/" class="font-bold text-indigo-700 hover:underline">toàn bộ source code đang bán</a>
+              nếu đề tài của bạn không giới hạn công nghệ.
+            </p>
+          </article>
+
+          <aside class="h-fit rounded-3xl border border-slate-200 bg-slate-50 p-6">
+            <h2 class="text-lg font-extrabold text-slate-950">
+              Kiểm tra nhanh trước khi mua code {tech.label}
+            </h2>
+            <ul class="mt-4 space-y-3 text-sm leading-6 text-slate-600">
+              {tech.checks.map((check) => (
+                <li class="flex gap-2.5">
+                  <span aria-hidden="true" class="mt-0.5 font-extrabold text-indigo-600">✓</span>
+                  <span>{check}</span>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        </div>
+
+        <section aria-labelledby="tech-faq" class="mt-12 max-w-4xl">
+          <h2 id="tech-faq" class="text-2xl font-extrabold tracking-tight text-slate-950">
+            Câu hỏi thường gặp về source code {tech.label}
+          </h2>
+          <div class="mt-5 space-y-3">
+            {tech.faq.map((item) => (
+              <details class="rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+                <summary class="cursor-pointer font-extrabold text-slate-950">{item.q}</summary>
+                <p class="mt-2 leading-7 text-slate-600">{item.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <nav aria-label="Source code theo công nghệ khác" class="mt-12 border-t border-slate-200 pt-8">
+          <h2 class="text-lg font-extrabold text-slate-950">Xem source code theo công nghệ khác</h2>
+          <ul class="mt-4 flex flex-wrap gap-2">
+            {otherTechs.map((item) => (
+              <li>
+                <a
+                  href={`/source-code/${item.slug}/`}
+                  class="inline-block rounded-full border border-slate-300 bg-white px-4 py-2 text-sm font-bold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700"
+                >
+                  Source code {item.label}
+                </a>
+              </li>
+            ))}
+            <li>
+              <a
+                href="/products/"
+                class="inline-block rounded-full bg-indigo-600 px-4 py-2 text-sm font-bold text-white transition hover:bg-indigo-700"
+              >
+                Tất cả source code
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </section>
+    </main>
+    <Footer />
+  </div>
+</Base>

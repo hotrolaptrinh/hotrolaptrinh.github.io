@@ -38,9 +38,33 @@ const related = (await getPublishedProducts())
 const code = product.code;
 const rawDescription = product.desc || "Source code kèm hướng dẫn cài đặt, ghi rõ trạng thái kiểm thử.";
 const normalizedDescription = rawDescription.replace(/\s+/g, " ").trim();
-const seoDescription = `${normalizedDescription} Giá ${formatPrice(product.price)}, mã ${code}.`.slice(0, 200);
+// Meta description tối đa khoảng 170 ký tự, cắt ở ranh giới từ/dấu phẩy
+// để không cụt giữa từ, và luôn giữ phần giá + mã code ở cuối.
+const priceSuffix = ` Giá ${formatPrice(product.price)}, mã ${code}.`;
+const MAX_META = 170;
+let seoDescription = `${normalizedDescription}${priceSuffix}`;
+if (seoDescription.length > MAX_META) {
+    const budget = MAX_META - priceSuffix.length - 1; // chừa 1 ký tự cho dấu …
+    const cut = normalizedDescription.slice(0, budget);
+    const boundary = Math.max(cut.lastIndexOf(", "), cut.lastIndexOf("; "), cut.lastIndexOf(" "));
+    const trimmed = (boundary > 40 ? cut.slice(0, boundary) : cut).replace(/[\s,;:]+$/, "");
+    seoDescription = `${trimmed}…${priceSuffix}`;
+}
 const canonicalUrl = `${SITE_URL}/products/${project.slug}/`;
 const isPlaceholderImage = product.image.includes("noimage");
+
+// Ảnh schema: ảnh chính + tối đa 4 ảnh gallery giao diện thật, URL tuyệt đối,
+// bỏ ảnh giữ chỗ và trùng lặp.
+const toAbsolute = (src: string) => (src.startsWith("http") ? src : `${SITE_URL}${src.startsWith("/") ? "" : "/"}${src}`);
+const schemaImages = [
+    ...(isPlaceholderImage ? [] : [product.image]),
+    ...product.gallery
+        .filter((item) => item.group === "ui" && !item.src.includes("noimage"))
+        .map((item) => item.src),
+]
+    .filter((src, index, all) => all.indexOf(src) === index)
+    .slice(0, 5)
+    .map(toAbsolute);
 
 const productJsonLd = {
     "@type": "Product",
@@ -48,13 +72,15 @@ const productJsonLd = {
     description: normalizedDescription,
     sku: code,
     category: product.category,
+    brand: { "@id": `${SITE_URL}/#organization` },
     url: canonicalUrl,
-    ...(isPlaceholderImage ? {} : { image: `${SITE_URL}${product.image}` }),
+    ...(schemaImages.length ? { image: schemaImages } : {}),
     offers: {
         "@type": "Offer",
         url: canonicalUrl,
         priceCurrency: "VND",
         price: product.price,
+        itemCondition: "https://schema.org/NewCondition",
         availability: "https://schema.org/InStock",
         seller: { "@id": `${SITE_URL}/#organization` },
     },
@@ -92,6 +118,6 @@ const faqJsonLd = product.faq.length
         <main>
             <ProductDetail client:load product={product} related={related} />
         </main>
-        <Footer client:load />
+        <Footer />
     </div>
 </Base>

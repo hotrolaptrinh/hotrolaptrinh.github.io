@@ -15,6 +15,38 @@ const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0
 const title = "Mua source code đồ án đã kiểm thử kèm tài liệu | Hỗ Trợ Lập Trình";
 const description = `Sàn source code đồ án: chỉ hiển thị sản phẩm đã kiểm thử thật, ảnh giao diện thật và tài liệu bàn giao rõ ràng, giá từ ${formatPrice(minPrice)}. Tìm theo đề tài, công nghệ hoặc chức năng. Code AI đang lỗi? Có dịch vụ chẩn đoán và sửa code vibe code.`;
 
+// FAQPage schema khớp đúng 3 câu hỏi/đáp án đang hiển thị ở phần FAQ
+// trang chủ trong Marketplace.tsx; sửa nội dung hiển thị thì sửa cả ở đây.
+const homeFaq = {
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Vì sao gian hàng hiện còn ít sản phẩm?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Sản phẩm chỉ được mở khi đã kiểm thử, có ảnh thật và tài liệu bàn giao rõ. Các đề tài còn lại đang hoàn thiện theo cùng chuẩn.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Báo cáo Word và slide có khớp code không?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Mỗi trang chi tiết ghi số trang, số slide, sơ đồ và có ảnh xem trước một phần tài liệu để bạn đối chiếu trước khi mua.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Mua xong không chạy được thì sao?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Hãy báo lại bước cài đặt và thông báo lỗi. Phạm vi hỗ trợ được xác nhận cùng gói bàn giao trước khi thanh toán.",
+      },
+    },
+  ],
+};
+
 const itemList = {
   "@type": "ItemList",
   name: "Source code đang bán",
@@ -28,13 +60,13 @@ const itemList = {
 };
 ---
 
-<Base title={title} description={description} canonical={`${SITE_URL}/`} extraJsonLd={[itemList]}>
+<Base title={title} description={description} canonical={`${SITE_URL}/`} extraJsonLd={[itemList, homeFaq]}>
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />
         <main>
             <Marketplace client:load products={products.map(slimProduct)} variant="home" />
-            <VibeCodeService client:load />
+            <VibeCodeService client:visible />
         </main>
-        <Footer client:load />
+        <Footer />
     </div>
 </Base>
