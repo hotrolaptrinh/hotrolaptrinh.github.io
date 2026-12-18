@@ -17,6 +17,13 @@ const projects = defineCollection({
     images: z.array(z.string()).optional(),
     // Chú thích từng ảnh, cùng thứ tự với images; dùng làm alt và caption.
     imageCaptions: z.array(z.string()).optional(),
+    // Gallery xem truoc theo nhom: giao dien that, bao cao, slide, so do.
+    gallery: z.array(z.object({
+      src: z.string(),
+      caption: z.string(),
+      group: z.enum(["ui", "word", "slide", "diagram"]),
+      label: z.string().optional(),
+    })).optional(),
     demo: z.string().optional(),
     setup: z.array(
       z.object({

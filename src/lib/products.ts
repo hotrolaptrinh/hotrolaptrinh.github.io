@@ -1,4 +1,4 @@
-import type { Product, ProductDocument } from "../types";
+import type { GalleryItem, Product, ProductDocument } from "../types";
 
 export const TEST_SMOKE = "Đã kiểm thử thật";
 export const TEST_UNTESTED = "Chưa kiểm thử runtime";
@@ -18,6 +18,7 @@ type ProjectEntry = {
     desc?: string;
     images?: string[];
     imageCaptions?: string[];
+    gallery?: GalleryItem[];
     demo?: string;
     setup?: { title: string; description: string }[];
     changelog?: string[];
@@ -77,6 +78,13 @@ export function toProduct(project: ProjectEntry): Product {
     desc: project.data.desc || "Mô tả đang cập nhật...",
     images: project.data.images || [],
     imageCaptions: project.data.imageCaptions || [],
+    gallery: project.data.gallery?.length
+      ? project.data.gallery
+      : (project.data.images || []).map((src, i) => ({
+          src,
+          caption: project.data.imageCaptions?.[i] || project.data.title,
+          group: "ui" as const,
+        })),
     demo: project.data.demo || "",
     setup: project.data.setup || [],
     changelog: project.data.changelog || [],
@@ -140,5 +148,6 @@ export function slimProduct(product: Product): Product {
     faq: [],
     images: [],
     imageCaptions: [],
+    gallery: [],
   };
 }

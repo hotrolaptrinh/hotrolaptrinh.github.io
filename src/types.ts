@@ -16,6 +16,13 @@ export interface ProductDocument {
   diagrams?: number;
 }
 
+export interface GalleryItem {
+  src: string;
+  caption: string;
+  group: 'ui' | 'word' | 'slide' | 'diagram';
+  label?: string;
+}
+
 export interface Product {
   id: string;
   /** Mã ngắn hiển thị trên thẻ, ví dụ W00003. */
@@ -30,6 +37,7 @@ export interface Product {
   desc: string;
   images: string[];
   imageCaptions: string[];
+  gallery: GalleryItem[];
   demo: string;
   require: string[];
   setup: { title: string; description: string }[];

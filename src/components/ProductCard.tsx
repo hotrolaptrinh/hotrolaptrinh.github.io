@@ -26,26 +26,23 @@ const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
       href={`/products/${product.id}/`}
       className="group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-lg hover:shadow-slate-300/40"
     >
-      <div className="relative aspect-video overflow-hidden bg-slate-100">
+      <div className="relative aspect-[16/10] overflow-hidden bg-[#e8e6df]">
         <img
           src={product.image}
           alt={alt}
           loading="eager"
           decoding="async"
-          width="800"
-          height="450"
-          className="h-full w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+          width="960"
+          height="600"
+          className="h-full w-full object-contain transition duration-500 group-hover:scale-[1.015]"
         />
-        <span className="absolute left-2.5 top-2.5 rounded-md bg-slate-950/85 px-2 py-0.5 font-mono text-[11px] font-bold tracking-wide text-white">
-          {product.code}
-        </span>
-        {imageLabel && (
-          <span className="absolute inset-x-2.5 bottom-2.5 flex items-center gap-1.5 rounded-lg bg-slate-950/85 px-2.5 py-1.5 text-[11px] font-semibold leading-4 text-white">
-            <ImageIcon size={13} className="shrink-0" aria-hidden="true" />
-            <span>{imageLabel}</span>
-          </span>
-        )}
       </div>
+
+      {imageLabel && (
+        <p className="flex items-center gap-1.5 border-b border-slate-100 bg-slate-50 px-4 py-2 text-[11px] font-semibold leading-4 text-slate-600">
+          <span className="rounded bg-slate-950 px-1.5 py-0.5 font-mono text-[10px] font-bold text-white">{product.code}</span> <ImageIcon size={13} className="shrink-0 text-indigo-600" aria-hidden="true" /> {imageLabel}
+        </p>
+      )}
 
       <div className="flex flex-1 flex-col p-4">
         <div className="mb-2 flex flex-wrap items-center gap-1.5">

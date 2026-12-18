@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { Product } from '../types';
 import {
   ArrowLeft, CheckCircle2, ChevronDown, Download, FileText, LifeBuoy,
-  Maximize, Monitor, View, Wrench, X, ZoomIn,
+  ChevronLeft, ChevronRight, FileText as FileTextIcon, Images, Maximize, Monitor, Presentation, Shapes, View, Wrench, X,
 } from 'lucide-react';
 import Markdown from 'react-markdown';
 import ContactModal from './ContactModal';
@@ -17,23 +17,39 @@ interface ProductDetailProps {
 
 const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) => {
   const statusKind = testStatusKind(product.testStatus);
-  const isPlaceholder = product.image.includes('noimage');
-  const isIllustration = product.image.includes('/img/covers/');
-  const gallery = product.images.length ? product.images : [product.image];
+  const gallery = product.gallery.length
+    ? product.gallery
+    : product.images.map((src, i) => ({ src, caption: product.imageCaptions[i] || product.title, group: 'ui' as const, label: undefined }));
+  const groupMeta = [
+    { key: 'ui', label: 'Giao diện phần mềm', icon: Images },
+    { key: 'word', label: 'Báo cáo Word', icon: FileTextIcon },
+    { key: 'slide', label: 'Slide thuyết trình', icon: Presentation },
+    { key: 'diagram', label: 'Sơ đồ', icon: Shapes },
+  ] as const;
+  const groups = groupMeta.filter((g) => gallery.some((item) => item.group === g.key));
+  const [activeGroup, setActiveGroup] = useState<(typeof groupMeta)[number]['key']>('ui');
+  const items = useMemo(() => gallery.filter((item) => item.group === activeGroup), [gallery, activeGroup]);
   const [activeTab, setActiveTab] = useState<'desc' | 'setup' | 'changelog'>('desc');
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
-  const [isZoomed, setIsZoomed] = useState(false);
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const touchX = useRef<number | null>(null);
+  const current = items[Math.min(selectedIndex, Math.max(items.length - 1, 0))] || gallery[0];
+  const move = (delta: number) => setSelectedIndex((i) => (i + delta + items.length) % items.length);
+  const selectGroup = (key: (typeof groupMeta)[number]['key']) => { setActiveGroup(key); setSelectedIndex(0); };
 
-  const captionFor = (index: number) =>
-    product.imageCaptions[index] ||
-    (isIllustration
-      ? `Ảnh minh họa cho ${product.title}, không phải ảnh chụp giao diện thật`
-      : isPlaceholder
-        ? `Ảnh giữ chỗ cho ${product.title}, chưa phải ảnh chụp giao diện thật`
-        : `Ảnh giao diện ${index + 1} của ${product.title}${product.imageNote ? `. ${product.imageNote}` : ''}`);
+  useEffect(() => {
+    if (!isFullscreen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsFullscreen(false);
+      if (e.key === 'ArrowRight') move(1);
+      if (e.key === 'ArrowLeft') move(-1);
+    };
+    window.addEventListener('keydown', onKey);
+    document.body.style.overflow = 'hidden';
+    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = ''; };
+  });
 
   const documentMeta = (doc: Product['documents'][number]) =>
     [
@@ -61,68 +77,64 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
           </nav>
 
           <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
-            <div className="flex flex-col lg:grid lg:grid-cols-[1.05fr_0.95fr]">
+            <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
               {/* Cột ảnh: ảnh thật kèm chú thích từng màn hình */}
-              <div className="order-2 p-4 sm:p-6 lg:order-1 lg:bg-slate-50/70 lg:p-8">
+              <div className="order-1 min-w-0 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
+                <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước">
+                  {groups.map(({ key, label, icon: Icon }) => {
+                    const count = gallery.filter((item) => item.group === key).length;
+                    return (
+                      <button key={key} type="button" role="tab" aria-selected={activeGroup === key}
+                        onClick={() => selectGroup(key)}
+                        className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-bold transition ${activeGroup === key ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/25' : 'border border-slate-300 bg-white text-slate-700 hover:border-indigo-400 hover:text-indigo-700'}`}>
+                        <Icon size={16} aria-hidden="true" /> {label}
+                        <span className={`rounded-full px-1.5 text-xs ${activeGroup === key ? 'bg-white/20' : 'bg-slate-100'}`}>{count}</span>
+                      </button>
+                    );
+                  })}
+                </div>
+
                 <figure>
-                  <div className="group relative aspect-video overflow-hidden rounded-2xl border border-slate-200 bg-slate-100">
-                    <img
-                      src={gallery[selectedIndex]}
-                      alt={captionFor(selectedIndex)}
-                      width="1600"
-                      height="900"
-                      className={`h-full w-full object-cover object-top transition-transform duration-500 ${
-                        isZoomed ? 'scale-150 cursor-zoom-out' : 'cursor-zoom-in'
-                      }`}
-                      onClick={() => setIsZoomed(!isZoomed)}
-                    />
-                    <span className="absolute left-3 top-3 rounded-full bg-indigo-600 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white">
-                      {product.category}
+                  <div className="mb-2 flex items-center justify-between gap-3 text-sm">
+                    <span className="font-bold text-slate-800">{current?.label || groups.find((g) => g.key === activeGroup)?.label}</span>
+                    <span className="flex shrink-0 items-center gap-2">
+                      <span className="font-semibold text-slate-500">{selectedIndex + 1} / {items.length}</span>
+                      {items.length > 1 && (<>
+                        <button type="button" onClick={() => move(-1)} aria-label="Ảnh trước" className="rounded-full border border-slate-300 bg-white p-1.5 text-slate-700 transition hover:border-indigo-500 hover:text-indigo-700"><ChevronLeft size={18} aria-hidden="true" /></button>
+                        <button type="button" onClick={() => move(1)} aria-label="Ảnh tiếp theo" className="rounded-full border border-slate-300 bg-white p-1.5 text-slate-700 transition hover:border-indigo-500 hover:text-indigo-700"><ChevronRight size={18} aria-hidden="true" /></button>
+                      </>)}
                     </span>
-                    <div className="absolute bottom-3 right-3 flex gap-2">
-                      <button
-                        type="button"
-                        onClick={() => setIsZoomed(!isZoomed)}
-                        className="rounded-lg bg-white/92 p-2 text-slate-700 shadow transition hover:bg-white"
-                        aria-label={isZoomed ? 'Thu nhỏ ảnh' : 'Phóng to ảnh'}
-                      >
-                        <ZoomIn size={19} aria-hidden="true" />
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => setIsFullscreen(true)}
-                        className="rounded-lg bg-white/92 p-2 text-slate-700 shadow transition hover:bg-white"
-                        aria-label="Xem ảnh toàn màn hình"
-                      >
-                        <Maximize size={19} aria-hidden="true" />
-                      </button>
-                    </div>
+                  </div>
+                  <div className="group relative flex aspect-[16/10] items-center justify-center overflow-hidden rounded-2xl border border-slate-300 bg-[linear-gradient(145deg,#eef2ff,#f8fafc_55%,#ecfeff)] shadow-inner"
+                    onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
+                    onTouchEnd={(e) => { if (touchX.current === null) return; const dx = e.changedTouches[0].clientX - touchX.current; if (Math.abs(dx) > 45) move(dx < 0 ? 1 : -1); touchX.current = null; }}>
+                    <img key={current?.src} src={current?.src} alt={current?.caption || product.title}
+                      width="1900" height="1188" fetchPriority="high" decoding="async"
+                      className="h-full max-h-full w-full max-w-full cursor-zoom-in object-contain drop-shadow-sm"
+                      onClick={() => setIsFullscreen(true)} />
+                    <button type="button" onClick={() => setIsFullscreen(true)} aria-label="Phóng to xem toàn màn hình"
+                      className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-slate-950/80 px-3 py-2 text-xs font-bold text-white shadow-lg backdrop-blur transition hover:bg-indigo-600">
+                      <Maximize size={15} aria-hidden="true" /> Phóng to
+                    </button>
                   </div>
                   <figcaption className="mt-3 text-sm leading-6 text-slate-600">
-                    {captionFor(selectedIndex)}
-                    {product.imageNote && !product.imageCaptions[selectedIndex] ? '' : product.imageNote ? ` (${product.imageNote.toLowerCase()})` : ''}
+                    {current?.caption}
+                    {activeGroup === 'ui' && product.imageNote ? ` (${product.imageNote.toLowerCase()})` : ''}
                   </figcaption>
                 </figure>
 
-                {gallery.length > 1 && (
-                  <div className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-4" role="list" aria-label="Ảnh giao diện sản phẩm">
-                    {gallery.map((image, index) => (
-                      <button
-                        key={image}
-                        type="button"
-                        onClick={() => {
-                          setSelectedIndex(index);
-                          setIsZoomed(false);
-                        }}
+                {items.length > 1 && (
+                  <div className="mt-4 flex snap-x gap-3 overflow-x-auto pb-2" role="list" aria-label="Danh sách ảnh xem trước">
+                    {items.map((item, index) => (
+                      <button key={item.src} type="button" onClick={() => setSelectedIndex(index)}
                         aria-pressed={selectedIndex === index}
-                        aria-label={`Xem ảnh ${index + 1}: ${captionFor(index)}`}
-                        className={`aspect-video overflow-hidden rounded-lg border-2 transition ${
-                          selectedIndex === index
-                            ? 'border-indigo-600 ring-2 ring-indigo-100'
-                            : 'border-transparent opacity-75 hover:opacity-100'
-                        }`}
-                      >
-                        <img src={image} alt="" width="400" height="225" loading="lazy" className="h-full w-full object-cover object-top" />
+                        aria-label={`Xem ảnh ${index + 1}: ${item.caption}`}
+                        className={`w-36 shrink-0 snap-start overflow-hidden rounded-xl border-2 bg-white text-left transition sm:w-44 ${selectedIndex === index ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-slate-200 opacity-80 hover:border-indigo-300 hover:opacity-100'}`}>
+                        <span className="block aspect-video bg-slate-100">
+                          <img src={item.src} alt="" width="440" height="248" loading="lazy" decoding="async"
+                            className={`h-full w-full ${item.group === 'word' || item.group === 'diagram' ? 'object-contain' : 'object-cover object-top'}`} />
+                        </span>
+                        <span className="block px-2.5 py-2 text-xs font-bold leading-4 text-slate-700">{item.label || `Ảnh ${index + 1}`}</span>
                       </button>
                     ))}
                   </div>
@@ -130,103 +142,49 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
                 <div className="mt-6 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2">
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <CheckCircle2
-                      className={`h-8 w-8 shrink-0 ${statusKind === 'smoke' ? 'text-emerald-600' : 'text-slate-400'}`}
-                      aria-hidden="true"
-                    />
-                    <div>
-                      <p className="text-sm font-bold text-slate-900">Trạng thái kiểm thử</p>
-                      <p className="text-xs leading-5 text-slate-500">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
-                    </div>
+                    <CheckCircle2 className={`h-8 w-8 shrink-0 ${statusKind === 'smoke' ? 'text-emerald-600' : 'text-slate-400'}`} aria-hidden="true" />
+                    <div><p className="text-sm font-bold text-slate-900">Trạng thái kiểm thử</p><p className="text-xs leading-5 text-slate-500">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p></div>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
                     <FileText className="h-8 w-8 shrink-0 text-indigo-600" aria-hidden="true" />
-                    <div>
-                      <p className="text-sm font-bold text-slate-900">Tài liệu bàn giao</p>
-                      <p className="text-xs leading-5 text-slate-500">{documentLabel(product)}</p>
-                    </div>
+                    <div><p className="text-sm font-bold text-slate-900">Tài liệu bàn giao</p><p className="text-xs leading-5 text-slate-500">{documentLabel(product)}</p></div>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
                     <LifeBuoy className="h-8 w-8 shrink-0 text-indigo-600" aria-hidden="true" />
-                    <div>
-                      <p className="text-sm font-bold text-slate-900">Hỗ trợ cài đặt</p>
-                      <p className="text-xs leading-5 text-slate-500">Theo hướng dẫn trong gói, trao đổi qua Zalo</p>
-                    </div>
+                    <div><p className="text-sm font-bold text-slate-900">Hỗ trợ cài đặt</p><p className="text-xs leading-5 text-slate-500">Theo hướng dẫn trong gói, trao đổi qua Zalo</p></div>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
                     <Monitor className="h-8 w-8 shrink-0 text-indigo-600" aria-hidden="true" />
-                    <div>
-                      <p className="text-sm font-bold text-slate-900">Yêu cầu môi trường</p>
-                      <p className="text-xs leading-5 text-slate-500">{product.require[0] || 'Xem trong hướng dẫn của gói'}</p>
-                    </div>
+                    <div><p className="text-sm font-bold text-slate-900">Yêu cầu môi trường</p><p className="text-xs leading-5 text-slate-500">{product.require[0] || 'Xem trong hướng dẫn của gói'}</p></div>
                   </div>
                 </div>
               </div>
 
-              {/* Cột thông tin mua */}
-              <div className="order-1 flex flex-col p-5 sm:p-6 lg:order-2 lg:p-8">
+              <div className="order-2 flex min-w-0 flex-col p-5 sm:p-6 lg:p-8">
                 <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-slate-500">
-                  <span>
-                    Mã code: <span className="font-mono font-bold text-indigo-700">{product.code}</span>
-                  </span>
-                  <span aria-hidden="true">•</span>
-                  <span>{product.category}</span>
+                  <span>Mã code: <span className="font-mono font-bold text-indigo-700">{product.code}</span></span>
+                  <span aria-hidden="true">•</span><span>{product.category}</span>
                   <TestStatusBadge status={product.testStatus} />
                 </div>
-
-                <h1 className="mb-4 text-3xl font-extrabold leading-tight text-slate-950 lg:text-4xl">
-                  {product.title}
-                </h1>
-
+                <h1 className="mb-4 text-3xl font-extrabold leading-tight text-slate-950 lg:text-4xl">{product.title}</h1>
                 <p className="mb-5 leading-7 text-slate-600">{product.desc}</p>
-
                 <div className="mb-6 flex flex-wrap items-end gap-x-3 gap-y-1 border-y border-slate-100 py-5">
-                  <span className="text-4xl font-extrabold tracking-tight text-indigo-600">
-                    {formatPrice(product.price)}
-                  </span>
-                  {product.originalPrice > product.price && (
-                    <span className="mb-1 text-lg text-slate-400 line-through">{formatPrice(product.originalPrice)}</span>
-                  )}
-                  <span className="mb-1.5 w-full text-sm text-slate-500 sm:w-auto">
-                    Xác nhận lại giá, tài liệu và cách bàn giao qua Zalo trước khi thanh toán
-                  </span>
+                  <span className="text-4xl font-extrabold tracking-tight text-indigo-600">{formatPrice(product.price)}</span>
+                  {product.originalPrice > product.price && (<span className="mb-1 text-lg text-slate-400 line-through">{formatPrice(product.originalPrice)}</span>)}
+                  <span className="mb-1.5 w-full text-sm text-slate-500 sm:w-auto">Xác nhận lại giá, tài liệu và cách bàn giao qua Zalo trước khi thanh toán</span>
                 </div>
-
-                <div
-                  className={`mb-6 rounded-2xl border p-4 leading-relaxed ${
-                    statusKind === 'smoke'
-                      ? 'border-emerald-200 bg-emerald-50 text-emerald-950'
-                      : statusKind === 'untested'
-                        ? 'border-amber-300 bg-amber-50 text-amber-950'
-                        : 'border-slate-300 bg-slate-50 text-slate-800'
-                  }`}
-                  role="note"
-                >
+                <div className={`mb-6 rounded-2xl border p-4 leading-relaxed ${statusKind === 'smoke' ? 'border-emerald-200 bg-emerald-50 text-emerald-950' : statusKind === 'untested' ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-slate-300 bg-slate-50 text-slate-800'}`} role="note">
                   <p className="font-bold">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
-                  <p className="mt-1 text-sm leading-6">
-                    {statusKind === 'smoke'
-                      ? 'Bản code đã được chạy thật qua đăng nhập và các luồng chính trước khi đăng bán. Vẫn nên xem yêu cầu môi trường và danh sách tài liệu bàn giao bên dưới trước khi mua.'
-                      : statusKind === 'untested'
-                        ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.'
-                        : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}
-                  </p>
+                  <p className="mt-1 text-sm leading-6">{statusKind === 'smoke' ? 'Bản code đã được chạy thật qua đăng nhập và các luồng chính trước khi đăng bán. Vẫn nên xem yêu cầu môi trường và danh sách tài liệu bàn giao bên dưới trước khi mua.' : statusKind === 'untested' ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.' : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}</p>
                 </div>
-
                 <div className="mb-6">
                   <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Công nghệ sử dụng</h2>
                   <div className="flex flex-wrap gap-2">
                     {product.techStack.map((tech) => (
-                      <a
-                        key={tech}
-                        href={`/products/?tech=${encodeURIComponent(tech)}`}
-                        className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700"
-                      >
-                        {tech}
-                      </a>
+                      <a key={tech} href={`/products/?tech=${encodeURIComponent(tech)}`} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700">{tech}</a>
                     ))}
                   </div>
                 </div>
-
                 {product.documents.length > 0 && (
                   <div className="mb-8">
                     <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Bạn nhận được gì</h2>
@@ -236,9 +194,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                           <FileText size={18} className="mt-0.5 shrink-0 text-indigo-600" aria-hidden="true" />
                           <span className="min-w-0">
                             <span className="block font-bold text-slate-900">{doc.label}</span>
-                            {documentMeta(doc) && (
-                              <span className="mt-0.5 block text-sm leading-6 text-slate-600">{documentMeta(doc)}</span>
-                            )}
+                            {documentMeta(doc) && (<span className="mt-0.5 block text-sm leading-6 text-slate-600">{documentMeta(doc)}</span>)}
                           </span>
                         </li>
                       ))}
@@ -431,17 +387,25 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
         )}
       </section>
 
-      {isFullscreen && (
-        <div className="fixed inset-0 z-[70] flex items-center justify-center bg-black/95 p-4" role="dialog" aria-modal="true" aria-label={captionFor(selectedIndex)}>
-          <button
-            type="button"
-            onClick={() => setIsFullscreen(false)}
-            aria-label="Đóng ảnh toàn màn hình"
-            className="absolute right-4 top-4 rounded-full p-2 text-white/80 transition hover:text-white"
-          >
-            <X size={30} aria-hidden="true" />
-          </button>
-          <img src={gallery[selectedIndex]} alt={captionFor(selectedIndex)} className="max-h-full max-w-full rounded-lg object-contain shadow-2xl" />
+      {isFullscreen && current && (
+        <div className="fixed inset-0 z-[70] flex flex-col bg-black/96 p-3 sm:p-6" role="dialog" aria-modal="true" aria-label={current.caption}
+          onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
+          onTouchEnd={(e) => { if (touchX.current === null) return; const dx = e.changedTouches[0].clientX - touchX.current; if (Math.abs(dx) > 45) move(dx < 0 ? 1 : -1); touchX.current = null; }}>
+          <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 pb-3 text-white">
+            <p className="min-w-0 text-sm leading-6"><strong>{current.label}</strong> · {selectedIndex + 1}/{items.length}<span className="mt-0.5 block text-white/75">{current.caption}</span></p>
+            <button type="button" onClick={() => setIsFullscreen(false)} aria-label="Đóng ảnh toàn màn hình"
+              className="shrink-0 rounded-full bg-white/10 p-2.5 text-white transition hover:bg-indigo-600">
+              <X size={26} aria-hidden="true" />
+            </button>
+          </div>
+          <div className="relative mx-auto flex min-h-0 w-full max-w-6xl flex-1 items-center justify-center">
+            <img src={current.src} alt={current.caption} className="max-h-full max-w-full rounded-lg bg-white object-contain shadow-2xl" />
+            {items.length > 1 && (<>
+              <button type="button" onClick={() => move(-1)} aria-label="Ảnh trước" className="absolute left-1 top-1/2 -translate-y-1/2 rounded-full bg-white/12 p-3 text-white backdrop-blur transition hover:bg-indigo-600"><ChevronLeft size={26} aria-hidden="true" /></button>
+              <button type="button" onClick={() => move(1)} aria-label="Ảnh tiếp theo" className="absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-white/12 p-3 text-white backdrop-blur transition hover:bg-indigo-600"><ChevronRight size={26} aria-hidden="true" /></button>
+            </>)}
+          </div>
+          <p className="pt-3 text-center text-xs text-white/60">Dùng phím ← → để chuyển ảnh, Esc để đóng</p>
         </div>
       )}
 
