@@ -5,6 +5,12 @@ category: "web"
 price: 139000
 sale: 0
 thumbnail: "/img/w00006-v2/01-the-ao-nuoi.webp"
+video:
+  src: "/video/W00006-demo-trang-trai-thuy-san.mp4"
+  poster: "/video/W00006-poster.webp"
+  duration: "1:19"
+  durationSeconds: 79
+  caption: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí."
 images:
   - "/img/w00006-v2/01-the-ao-nuoi.webp"
   - "/img/w00006-v2/02-bieu-do-chat-luong-nuoc.webp"
@@ -135,6 +141,9 @@ documents:
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 58 kịch bản"
+  - label: "Video demo thao tác thật"
+    format: "MP4 1600x900, 1:19"
+    detail: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Bản demo chỉ cần JDK 17 trở lên và Maven, dữ liệu mẫu hư cấu nạp sẵn trong bộ nhớ. Lần build đầu cần mạng để Maven tải thư viện Spring Boot từ Maven Central. Schema và seed SQL đi kèm để chuyển sang database thật khi cần."
@@ -145,7 +154,7 @@ faq:
   - q: "Có sửa được ngưỡng cảnh báo và dữ liệu mẫu không?"
     a: "Được. Ngưỡng oxy, pH, amoniac, nhiệt độ nằm trong hàm alertsFor của PondService, dữ liệu mẫu 8 ao nằm trong PondRepository và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước để tự chạy thử sau khi nhận gói."
+    a: "Có video demo thao tác thật 1:19 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -155,7 +164,7 @@ setup:
     description: "Chạy `mvn spring-boot:run` tại thư mục chứa pom.xml, sau đó mở `http://127.0.0.1:8004`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc kysu / demo123 cho kỹ thuật viên; dữ liệu mẫu hư cấu 8 ao nạp sẵn."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 58/58"]
+changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 58/58", "v1.1: bổ sung video demo thao tác thật 1:19 và siết tìm kiếm theo cụm đề tài"]
 require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -239,7 +248,7 @@ Gói zip khoảng 6,4 MB gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc, Sequence đo nước.
 - **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 4 trang Word, 4 slide, 2 sơ đồ.
 
-Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:19 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

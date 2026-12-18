@@ -1,4 +1,4 @@
-import type { GalleryItem, Product, ProductDocument } from "../types";
+import type { GalleryItem, Product, ProductDocument, ProductVideo } from "../types";
 
 export const TEST_SMOKE = "Đã kiểm thử thật";
 export const TEST_UNTESTED = "Chưa kiểm thử runtime";
@@ -20,6 +20,7 @@ type ProjectEntry = {
     imageCaptions?: string[];
     gallery?: GalleryItem[];
     demo?: string;
+    video?: ProductVideo;
     setup?: { title: string; description: string }[];
     changelog?: string[];
     require?: string[];
@@ -86,6 +87,7 @@ export function toProduct(project: ProjectEntry): Product {
           group: "ui" as const,
         })),
     demo: project.data.demo || "",
+    video: project.data.video,
     setup: project.data.setup || [],
     changelog: project.data.changelog || [],
     require: project.data.require || [],

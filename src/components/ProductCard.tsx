@@ -1,6 +1,6 @@
 import React from 'react';
 import type { Product } from '../types';
-import { ArrowRight, BadgeCheck, Check, FileText, ImageIcon, MonitorPlay, Shapes } from 'lucide-react';
+import { ArrowRight, BadgeCheck, Check, FileText, ImageIcon, MonitorPlay, PlayCircle, Shapes } from 'lucide-react';
 import TestStatusBadge from './TestStatusBadge';
 import { documentLabel, formatPrice } from '../lib/products';
 
@@ -39,6 +39,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
     word?.pages ? { icon: FileText, label: `Word ${word.pages} trang` } : null,
     slides?.slides ? { icon: MonitorPlay, label: `Slide ${slides.slides} trang` } : null,
     diagrams ? { icon: Shapes, label: `${diagrams} sơ đồ` } : null,
+    product.video ? { icon: PlayCircle, label: `Video demo ${product.video.duration}` } : null,
   ].filter(Boolean) as { icon: typeof FileText; label: string }[];
 
   if (featured) {
@@ -158,6 +159,11 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
             <FileText size={13} aria-hidden="true" />
             {documentLabel(product)}
           </span>
+          {product.video && (
+            <span className="inline-flex items-center gap-1 rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
+              <PlayCircle size={13} aria-hidden="true" /> Video demo {product.video.duration}
+            </span>
+          )}
         </div>
 
         <h3 className="line-clamp-3 text-[15px] font-bold leading-[1.4rem] text-slate-950 transition group-hover:text-indigo-700">

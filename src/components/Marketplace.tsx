@@ -3,11 +3,11 @@ import ProductCard from './ProductCard';
 import type { Product } from '../types';
 import { ArrowRight, BadgeCheck, CheckCircle2, FileText, ImageIcon, MessageCircle, PackageCheck, Search, SearchX, ShieldCheck, SlidersHorizontal, X } from 'lucide-react';
 import { testStatusKind } from './TestStatusBadge';
-import { matchesQuery } from '../lib/search';
+import { searchProducts } from '../lib/search';
 
 type TestFilter = 'all' | 'smoke' | 'untested' | 'unknown';
 type PriceFilter = 'all' | 'under-100' | '100-150' | 'over-150';
-type DocsFilter = 'all' | 'word' | 'slides' | 'guide';
+type DocsFilter = 'all' | 'word' | 'slides' | 'video' | 'guide';
 type SortMode = 'trust' | 'price-asc' | 'price-desc' | 'newest' | 'title';
 
 const testOptions: { value: TestFilter; label: string }[] = [
@@ -35,6 +35,11 @@ const docsOptions: { value: DocsFilter; label: string; test: (p: Product) => boo
     value: 'slides',
     label: 'Có slide thuyết trình',
     test: (p) => p.documents.some((d) => d.slides || /slide|pptx|powerpoint/i.test(`${d.label} ${d.format || ''}`)),
+  },
+  {
+    value: 'video',
+    label: 'Có video demo',
+    test: (p) => Boolean(p.video),
   },
   {
     value: 'guide',
@@ -114,14 +119,13 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   const filtered = useMemo(() => {
     const priceTest = priceOptions.find((o) => o.value === price)?.test || (() => true);
     const docsTest = docsOptions.find((o) => o.value === docs)?.test || (() => true);
-    const list = products.filter(
+    const list = searchProducts(products, query).filter(
       (p) =>
         (category === 'all' || p.category === category) &&
         (tech === 'all' || p.techStack.includes(tech)) &&
         (test === 'all' || testStatusKind(p.testStatus) === test) &&
         priceTest(p.price) &&
-        docsTest(p) &&
-        matchesQuery(p, query),
+        docsTest(p),
     );
     switch (sort) {
       case 'price-asc':
@@ -316,6 +320,11 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
       label: 'Có slide',
       active: docs === 'slides',
       onClick: () => setDocs(docs === 'slides' ? 'all' : 'slides'),
+    },
+    {
+      label: 'Có video demo',
+      active: docs === 'video',
+      onClick: () => setDocs(docs === 'video' ? 'all' : 'video'),
     },
     {
       label: 'Đã kiểm thử thật',
@@ -523,7 +532,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 <SearchX size={36} className="mx-auto mb-4 text-slate-400" aria-hidden="true" />
                 <h3 className="text-lg font-extrabold text-slate-950">Không tìm thấy code phù hợp</h3>
                 <p className="mx-auto mt-2 max-w-md leading-6 text-slate-600">
-                  Thử bỏ bớt bộ lọc hoặc gõ từ khóa ngắn hơn, ví dụ tên công nghệ hay một chức năng chính.
+                  Thử bỏ bớt bộ lọc, gõ đúng cụm đề tài, mã code hoặc tên công nghệ, ví dụ “xưởng may”, “W00005”, “PHP” hay “Python”.
                 </p>
                 <div className="mt-5 flex flex-wrap justify-center gap-3">
                   <button

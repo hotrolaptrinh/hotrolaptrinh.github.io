@@ -5,6 +5,12 @@ category: "web"
 price: 99000
 sale: 0
 thumbnail: "/img/w00009-v2/02-tuyen-viec.webp"
+video:
+  src: "/video/W00009-demo-ve-sinh-cong-nghiep.mp4"
+  poster: "/video/W00009-poster.webp"
+  duration: "1:24"
+  durationSeconds: 84
+  caption: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết."
 images:
   - "/img/w00009-v2/02-tuyen-viec.webp"
   - "/img/w00009-v2/03-ca-checklist.webp"
@@ -135,6 +141,9 @@ documents:
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 74 kịch bản"
+  - label: "Video demo thao tác thật"
+    format: "MP4 1600x900, 1:24"
+    detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
@@ -145,7 +154,7 @@ faq:
   - q: "Checklist mỗi ca có sửa được không?"
     a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
   - q: "Có video demo không?"
-    a: "Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước để tự chạy thử sau khi nhận gói."
+    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công, checklist nghiệm thu, vật tư, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -155,7 +164,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản lý hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 74/74"]
+changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 74/74", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -238,7 +247,7 @@ Gói zip khoảng 6,7 MB gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
 - **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 4 trang Word, 4 slide, 2 sơ đồ.
 
-Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

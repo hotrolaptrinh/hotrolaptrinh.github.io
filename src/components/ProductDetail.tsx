@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { Product } from '../types';
 import {
   ArrowLeft, CheckCircle2, ChevronDown, Download, FileText, LifeBuoy,
-  ChevronLeft, ChevronRight, FileText as FileTextIcon, Images, Maximize, Monitor, Presentation, Shapes, View, Wrench, X,
+  ChevronLeft, ChevronRight, FileText as FileTextIcon, Images, Maximize, Monitor, PlayCircle, Presentation, Shapes, View, Wrench, X,
 } from 'lucide-react';
 import Markdown from 'react-markdown';
 import ContactModal from './ContactModal';
@@ -21,12 +21,13 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
     ? product.gallery
     : product.images.map((src, i) => ({ src, caption: product.imageCaptions[i] || product.title, group: 'ui' as const, label: undefined }));
   const groupMeta = [
+    ...(product.video ? [{ key: 'video', label: 'Video demo', icon: PlayCircle } as const] : []),
     { key: 'ui', label: 'Giao diện phần mềm', icon: Images },
     { key: 'word', label: 'Báo cáo Word', icon: FileTextIcon },
     { key: 'slide', label: 'Slide thuyết trình', icon: Presentation },
     { key: 'diagram', label: 'Sơ đồ', icon: Shapes },
   ] as const;
-  const groups = groupMeta.filter((g) => gallery.some((item) => item.group === g.key));
+  const groups = groupMeta.filter((g) => g.key === 'video' || gallery.some((item) => item.group === g.key));
   const [activeGroup, setActiveGroup] = useState<(typeof groupMeta)[number]['key']>('ui');
   const items = useMemo(() => gallery.filter((item) => item.group === activeGroup), [gallery, activeGroup]);
   const [activeTab, setActiveTab] = useState<'desc' | 'setup' | 'changelog'>('desc');
@@ -79,10 +80,10 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
           <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
               {/* Cột ảnh: ảnh thật kèm chú thích từng màn hình */}
-              <div className="order-1 min-w-0 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
+              <div id="product-gallery" className="order-1 min-w-0 scroll-mt-24 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
                 <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước">
                   {groups.map(({ key, label, icon: Icon }) => {
-                    const count = gallery.filter((item) => item.group === key).length;
+                    const count = key === 'video' ? 1 : gallery.filter((item) => item.group === key).length;
                     return (
                       <button key={key} type="button" role="tab" aria-selected={activeGroup === key}
                         onClick={() => selectGroup(key)}
@@ -94,6 +95,31 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                   })}
                 </div>
 
+                {activeGroup === 'video' && product.video ? (
+                  <figure>
+                    <div className="mb-2 flex items-center justify-between gap-3 text-sm">
+                      <span className="font-bold text-slate-800">Video demo thao tác thật</span>
+                      <span className="font-semibold text-slate-500">{product.video.duration}</span>
+                    </div>
+                    <div className="overflow-hidden rounded-2xl border border-slate-300 bg-slate-950 shadow-inner">
+                      <video
+                        key={product.video.src}
+                        src={product.video.src}
+                        poster={product.video.poster}
+                        controls
+                        preload="none"
+                        playsInline
+                        className="aspect-video h-full w-full bg-slate-950 object-contain"
+                        aria-label={product.video.caption}
+                      >
+                        Trình duyệt của bạn chưa hỗ trợ phát video. Hãy xem ảnh giao diện và tài liệu xem trước bên cạnh.
+                      </video>
+                    </div>
+                    <figcaption className="mt-3 text-sm leading-6 text-slate-600">
+                      {product.video.caption} Video quay thao tác thật trên dữ liệu demo hư cấu, không phải demo trực tiếp.
+                    </figcaption>
+                  </figure>
+                ) : (
                 <figure>
                   <div className="mb-2 flex items-center justify-between gap-3 text-sm">
                     <span className="font-bold text-slate-800">{current?.label || groups.find((g) => g.key === activeGroup)?.label}</span>
@@ -122,8 +148,9 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     {activeGroup === 'ui' && product.imageNote ? ` (${product.imageNote.toLowerCase()})` : ''}
                   </figcaption>
                 </figure>
+                )}
 
-                {items.length > 1 && (
+                {activeGroup !== 'video' && items.length > 1 && (
                   <div className="mt-4 flex snap-x gap-3 overflow-x-auto pb-2" role="list" aria-label="Danh sách ảnh xem trước">
                     {items.map((item, index) => (
                       <button key={item.src} type="button" onClick={() => setSelectedIndex(index)}
@@ -211,7 +238,18 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     <Download size={22} aria-hidden="true" />
                     Liên hệ mua qua Zalo
                   </button>
-                  {product.demo ? (
+                  {product.video ? (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        selectGroup('video');
+                        document.getElementById('product-gallery')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }}
+                      className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-indigo-200 bg-indigo-50 px-4 py-4 text-lg font-bold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100"
+                    >
+                      <PlayCircle size={22} aria-hidden="true" /> Xem video demo
+                    </button>
+                  ) : product.demo ? (
                     <a
                       href={product.demo}
                       target="_blank"

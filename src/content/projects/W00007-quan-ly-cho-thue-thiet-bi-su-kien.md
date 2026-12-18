@@ -5,6 +5,12 @@ category: "web"
 price: 139000
 sale: 0
 thumbnail: "/img/w00007-v2/01-dong-thoi-gian-dat-lich.webp"
+video:
+  src: "/video/W00007-demo-thiet-bi-su-kien.mp4"
+  poster: "/video/W00007-poster.webp"
+  duration: "1:24"
+  durationSeconds: 84
+  caption: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu."
 images:
   - "/img/w00007-v2/01-dong-thoi-gian-dat-lich.webp"
   - "/img/w00007-v2/02-dat-goi-tiec-nho.webp"
@@ -135,6 +141,9 @@ documents:
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 63 kịch bản"
+  - label: "Video demo thao tác thật"
+    format: "MP4 1600x900, 1:24"
+    detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài SQL Server có chạy được không?"
     a: "Được. Bản demo chỉ cần .NET SDK 8, dữ liệu mẫu hư cấu nạp sẵn trong bộ nhớ khi chạy dotnet run. Lưu ý dữ liệu mất khi khởi động lại; gói kèm schema.sql 6 bảng và hướng dẫn chuyển sang SQL Server bằng Entity Framework Core khi vận hành thật."
@@ -145,7 +154,7 @@ faq:
   - q: "Chống trùng lịch hoạt động thế nào?"
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
   - q: "Có video demo không?"
-    a: "Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước để tự chạy thử sau khi nhận gói."
+    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -155,7 +164,7 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp khi khởi động."
-changelog: ["v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ và kiểm thử 63/63"]
+changelog: ["v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ và kiểm thử 63/63", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
@@ -226,7 +235,7 @@ Gói zip khoảng 6,7 MB gồm:
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid** và **8 ảnh giao diện thật** PNG, WebP kèm chú thích và alt.
 
-Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

@@ -5,6 +5,12 @@ category: "web"
 price: 139000
 sale: 0
 thumbnail: "/img/w00003-v2/01-so-do-o-xe.webp"
+video:
+  src: "/video/W00003-demo-bai-giu-xe-the-thang.mp4"
+  poster: "/video/W00003-poster.webp"
+  duration: "1:18"
+  durationSeconds: 78
+  caption: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu."
 images:
   - "/img/w00003-v2/01-so-do-o-xe.webp"
   - "/img/w00003-v2/02-danh-sach-the-thang.webp"
@@ -135,6 +141,9 @@ documents:
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 51 kịch bản"
+  - label: "Video demo thao tác thật"
+    format: "MP4 1600x900, 1:18"
+    detail: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
@@ -145,7 +154,7 @@ faq:
   - q: "Có sửa được đơn giá, tên khu và số ô không?"
     a: "Được. Đơn giá nằm tại đầu file app.py, dữ liệu khu và ô nằm trong phần nạp dữ liệu mẫu và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước để tự chạy thử sau khi nhận gói."
+    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -155,7 +164,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:8001`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
-changelog: ["v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 51/51"]
+changelog: ["v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 51/51", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -239,7 +248,7 @@ Gói zip khoảng 4,7 MB gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống, Sequence xe vào/ra.
 - **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
 
-Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

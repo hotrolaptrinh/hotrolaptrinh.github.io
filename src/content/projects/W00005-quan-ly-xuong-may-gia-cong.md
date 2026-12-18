@@ -5,6 +5,12 @@ category: "web"
 price: 139000
 sale: 0
 thumbnail: "/img/w00005-v2/01-kanban-don-san-xuat.webp"
+video:
+  src: "/video/W00005-demo-xuong-may-gia-cong.mp4"
+  poster: "/video/W00005-poster.webp"
+  duration: "1:20"
+  durationSeconds: 80
+  caption: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật."
 images:
   - "/img/w00005-v2/01-kanban-don-san-xuat.webp"
   - "/img/w00005-v2/02-danh-sach-don-hang.webp"
@@ -135,6 +141,9 @@ documents:
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_http.py"
     detail: "Tài khoản demo theo vai trò, lệnh chạy MySQL và script kiểm thử tự động 69 kịch bản"
+  - label: "Video demo thao tác thật"
+    format: "MP4 1600x900, 1:20"
+    detail: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy cần cài gì để chạy?"
     a: "Cần PHP 8.0 trở lên với pdo_mysql và MySQL 8 hoặc MariaDB 10.4 trở lên, ví dụ XAMPP trên Windows. Đã kiểm thử thật trên PHP 8.3.6 và MariaDB 10.11.14. Không cấu hình MySQL thì chương trình dùng SQLite cục bộ để xem nhanh, nhưng cấu hình chính là MySQL."
@@ -145,7 +154,7 @@ faq:
   - q: "Có sửa được công đoạn, đơn giá và dữ liệu mẫu không?"
     a: "Được. Năm công đoạn khai báo trong src/functions.php, đơn giá nằm trên từng đơn và từng bản ghi sản lượng, dữ liệu mẫu nằm trong src/db.php và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước để tự chạy thử sau khi nhận gói."
+    a: "Có video demo thao tác thật 1:20 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu, sản lượng và lương, giao hàng thanh toán, báo cáo, phân quyền, CSRF và dữ liệu không hợp lệ."
 setup:
@@ -155,7 +164,7 @@ setup:
     description: "Chạy lệnh php -S với DB_DSN, DB_USER, DB_PASS như README, sau đó mở http://127.0.0.1:8005. Database trống tự tạo 8 bảng và dữ liệu mẫu."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc totruong / demo123 cho tổ trưởng; dữ liệu mẫu hư cấu gồm 10 đơn và 8 công nhân."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 69/69 trên MariaDB"]
+changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 69/69 trên MariaDB", "v1.1: bổ sung video demo thao tác thật 1:20 và siết tìm kiếm theo cụm đề tài"]
 require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -229,7 +238,7 @@ Gói zip khoảng 5,2 MB gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc, Sequence ghi sản lượng.
 - **8 ảnh giao diện thật** 1600x900 bản PNG và WebP kèm file chú thích và alt.
 
-Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:20 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

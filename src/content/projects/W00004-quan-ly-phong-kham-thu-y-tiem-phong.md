@@ -5,6 +5,12 @@ category: "web"
 price: 139000
 sale: 0
 thumbnail: "/img/w00004-v2/01-lich-tuan.webp"
+video:
+  src: "/video/W00004-demo-phong-kham-thu-y.mp4"
+  poster: "/video/W00004-poster.webp"
+  duration: "1:18"
+  durationSeconds: 78
+  caption: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày."
 images:
   - "/img/w00004-v2/01-lich-tuan.webp"
   - "/img/w00004-v2/02-thu-cung-chu-nuoi.webp"
@@ -135,6 +141,9 @@ documents:
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và tests/test_api.js"
     detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 64 kịch bản"
+  - label: "Video demo thao tác thật"
+    format: "MP4 1600x900, 1:18"
+    detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL, XAMPP hay thư viện Node nào có chạy được không?"
     a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, bản demo không chạy SQLite trực tiếp."
@@ -145,7 +154,7 @@ faq:
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước để tự chạy thử sau khi nhận gói."
+    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -155,7 +164,7 @@ setup:
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc bacsi / demo123 cho bác sĩ; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 64/64"]
+changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 64/64", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -238,7 +247,7 @@ Gói zip gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
 - **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
 
-Chưa có video demo và demo trực tiếp. Trang này có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

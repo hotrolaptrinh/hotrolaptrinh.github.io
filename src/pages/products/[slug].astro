@@ -93,6 +93,17 @@ const breadcrumb = {
         { "@type": "ListItem", position: 3, name: product.title, item: canonicalUrl },
     ],
 };
+const videoJsonLd = product.video
+    ? [{
+        "@type": "VideoObject",
+        name: `Video demo ${product.title}`,
+        description: product.video.caption,
+        thumbnailUrl: [toAbsolute(product.video.poster)],
+        contentUrl: toAbsolute(product.video.src),
+        duration: `PT${Math.floor(product.video.durationSeconds / 60)}M${Math.round(product.video.durationSeconds % 60)}S`,
+        uploadDate: product.date ? product.date.slice(0, 10) : undefined,
+    }]
+    : [];
 const faqJsonLd = product.faq.length
     ? [{
         "@type": "FAQPage",
@@ -111,7 +122,7 @@ const faqJsonLd = product.faq.length
     canonical={canonicalUrl}
     ogImage={isPlaceholderImage ? `${SITE_URL}/img/ui/W00003-1.webp` : product.image}
     ogType="product"
-    extraJsonLd={[productJsonLd, breadcrumb, ...faqJsonLd]}
+    extraJsonLd={[productJsonLd, breadcrumb, ...videoJsonLd, ...faqJsonLd]}
 >
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:load />

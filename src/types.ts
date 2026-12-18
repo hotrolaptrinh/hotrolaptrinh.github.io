@@ -23,6 +23,14 @@ export interface GalleryItem {
   label?: string;
 }
 
+export interface ProductVideo {
+  src: string;
+  poster: string;
+  duration: string;
+  durationSeconds: number;
+  caption: string;
+}
+
 export interface Product {
   id: string;
   /** Mã ngắn hiển thị trên thẻ, ví dụ W00003. */
@@ -39,6 +47,7 @@ export interface Product {
   imageCaptions: string[];
   gallery: GalleryItem[];
   demo: string;
+  video?: ProductVideo;
   require: string[];
   setup: { title: string; description: string }[];
   changelog: string[];

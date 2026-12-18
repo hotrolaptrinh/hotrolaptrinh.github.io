@@ -25,6 +25,13 @@ const projects = defineCollection({
       label: z.string().optional(),
     })).optional(),
     demo: z.string().optional(),
+    video: z.object({
+      src: z.string(),
+      poster: z.string(),
+      duration: z.string(),
+      durationSeconds: z.number(),
+      caption: z.string(),
+    }).optional(),
     setup: z.array(
       z.object({
         title: z.string(),
