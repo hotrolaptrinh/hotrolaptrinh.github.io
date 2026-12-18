@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import ProductCard from './ProductCard';
 import type { Product } from '../types';
-import { ArrowRight, BadgeCheck, Search, SearchX, SlidersHorizontal, X } from 'lucide-react';
+import { ArrowRight, BadgeCheck, CheckCircle2, FileText, ImageIcon, MessageCircle, PackageCheck, Search, SearchX, ShieldCheck, SlidersHorizontal, X } from 'lucide-react';
 import { testStatusKind } from './TestStatusBadge';
 import { matchesQuery } from '../lib/search';
 
@@ -57,10 +57,6 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
     () => Array.from(new Set(products.flatMap((p) => p.techStack))).sort((a, b) => a.localeCompare(b, 'vi')),
     [products],
   );
-  const suggestions = useMemo(() => {
-    const words = products.flatMap((p) => p.keywords).slice(0, 4);
-    return Array.from(new Set([...words, ...techs])).slice(0, 8);
-  }, [products, techs]);
 
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('all');
@@ -159,6 +155,20 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   };
 
   const countFor = (fn: (p: Product) => boolean) => products.filter(fn).length;
+
+  useEffect(() => {
+    if (!drawerOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setDrawerOpen(false);
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKey);
+    };
+  }, [drawerOpen]);
 
   const radioGroup = <T extends string>(
     legend: string,
@@ -281,32 +291,72 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
       : []),
   ];
 
+  const quickFilters: { label: string; active: boolean; onClick: () => void }[] = [
+    {
+      label: 'Tất cả',
+      active: !hasFilter,
+      onClick: clearFilters,
+    },
+    ...categories.map((c) => ({
+      label: c,
+      active: category === c,
+      onClick: () => setCategory(category === c ? 'all' : c),
+    })),
+    ...techs.map((t) => ({
+      label: t,
+      active: tech === t,
+      onClick: () => setTech(tech === t ? 'all' : t),
+    })),
+    {
+      label: 'Có báo cáo Word',
+      active: docs === 'word',
+      onClick: () => setDocs(docs === 'word' ? 'all' : 'word'),
+    },
+    {
+      label: 'Có slide',
+      active: docs === 'slides',
+      onClick: () => setDocs(docs === 'slides' ? 'all' : 'slides'),
+    },
+    {
+      label: 'Đã kiểm thử thật',
+      active: test === 'smoke',
+      onClick: () => setTest(test === 'smoke' ? 'all' : 'smoke'),
+    },
+  ];
+
   return (
     <section aria-label={variant === 'home' ? 'Sàn source code' : 'Danh sách source code'}>
-      {/* Đầu trang gọn: tiêu đề + ô tìm kiếm lớn + gợi ý, lưới code ngay dưới */}
+      {/* Masthead thấp: một ô tìm kiếm chính, sản phẩm ngay bên dưới */}
       <div className="bg-[#4f46e5]">
-        <div className="mx-auto max-w-7xl px-4 pb-6 pt-24 sm:px-6 md:pt-28 lg:px-8">
+        <div className="mx-auto max-w-7xl px-4 pb-5 pt-20 sm:px-6 sm:pb-6 lg:px-8">
           {variant === 'products' && (
-            <nav aria-label="Breadcrumb" className="mb-3 text-sm text-indigo-200">
+            <nav aria-label="Breadcrumb" className="mb-2 text-sm text-indigo-200">
               <a href="/" className="hover:text-white">Trang chủ</a>
               <span className="mx-2" aria-hidden="true">/</span>
               <span aria-current="page" className="font-semibold text-white">Source code</span>
             </nav>
           )}
-          <h1 className="max-w-3xl text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl">
-            {variant === 'home'
-              ? 'Mua source code đồ án đã kiểm thử, kèm tài liệu rõ ràng'
-              : 'Tất cả source code đang bán'}
-          </h1>
-          <p className="mt-2 max-w-3xl text-sm leading-6 text-indigo-100 sm:text-base">
-            Chỉ sản phẩm đạt chuẩn mới được hiển thị: đã chạy kiểm thử thật, ảnh giao diện thật,
-            tài liệu bàn giao liệt kê rõ từng mục. Các sản phẩm còn lại đang được hoàn thiện
-            theo chuẩn mới và sẽ mở dần, không đăng bán khi chưa đạt.
-          </p>
+          <div className="grid items-end gap-4 lg:grid-cols-[minmax(0,1fr)_auto]">
+            <div>
+              <h1 className="max-w-3xl text-[26px] font-extrabold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl">
+                {variant === 'home'
+                  ? 'Source code đồ án đã kiểm thử, kèm tài liệu rõ ràng'
+                  : 'Tất cả source code đang bán'}
+              </h1>
+              <p className="mt-2 max-w-3xl text-sm leading-6 text-indigo-100 sm:text-base">
+                Chỉ mở bán sản phẩm đã chạy kiểm thử thật, có ảnh giao diện thật và liệt kê rõ tài liệu bàn giao.
+              </p>
+            </div>
+            <ul className="hidden gap-2 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Chuẩn mở bán">
+              <li className="flex items-center gap-2"><CheckCircle2 size={17} className="text-emerald-300" aria-hidden="true" /> Kiểm thử luồng chính</li>
+              <li className="flex items-center gap-2"><ImageIcon size={17} className="text-indigo-200" aria-hidden="true" /> Ảnh chụp giao diện thật</li>
+              <li className="flex items-center gap-2"><FileText size={17} className="text-indigo-200" aria-hidden="true" /> Word, slide và sơ đồ ghi rõ</li>
+            </ul>
+          </div>
 
           <form
             role="search"
-            className="mt-5 flex max-w-3xl items-center gap-2 rounded-2xl bg-white p-2 shadow-lg shadow-indigo-950/20"
+            className="mt-4 flex max-w-4xl items-center gap-2 rounded-2xl bg-white p-1.5 shadow-lg shadow-indigo-950/20 sm:p-2"
             onSubmit={(e) => {
               e.preventDefault();
               gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -321,8 +371,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Tìm theo đề tài, mã code, công nghệ, chức năng… (gõ không dấu cũng được)"
-              className="min-w-0 flex-1 bg-transparent px-1 py-2 text-base text-slate-900 outline-none placeholder:text-slate-400"
+              placeholder="Tìm đề tài, mã code, công nghệ…"
+              className="min-w-0 flex-1 bg-transparent px-1 py-2 text-base text-slate-900 outline-none placeholder:text-slate-500"
               autoComplete="off"
             />
             {query && (
@@ -330,7 +380,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 type="button"
                 onClick={() => setQuery('')}
                 aria-label="Xóa từ khóa tìm kiếm"
-                className="shrink-0 rounded-full p-1.5 text-slate-400 transition hover:bg-slate-100 hover:text-slate-700"
+                className="shrink-0 rounded-full p-1.5 text-slate-500 transition hover:bg-slate-100 hover:text-slate-800"
               >
                 <X size={18} aria-hidden="true" />
               </button>
@@ -342,154 +392,282 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               Tìm code
             </button>
           </form>
-
-          {suggestions.length > 0 && (
-            <div className="mt-3.5 flex flex-wrap items-center gap-2 text-sm">
-              <span className="font-semibold text-indigo-200">Gợi ý:</span>
-              {suggestions.map((word) => (
-                <button
-                  key={word}
-                  type="button"
-                  onClick={() => setQuery(word)}
-                  className="rounded-full border border-indigo-300/70 bg-indigo-700/70 px-3 py-1 font-semibold text-indigo-50 transition hover:border-white hover:bg-indigo-700"
-                >
-                  {word}
-                </button>
-              ))}
-            </div>
-          )}
+          <p className="mt-2 text-xs font-medium text-indigo-200">Gõ có dấu hoặc không dấu đều được.</p>
         </div>
       </div>
 
       <div className="bg-[#f6f8f7]">
-        <div className="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:px-8">
-          {/* Thanh công cụ dính: số kết quả, chip lọc đang chọn, sắp xếp */}
-          <div className="sticky top-16 z-40 -mx-4 border-b border-slate-200 bg-[#f6f8f7]/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 md:top-20 lg:-mx-8 lg:px-8">
-            <div className="flex flex-wrap items-center gap-2">
-              <p className="text-sm text-slate-600" role="status">
-                <strong className="text-base font-extrabold text-slate-950">{filtered.length}</strong>{' '}
-                {filtered.length === 1 ? 'sản phẩm' : 'sản phẩm'}
-                {hasFilter && ` trong tổng số ${products.length} đang bán`}
+        <div className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
+          {/* Toolbar gọn thay sidebar: lọc nhanh, drawer đầy đủ, sắp xếp */}
+          <div className="sticky top-16 z-40 -mx-4 border-b border-slate-200 bg-[#f6f8f7]/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+            <div className="flex items-center gap-2">
+              <p className="shrink-0 text-sm text-slate-600" role="status">
+                <strong className="text-base font-extrabold text-slate-950">{filtered.length}</strong> sản phẩm
+                {hasFilter && <span className="hidden sm:inline"> trong {products.length} đang bán</span>}
               </p>
 
-              {activeChips.map((chip) => (
-                <button
-                  key={chip.label}
-                  type="button"
-                  onClick={chip.clear}
-                  className="inline-flex items-center gap-1 rounded-full bg-indigo-600 py-1 pl-3 pr-2 text-[13px] font-semibold text-white transition hover:bg-indigo-700"
-                  aria-label={`Bỏ lọc ${chip.label}`}
-                >
-                  {chip.label} <X size={14} aria-hidden="true" />
-                </button>
-              ))}
-              {hasFilter && (
-                <button type="button" onClick={clearFilters} className="text-sm font-bold text-indigo-700 hover:underline">
-                  Xóa lọc
-                </button>
-              )}
-
-              <div className="ml-auto flex items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => setDrawerOpen(true)}
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm font-bold text-slate-700 shadow-sm lg:hidden"
-                  aria-haspopup="dialog"
-                >
-                  <SlidersHorizontal size={16} aria-hidden="true" /> Bộ lọc
-                  {activeCount > 0 && (
-                    <span className="rounded-full bg-indigo-600 px-1.5 py-0.5 text-[11px] font-bold leading-none text-white">
-                      {activeCount}
-                    </span>
-                  )}
-                </button>
-                <label className="flex items-center gap-2 text-sm text-slate-600">
-                  <span className="hidden font-medium sm:inline">Sắp xếp</span>
-                  <select
-                    value={sort}
-                    onChange={(e) => setSort(e.target.value as SortMode)}
-                    aria-label="Sắp xếp sản phẩm"
-                    className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-700 shadow-sm outline-none focus:border-indigo-500"
+              <div className="scrollbar-hide flex min-w-0 flex-1 gap-1.5 overflow-x-auto px-1 py-0.5" aria-label="Lọc nhanh">
+                {quickFilters.map((filter) => (
+                  <button
+                    key={filter.label}
+                    type="button"
+                    aria-pressed={filter.active}
+                    onClick={filter.onClick}
+                    className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] font-bold transition ${
+                      filter.active
+                        ? 'bg-indigo-600 text-white shadow-sm shadow-indigo-600/25'
+                        : 'border border-slate-300 bg-white text-slate-700 hover:border-indigo-300 hover:text-indigo-700'
+                    }`}
                   >
-                    <option value="trust">Ưu tiên đã kiểm thử</option>
-                    <option value="newest">Mới nhất</option>
-                    <option value="price-asc">Giá thấp đến cao</option>
-                    <option value="price-desc">Giá cao đến thấp</option>
-                    <option value="title">Tên A đến Z</option>
-                  </select>
-                </label>
+                    {filter.label}
+                  </button>
+                ))}
               </div>
+
+              <button
+                type="button"
+                onClick={() => setDrawerOpen(true)}
+                className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-bold text-slate-700 shadow-sm transition hover:border-indigo-300 hover:text-indigo-700"
+                aria-haspopup="dialog"
+                aria-label="Mở bộ lọc sản phẩm"
+              >
+                <SlidersHorizontal size={16} aria-hidden="true" />
+                <span className="hidden sm:inline">Bộ lọc</span>
+                {activeCount > 0 && (
+                  <span className="rounded-full bg-indigo-600 px-1.5 py-0.5 text-[11px] font-bold leading-none text-white">
+                    {activeCount}
+                  </span>
+                )}
+              </button>
+
+              <label className="hidden shrink-0 items-center gap-2 text-sm text-slate-600 md:flex">
+                <span className="font-medium">Sắp xếp</span>
+                <select
+                  value={sort}
+                  onChange={(e) => setSort(e.target.value as SortMode)}
+                  aria-label="Sắp xếp sản phẩm"
+                  className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm font-semibold text-slate-700 shadow-sm outline-none focus:border-indigo-500"
+                >
+                  <option value="trust">Ưu tiên đã kiểm thử</option>
+                  <option value="newest">Mới nhất</option>
+                  <option value="price-asc">Giá thấp đến cao</option>
+                  <option value="price-desc">Giá cao đến thấp</option>
+                  <option value="title">Tên A đến Z</option>
+                </select>
+              </label>
+            </div>
+
+            <div className="mt-2 flex items-center gap-2 md:hidden">
+              <label className="flex items-center gap-2 text-sm text-slate-600">
+                <span className="font-medium">Sắp xếp</span>
+                <select
+                  value={sort}
+                  onChange={(e) => setSort(e.target.value as SortMode)}
+                  aria-label="Sắp xếp sản phẩm"
+                  className="rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm font-semibold text-slate-700 shadow-sm outline-none focus:border-indigo-500"
+                >
+                  <option value="trust">Ưu tiên đã kiểm thử</option>
+                  <option value="newest">Mới nhất</option>
+                  <option value="price-asc">Giá thấp đến cao</option>
+                  <option value="price-desc">Giá cao đến thấp</option>
+                  <option value="title">Tên A đến Z</option>
+                </select>
+              </label>
+              {activeChips.length > 0 && (
+                <div className="scrollbar-hide flex min-w-0 flex-1 gap-1.5 overflow-x-auto">
+                  {activeChips.map((chip) => (
+                    <button
+                      key={chip.label}
+                      type="button"
+                      onClick={chip.clear}
+                      className="inline-flex shrink-0 items-center gap-1 rounded-full bg-indigo-100 py-1 pl-2.5 pr-1.5 text-xs font-bold text-indigo-800"
+                      aria-label={`Bỏ lọc ${chip.label}`}
+                    >
+                      {chip.label} <X size={13} aria-hidden="true" />
+                    </button>
+                  ))}
+                </div>
+              )}
             </div>
           </div>
 
-          <div ref={gridRef} className="flex scroll-mt-36 items-start gap-6 pt-6">
-            <aside
-              className="sticky top-40 hidden max-h-[calc(100vh-11rem)] w-60 shrink-0 overflow-y-auto rounded-2xl border border-slate-200 bg-white p-5 shadow-sm lg:block"
-              aria-label="Bộ lọc sản phẩm"
-            >
-              {filterPanel}
-            </aside>
+          <div ref={gridRef} className="scroll-mt-36 pt-5">
+            <div className="mb-4 flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <h2 className="text-xl font-extrabold tracking-tight text-slate-950 sm:text-2xl">
+                  {variant === 'home' ? 'Code đang mở bán' : 'Danh sách code'}
+                </h2>
+                <p className="mt-1 text-sm text-slate-600">
+                  Sản phẩm chưa đạt chuẩn kiểm thử, ảnh thật hoặc tài liệu chưa được hiển thị.
+                </p>
+              </div>
+              {hasFilter && (
+                <button type="button" onClick={clearFilters} className="text-sm font-bold text-indigo-700 hover:underline">
+                  Xóa tất cả bộ lọc
+                </button>
+              )}
+            </div>
 
-            <div className="min-w-0 flex-1">
-              {visible.length > 0 ? (
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 xl:grid-cols-3">
-                  {visible.map((product) => (
-                    <ProductCard key={product.id} product={product} />
+            {visible.length > 0 ? (
+              visible.length === 1 ? (
+                <ProductCard product={visible[0]} featured priority />
+              ) : (
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
+                  {visible.map((product, index) => (
+                    <ProductCard key={product.id} product={product} priority={index < 4} />
                   ))}
                 </div>
-              ) : (
-                <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-16 text-center">
-                  <SearchX size={36} className="mx-auto mb-4 text-slate-400" aria-hidden="true" />
-                  <h2 className="text-lg font-extrabold text-slate-950">Không tìm thấy code phù hợp</h2>
-                  <p className="mx-auto mt-2 max-w-md leading-6 text-slate-600">
-                    Thử bỏ bớt bộ lọc hoặc gõ từ khóa ngắn hơn, ví dụ tên công nghệ hay một chức năng chính.
-                    Gian hàng đang hoàn thiện thêm sản phẩm theo chuẩn mới nên danh sách sẽ dài dần.
-                  </p>
-                  <div className="mt-5 flex flex-wrap justify-center gap-3">
-                    <button
-                      type="button"
-                      onClick={clearFilters}
-                      className="rounded-xl bg-indigo-600 px-5 py-2.5 font-bold text-white transition hover:bg-indigo-700"
-                    >
-                      Xóa bộ lọc
-                    </button>
-                    <a
-                      href="/dich-vu-sua-code/"
-                      className="rounded-xl border border-cyan-300 bg-cyan-50 px-5 py-2.5 font-bold text-cyan-900 transition hover:bg-cyan-100"
-                    >
-                      Code của bạn đang lỗi?
-                    </a>
-                  </div>
-                </div>
-              )}
-
-              {variant === 'home' && filtered.length > visible.length && (
-                <div className="mt-8 text-center">
-                  <a
-                    href="/products/"
-                    className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-7 py-3 font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-700"
+              )
+            ) : (
+              <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-14 text-center">
+                <SearchX size={36} className="mx-auto mb-4 text-slate-400" aria-hidden="true" />
+                <h3 className="text-lg font-extrabold text-slate-950">Không tìm thấy code phù hợp</h3>
+                <p className="mx-auto mt-2 max-w-md leading-6 text-slate-600">
+                  Thử bỏ bớt bộ lọc hoặc gõ từ khóa ngắn hơn, ví dụ tên công nghệ hay một chức năng chính.
+                </p>
+                <div className="mt-5 flex flex-wrap justify-center gap-3">
+                  <button
+                    type="button"
+                    onClick={clearFilters}
+                    className="rounded-xl bg-indigo-600 px-5 py-2.5 font-bold text-white transition hover:bg-indigo-700"
                   >
-                    Xem tất cả {filtered.length} sản phẩm <ArrowRight size={18} aria-hidden="true" />
+                    Xóa bộ lọc
+                  </button>
+                  <a
+                    href="/dich-vu-sua-code/"
+                    className="rounded-xl border border-cyan-300 bg-cyan-50 px-5 py-2.5 font-bold text-cyan-900 transition hover:bg-cyan-100"
+                  >
+                    Code của bạn đang lỗi?
                   </a>
                 </div>
-              )}
+              </div>
+            )}
 
+            {variant === 'home' && filtered.length > visible.length && (
+              <div className="mt-8 text-center">
+                <a
+                  href="/products/"
+                  className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-7 py-3 font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-700"
+                >
+                  Xem tất cả {filtered.length} sản phẩm <ArrowRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+            )}
+
+            {variant === 'home' && (
+              <>
+                <section aria-labelledby="buying-standard" className="mt-10">
+                  <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                    {[
+                      {
+                        icon: ShieldCheck,
+                        title: 'Kiểm thử trước khi bán',
+                        text: 'Đăng nhập và luồng chính được chạy thật; kết quả ghi ngay trên thẻ và trang chi tiết.',
+                      },
+                      {
+                        icon: ImageIcon,
+                        title: 'Ảnh giao diện thật',
+                        text: 'Xem màn hình chương trình, báo cáo và slide trước khi quyết định mua.',
+                      },
+                      {
+                        icon: FileText,
+                        title: 'Tài liệu ghi rõ từng mục',
+                        text: 'Số trang Word, số slide, sơ đồ và hướng dẫn cài đặt không ghi chung chung.',
+                      },
+                      {
+                        icon: PackageCheck,
+                        title: 'Bàn giao có hướng dẫn',
+                        text: 'Nhận source, dữ liệu mẫu và tài liệu theo đúng danh sách đã công bố.',
+                      },
+                    ].map(({ icon: Icon, title, text }) => (
+                      <article key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                        <Icon size={22} className="text-indigo-600" aria-hidden="true" />
+                        <h3 className="mt-3 font-extrabold text-slate-950">{title}</h3>
+                        <p className="mt-1.5 text-sm leading-6 text-slate-600">{text}</p>
+                      </article>
+                    ))}
+                  </div>
+                  <h2 id="buying-standard" className="sr-only">Chuẩn mở bán và bàn giao</h2>
+                </section>
+
+                <section aria-labelledby="buying-steps" className="mt-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+                  <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+                    <div>
+                      <h2 id="buying-steps" className="text-2xl font-extrabold tracking-tight text-slate-950">Mua và nhận code thế nào?</h2>
+                      <p className="mt-2 leading-7 text-slate-600">
+                        Giá, tài liệu và cách bàn giao được xác nhận trước khi thanh toán, tránh mua xong mới biết thiếu file.
+                      </p>
+                    </div>
+                    <ol className="grid gap-3 sm:grid-cols-3">
+                      {[
+                        ['1', 'Xem ảnh và tài liệu', 'Mở trang chi tiết, xem giao diện, Word, slide và giới hạn của code.'],
+                        ['2', 'Xác nhận gói bàn giao', 'Nhắn mã code để chốt giá, file nhận được và yêu cầu môi trường.'],
+                        ['3', 'Nhận và chạy thử', 'Nhận gói theo thỏa thuận, cài theo hướng dẫn và báo lại nếu lỗi khi chạy.'],
+                      ].map(([number, title, text]) => (
+                        <li key={number} className="rounded-2xl bg-indigo-50/70 p-4">
+                          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-indigo-600 font-extrabold text-white">{number}</span>
+                          <h3 className="mt-3 font-extrabold text-slate-950">{title}</h3>
+                          <p className="mt-1 text-sm leading-6 text-slate-600">{text}</p>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                </section>
+
+                <section aria-labelledby="home-faq" className="mt-6 grid gap-4 lg:grid-cols-[0.8fr_1.2fr]">
+                  <div className="rounded-3xl bg-indigo-950 p-6 text-white sm:p-7">
+                    <MessageCircle size={26} className="text-cyan-300" aria-hidden="true" />
+                    <h2 id="home-faq" className="mt-3 text-2xl font-extrabold">Chưa thấy đề tài phù hợp?</h2>
+                    <p className="mt-2 leading-7 text-indigo-100">
+                      Gian hàng chỉ mở dần sản phẩm đã hoàn thiện. Nếu bạn đã có code nhưng đang lỗi, gửi tình trạng để được chẩn đoán trước.
+                    </p>
+                    <a href="/dich-vu-sua-code/" className="mt-5 inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 font-bold text-slate-950 transition hover:bg-cyan-300">
+                      Xem dịch vụ sửa code <ArrowRight size={18} aria-hidden="true" />
+                    </a>
+                  </div>
+                  <div className="space-y-3">
+                    {[
+                      [
+                        'Vì sao gian hàng hiện còn ít sản phẩm?',
+                        'Sản phẩm chỉ được mở khi đã kiểm thử, có ảnh thật và tài liệu bàn giao rõ. Các đề tài còn lại đang hoàn thiện theo cùng chuẩn.',
+                      ],
+                      [
+                        'Báo cáo Word và slide có khớp code không?',
+                        'Mỗi trang chi tiết ghi số trang, số slide, sơ đồ và có ảnh xem trước một phần tài liệu để bạn đối chiếu trước khi mua.',
+                      ],
+                      [
+                        'Mua xong không chạy được thì sao?',
+                        'Hãy báo lại bước cài đặt và thông báo lỗi. Phạm vi hỗ trợ được xác nhận cùng gói bàn giao trước khi thanh toán.',
+                      ],
+                    ].map(([question, answer]) => (
+                      <details key={question} className="group rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+                        <summary className="cursor-pointer list-none font-extrabold text-slate-950 marker:hidden">
+                          {question}
+                        </summary>
+                        <p className="mt-2 leading-7 text-slate-600">{answer}</p>
+                      </details>
+                    ))}
+                  </div>
+                </section>
+              </>
+            )}
+
+            {variant === 'products' && (
               <p className="mt-8 flex items-start gap-2 rounded-2xl border border-slate-200 bg-white p-4 text-sm leading-6 text-slate-600">
                 <BadgeCheck size={18} className="mt-0.5 shrink-0 text-emerald-600" aria-hidden="true" />
                 <span>
                   Nhãn <strong className="text-slate-900">Đã kiểm thử thật</strong> nghĩa là bản code đã được chạy
-                  qua đăng nhập và các luồng chính trước khi đăng bán. Sản phẩm chưa đạt chuẩn kiểm thử,
-                  ảnh thật hoặc tài liệu sẽ không xuất hiện ở đây cho đến khi hoàn thiện xong.
+                  qua đăng nhập và các luồng chính trước khi đăng bán.
                 </span>
               </p>
-            </div>
+            )}
           </div>
         </div>
       </div>
 
-      {/* Bộ lọc trên mobile: panel trượt từ phải, nút xem kết quả cố định dưới */}
+      {/* Drawer lọc dùng chung desktop/mobile, không chiếm chỗ của lưới code */}
       {drawerOpen && (
-        <div className="fixed inset-0 z-[60] lg:hidden" role="dialog" aria-modal="true" aria-label="Bộ lọc sản phẩm">
+        <div className="fixed inset-0 z-[60]" role="dialog" aria-modal="true" aria-label="Bộ lọc sản phẩm">
           <button
             type="button"
             aria-label="Đóng bộ lọc"

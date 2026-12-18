@@ -3,9 +3,9 @@ import { Code2, Facebook, Mail, MessageCircle, Phone, Send } from 'lucide-react'
 import { CONTACT } from '../consts';
 
 const Footer: React.FC = () => (
-  <footer className="border-t border-gray-100 bg-white pb-8 pt-16">
+  <footer className="border-t border-gray-100 bg-white pb-8 pt-12">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-      <div className="mb-12 grid grid-cols-1 gap-12 md:grid-cols-4">
+      <div className="mb-9 grid grid-cols-1 gap-9 md:grid-cols-4">
         <div className="space-y-4">
           <div className="flex items-center gap-2">
             <div className="rounded-lg bg-indigo-600 p-1.5 text-white shadow-lg shadow-indigo-600/20"><Code2 size={20} /></div>

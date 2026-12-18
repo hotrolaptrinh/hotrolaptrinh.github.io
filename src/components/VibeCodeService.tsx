@@ -9,19 +9,19 @@ const painPoints = [
 ];
 
 const VibeCodeService: React.FC = () => (
-  <section className="bg-slate-900 py-16 text-white md:py-20">
-    <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+  <section className="bg-slate-900 py-12 text-white md:py-14">
+    <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
       <div>
         <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan-300">
           <Wrench size={15} /> Ưu đãi mở dịch vụ cho 5 khách đầu tiên
         </div>
-        <h2 className="text-3xl font-extrabold leading-tight md:text-4xl">
+        <h2 className="text-2xl font-extrabold leading-tight md:text-3xl">
           Code AI viết đang kẹt? Gửi qua, mình chẩn đoán và sửa tới khi chạy được luồng chính.
         </h2>
-        <p className="mt-5 text-lg leading-relaxed text-slate-300">
+        <p className="mt-4 leading-relaxed text-slate-300">
           Nhận dự án làm bằng ChatGPT, Claude, Cursor, Lovable, v0, Bolt, Replit, AI Studio và các công cụ tương tự. Báo phạm vi và giá trước khi sửa, bàn giao kèm phần đã thay đổi để bạn hiểu và tự vận hành tiếp.
         </p>
-        <div className="mt-8 flex flex-wrap gap-3">
+        <div className="mt-6 flex flex-wrap gap-3">
           <a href="/dich-vu-sua-code/" className="inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-6 py-3 font-bold text-slate-950 transition hover:bg-cyan-300">
             Xem gói sửa code <ArrowRight size={18} />
           </a>

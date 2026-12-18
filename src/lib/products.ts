@@ -147,7 +147,7 @@ export function slimProduct(product: Product): Product {
     changelog: [],
     faq: [],
     images: [],
-    imageCaptions: [],
+    imageCaptions: product.imageCaptions.slice(0, 1),
     gallery: [],
   };
 }

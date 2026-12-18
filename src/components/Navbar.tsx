@@ -1,123 +1,83 @@
 import React, { useState } from 'react';
-import { Menu, X, Code2, Search } from 'lucide-react';
+import { Menu, X, Code2 } from 'lucide-react';
+
+const links = [
+  { href: '/products/', label: 'Source code', className: 'text-slate-700 hover:text-indigo-700' },
+  { href: '/products/?test=smoke', label: 'Đã kiểm thử thật', className: 'font-semibold text-emerald-700 hover:text-emerald-800' },
+  { href: '/dich-vu-sua-code/', label: 'Sửa code vibe code', className: 'font-bold text-cyan-700 hover:text-cyan-800' },
+];
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 left-0 right-0 w-full bg-white/92 backdrop-blur-xl z-50 border-b border-slate-200/80 shadow-[0_8px_30px_rgba(15,23,42,0.06)] transition-all duration-300">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between h-16 md:h-20 items-center gap-4">
-          {/* Logo */}
-          <a
-            href="/"
-            className="flex-shrink-0 flex items-center gap-2 cursor-pointer group"
-          >
-            <div className="bg-indigo-600 p-2.5 rounded-xl text-white shadow-lg shadow-indigo-600/25 group-hover:scale-105 transition-transform duration-300">
-              <Code2 size={24} strokeWidth={2.5} />
-            </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-xl tracking-tight text-slate-800 leading-none group-hover:text-indigo-600 transition-colors">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
-              <span className="text-[10px] text-gray-500 font-medium tracking-wider uppercase">Source code + sửa code AI</span>
-            </div>
+    <nav className="fixed inset-x-0 top-0 z-50 w-full border-b border-slate-200/90 bg-white/95 shadow-[0_4px_24px_rgba(15,23,42,0.05)] backdrop-blur-xl" aria-label="Điều hướng chính">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="flex h-16 items-center justify-between gap-4">
+          <a href="/" className="group flex shrink-0 items-center gap-2.5" aria-label="Hỗ Trợ Lập Trình, về trang chủ">
+            <span className="rounded-xl bg-indigo-600 p-2 text-white shadow-md shadow-indigo-600/25 transition group-hover:scale-105">
+              <Code2 size={22} strokeWidth={2.5} aria-hidden="true" />
+            </span>
+            <span className="flex flex-col">
+              <span className="text-lg font-extrabold leading-none tracking-tight text-slate-900 group-hover:text-indigo-700 sm:text-xl">
+                Hỗ Trợ <span className="text-indigo-600">Lập Trình</span>
+              </span>
+              <span className="mt-1 hidden text-[10px] font-semibold uppercase tracking-[0.14em] text-slate-500 min-[420px]:block">
+                Source code + sửa code AI
+              </span>
+            </span>
           </a>
 
-          {/* Search Bar - Desktop */}
-          <form action="/products/" method="get" className="hidden md:flex flex-1 max-w-md mx-4 relative group">
-            <input
-              type="search"
-              name="q"
-              placeholder="Tìm kiếm source code..."
-              className="w-full pl-10 pr-4 py-2.5 bg-gray-50 border border-gray-200 focus:bg-white focus:border-indigo-500 focus:ring-4 focus:ring-indigo-500/10 rounded-full text-sm outline-none transition-all duration-300"
-            />
-            <button type="submit" aria-label="Tìm kiếm" className="absolute left-3.5 top-2.5 text-gray-400 group-focus-within:text-indigo-600 transition-colors">
-              <Search size={18} />
-            </button>
-          </form>
-
-          {/* Desktop Menu */}
-          <div className="hidden md:flex items-center gap-8">
-            <div className="flex gap-6 text-sm font-medium text-gray-600">
-              <a href="/products/" className="hover:text-indigo-600 transition-colors relative group py-2">
-                Tất cả Source
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-500 transition-all duration-300 group-hover:w-full"></span>
+          <div className="hidden items-center gap-7 text-sm font-medium md:flex">
+            {links.map((link) => (
+              <a key={link.href} href={link.href} className={`py-2 transition ${link.className}`}>
+                {link.label}
               </a>
-              <a href="/products/?test=smoke" className="hover:text-emerald-700 transition-colors relative group py-2 font-semibold text-emerald-700">
-                Đã kiểm thử thật
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-emerald-600 transition-all duration-300 group-hover:w-full"></span>
-              </a>
-              <a href="/dich-vu-sua-code/" className="font-bold text-cyan-700 hover:text-cyan-600 transition-colors relative group py-2">
-                Sửa code vibe code
-                <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-500 transition-all duration-300 group-hover:w-full"></span>
-              </a>
-            </div>
-          </div>
-
-          <a href="/dich-vu-sua-code/#gui-yeu-cau" className="hidden shrink-0 rounded-xl bg-cyan-500 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-cyan-500/25 transition hover:bg-cyan-600 lg:inline-flex">
-            Gửi code để chẩn đoán
-          </a>
-
-          {/* Mobile Actions */}
-          <div className="md:hidden flex items-center gap-3">
+            ))}
             <a
-              href="/products/"
-              className="p-2 text-gray-600 hover:text-indigo-600 hover:bg-gray-100 rounded-full transition-colors"
-              aria-label="Tìm source code"
+              href="/dich-vu-sua-code/#gui-yeu-cau"
+              className="hidden rounded-xl bg-cyan-600 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-cyan-600/20 transition hover:bg-cyan-700 lg:inline-flex"
             >
-              <Search size={24} />
+              Gửi code để chẩn đoán
             </a>
-            <button
-              onClick={() => setIsOpen(!isOpen)}
-              className="p-2 text-gray-600 hover:text-indigo-600 hover:bg-gray-100 rounded-full transition-colors focus:outline-none"
-              aria-label="Menu" aria-expanded={isOpen}
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setIsOpen((open) => !open)}
+            className="rounded-full p-2.5 text-slate-700 transition hover:bg-slate-100 hover:text-indigo-700 md:hidden"
+            aria-label={isOpen ? 'Đóng menu' : 'Mở menu'}
+            aria-expanded={isOpen}
+            aria-controls="mobile-menu"
+          >
+            {isOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
+          </button>
+        </div>
+      </div>
+
+      {isOpen && (
+        <div id="mobile-menu" className="border-t border-slate-100 bg-white px-4 py-3 shadow-xl md:hidden">
+          <div className="mx-auto grid max-w-7xl gap-1.5">
+            {links.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                onClick={() => setIsOpen(false)}
+                className={`rounded-xl px-4 py-3 text-base font-bold transition hover:bg-indigo-50 ${link.className}`}
+              >
+                {link.label}
+              </a>
+            ))}
+            <a
+              href="/dich-vu-sua-code/#gui-yeu-cau"
+              onClick={() => setIsOpen(false)}
+              className="mt-1 rounded-xl bg-cyan-600 px-4 py-3 text-center text-base font-bold text-white"
             >
-              {isOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
+              Gửi code để chẩn đoán
+            </a>
           </div>
         </div>
-      </div>
-
-      {/* Mobile Menu Panel */}
-      <div
-        className={`md:hidden fixed inset-x-0 top-[64px] bg-white border-t border-gray-100 shadow-xl transition-all duration-300 ease-in-out transform origin-top ${isOpen ? 'opacity-100 scale-y-100 translate-y-0' : 'opacity-0 scale-y-0 -translate-y-4 pointer-events-none'
-          }`}
-        style={{ maxHeight: 'calc(100vh - 64px)', overflowY: 'auto' }}
-      >
-        <div className="p-4 space-y-2">
-          <a
-            href="/dich-vu-sua-code/"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-cyan-900 bg-cyan-50 hover:bg-cyan-100 transition-colors"
-          >
-            Sửa code vibe code
-          </a>
-          <a
-            href="/products/"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-gray-800 bg-gray-50 hover:bg-indigo-50 hover:text-indigo-600 transition-colors"
-          >
-            Tất cả Source Code
-          </a>
-          <a
-            href="/products/?test=smoke"
-            className="flex items-center justify-between px-4 py-3 rounded-xl text-base font-bold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 transition-colors"
-          >
-            Bản đã kiểm thử thật
-          </a>
-
-          <div className="pt-4 border-t border-gray-100 mt-4">
-            <form action="/products/" method="get" className="relative">
-              <input
-                type="search"
-                name="q"
-                placeholder="Tìm kiếm source code..."
-                className="w-full pl-10 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl text-sm outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20 transition-all"
-              />
-              <button type="submit" aria-label="Tìm kiếm" className="absolute left-3.5 top-3.5 text-gray-400">
-                <Search size={18} />
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
+      )}
     </nav>
   );
 };
