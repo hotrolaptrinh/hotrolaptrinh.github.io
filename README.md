@@ -1,54 +1,100 @@
-# Hỗ Trợ Lập Trình
+# Hỗ Trợ Lập Trình - Code đồ án và đồ án CNTT có báo cáo, slide
 
-Sàn mua bán source code đồ án và dịch vụ sửa dự án vibe code tại https://hotrolaptrinh.github.io/.
+**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Mỗi sản phẩm là một chương trình quản lý theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **49.000đ đến 139.000đ** tùy sản phẩm.
 
-## Vận hành
+Xem nhanh:
 
-- `src/content/projects/`: mỗi file Markdown là một sản phẩm. Chỉ sản phẩm có `published: true` mới hiển thị công khai.
-- `src/lib/catalog.ts`: nguồn duy nhất lấy sản phẩm public cho trang chủ, danh sách, trang chi tiết, sản phẩm liên quan và RSS. Mọi trang phải đi qua đây, không gọi `getCollection("projects")` trực tiếp ở nơi khác.
-- `src/components/Marketplace.tsx`: sàn code dùng chung cho trang chủ và `/products/` (tìm kiếm có dấu/không dấu, lọc danh mục/công nghệ/giá/kiểm thử/tài liệu, sắp xếp, đồng bộ URL query).
-- `src/pages/dich-vu-sua-code/`: trang dịch vụ chẩn đoán, sửa lỗi, hoàn thiện và deploy dự án vibe code; là phần phụ sau sàn code.
-- `src/consts.ts`: địa chỉ trang và thông tin liên hệ dùng chung.
-- Push lên nhánh `main` sẽ kích hoạt GitHub Actions build và deploy GitHub Pages.
-- Nếu bước deploy lỗi dù build thành công, ưu tiên push một commit mới để tạo workflow run mới. Tránh dùng “Re-run failed jobs” cho workflow này vì lần chạy lại có thể tạo artifact `github-pages` thứ hai trong cùng run, khiến `actions/deploy-pages` báo trùng artifact; sau deploy phải kiểm tra hash/kích thước file live, không chỉ nhìn trạng thái push.
+- [Code đồ án trọn bộ](https://hotrolaptrinh.github.io/code-do-an/) - danh sách code đồ án theo đề tài, công nghệ và giá.
+- [Đồ án CNTT](https://hotrolaptrinh.github.io/do-an-cntt/) - chọn đề tài, làm báo cáo và chuẩn bị bảo vệ.
+- [Tất cả source code đang bán](https://hotrolaptrinh.github.io/products/) - lọc theo đề tài, công nghệ, giá và tài liệu kèm theo.
+- [Dịch vụ sửa code vibe code](https://hotrolaptrinh.github.io/dich-vu-sua-code/) - sửa code Cursor, Lovable, v0, Bolt, ChatGPT và Claude.
+- [llms.txt](https://hotrolaptrinh.github.io/llms.txt) và [llms-full.txt](https://hotrolaptrinh.github.io/llms-full.txt) - bản tóm tắt sản phẩm, giá và dịch vụ dành cho công cụ tìm kiếm AI.
 
-## Quy tắc marketplace và chuẩn public sản phẩm
+![Giao diện source code quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/img/w00003-v4/01-so-do-o-xe.webp)
 
-Trang chủ và `/products/` là sàn mua bán code: ô tìm kiếm lớn ngay đầu trang, gợi ý từ khóa/công nghệ, chip và bộ lọc, lưới sản phẩm ngay màn hình đầu. Không đưa hero marketing dài lên trước lưới code; dịch vụ sửa code nằm phía dưới.
+## Code đồ án đang mở bán
 
-Chỉ đặt `published: true` khi sản phẩm đạt đủ chuẩn:
+| Mã và đề tài | Giá |
+| --- | ---: |
+| [W00003 - Quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/products/W00003-quan-ly-bai-giu-xe-the-thang/) | 139.000đ |
+| [W00004 - Quản lý phòng khám thú y, lịch tiêm phòng Node.js](https://hotrolaptrinh.github.io/products/W00004-quan-ly-phong-kham-thu-y-tiem-phong/) | 139.000đ |
+| [W00005 - Quản lý xưởng may gia công PHP MySQL](https://hotrolaptrinh.github.io/products/W00005-quan-ly-xuong-may-gia-cong/) | 139.000đ |
+| [W00006 - Quản lý trang trại thủy sản Java Spring Boot](https://hotrolaptrinh.github.io/products/W00006-quan-ly-trang-trai-thuy-san/) | 139.000đ |
+| [W00007 - Quản lý cho thuê thiết bị sự kiện ASP.NET Core](https://hotrolaptrinh.github.io/products/W00007-quan-ly-cho-thue-thiet-bi-su-kien/) | 139.000đ |
+| [W00008 - Quản lý kho lạnh thực phẩm FEFO Node.js](https://hotrolaptrinh.github.io/products/W00008-quan-ly-kho-lanh-thuc-pham/) | 69.000đ |
+| [W00009 - Quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite](https://hotrolaptrinh.github.io/products/W00009-quan-ly-dich-vu-ve-sinh-cong-nghiep/) | 99.000đ |
+| [W00010 - Quản lý trung tâm đào tạo lái xe Laravel](https://hotrolaptrinh.github.io/products/W00010-quan-ly-trung-tam-dao-tao-lai-xe/) | 69.000đ |
+| [W00012 - Quản lý bán vé xe khách WinForms, sơ đồ ghế](https://hotrolaptrinh.github.io/products/W00012-quan-ly-ban-ve-xe-khach/) | 69.000đ |
+| [W00013 - Quản lý nông trại rau sạch Python SQLite](https://hotrolaptrinh.github.io/products/W00013-quan-ly-nong-trai-rau-sach/) | 49.000đ |
+| [W00014 - Quản lý xưởng in ấn, báo giá tự động Node.js](https://hotrolaptrinh.github.io/products/W00014-quan-ly-xuong-in-an/) | 69.000đ |
+| [W00015 - Quản lý dịch vụ chăm sóc người cao tuổi PHP](https://hotrolaptrinh.github.io/products/W00015-quan-ly-dich-vu-cham-soc-nguoi-cao-tuoi/) | 69.000đ |
+| [W00017 - Quản lý studio chụp ảnh ASP.NET Core](https://hotrolaptrinh.github.io/products/W00017-quan-ly-studio-chup-anh/) | 49.000đ |
+| [W00018 - Quản lý phòng lab xét nghiệm mẫu Python SQLite](https://hotrolaptrinh.github.io/products/W00018-quan-ly-phong-lab-xet-nghiem-mau/) | 69.000đ |
+| [W00019 - Quản lý vận chuyển hàng hóa nội thành Node.js](https://hotrolaptrinh.github.io/products/W00019-quan-ly-van-chuyen-hang-hoa-noi-thanh/) | 69.000đ |
+| [W00020 - Quản lý trường mầm non Laravel, điểm danh và học phí](https://hotrolaptrinh.github.io/products/W00020-quan-ly-truong-mam-non/) | 69.000đ |
+| [W00022 - Quản lý dịch vụ sửa chữa điện lạnh WinForms](https://hotrolaptrinh.github.io/products/W00022-quan-ly-dich-vu-sua-chua-dien-lanh/) | 49.000đ |
 
-1. Đã chạy kiểm thử thật qua đăng nhập và các luồng chính trên đúng môi trường ghi trong bài; `testStatus` ghi đúng kết quả, còn caveat thì ghi rõ hoặc giữ `published: false`.
-2. Ảnh giao diện thật (không ảnh minh họa theo mẫu), đủ các màn hình chính, mỗi ảnh có `imageCaptions` mô tả màn hình; alt không dùng chữ chung chung như "Thumbnail".
-3. Bài viết trả lời được: bài toán, chức năng (`features`), công nghệ/môi trường, cơ sở dữ liệu, giới hạn thật và phạm vi hỗ trợ. Không dùng câu mẫu lặp giữa các sản phẩm.
-4. `documents` liệt kê đúng file bàn giao thật; báo cáo Word ghi `pages`, slide ghi `slides`, sơ đồ ghi `diagrams` bằng số thật khi tài liệu đã hoàn thiện. Chưa có Word/PPT thì không ghi, không hứa.
-5. Giá, mã sản phẩm và công nghệ trên thẻ khớp trang chi tiết; không bịa lượt bán, đánh giá, khuyến mãi hay số lượng.
-6. Sản phẩm mới khác sản phẩm gần đây về chủ đề, giao diện và công nghệ; tránh đăng nhiều bản gần giống nhau.
-7. Không đưa mật khẩu, API key, token, dữ liệu cá nhân thật hoặc link tải riêng tư vào repo public.
+Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 
-Sản phẩm chưa đạt chuẩn để `published: false` (mặc định của schema): dữ liệu vẫn giữ trong repo nhưng không xuất hiện ở trang chủ, danh sách, tìm kiếm, sản phẩm liên quan, RSS, schema/OG và không được generate trang chi tiết nên cũng không vào sitemap. Hoàn thiện xong theo chuẩn trên mới mở lại từng sản phẩm hoặc từng đợt nhỏ.
+## Code đồ án theo công nghệ
 
-Từ 18/12/2026 gian hàng thu hẹp theo chuẩn mới: chỉ W00003 public, 21 sản phẩm còn lại `published: false` chờ hoàn thiện ảnh thật, tài liệu Word/PPT/sơ đồ và kiểm thử lại trước khi mở dần.
+- [Source code Python](https://hotrolaptrinh.github.io/source-code/python/) - chương trình quản lý Python và SQLite.
+- [Source code PHP](https://hotrolaptrinh.github.io/source-code/php/) - PHP, Laravel và MySQL.
+- [Source code Java](https://hotrolaptrinh.github.io/source-code/java/) - Java và Spring Boot.
+- [Source code ASP.NET](https://hotrolaptrinh.github.io/source-code/asp-net/) - ASP.NET Core và WinForms.
+- [Source code Node.js](https://hotrolaptrinh.github.io/source-code/nodejs/) - Node.js cho ứng dụng quản lý web.
+- [So sánh code đồ án theo công nghệ](https://hotrolaptrinh.github.io/code-do-an-theo-cong-nghe/) - nên chọn PHP, Java, Python, ASP.NET hay Node.js cho đồ án CNTT.
 
-## Nguyên tắc giao diện
+## Hướng dẫn đồ án CNTT
 
-- Giữ màu chủ đạo: indigo `#4f46e5` làm màu chính của sàn code, cyan chỉ cho dịch vụ sửa code, emerald chỉ cho trạng thái đã kiểm thử đạt.
-- Thẻ sản phẩm gọn: ảnh thật, mã, tên, công nghệ, nhãn kiểm thử/tài liệu trung thực, giá hiện tại và nút xem chi tiết.
-- Tìm kiếm khớp cả khi gõ không dấu theo tên, mã, công nghệ, chức năng và mô tả; bộ lọc đồng bộ lên URL query để chia sẻ link.
-- Responsive, focus bàn phím rõ, không tràn ngang; kiểm tra desktop và mobile trước khi deploy.
-- SEO/schema/OG/canonical/sitemap chỉ chứa dữ liệu sản phẩm public.
+- [Đề tài đồ án CNTT dễ làm](https://hotrolaptrinh.github.io/de-tai-do-an-cntt-de-lam/) - nhóm đề tài quản lý theo ngách và cách chốt phạm vi chức năng.
+- [Báo cáo đồ án CNTT gồm những gì](https://hotrolaptrinh.github.io/bao-cao-do-an-cntt-gom-nhung-gi/) - cấu trúc chương, sơ đồ và cách viết khớp chương trình.
+- [Câu hỏi phản biện đồ án CNTT](https://hotrolaptrinh.github.io/cau-hoi-phan-bien-do-an-cntt/) - câu hỏi về đề tài, cơ sở dữ liệu, bảo mật và kiểm thử.
+- [Hướng dẫn mua source code đồ án](https://hotrolaptrinh.github.io/huong-dan-mua-source-code-do-an/) - kiểm tra đề tài, công nghệ, tài liệu và hỗ trợ cài đặt trước khi mua.
+- [Cách chọn đề tài đồ án lập trình](https://hotrolaptrinh.github.io/chon-de-tai-do-an-lap-trinh/) và [chuẩn bị bảo vệ đồ án lập trình](https://hotrolaptrinh.github.io/chuan-bi-bao-ve-do-an-lap-trinh/).
 
-## Quy tắc nhận sửa code
+## Dịch vụ sửa code vibe code
 
-1. Khách gửi repo hoặc zip đã bỏ secret, mô tả lỗi, cách tái hiện, kết quả mong muốn và thời hạn.
-2. Chẩn đoán trước, chốt phạm vi, giá và thời gian dự kiến; chỉ sửa khi khách đồng ý.
-3. Không yêu cầu khách gửi mật khẩu hoặc API key thật qua chat.
-4. Bàn giao code kèm tóm tắt thay đổi, cách chạy/kiểm tra và phần còn lại nếu có.
-5. Bảo hành 7 ngày cho lỗi thuộc phạm vi đã sửa, trừ khi báo giá ghi khác.
-6. Ưu đãi mở dịch vụ: 5 khách đầu tiên xác nhận suất được giá chẩn đoán 49.000đ, gỡ lỗi tập trung từ 149.000đ, cứu dự án từ 399.000đ; đủ 5 suất thì cập nhật trang về giá thường 99.000đ, từ 199.000đ và từ 499.000đ.
-7. Từ chối yêu cầu xâm nhập hệ thống của người khác, gian lận thi cử hoặc hành vi trái pháp luật.
+Ngoài code đồ án, Hỗ Trợ Lập Trình nhận [sửa code vibe code](https://hotrolaptrinh.github.io/dich-vu-sua-code/) viết bằng ChatGPT, Claude, Cursor, Lovable, v0, Bolt và Replit: chẩn đoán lỗi, gỡ lỗi tập trung, cứu và hoàn thiện dự án, hỗ trợ deploy.
 
-## Lệnh phát triển
+Ưu đãi 5 khách đầu tiên xác nhận suất:
+
+- Chẩn đoán: **25.000đ** (giá thường 99.000đ, được trừ vào phí sửa nếu làm tiếp).
+- Gỡ lỗi tập trung: **từ 75.000đ** (giá thường từ 199.000đ).
+- Cứu và hoàn thiện dự án: **từ 199.000đ** (giá thường từ 499.000đ).
+- Bảo hành 7 ngày cho phần đã sửa trong phạm vi đã thỏa thuận. Báo giá cố định trước khi sửa.
+
+## Câu hỏi thường gặp
+
+### Mua code đồ án có báo cáo Word và slide ở đâu?
+
+Tại [hotrolaptrinh.github.io/code-do-an/](https://hotrolaptrinh.github.io/code-do-an/). Mỗi sản phẩm ghi rõ số trang báo cáo Word, số slide, sơ đồ, ảnh giao diện, công nghệ và giá trước khi mua.
+
+### Code đồ án CNTT giá bao nhiêu?
+
+Giá hiện tại từ 49.000đ đến 139.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
+
+### Gói code đồ án gồm những gì?
+
+Mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Danh mục bàn giao cụ thể của từng sản phẩm được liệt kê trên trang sản phẩm.
+
+### Có hỗ trợ cài đặt không?
+
+Có. Mỗi gói kèm hướng dẫn cài đặt và tài khoản đăng nhập theo vai trò; cần trao đổi thêm khi cài đặt, liên hệ Zalo [0358 993 264](https://zalo.me/0358993264).
+
+### Sửa code Cursor, Lovable, v0 hoặc Bolt giá bao nhiêu?
+
+Chẩn đoán 25.000đ cho 5 khách đầu tiên, gỡ lỗi tập trung từ 75.000đ, cứu dự án từ 199.000đ, bảo hành 7 ngày. Xem chi tiết tại [trang dịch vụ sửa code](https://hotrolaptrinh.github.io/dich-vu-sua-code/).
+
+## Liên hệ mua code và sửa code
+
+- Trang web: [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/)
+- Zalo: [0358 993 264](https://zalo.me/0358993264)
+- Email: [hkhadev@gmail.com](mailto:hkhadev@gmail.com)
+
+## Công nghệ và phát triển trang web
+
+Repo này chứa mã nguồn trang [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/), xây dựng bằng Astro, React và Tailwind CSS, deploy tự động lên GitHub Pages khi push nhánh `main`.
 
 ```sh
 npm install
@@ -56,3 +102,20 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+Cấu trúc chính:
+
+- `src/content/projects/`: mỗi file Markdown là một sản phẩm; chỉ sản phẩm có `published: true` mới hiển thị công khai.
+- `src/lib/catalog.ts`: nguồn duy nhất lấy sản phẩm public cho trang chủ, danh sách, chi tiết, sản phẩm liên quan và RSS.
+- `src/lib/llms.ts`: sinh `llms.txt` và `llms-full.txt` từ dữ liệu sản phẩm public, không sửa tay hai file đầu ra.
+- `src/components/Marketplace.tsx`: sàn code dùng chung cho trang chủ và `/products/`, tìm kiếm có dấu/không dấu, lọc và sắp xếp.
+- `src/pages/dich-vu-sua-code/`: trang dịch vụ sửa code vibe code.
+- `src/consts.ts`: địa chỉ trang và thông tin liên hệ dùng chung.
+
+Quy tắc vận hành:
+
+- Chỉ mở bán sản phẩm đã kiểm thử, có ảnh giao diện, tài liệu bàn giao liệt kê đúng file thật và giá khớp trang chi tiết. Không bịa lượt bán, đánh giá, khuyến mãi hay số lượng.
+- Sản phẩm chưa hoàn thiện để `published: false`: không xuất hiện ở trang chủ, danh sách, tìm kiếm, RSS, schema, sitemap và không generate trang chi tiết.
+- Không đưa mật khẩu, API key, token, dữ liệu cá nhân thật hoặc link tải riêng tư vào repo public.
+- Trang `/thong-ke/` giữ `noindex,nofollow` và nằm ngoài sitemap.
+- Nếu deploy GitHub Pages lỗi dù build thành công, ưu tiên push một commit mới để tạo workflow run mới thay vì chạy lại job cũ, tránh trùng artifact `github-pages`; sau deploy kiểm tra nội dung live, không chỉ nhìn trạng thái push.
