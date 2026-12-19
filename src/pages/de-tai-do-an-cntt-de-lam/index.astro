@@ -1,0 +1,9 @@
+---
+import ArticlePage from "../../components/ArticlePage.astro";
+import { DE_TAI_DE_LAM } from "../../lib/seoCluster2";
+import { getPublishedProducts } from "../../lib/catalog";
+
+const products = await getPublishedProducts();
+---
+
+<ArticlePage article={DE_TAI_DE_LAM} products={products} />
