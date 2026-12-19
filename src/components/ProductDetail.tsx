@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { Product } from '../types';
 import {
-  ArrowLeft, BookOpen, CheckCircle2, ChevronDown, Code2, Database, Download, FileText, LifeBuoy, PackageCheck, ShieldCheck, Workflow,
+  ArrowLeft, BookOpen, CheckCircle2, ChevronDown, Code2, Database, Download, FileText, PackageCheck, ShieldCheck, Workflow,
   ChevronLeft, ChevronRight, FileText as FileTextIcon, Images, Maximize, Monitor, PlayCircle, Presentation, Shapes, View, Wrench, X,
 } from 'lucide-react';
 import Markdown from 'react-markdown';
@@ -10,7 +10,7 @@ import IconBadge from './IconBadge';
 import { ArrowRight } from 'lucide-react';
 import ProductCard from './ProductCard';
 import TestStatusBadge, { testStatusKind } from './TestStatusBadge';
-import { documentLabel, formatPrice } from '../lib/products';
+import { formatPrice } from '../lib/products';
 import { handleTabListKeyDown, useDialogFocus } from '../lib/useDialogFocus';
 
 interface ProductDetailProps {
@@ -64,7 +64,10 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
       .replace(/chụp từ chương trình đang chạy/gi, '')
       .replace(/,?\s*TEST\.md/g, '')
       .replace(/\s{2,}/g, ' ')
-      .trim();
+      .trim()
+      .replace(/^Đã kiểm thử\.?$/, '')
+      .replace(/^(\d+) ảnh giao diện\.?$/, '$1 ảnh')
+      .replace(/\s*trắng đen/g, '');
 
   const documentChips = (doc: Product['documents'][number]) =>
     [
@@ -269,32 +272,25 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                   <h2 id="delivery-heading" className="text-2xl font-extrabold text-slate-950">Bạn nhận được gì</h2>
                   <p className="mt-1 text-sm leading-6 text-slate-600">Toàn bộ file trong gói bàn giao, kèm hướng dẫn cài đặt.</p>
                 </div>
-              </div>
-
-              <div className="grid grid-cols-1 gap-3 min-[520px]:grid-cols-2 xl:grid-cols-4">
-                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
-                  <IconBadge icon={ShieldCheck} tone="emerald" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
-                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Kiểm thử</p><p className="text-xs leading-5 text-slate-500">Đã kiểm thử</p></div>
-                </div>
-                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
-                  <IconBadge icon={PackageCheck} tone="sky" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
-                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Tài liệu bàn giao</p><p className="text-xs leading-5 text-slate-500">{documentLabel(product)}</p></div>
-                </div>
-                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
-                  <IconBadge icon={LifeBuoy} tone="amber" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
-                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Hỗ trợ cài đặt</p><p className="text-xs leading-5 text-slate-500">Theo hướng dẫn trong gói, trao đổi qua Zalo</p></div>
-                </div>
-                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
-                  <IconBadge icon={Monitor} tone="violet" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
-                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Yêu cầu môi trường</p><p className="text-xs leading-5 text-slate-500">{product.require[0] || 'Xem trong hướng dẫn của gói'}</p></div>
+                <div className="flex flex-wrap gap-2 text-sm font-semibold">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1.5 text-emerald-800">
+                    <ShieldCheck size={16} aria-hidden="true" /> Đã kiểm thử
+                  </span>
+                  {product.require[0] && (
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-violet-100 px-3 py-1.5 text-violet-800">
+                      <Monitor size={16} aria-hidden="true" /> {product.require[0]}
+                    </span>
+                  )}
                 </div>
               </div>
 
               {product.documents.length > 0 && (
-                <ul className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+                <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
                   {product.documents.map((doc) => {
                     const { icon: DocIcon, tone } = documentIcon(doc);
-                    const detail = cleanText(doc.detail);
+                    const detail = doc.label.toLowerCase().includes('hướng dẫn')
+                      ? [cleanText(doc.detail).replace(/\.$/, ''), 'hỗ trợ cài đặt qua Zalo'].filter(Boolean).join(', ')
+                      : cleanText(doc.detail);
                     return (
                       <li key={doc.label} className="flex min-w-0 items-start gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
                         <IconBadge icon={DocIcon} tone={tone} size={20} className="h-11 w-11 shrink-0 rounded-xl" />
