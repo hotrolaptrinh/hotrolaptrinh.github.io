@@ -104,7 +104,7 @@ Cấu trúc database đã sẵn sàng để tích hợp API giao vận.
 Tính năng chưa triển khai nhưng có thể bổ sung dễ dàng do cấu trúc dữ liệu đã chuẩn hóa.
 
 1.7. Đánh giá & bình luận sản phẩm
-Người dùng đánh giá (1–5 sao), kèm ảnh minh họa.
+Người dùng đánh giá (1–5 sao), kèm ảnh.
 
 Admin duyệt, phản hồi, ẩn/hiện bình luận.
 

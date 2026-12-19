@@ -54,7 +54,7 @@ const canonicalUrl = `${SITE_URL}/products/${project.slug}/`;
 const isPlaceholderImage = product.image.includes("noimage");
 
 // Ảnh schema: ảnh chính + tối đa 4 ảnh gallery giao diện thật, URL tuyệt đối,
-// bỏ ảnh giữ chỗ và trùng lặp.
+// bỏ ảnh trùng lặp.
 const toAbsolute = (src: string) => (src.startsWith("http") ? src : `${SITE_URL}${src.startsWith("/") ? "" : "/"}${src}`);
 const schemaImages = [
     ...(isPlaceholderImage ? [] : [product.image]),

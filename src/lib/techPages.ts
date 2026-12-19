@@ -28,7 +28,7 @@ export const TECH_PAGES: TechPage[] = [
     h1: "Source code đồ án Python đã kiểm thử",
     intro: [
       "Code Python ở đây chạy trực tiếp trên máy cá nhân, không cần thuê hosting hay dựng server database riêng: các bản đang bán dùng SQLite, dữ liệu nằm trong một file .db đi kèm gói bàn giao. Bạn cài Python, cài thư viện theo file requirements, mở chương trình và đăng nhập bằng tài khoản mẫu ghi trong hướng dẫn.",
-      "Điểm hay vướng nhất của đồ án Python không phải thuật toán mà là môi trường: sai phiên bản Python, thiếu thư viện, hoặc đường dẫn file dữ liệu bị cứng theo máy của người viết. Vì vậy mỗi trang chi tiết đều ghi trạng thái kiểm thử thật và ảnh chụp giao diện thật để bạn đối chiếu trước, thay vì chỉ xem ảnh minh họa.",
+      "Điểm hay vướng nhất của đồ án Python không phải thuật toán mà là môi trường: sai phiên bản Python, thiếu thư viện, hoặc đường dẫn file dữ liệu bị cứng theo máy của người viết. Vì vậy mỗi trang chi tiết đều ghi trạng thái kiểm thử thật và ảnh chụp giao diện thật để bạn đối chiếu trước khi mua.",
     ],
     checks: [
       "Phiên bản Python yêu cầu (ví dụ 3.10 trở lên) và máy của bạn đã cài đúng chưa; lệnh python --version kiểm tra trong vài giây.",
