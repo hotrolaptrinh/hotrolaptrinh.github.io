@@ -1,0 +1,164 @@
+---
+import Base from "../../layouts/Base.astro";
+import Navbar from "../../components/Navbar.tsx";
+import Footer from "../../components/Footer.tsx";
+import { SITE_URL } from "../../consts";
+
+const canonical = `${SITE_URL}/chuan-bi-bao-ve-do-an-lap-trinh/`;
+const title = "Chuẩn bị bảo vệ đồ án lập trình: hiểu code, luyện demo, trả lời câu hỏi | Hỗ Trợ Lập Trình";
+const description =
+  "Cách chuẩn bị bảo vệ đồ án lập trình: đọc hiểu cấu trúc code và database, luyện demo theo kịch bản, chuẩn bị dữ liệu mẫu, slide và câu trả lời cho những câu hỏi giảng viên hay hỏi.";
+
+const faqs = [
+  {
+    q: "Giảng viên hay hỏi gì khi bảo vệ đồ án lập trình?",
+    a: "Thường hỏi vì sao chọn công nghệ này, dữ liệu lưu ở đâu, một luồng chính chạy qua những file nào, quy tắc nghiệp vụ quan trọng được kiểm tra ra sao, và giới hạn của chương trình là gì. Chuẩn bị sẵn câu trả lời ngắn kèm thao tác demo minh họa cho từng câu.",
+  },
+  {
+    q: "Demo bị lỗi ngay lúc bảo vệ thì làm sao?",
+    a: "Giữ bình tĩnh, nói rõ bạn đang kiểm tra bước nào, thử lại bằng dữ liệu mẫu đã chuẩn bị. Chuẩn bị trước ảnh chụp hoặc video demo dự phòng và bản sao lưu project chạy được để không mất toàn bộ phần trình bày.",
+  },
+  {
+    q: "Dùng source code tham khảo thì chuẩn bị thế nào cho trung thực?",
+    a: "Đọc và hiểu code, tự sửa thông tin, dữ liệu mẫu và phần bạn trình bày, ghi nguồn tham khảo theo quy định của trường. Chỉ trình bày những gì bạn hiểu và kiểm chứng được; không nhận là tự làm phần bạn không giải thích nổi.",
+  },
+];
+
+const articleJsonLd = {
+  "@type": "Article",
+  headline: "Chuẩn bị bảo vệ đồ án lập trình: hiểu code, luyện demo, trả lời câu hỏi",
+  description,
+  inLanguage: "vi-VN",
+  datePublished: "2026-12-19",
+  dateModified: "2026-12-19",
+  author: { "@id": `${SITE_URL}/#organization` },
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  mainEntityOfPage: canonical,
+  url: canonical,
+};
+const breadcrumb = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Trang chủ", item: `${SITE_URL}/` },
+    { "@type": "ListItem", position: 2, name: "Chuẩn bị bảo vệ đồ án lập trình", item: canonical },
+  ],
+};
+const faqJsonLd = {
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<Base title={title} description={description} canonical={canonical} ogType="article" extraJsonLd={[articleJsonLd, breadcrumb, faqJsonLd]}>
+  <div class="min-h-screen bg-white font-sans text-gray-900">
+    <Navbar client:load />
+    <main>
+      <section class="bg-[#4f46e5]">
+        <div class="mx-auto max-w-4xl px-4 pb-10 pt-24 sm:px-6 lg:px-8">
+          <nav aria-label="Breadcrumb" class="mb-3 text-sm text-indigo-200">
+            <a href="/" class="hover:text-white">Trang chủ</a>
+            <span class="mx-2" aria-hidden="true">/</span>
+            <span aria-current="page" class="font-semibold text-white">Chuẩn bị bảo vệ đồ án lập trình</span>
+          </nav>
+          <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+            Chuẩn bị bảo vệ đồ án lập trình: hiểu code, luyện demo, trả lời câu hỏi
+          </h1>
+          <p class="mt-4 max-w-3xl leading-7 text-indigo-100">
+            Bảo vệ đồ án không chỉ là mở chương trình lên bấm vài nút. Bạn cần giải thích được vì sao làm
+            như vậy, dữ liệu đi qua đâu, quy tắc nghiệp vụ nào quan trọng và giới hạn của bài là gì.
+            Bài này chia việc chuẩn bị thành từng bước làm được trong vài buổi.
+          </p>
+        </div>
+      </section>
+
+      <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
+        <article class="space-y-12 leading-7 text-slate-600">
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">1. Đọc code theo luồng chính, không đọc từ file đầu tiên</h2>
+            <p class="mt-3">
+              Hãy chọn ba luồng bạn sẽ demo, ví dụ đăng nhập và phân quyền, tạo một bản ghi nghiệp vụ,
+              và xem báo cáo. Với mỗi luồng, ghi lại màn hình bắt đầu, file xử lý chính, bảng dữ liệu liên
+              quan và điều kiện kiểm tra quan trọng. Cách đọc này giúp bạn trả lời câu hỏi “luồng này chạy
+              qua những đâu” mà không cần thuộc lòng toàn bộ project.
+            </p>
+            <ul class="mt-3 list-disc space-y-1.5 pl-5">
+              <li>Vẽ lại sơ đồ dữ liệu bằng lời của bạn: bảng nào, khóa chính là gì, quan hệ ra sao.</li>
+              <li>Đánh dấu các quy tắc nghiệp vụ: chặn trùng, tính tiền, cảnh báo, phân quyền.</li>
+              <li>Ghi rõ giới hạn thật của chương trình để trả lời trung thực khi được hỏi.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">2. Luyện demo theo kịch bản cố định</h2>
+            <p class="mt-3">
+              Viết kịch bản demo theo phút: mở chương trình, đăng nhập bằng tài khoản mẫu, thực hiện luồng
+              chính, cho xem một trường hợp bị chặn bởi quy tắc nghiệp vụ, kết thúc bằng báo cáo. Chuẩn bị
+              dữ liệu mẫu có tên và số liệu dễ đọc, tránh để màn hình trống hoặc dữ liệu rác.
+            </p>
+            <p class="mt-3">
+              Chạy thử toàn bộ kịch bản trên đúng máy sẽ demo, kiểm tra phiên bản môi trường và sao lưu
+              project kèm dữ liệu. Nếu code đang lỗi ở luồng chính, xử lý trước ngày bảo vệ thay vì hy vọng
+              hôm đó nó tự chạy; bạn có thể tham khảo
+              <a href="/huong-dan-mua-source-code-do-an/" class="font-bold text-indigo-700 hover:underline">cách kiểm tra code chạy thật</a>
+              hoặc gửi dự án qua <a href="/dich-vu-sua-code/" class="font-bold text-indigo-700 hover:underline">dịch vụ sửa code vibe code</a>
+              với gói chẩn đoán 25.000đ cho 5 khách đầu tiên.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">3. Slide và báo cáo phải khớp chương trình</h2>
+            <p class="mt-3">
+              Đối chiếu từng chức năng trong báo cáo với chương trình thật: tên chức năng, ảnh giao diện,
+              sơ đồ và số liệu mẫu phải khớp. Slide chỉ nên giữ các ý bạn nói được trong thời gian quy định:
+              bài toán, công nghệ, kiến trúc dữ liệu, luồng chính, kết quả demo và hướng phát triển.
+            </p>
+            <p class="mt-3">
+              Nếu bạn tham khảo source code có sẵn, hãy tự sửa thông tin đề tài, dữ liệu mẫu và phần trình
+              bày, đồng thời ghi nguồn theo quy định của trường. Các bản tại
+              <a href="/products/" class="font-bold text-indigo-700 hover:underline">danh sách source code đang bán</a>
+              ghi rõ số trang báo cáo Word, slide, sơ đồ và có video demo để bạn đối chiếu trước; phần hiểu
+              code và trình bày vẫn là việc của bạn. Nếu chưa chốt đề tài, đọc thêm bài
+              <a href="/chon-de-tai-do-an-lap-trinh/" class="font-bold text-indigo-700 hover:underline">chọn đề tài đồ án lập trình</a>.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">4. Chuẩn bị câu trả lời cho câu hỏi khó</h2>
+            <ul class="mt-3 list-disc space-y-1.5 pl-5">
+              <li>Vì sao chọn công nghệ và database này, đánh đổi là gì?</li>
+              <li>Nếu nhiều người dùng cùng lúc, điểm nghẽn nằm ở đâu?</li>
+              <li>Dữ liệu sai hoặc trùng thì chương trình chặn ở bước nào?</li>
+              <li>Phần nào chưa làm được và sẽ phát triển tiếp ra sao?</li>
+              <li>Bạn đã kiểm thử những luồng nào, kết quả thế nào?</li>
+            </ul>
+            <p class="mt-3">
+              Trả lời ngắn, đúng trọng tâm và minh họa bằng thao tác trên chương trình khi có thể. Thừa nhận
+              giới hạn thật luôn tốt hơn hứa hẹn tính năng không có trong code.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <a href="/products/" class="rounded-xl bg-indigo-600 px-5 py-3 font-bold text-white transition hover:bg-indigo-700">Xem source code kèm tài liệu</a>
+              <a href="/dich-vu-sua-code/" class="rounded-xl border border-cyan-300 bg-cyan-50 px-5 py-3 font-bold text-cyan-900 transition hover:bg-cyan-100">Code đang lỗi trước ngày demo?</a>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">Câu hỏi thường gặp</h2>
+            <div class="mt-5 space-y-3">
+              {faqs.map((item) => (
+                <details class="rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+                  <summary class="cursor-pointer font-extrabold text-slate-950">{item.q}</summary>
+                  <p class="mt-2 leading-7 text-slate-600">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+    <Footer />
+  </div>
+</Base>

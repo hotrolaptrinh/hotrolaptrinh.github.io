@@ -12,8 +12,8 @@ const products = await getPublishedProducts();
 const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0;
 const techList = [...new Set(products.flatMap((p) => p.techStack))].join(", ");
 
-const title = "Tất cả source code đồ án đang bán | Hỗ Trợ Lập Trình";
-const description = `Danh sách source code đồ án đã kiểm thử thật, giá từ ${formatPrice(minPrice)}${techList ? `, công nghệ ${techList}` : ""}. Lọc theo danh mục, công nghệ, giá, trạng thái kiểm thử và tài liệu kèm theo; tìm kiếm có dấu hoặc không dấu.`;
+const title = "Source code đồ án có báo cáo Word, slide, video demo đang bán | Hỗ Trợ Lập Trình";
+const description = `Danh sách source code đồ án trọn bộ đã kiểm thử thật: kèm database, dữ liệu mẫu, báo cáo Word, slide, sơ đồ và video demo, giá từ ${formatPrice(minPrice)}${techList ? `, công nghệ ${techList}` : ""}. Lọc theo công nghệ, giá và tài liệu kèm theo.`;
 
 const itemList = {
   "@type": "ItemList",

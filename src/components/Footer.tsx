@@ -27,6 +27,8 @@ const Footer: React.FC = () => (
             <li><a href="/products/" className="hover:text-indigo-600">Tất cả sản phẩm</a></li>
             <li><a href="/products/?test=smoke" className="hover:text-indigo-600">Bản đã kiểm thử thật</a></li>
             <li><a href="/huong-dan-mua-source-code-do-an/" className="hover:text-indigo-600">Hướng dẫn mua source code</a></li>
+            <li><a href="/chon-de-tai-do-an-lap-trinh/" className="hover:text-indigo-600">Chọn đề tài đồ án</a></li>
+            <li><a href="/chuan-bi-bao-ve-do-an-lap-trinh/" className="hover:text-indigo-600">Chuẩn bị bảo vệ đồ án</a></li>
           </ul>
         </div>
 
@@ -45,7 +47,7 @@ const Footer: React.FC = () => (
           <h4 className="mb-4 font-bold text-gray-900">Dịch vụ</h4>
           <ul className="space-y-2 text-sm text-gray-500">
             <li><a href="/dich-vu-sua-code/" className="hover:text-indigo-600">Sửa code vibe code</a></li>
-            <li><a href="/dich-vu-sua-code/#gui-yeu-cau" className="hover:text-indigo-600">Gửi yêu cầu chẩn đoán</a></li>
+            <li><a href="/dich-vu-sua-code/#gui-yeu-cau" className="hover:text-indigo-600">Chẩn đoán 25.000đ cho 5 khách đầu</a></li>
             <li><a href="/products/" className="hover:text-indigo-600">Mua source code</a></li>
           </ul>
         </div>

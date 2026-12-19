@@ -48,15 +48,15 @@ const VibeCodeService: React.FC = () => (
         <div className="mt-8 grid gap-3 sm:grid-cols-3">
           <div className="rounded-2xl bg-slate-800 p-4">
             <p className="text-sm text-slate-400">Chẩn đoán</p>
-            <p className="mt-1 text-xl font-extrabold">49.000đ <span className="text-sm font-medium text-slate-500 line-through">99.000đ</span></p>
+            <p className="mt-1 text-xl font-extrabold">25.000đ <span className="text-sm font-medium text-slate-500 line-through">99.000đ</span></p>
           </div>
           <div className="rounded-2xl bg-slate-800 p-4">
             <p className="text-sm text-slate-400">Gỡ lỗi tập trung</p>
-            <p className="mt-1 text-xl font-extrabold">từ 149.000đ <span className="text-sm font-medium text-slate-500 line-through">199.000đ</span></p>
+            <p className="mt-1 text-xl font-extrabold">từ 75.000đ <span className="text-sm font-medium text-slate-500 line-through">199.000đ</span></p>
           </div>
           <div className="rounded-2xl bg-slate-800 p-4">
             <p className="text-sm text-slate-400">Cứu dự án</p>
-            <p className="mt-1 text-xl font-extrabold">từ 399.000đ <span className="text-sm font-medium text-slate-500 line-through">499.000đ</span></p>
+            <p className="mt-1 text-xl font-extrabold">từ 199.000đ <span className="text-sm font-medium text-slate-500 line-through">499.000đ</span></p>
           </div>
         </div>
         <p className="mt-5 flex items-center gap-2 text-sm text-slate-400">

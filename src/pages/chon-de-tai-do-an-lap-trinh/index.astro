@@ -1,0 +1,164 @@
+---
+import Base from "../../layouts/Base.astro";
+import Navbar from "../../components/Navbar.tsx";
+import Footer from "../../components/Footer.tsx";
+import { SITE_URL } from "../../consts";
+
+const canonical = `${SITE_URL}/chon-de-tai-do-an-lap-trinh/`;
+const title = "Chọn đề tài đồ án lập trình: chọn sao cho kịp hạn và bảo vệ được | Hỗ Trợ Lập Trình";
+const description =
+  "Cách chọn đề tài đồ án lập trình theo thời gian còn lại, công nghệ đã học, cấu hình máy và yêu cầu của trường; gợi ý nhóm đề tài quản lý có nghiệp vụ rõ, dễ demo và dễ trả lời khi bảo vệ.";
+
+const faqs = [
+  {
+    q: "Đề tài quản lý có bị coi là quá dễ không?",
+    a: "Không, nếu nghiệp vụ có quy tắc thật: phân quyền, chặn trùng lịch, tính phí, cảnh báo tồn kho, báo cáo theo kỳ. Đề tài quản lý chỉ yếu khi chỉ có thêm, sửa, xóa đơn giản mà không có quy tắc nghiệp vụ nào để trình bày.",
+  },
+  {
+    q: "Nên chọn công nghệ mới hay công nghệ đã học?",
+    a: "Ưu tiên công nghệ bạn đã chạy được trên máy của mình. Đồ án chấm cả quá trình demo và trả lời câu hỏi; một stack quen thuộc chạy ổn luôn tốt hơn stack mới nhưng bạn không giải thích được cấu trúc code.",
+  },
+  {
+    q: "Còn ít thời gian thì thu hẹp đề tài thế nào?",
+    a: "Giữ một luồng chính trọn vẹn từ đăng nhập tới báo cáo, cắt các chức năng phụ. Một luồng chạy thật, có dữ liệu mẫu và tài liệu khớp code thuyết phục hơn nhiều màn hình dở dang.",
+  },
+];
+
+const articleJsonLd = {
+  "@type": "Article",
+  headline: "Chọn đề tài đồ án lập trình: chọn sao cho kịp hạn và bảo vệ được",
+  description,
+  inLanguage: "vi-VN",
+  datePublished: "2026-12-19",
+  dateModified: "2026-12-19",
+  author: { "@id": `${SITE_URL}/#organization` },
+  publisher: { "@id": `${SITE_URL}/#organization` },
+  mainEntityOfPage: canonical,
+  url: canonical,
+};
+const breadcrumb = {
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Trang chủ", item: `${SITE_URL}/` },
+    { "@type": "ListItem", position: 2, name: "Chọn đề tài đồ án lập trình", item: canonical },
+  ],
+};
+const faqJsonLd = {
+  "@type": "FAQPage",
+  mainEntity: faqs.map((item) => ({
+    "@type": "Question",
+    name: item.q,
+    acceptedAnswer: { "@type": "Answer", text: item.a },
+  })),
+};
+---
+
+<Base title={title} description={description} canonical={canonical} ogType="article" extraJsonLd={[articleJsonLd, breadcrumb, faqJsonLd]}>
+  <div class="min-h-screen bg-white font-sans text-gray-900">
+    <Navbar client:load />
+    <main>
+      <section class="bg-[#4f46e5]">
+        <div class="mx-auto max-w-4xl px-4 pb-10 pt-24 sm:px-6 lg:px-8">
+          <nav aria-label="Breadcrumb" class="mb-3 text-sm text-indigo-200">
+            <a href="/" class="hover:text-white">Trang chủ</a>
+            <span class="mx-2" aria-hidden="true">/</span>
+            <span aria-current="page" class="font-semibold text-white">Chọn đề tài đồ án lập trình</span>
+          </nav>
+          <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-4xl">
+            Chọn đề tài đồ án lập trình: chọn sao cho kịp hạn và bảo vệ được
+          </h1>
+          <p class="mt-4 max-w-3xl leading-7 text-indigo-100">
+            Đề tài hay nhất không phải đề tài nghe hoành tráng nhất, mà là đề tài bạn chạy demo được,
+            giải thích được từng luồng chính và hoàn thành tài liệu trước hạn. Bài này giúp bạn lọc đề tài
+            theo bốn yếu tố: thời gian, công nghệ, máy tính và yêu cầu của trường.
+          </p>
+        </div>
+      </section>
+
+      <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
+        <article class="space-y-12 leading-7 text-slate-600">
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">1. Bắt đầu từ thời gian còn lại, không phải từ ý tưởng</h2>
+            <p class="mt-3">
+              Hãy chia thời gian còn lại thành ba phần: làm chương trình chạy được, viết báo cáo và slide,
+              luyện demo. Nếu phần đầu đã chiếm hết lịch, đề tài đang quá lớn. Một đề tài vừa sức có một
+              luồng chính rõ ràng, vài quy tắc nghiệp vụ kiểm chứng được và dữ liệu mẫu đủ để demo không bị trống.
+            </p>
+            <ul class="mt-3 list-disc space-y-1.5 pl-5">
+              <li>Còn nhiều thời gian: chọn đề tài có nghiệp vụ nhiều bước, ví dụ đặt lịch chống trùng, tính phí theo kỳ, cảnh báo tồn kho.</li>
+              <li>Còn ít thời gian: chọn một nghiệp vụ hẹp nhưng trọn vẹn, ưu tiên chạy ổn và tài liệu khớp code.</li>
+              <li>Luôn chừa thời gian chạy thử trên máy sẽ demo, vì lệch môi trường là lỗi hay gặp nhất.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">2. Chọn công nghệ theo máy và môn đã học</h2>
+            <p class="mt-3">
+              Mỗi stack có điểm vướng riêng. <a href="/source-code/python/" class="font-bold text-indigo-700 hover:underline">Python với SQLite</a>
+              gọn nhẹ, chạy trực tiếp trên máy cá nhân. <a href="/source-code/php/" class="font-bold text-indigo-700 hover:underline">PHP MySQL</a>
+              quen thuộc với XAMPP nhưng phải import database đúng cách.
+              <a href="/source-code/java/" class="font-bold text-indigo-700 hover:underline">Java Spring Boot</a> cần đúng phiên bản JDK và lần build đầu cần mạng.
+              <a href="/source-code/asp-net/" class="font-bold text-indigo-700 hover:underline">ASP.NET Core</a> hợp khi trường dạy C#.
+              <a href="/source-code/nodejs/" class="font-bold text-indigo-700 hover:underline">Node.js</a> nhanh cho web nhưng cần quản lý thư viện cẩn thận.
+            </p>
+            <p class="mt-3">
+              Tiêu chí thực tế: máy của bạn đã cài được môi trường chưa, bạn đọc hiểu cấu trúc project không,
+              và khi demo lỗi bạn có tự xử lý được không. Trả lời được ba câu đó quan trọng hơn việc stack nào đang thịnh hành.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">3. Nhóm đề tài quản lý có nghiệp vụ rõ</h2>
+            <p class="mt-3">
+              Đề tài quản lý vẫn là lựa chọn an toàn khi nghiệp vụ có quy tắc thật để trình bày. Ví dụ quản lý
+              bãi giữ xe có thẻ tháng, phí quá hạn và xe vào ra; phòng khám thú y có lịch tiêm và chặn trùng giờ
+              bác sĩ; xưởng may có công đoạn sản xuất và lương sản phẩm; trang trại thủy sản có cảnh báo chất
+              lượng nước; cho thuê thiết bị có chống trùng lịch và tiền cọc; dịch vụ vệ sinh có checklist nghiệm thu theo ca.
+            </p>
+            <p class="mt-3">
+              Khi xem một đề tài mẫu, hãy nhìn vào quy tắc nghiệp vụ và báo cáo đầu ra, không chỉ nhìn giao diện.
+              Bạn có thể tham khảo các bản đã kiểm thử thật kèm báo cáo Word, slide, sơ đồ và video demo tại
+              <a href="/products/" class="font-bold text-indigo-700 hover:underline">danh sách source code đang bán</a>,
+              rồi đọc thêm <a href="/huong-dan-mua-source-code-do-an/" class="font-bold text-indigo-700 hover:underline">hướng dẫn kiểm tra trước khi mua</a>
+              để biết cách đối chiếu tài liệu với code.
+            </p>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">4. Kiểm tra yêu cầu của trường trước khi chốt</h2>
+            <ul class="mt-3 list-disc space-y-1.5 pl-5">
+              <li>Trường có bắt buộc công nghệ, mẫu báo cáo hay số chương cụ thể không?</li>
+              <li>Đề tài có bị trùng với bạn cùng lớp hoặc khóa trước theo quy định của khoa không?</li>
+              <li>Giảng viên hướng dẫn có yêu cầu chức năng tối thiểu hoặc demo trực tiếp không?</li>
+              <li>Hạn nộp gồm những gì: code, báo cáo, slide, video demo hay cả bản in?</li>
+            </ul>
+            <p class="mt-3">
+              Chốt đề tài xong, hãy lên kế hoạch chuẩn bị bảo vệ ngay từ đầu. Xem tiếp bài
+              <a href="/chuan-bi-bao-ve-do-an-lap-trinh/" class="font-bold text-indigo-700 hover:underline">chuẩn bị bảo vệ đồ án lập trình</a>
+              để biết cách hiểu code và luyện demo. Nếu bạn đã có code do AI viết nhưng đang kẹt lỗi, dịch vụ
+              <a href="/dich-vu-sua-code/" class="font-bold text-indigo-700 hover:underline">sửa code vibe code</a>
+              có gói chẩn đoán 25.000đ cho 5 khách đầu tiên, báo giá trước khi sửa.
+            </p>
+            <div class="mt-5 flex flex-wrap gap-3">
+              <a href="/products/" class="rounded-xl bg-indigo-600 px-5 py-3 font-bold text-white transition hover:bg-indigo-700">Xem đề tài đang bán</a>
+              <a href="/huong-dan-mua-source-code-do-an/" class="rounded-xl border border-slate-300 bg-white px-5 py-3 font-bold text-slate-900 transition hover:border-indigo-400 hover:text-indigo-700">Cách kiểm tra trước khi mua</a>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="text-2xl font-extrabold tracking-tight text-slate-950">Câu hỏi thường gặp</h2>
+            <div class="mt-5 space-y-3">
+              {faqs.map((item) => (
+                <details class="rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+                  <summary class="cursor-pointer font-extrabold text-slate-950">{item.q}</summary>
+                  <p class="mt-2 leading-7 text-slate-600">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+    <Footer />
+  </div>
+</Base>

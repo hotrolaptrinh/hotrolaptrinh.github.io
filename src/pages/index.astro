@@ -12,8 +12,8 @@ import { formatPrice, slimProduct } from "../lib/products";
 const products = await getPublishedProducts();
 const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0;
 
-const title = "Mua source code đồ án đã kiểm thử kèm tài liệu | Hỗ Trợ Lập Trình";
-const description = `Sàn source code đồ án: chỉ hiển thị sản phẩm đã kiểm thử thật, ảnh giao diện thật và tài liệu bàn giao rõ ràng, giá từ ${formatPrice(minPrice)}. Tìm theo đề tài, công nghệ hoặc chức năng. Code AI đang lỗi? Có dịch vụ chẩn đoán và sửa code vibe code.`;
+const title = "Mua source code đồ án có báo cáo Word, slide, video demo | Hỗ Trợ Lập Trình";
+const description = `Mua source code đồ án trọn bộ: code đã kiểm thử thật, database và dữ liệu mẫu, báo cáo Word, slide, sơ đồ, video demo thao tác thật, giá từ ${formatPrice(minPrice)}. Code vibe code AI đang lỗi? Chẩn đoán 25.000đ cho 5 khách đầu tiên.`;
 
 // FAQPage schema khớp đúng 3 câu hỏi/đáp án đang hiển thị ở phần FAQ
 // trang chủ trong Marketplace.tsx; sửa nội dung hiển thị thì sửa cả ở đây.

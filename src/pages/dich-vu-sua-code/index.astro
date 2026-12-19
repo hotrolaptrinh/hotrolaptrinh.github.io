@@ -8,7 +8,7 @@ import { CONTACT, SITE_URL } from "../../consts";
 const packages = [
   {
     name: "Chẩn đoán nhanh",
-    price: "49.000đ",
+    price: "25.000đ",
     oldPrice: "99.000đ",
     note: "Trừ vào phí sửa nếu làm tiếp",
     features: [
@@ -20,7 +20,7 @@ const packages = [
   },
   {
     name: "Gỡ lỗi tập trung",
-    price: "từ 149.000đ",
+    price: "từ 75.000đ",
     oldPrice: "từ 199.000đ",
     note: "Cho một lỗi hoặc một luồng chính",
     features: [
@@ -33,7 +33,7 @@ const packages = [
   },
   {
     name: "Cứu và hoàn thiện dự án",
-    price: "từ 399.000đ",
+    price: "từ 199.000đ",
     oldPrice: "từ 499.000đ",
     note: "Cho dự án nhiều lỗi hoặc sắp demo",
     features: [
@@ -46,6 +46,10 @@ const packages = [
 ];
 
 const faqs = [
+  {
+    q: "Ưu đãi 5 khách đầu tiên gồm giá nào?",
+    a: "Chẩn đoán 25.000đ (giá thường 99.000đ, được trừ vào phí sửa nếu làm tiếp), gỡ lỗi tập trung từ 75.000đ (giá thường từ 199.000đ), cứu và hoàn thiện dự án từ 199.000đ (giá thường từ 499.000đ). Ưu đãi áp dụng cho 5 khách đầu tiên xác nhận suất; sau đó dịch vụ quay về giá thường. Phần đã sửa được bảo hành 7 ngày trong phạm vi đã thỏa thuận.",
+  },
   {
     q: "Mình cần gửi gì để được báo giá?",
     a: "Link repo hoặc file zip đã bỏ mật khẩu/API key, mô tả lỗi, cách tái hiện, kết quả mong muốn và thời hạn. Ảnh chụp hoặc video ngắn quay lỗi sẽ giúp chẩn đoán nhanh hơn.",
@@ -72,9 +76,9 @@ const serviceJsonLd = {
   areaServed: "VN",
   url: `${SITE_URL}/dich-vu-sua-code/`,
   offers: [
-    { "@type": "Offer", name: "Chẩn đoán nhanh cho 5 khách đầu tiên", priceCurrency: "VND", price: 49000, url: `${SITE_URL}/dich-vu-sua-code/#gui-yeu-cau` },
-    { "@type": "Offer", name: "Gỡ lỗi tập trung cho 5 khách đầu tiên", priceCurrency: "VND", priceSpecification: { "@type": "PriceSpecification", priceCurrency: "VND", minPrice: 149000 }, url: `${SITE_URL}/dich-vu-sua-code/#gui-yeu-cau` },
-    { "@type": "Offer", name: "Cứu và hoàn thiện dự án cho 5 khách đầu tiên", priceCurrency: "VND", priceSpecification: { "@type": "PriceSpecification", priceCurrency: "VND", minPrice: 399000 }, url: `${SITE_URL}/dich-vu-sua-code/#gui-yeu-cau` },
+    { "@type": "Offer", name: "Chẩn đoán nhanh cho 5 khách đầu tiên", priceCurrency: "VND", price: 25000, url: `${SITE_URL}/dich-vu-sua-code/#gui-yeu-cau` },
+    { "@type": "Offer", name: "Gỡ lỗi tập trung cho 5 khách đầu tiên", priceCurrency: "VND", priceSpecification: { "@type": "PriceSpecification", priceCurrency: "VND", minPrice: 75000 }, url: `${SITE_URL}/dich-vu-sua-code/#gui-yeu-cau` },
+    { "@type": "Offer", name: "Cứu và hoàn thiện dự án cho 5 khách đầu tiên", priceCurrency: "VND", priceSpecification: { "@type": "PriceSpecification", priceCurrency: "VND", minPrice: 199000 }, url: `${SITE_URL}/dich-vu-sua-code/#gui-yeu-cau` },
   ],
 };
 const faqJsonLd = {
@@ -95,8 +99,8 @@ const breadcrumb = {
 ---
 
 <Base
-  title="Sửa code vibe code, gỡ lỗi và cứu dự án AI | Hỗ Trợ Lập Trình"
-  description="Chẩn đoán dự án vibe code 49.000đ cho 5 khách đầu tiên, gỡ lỗi từ 149.000đ, cứu dự án từ 399.000đ. Nhận code từ ChatGPT, Claude, Cursor, Lovable, v0, Bolt, Replit, AI Studio; báo giá trước khi sửa."
+  title="Sửa code vibe code Cursor, Lovable, v0, Bolt: chẩn đoán 25.000đ | Hỗ Trợ Lập Trình"
+  description="Dịch vụ sửa code vibe code AI: chẩn đoán 25.000đ cho 5 khách đầu tiên, gỡ lỗi từ 75.000đ, cứu dự án từ 199.000đ, bảo hành 7 ngày. Nhận code ChatGPT, Claude, Cursor, Lovable, v0, Bolt, Replit; báo giá trước khi sửa."
   canonical={`${SITE_URL}/dich-vu-sua-code/`}
   extraJsonLd={[serviceJsonLd, faqJsonLd, breadcrumb]}
 >
@@ -109,7 +113,7 @@ const breadcrumb = {
           <div>
             <p class="mb-4 inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3.5 py-1.5 text-xs font-extrabold uppercase tracking-[0.16em] text-cyan-200">Ưu đãi mở dịch vụ cho 5 khách đầu tiên</p>
             <h1 class="max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-tight md:text-6xl">
-              AI viết gần xong nhưng chưa chạy? Đừng prompt vòng vòng nữa.
+              Sửa code vibe code: AI viết gần xong nhưng chưa chạy? Đừng prompt vòng vòng nữa.
             </h1>
             <p class="mt-6 max-w-3xl text-lg leading-8 text-slate-300">
               Gửi dự án đang kẹt để được chẩn đoán nguyên nhân, báo phạm vi và giá rõ ràng, sửa các luồng chính, kiểm thử lại và bàn giao phần đã thay đổi. Giá ưu đãi chỉ áp dụng cho 5 khách đầu tiên xác nhận suất, sau đó quay về giá thường.
@@ -134,7 +138,7 @@ const breadcrumb = {
               <span class="rounded-full bg-amber-400 px-3 py-1 text-xs font-extrabold text-slate-950">5 suất đầu</span>
             </div>
             <p class="mt-6 flex flex-wrap items-baseline gap-x-3">
-              <span class="text-5xl font-extrabold tracking-tight">49.000đ</span>
+              <span class="text-5xl font-extrabold tracking-tight">25.000đ</span>
               <span class="text-lg font-semibold text-slate-500 line-through">99.000đ</span>
             </p>
             <p class="mt-2 text-sm text-slate-400">Phí chẩn đoán được trừ vào phí sửa nếu bạn làm tiếp.</p>
