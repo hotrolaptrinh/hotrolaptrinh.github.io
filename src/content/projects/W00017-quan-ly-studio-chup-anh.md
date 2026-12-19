@@ -22,7 +22,7 @@ imageCaptions:
   - "Gói chụp theo thời lượng và giá"
   - "Nhiếp ảnh gia của studio"
   - "Doanh thu theo gói chụp"
-  - "Màn hình đăng nhập demo studio chụp ảnh"
+  - "Màn hình đăng nhập studio chụp ảnh"
 gallery:
   - src: "/img/w00017-v2/02-lich-chup-ngay.webp"
     caption: "Lịch chụp theo ngày và chỉ số tiền cọc"
@@ -53,7 +53,7 @@ gallery:
     group: "ui"
     label: "Doanh thu theo gói"
   - src: "/img/w00017-v2/01-dang-nhap-demo.webp"
-    caption: "Màn hình đăng nhập demo studio chụp ảnh"
+    caption: "Màn hình đăng nhập studio chụp ảnh"
     group: "ui"
     label: "Đăng nhập bằng tài khoản mẫu"
   - src: "/img/w00017-v2/preview-word-p1.webp"
@@ -125,7 +125,7 @@ documents:
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Đã test trên SQL Server chưa?"
-    a: "Chưa kiểm chứng SQL Server thật và chưa test trên Windows. Bản mẫu chạy dữ liệu trong bộ nhớ; schema và seed SQL đi kèm là thiết kế khi chuyển sang EF Core với SQL Server."
+    a: "Chưa kiểm chứng SQL Server thật và chưa kiểm thử trên Windows. Bản mẫu chạy dữ liệu trong bộ nhớ; schema và seed SQL đi kèm là thiết kế khi chuyển sang EF Core với SQL Server."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
@@ -138,7 +138,7 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy dotnet run trong thư mục project rồi mở địa chỉ chương trình in ra; lưới giờ phòng chụp hiện sẵn 8 lịch mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 ở form đăng nhập demo hoặc qua API đăng nhập."
+    description: "Dùng admin / demo123 ở form đăng nhập hoặc qua API đăng nhập."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "SQL Server là tùy chọn mở rộng, chưa kiểm chứng thật"]
 ---
@@ -162,7 +162,7 @@ Studio chụp ảnh nhỏ dễ bị trùng lịch khi cùng một nhiếp ảnh 
 - Bản mẫu dùng service trong bộ nhớ kèm dữ liệu mẫu, khởi động lại về dữ liệu mẫu
 - database/schema.sql và seed.sql là thiết kế quan hệ 5 bảng khi chuyển sang EF Core với SQL Server; SQL Server chưa kiểm chứng thật
 - Lệnh chạy: dotnet run rồi mở địa chỉ chương trình in ra, trang gốc chuyển tới lưới giờ phòng chụp
-- Tài khoản mẫu: admin / demo123 qua đăng nhập demo và API
+- Tài khoản mẫu: admin / demo123 qua đăng nhập và API
 
 ## Cơ sở dữ liệu
 
@@ -199,7 +199,7 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Dữ liệu mẫu nằm trong bộ nhớ, khởi động lại về dữ liệu mẫu; chưa kiểm chứng SQL Server thật và chưa test trên Windows.
+- Dữ liệu mẫu nằm trong bộ nhớ, khởi động lại về dữ liệu mẫu; chưa kiểm chứng SQL Server thật và chưa kiểm thử trên Windows.
 - Chưa có đặt lịch trực tuyến cho khách, thanh toán cọc tự động và lưu trữ file ảnh thật, chọn ảnh theo tên file.
 - Chưa kiểm thử tải lớn và bảo mật production.
 

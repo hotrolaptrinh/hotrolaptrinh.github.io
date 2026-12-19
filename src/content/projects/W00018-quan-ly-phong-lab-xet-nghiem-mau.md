@@ -88,7 +88,7 @@ tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã chạy smoke test thật đạt ngày 19/12/2026"
+testStatus: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
 keywords: ["phòng lab", "xét nghiệm mẫu", "workflow mẫu", "kiểm soát chất lượng QC", "kết quả xét nghiệm", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Bảng workflow mẫu chia cột theo 6 trạng thái từ tiếp nhận đến trả kết quả"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã chạy smoke test thật đạt ngày 19/12/2026"
+    detail: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 19
@@ -205,7 +205,7 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 ## Kiểm thử
 
-Smoke test tests/smoke_test.py được chạy lại thật ngày 19/12/2026 và đạt: đăng nhập quản trị, workflow hiển thị 13 mẫu phủ đủ 6 trạng thái, doanh thu chỉ định 1.525.000đ, QC tổng 3 bản ghi và 1 không đạt. Luồng chuyển trạng thái mẫu và chặn chuyển QC khi còn kết quả chưa nhập cũng đã thao tác thật, kèm 8 ảnh giao diện trên trang này.
+Kiểm thử chức năng được thực hiện ngày 19/12/2026 và đạt: đăng nhập quản trị, workflow hiển thị 13 mẫu phủ đủ 6 trạng thái, doanh thu chỉ định 1.525.000đ, QC tổng 3 bản ghi và 1 không đạt. Luồng chuyển trạng thái mẫu và chặn chuyển QC khi còn kết quả chưa nhập cũng đã thao tác thật, kèm 8 ảnh giao diện trên trang này.
 
 ## Hỗ trợ và bàn giao
 

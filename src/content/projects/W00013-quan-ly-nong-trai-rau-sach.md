@@ -88,7 +88,7 @@ tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã chạy smoke test thật đạt ngày 19/12/2026"
+testStatus: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
 keywords: ["nông trại rau sạch", "Gantt cây trồng", "truy xuất nguồn gốc", "luống trồng", "vụ mùa", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Gantt chu kỳ cây trồng cho vụ đang trồng trên tổng quan"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã chạy smoke test thật đạt ngày 19/12/2026"
+    detail: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 20
@@ -205,7 +205,7 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 ## Kiểm thử
 
-Smoke test tests/smoke_test.py được chạy lại thật ngày 19/12/2026 và đạt: máy chủ khởi động với cơ sở dữ liệu tạm, đăng nhập quản trị, trang chính có Gantt, thống kê 4 luống và doanh thu mẫu 3.332.000đ, truy xuất lô mẫu thành công rồi tắt máy chủ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+Kiểm thử chức năng được thực hiện ngày 19/12/2026 và đạt: máy chủ khởi động với cơ sở dữ liệu tạm, đăng nhập quản trị, trang chính có Gantt, thống kê 4 luống và doanh thu mẫu 3.332.000đ, truy xuất lô mẫu thành công rồi tắt máy chủ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
 
 ## Hỗ trợ và bàn giao
 

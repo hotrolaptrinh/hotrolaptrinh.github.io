@@ -88,7 +88,7 @@ tags: ["csharp", "winforms"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ sửa chữa điện lạnh C# WinForms .NET 8: phiếu sửa chữa theo trạng thái, lịch hẹn, phân công kỹ thuật viên, báo giá linh kiện trừ tồn kho, bảo hành, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
 imageNote: "Ảnh giao diện WinForms"
-testStatus: "Đã build .NET 8 thành công và test logic 16/16 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
+testStatus: "Đã build .NET 8 thành công và kiểm thử logic 16/16 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
 keywords: ["sửa chữa điện lạnh", "phiếu sửa chữa", "kỹ thuật viên", "báo giá linh kiện", "bảo hành điện lạnh", "đồ án WinForms", "C#", ".NET 8", "báo cáo Word", "ERD"]
 features:
   - "Tiếp nhận yêu cầu sửa điều hòa, tủ lạnh, máy giặt, tủ đông, lịch hẹn đến nhà khách theo giờ"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã build .NET 8 thành công và test logic 16/16 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
+    detail: "Đã build .NET 8 thành công và kiểm thử logic 16/16 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 21
@@ -198,13 +198,13 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Giao diện WinForms thật chưa chạy kiểm chứng trên Windows, chỉ mới build thành công và test logic; cần mở dotnet run trên Windows để kiểm tra trực quan trước khi dùng thật.
-- Chương trình lưu dữ liệu mẫu trong bộ nhớ, chưa test với cơ sở dữ liệu thật; schema và seed SQL đi kèm để chuyển sang SQL Server hoặc SQLite.
+- Giao diện WinForms thật chưa chạy kiểm chứng trên Windows, chỉ mới build thành công và kiểm thử logic; cần mở dotnet run trên Windows để kiểm tra trực quan trước khi dùng thật.
+- Chương trình lưu dữ liệu mẫu trong bộ nhớ, chưa kiểm thử với cơ sở dữ liệu thật; schema và seed SQL đi kèm để chuyển sang SQL Server hoặc SQLite.
 - Chưa có đặt lịch trực tuyến, bản đồ tuyến đường và thanh toán tự động.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được build thật bằng .NET 8 với 0 cảnh báo, 0 lỗi; bản web đi kèm sinh từ chính Models và TicketService cho 8 phiếu, 7 phiếu đang mở, chờ báo giá 2.350.000đ, doanh thu đã bàn giao 480.000đ và logic test đạt 16/16, gồm đăng nhập hai vai trò, tạo phiếu có lịch hẹn, chặn nhảy cóc trạng thái, báo giá công 300.000đ cộng đi lại 50.000đ cộng gas 180.000đ bằng 530.000đ và trừ tồn kho, mở bảo hành còn hạn miễn phí, tìm không dấu và phân quyền xóa phiếu. Giao diện WinForms thật chưa chạy trên Windows và chưa test cơ sở dữ liệu thật.
+Ngày 19/12/2026 chương trình được build thật bằng .NET 8 với 0 cảnh báo, 0 lỗi; bản web đi kèm sinh từ chính Models và TicketService cho 8 phiếu, 7 phiếu đang mở, chờ báo giá 2.350.000đ, doanh thu đã bàn giao 480.000đ và logic test đạt 16/16, gồm đăng nhập hai vai trò, tạo phiếu có lịch hẹn, chặn nhảy cóc trạng thái, báo giá công 300.000đ cộng đi lại 50.000đ cộng gas 180.000đ bằng 530.000đ và trừ tồn kho, mở bảo hành còn hạn miễn phí, tìm không dấu và phân quyền xóa phiếu. Giao diện WinForms thật chưa chạy trên Windows và chưa kiểm thử cơ sở dữ liệu thật.
 
 ## Hỗ trợ và bàn giao
 

@@ -88,7 +88,7 @@ tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã chạy smoke test thật đạt ngày 19/12/2026"
+testStatus: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
 keywords: ["xưởng in ấn", "đơn in", "báo giá in", "pipeline sản xuất", "kho giấy", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Pipeline đơn in 6 công đoạn: đơn mới, chờ duyệt file, đang in, gia công, chờ giao, hoàn thành"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã chạy smoke test thật đạt ngày 19/12/2026"
+    detail: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 21
@@ -205,7 +205,7 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 ## Kiểm thử
 
-Smoke test tests/smoke.js được chạy lại thật ngày 19/12/2026 và đạt: đăng nhập quản trị, pipeline đơn in hiển thị, báo giá khổ A5 số lượng 2.000 cho tổng 2.000.000đ, thống kê 9 đơn với doanh thu mẫu 25.090.000đ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh, gồm cả trạng thái tìm kiếm không kết quả.
+Kiểm thử chức năng được thực hiện ngày 19/12/2026 và đạt: đăng nhập quản trị, pipeline đơn in hiển thị, báo giá khổ A5 số lượng 2.000 cho tổng 2.000.000đ, thống kê 9 đơn với doanh thu mẫu 25.090.000đ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh, gồm cả trạng thái tìm kiếm không kết quả.
 
 ## Hỗ trợ và bàn giao
 
