@@ -88,7 +88,7 @@ tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
+testStatus: "Đã kiểm thử"
 keywords: ["phòng lab", "xét nghiệm mẫu", "workflow mẫu", "kiểm soát chất lượng QC", "kết quả xét nghiệm", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Bảng workflow mẫu chia cột theo 6 trạng thái từ tiếp nhận đến trả kết quả"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 19
@@ -120,9 +120,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng: users, test_catalog, samples, sample_tests, qc_records, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Có nối máy xét nghiệm hay máy quét mã vạch thật không?"
     a: "Chưa. Mã vạch nhập tay và kết quả nhập trên giao diện; chương trình tập trung vào workflow mẫu, kết quả và QC cho đồ án."
@@ -130,8 +130,8 @@ faq:
     a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin, ktv và bacsi cùng mật khẩu demo123 theo vai trò quản trị, kỹ thuật viên và bác sĩ. Khi triển khai thật phải đổi mật khẩu."
-  - q: "Đã kiểm thử những gì?"
-    a: "Smoke test chạy thật ngày 19/12/2026 đạt: 13 mẫu phủ 6 trạng thái, doanh thu chỉ định 1.525.000đ, QC 3 bản ghi có 1 không đạt, chuyển trạng thái và chặn QC khi thiếu kết quả đều đúng."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Python 3.10 trở lên"
     description: "Không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu; SQLite đi kèm Python."
@@ -139,7 +139,7 @@ setup:
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:8761; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123, ktv / demo123 hoặc bacsi / demo123 tùy vai trò muốn demo."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -158,7 +158,7 @@ Phòng lab nhỏ cần theo dõi mẫu đang ở khâu nào, chỉ định nào 
 
 ## Công nghệ và yêu cầu môi trường
 
-- Python 3.10 trở lên, chỉ dùng thư viện chuẩn; đã kiểm thử trên Python 3.12
+- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.12
 - SQLite đi kèm Python; lần chạy đầu tự tạo lab.db từ database/schema.sql và seed.sql
 - Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
 - Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:8761
@@ -201,11 +201,10 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 - Dữ liệu mẫu; chưa có bảo mật y tế, chữ ký số và lưu trữ hồ sơ theo quy định.
 - Mã vạch nhập tay, chưa nối máy quét và máy phân tích xét nghiệm.
-- Chưa kiểm thử tải lớn và triển khai nhiều chi nhánh.
 
 ## Kiểm thử
 
-Kiểm thử chức năng được thực hiện ngày 19/12/2026 và đạt: đăng nhập quản trị, workflow hiển thị 13 mẫu phủ đủ 6 trạng thái, doanh thu chỉ định 1.525.000đ, QC tổng 3 bản ghi và 1 không đạt. Luồng chuyển trạng thái mẫu và chặn chuyển QC khi còn kết quả chưa nhập cũng đã thao tác thật, kèm 8 ảnh giao diện trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

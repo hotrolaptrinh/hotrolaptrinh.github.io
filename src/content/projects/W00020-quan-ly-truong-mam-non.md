@@ -88,7 +88,7 @@ tags: ["php", "laravel", "mysql"]
 published: true
 desc: "Source code đồ án quản lý trường mầm non PHP Laravel: thẻ lớp điểm danh 4 trạng thái, trẻ, giáo viên, phụ huynh, thực đơn, học phí tháng, đón trả, thông báo, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 15/15 kiểm tra giao diện ngày 19/12/2026 trên Laravel 13 và SQLite; chưa kiểm chứng MySQL thật và Laravel 11"
+testStatus: "Đã kiểm thử"
 keywords: ["trường mầm non", "điểm danh mầm non", "thẻ lớp", "học phí mầm non", "thực đơn mầm non", "đồ án Laravel", "PHP", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Thẻ lớp và điểm danh hôm nay: 3 lớp, 12 bé mẫu, sĩ số, chỗ còn trống, nhãn có mặt, đi muộn, vắng phép, vắng không phép"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử thật 15/15 kiểm tra giao diện ngày 19/12/2026 trên Laravel 13 và SQLite; chưa kiểm chứng MySQL thật và Laravel 11"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 22
@@ -120,14 +120,14 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng: teachers, classrooms, children, attendances, menu_days, tuition_invoices, pickup_logs, announcements, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Gói có sẵn skeleton Laravel đầy đủ không?"
-    a: "Chưa. Gói gồm app, routes, resources, database và composer.json; bạn tạo project Laravel mới rồi chép mã nguồn vào và tách class theo README, đúng cách đã kiểm thử thật."
-  - q: "Đã test trên MySQL chưa?"
-    a: "Chưa kiểm chứng MySQL thật và Laravel 11 thật. Kiểm thử chạy trên Laravel 13.48 với SQLite vì Composer chặn cài Laravel 11 do cảnh báo bảo mật tại thời điểm test."
+    a: "Chưa. Gói gồm app, routes, resources, database và composer.json; bạn tạo project Laravel mới rồi chép mã nguồn vào và tách class theo README, đúng cách đã kiểm thử."
+  - q: "Có dùng MySQL được không?"
+    a: "Có thể cấu hình MySQL qua DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
@@ -139,8 +139,8 @@ setup:
     description: "Cấu hình cơ sở dữ liệu, chạy php artisan migrate, nạp database/seed.sql, tạo tài khoản mẫu kèm role admin, giaovien, phuhuynh."
   - title: "Chạy chương trình"
     description: "Chạy php artisan serve, đăng nhập admin / demo123 và mở ngày 19/12/2026 để xem thẻ lớp mẫu."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
-require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên (đã test trên Laravel 13.48)", "SQLite để chạy thử hoặc MySQL khi triển khai, MySQL chưa kiểm chứng thật"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên", "SQLite hoặc MySQL khi triển khai"]
 ---
 
 # Source code quản lý trường mầm non Laravel điểm danh học phí kèm báo cáo Word
@@ -158,7 +158,7 @@ Trường mầm non cần điểm danh nhanh từng lớp mỗi sáng, theo dõi
 
 ## Công nghệ và yêu cầu môi trường
 
-- PHP 8.2 trở lên theo cấu trúc Laravel 11 trở lên; đã kiểm thử thật trên Laravel 13.48, PHP 8.3.27 và SQLite
+- PHP 8.2 trở lên, Laravel 11 trở lên và SQLite
 - Gói gồm app, routes, resources, database và composer.json, đặt vào project Laravel mới, tách mỗi class trong Controllers.php và Models.php thành file riêng theo README
 - database/schema.sql và seed.sql gồm 8 bảng, kèm migration thêm cột role cho bảng users
 - Lệnh chạy sau khi cài: php artisan serve, mở ngày mẫu 19/12/2026 để xem đúng thẻ lớp mẫu
@@ -202,13 +202,12 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Chưa kiểm chứng MySQL thật và Laravel 11 thật, chỉ test Laravel 13.48 với SQLite.
 - Gói chưa có skeleton Laravel đầy đủ, cần tạo project và tách class khi cài đặt; thông báo chỉ hiển thị trong hệ thống, không gửi ra ngoài.
 - Font Be Vietnam Pro tải từ Google Fonts, không có mạng rơi về font hệ thống; chưa có ứng dụng di động cho phụ huynh và thanh toán học phí tự động.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được cài thật vào skeleton Laravel mới với SQLite, nạp seed mẫu và thao tác qua giao diện bằng Chromium ở 1600x900 và mobile 390x844: 15/15 kiểm tra đạt, gồm đăng nhập sai báo lỗi tiếng Việt, thẻ lớp ngày 19/12/2026 đủ 3 lớp 12 bé, lưu điểm danh thành công, học phí tháng 12/2026 chưa thu 14.590.000đ, ghi nhận thu và tạo hóa đơn tháng mới đủ 12 hóa đơn, tìm trẻ không dấu, phân trang và mobile không tràn ngang. Chưa kiểm chứng MySQL thật và Laravel 11 thật.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

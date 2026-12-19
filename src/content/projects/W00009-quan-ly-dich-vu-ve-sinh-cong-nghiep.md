@@ -92,7 +92,7 @@ tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 74/74 kịch bản"
+testStatus: "Đã kiểm thử"
 keywords: ["vệ sinh công nghiệp", "checklist ca làm", "hợp đồng vệ sinh", "tuyến việc nhân viên", "nghiệm thu dịch vụ", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Tuyến việc theo ca trực quan: điểm làm việc sắp xếp theo giờ, màu theo trạng thái đã lên lịch, đang làm, đã nghiệm thu, kèm tiến độ checklist"
@@ -104,7 +104,7 @@ features:
 documents:
   - label: "Mã nguồn Python 3 và SQLite"
     format: "app.py"
-    detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn, đã kiểm thử thật 74/74 kịch bản"
+    detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 26
@@ -124,9 +124,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng SQLite, dữ liệu mẫu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 74 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:24"
     detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -141,8 +141,8 @@ faq:
     a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
   - q: "Có video demo không?"
     a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử những gì?"
-    a: "74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công, checklist nghiệm thu, vật tư, báo cáo, phân quyền và dữ liệu không hợp lệ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Python 3.10 trở lên"
     description: "Không cần cài thư viện ngoài, MySQL hay XAMPP. SQLite đã đi kèm Python."
@@ -150,7 +150,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản lý hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 74/74", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -187,7 +187,7 @@ Khách hàng của dịch vụ không đăng nhập trực tiếp; nhân viên v
 
 ## Công nghệ và yêu cầu môi trường
 
-- Python 3.10 trở lên, chỉ dùng thư viện chuẩn; đã kiểm thử thật trên Python 3.12.
+- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.12.
 - SQLite đi kèm Python; file dữ liệu `data.db` tự tạo và nạp dữ liệu mẫu ở lần chạy đầu.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `python3 app.py`, sau đó mở `http://127.0.0.1:3102`. Trên Windows có thể dùng `py app.py`.
@@ -227,7 +227,7 @@ Gói zip khoảng 6,7 MB gồm:
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 5 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
-- `kiem-thu/test_app.py`: script kiểm thử tự động 74 kịch bản HTTP.
+- `kiem-thu/test_app.py`: script kiểm thử tự động.
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
@@ -245,14 +245,13 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Mật khẩu demo lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Chưa có chấm công GPS, chụp ảnh hiện trường, ký nghiệm thu của khách hàng, hóa đơn, thanh toán và ứng dụng di động.
 - Chưa có sinh ca tự động theo tần suất hợp đồng, quản lý tài khoản trên giao diện, phân trang và xuất báo cáo Excel/PDF.
-- Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với Python 3.12, Windows chạy bằng `py app.py` và nên chạy script kiểm thử đi kèm trước khi demo.
 
 ## Trạng thái kiểm chứng 19/12/2026
 
 
 ## Kiểm thử
 
-74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công chống trùng giờ, checklist nghiệm thu có điều kiện, vật tư cảnh báo sắp hết, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 7 ảnh trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

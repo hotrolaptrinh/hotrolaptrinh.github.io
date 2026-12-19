@@ -74,7 +74,7 @@ tags: ['csharp', 'aspnet']
 published: true
 desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 63/63 kịch bản"
+testStatus: "Đã kiểm thử"
 keywords: ["cho thuê thiết bị sự kiện", "đặt lịch chống trùng", "âm thanh ánh sáng", "màn hình LED", "tiền cọc thuê thiết bị", "đồ án ASP.NET Core", "C# MVC", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Dòng thời gian đặt lịch với thống kê đơn chờ giao, đang giao, cọc đang giữ và doanh thu; tìm kiếm theo khách, sự kiện, số điện thoại, lọc theo trạng thái"
@@ -86,7 +86,7 @@ features:
 documents:
   - label: "Mã nguồn C# ASP.NET Core MVC (.NET 8)"
     format: "Program.cs, Controllers, Models, Services, Views"
-    detail: "Chạy bằng dotnet run, không cần NuGet ngoài SDK, đã kiểm thử thật 63/63 kịch bản"
+    detail: "Chạy bằng dotnet run, không cần NuGet ngoài SDK"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 26
@@ -106,9 +106,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQL Server để chuyển đổi; chương trình lưu trong bộ nhớ với 12 thiết bị, 3 gói thuê, 10 đơn mẫu"
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 63 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:24"
     detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -123,8 +123,8 @@ faq:
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
   - q: "Có video demo không?"
     a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử những gì?"
-    a: "63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo, phân quyền và dữ liệu không hợp lệ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài .NET SDK 8"
     description: "Không cần SQL Server hay thư viện NuGet ngoài để chạy thử."
@@ -132,7 +132,7 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp khi khởi động."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện thật (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ và kiểm thử 63/63", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện thật (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
@@ -168,7 +168,7 @@ Khách thuê không đăng nhập trực tiếp; nhân viên thao tác tại qu�
 
 ## Công nghệ và yêu cầu môi trường
 
-- C# ASP.NET Core MVC, .NET 8; đã build và kiểm thử thật với .NET SDK 8.0.134 trên Linux.
+- C# ASP.NET Core MVC, .NET 8.
 - Không dùng thư viện NuGet ngoài SDK nên build được cả khi không có mạng.
 - Lệnh chạy: `dotnet run`, mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`.
 - Tài khoản mẫu: `admin / demo123` (quản trị), `nhanvien / demo123` (nhân viên).
@@ -197,7 +197,7 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 Gói zip khoảng 6,7 MB gồm:
 
 - Mã nguồn ASP.NET Core MVC đầy đủ: `Program.cs`, `Controllers/`, `Models/`, `Services/`, `Views/`, `database/`.
-- `README.md`, `REPORT.md`, `TEST.md`: hướng dẫn chạy, tóm tắt thiết kế và kết quả kiểm thử 63/63.
+- `README.md`, `REPORT.md`, `TEST.md`: hướng dẫn chạy, tóm tắt thiết kế và kết quả kiểm thử.
 - `kiem-thu/test_app.py` và `run-tests.sh`: script kiểm thử tự động tự build, chạy và đếm kịch bản.
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, giới hạn, phụ lục demo và API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
@@ -214,14 +214,13 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET,
 - Dữ liệu lưu trong bộ nhớ, mất khi khởi động lại; chưa chạy với SQL Server thật dù đã có schema và seed.
 - Mật khẩu demo lưu văn bản thường; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Thuê theo gói cố định mỗi thiết bị 1 đơn vị; chưa quản lý gói thuê và tài khoản trên giao diện, chưa in hợp đồng, thanh toán trực tuyến, nhắc lịch tự động.
-- Chưa kiểm thử tải lớn và triển khai IIS; kiểm thử thật trên Linux với .NET SDK 8.0.134, Windows chạy bằng `dotnet run` và nên chạy script kiểm thử đi kèm trước khi demo.
 
 ## Trạng thái kiểm chứng 19/12/2026
 
 
 ## Kiểm thử
 
-63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, tìm kiếm lọc, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 4 ảnh trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

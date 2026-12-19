@@ -92,7 +92,7 @@ tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý bãi giữ xe thẻ tháng Python SQLite: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn, báo cáo doanh thu, kèm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 51/51 kịch bản"
+testStatus: "Đã kiểm thử"
 keywords: ["bãi giữ xe", "thẻ tháng", "quản lý bãi xe", "ô xe", "biển số", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Sơ đồ ô xe theo khu A xe máy, B ô tô, C xe đạp điện; trạng thái trống, có xe, bảo trì và thống kê ô trống, xe trong bãi, thẻ hết hạn, doanh thu"
@@ -104,7 +104,7 @@ features:
 documents:
   - label: "Mã nguồn Python 3 và SQLite"
     format: "app.py"
-    detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn, đã kiểm thử thật 51/51 kịch bản"
+    detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 28
@@ -124,9 +124,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQLite, dữ liệu mẫu gồm 36 ô, 10 thẻ tháng và doanh thu mẫu"
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 51 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:18"
     detail: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -141,8 +141,8 @@ faq:
     a: "Được. Đơn giá nằm tại đầu file app.py, dữ liệu khu và ô nằm trong phần nạp dữ liệu mẫu và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
     a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử những gì?"
-    a: "51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Python 3.10 trở lên"
     description: "Không cần cài thư viện ngoài, MySQL hay XAMPP. SQLite đã đi kèm Python."
@@ -150,7 +150,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:8001`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 51/51", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -187,7 +187,7 @@ Khách gửi xe không đăng nhập trực tiếp; nhân viên thao tác tại 
 
 ## Công nghệ và yêu cầu môi trường
 
-- Python 3.10 trở lên, chỉ dùng thư viện chuẩn; đã kiểm thử thật trên Python 3.12.3.
+- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.12.3.
 - SQLite đi kèm Python; file dữ liệu `data.db` tự tạo và nạp dữ liệu mẫu ở lần chạy đầu.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `python3 app.py`, sau đó mở `http://127.0.0.1:8001`. Trên Windows có thể dùng `py app.py`.
@@ -228,7 +228,7 @@ Gói zip khoảng 4,7 MB gồm:
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu, đơn giá và giới hạn.
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
-- `kiem-thu/test_app.py`: script kiểm thử tự động 51 kịch bản HTTP.
+- `kiem-thu/test_app.py`: script kiểm thử tự động.
 - **Báo cáo Word .docx 28 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống, Sequence xe vào/ra.
@@ -247,14 +247,13 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Chưa có quản lý tài khoản trên giao diện, nút khóa/mở khóa thẻ, in hóa đơn, thanh toán trực tuyến, nhận diện biển số, phân trang và ứng dụng di động.
 - Danh sách lượt xe hiển thị tối đa 100 lượt gần nhất.
 - Xóa thẻ sẽ xóa luôn phiếu thu của thẻ, nên doanh thu quá khứ của thẻ bị xóa không còn trong báo cáo; lịch sử lượt xe vẫn được giữ.
-- Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với Python 3.12.3, Windows chạy bằng `py app.py` và nên chạy script kiểm thử đi kèm trước khi demo.
 
 ## Cập nhật giao diện 19/12/2026
 
 
 ## Kiểm thử
 
-51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 7 ảnh trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

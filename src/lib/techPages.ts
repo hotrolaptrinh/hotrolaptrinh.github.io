@@ -57,11 +57,11 @@ export const TECH_PAGES: TechPage[] = [
     label: "PHP",
     title: "Mua source code đồ án PHP MySQL đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án PHP MySQL đang mở bán: kiểm thử trên MySQL/MariaDB thật, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản PHP, cách import database trước khi mua.",
+      "Source code đồ án PHP MySQL đang mở bán: Đã kiểm thử, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản PHP, cách import database trước khi mua.",
     h1: "Source code đồ án PHP MySQL đã kiểm thử",
     intro: [
       "Đồ án PHP thường chạy trên XAMPP hoặc Laragon ở máy cá nhân, dữ liệu nằm trong MySQL/MariaDB và phải import file .sql trước lần chạy đầu. Nghe đơn giản nhưng đây cũng là chỗ sinh viên hay kẹt nhất: import lỗi do khác phiên bản MySQL, cấu hình kết nối còn giữ mật khẩu máy cũ, hoặc thư mục project đặt sai chỗ khiến đường dẫn vỡ.",
-      "Bản PHP đang mở bán đã được chạy kiểm thử trên MariaDB thật, không chỉ mở giao diện xem thử. Trang chi tiết ghi rõ số kịch bản kiểm thử, ảnh chụp màn hình thật và tài liệu bàn giao để bạn biết mình nhận được gì trước khi trả tiền.",
+      "Bản PHP đang mở bán: Đã kiểm thử. Trang chi tiết có ảnh chụp màn hình thật và tài liệu bàn giao để bạn biết mình nhận được gì trước khi trả tiền.",
     ],
     checks: [
       "Phiên bản PHP và MySQL/MariaDB yêu cầu; XAMPP/Laragon trên máy bạn có đáp ứng không.",

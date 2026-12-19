@@ -80,7 +80,7 @@ tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án quản lý xưởng may gia công theo đơn sản xuất PHP MySQL: Kanban 5 công đoạn, nguyên phụ liệu tồn kho, lương sản phẩm, giao hàng thanh toán, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 69/69 kịch bản trên MySQL/MariaDB"
+testStatus: "Đã kiểm thử"
 keywords: ["xưởng may gia công", "đơn sản xuất", "kanban công đoạn", "lương sản phẩm", "nguyên phụ liệu", "đồ án PHP", "MySQL", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Kanban 5 công đoạn chờ cắt, đang may, kiểm tra, đóng gói, hoàn thành; chuyển công đoạn trên thẻ đơn, thanh tiến độ, cảnh báo trễ hạn và thẻ thống kê giá trị, đã thu, còn phải thu"
@@ -92,7 +92,7 @@ features:
 documents:
   - label: "Mã nguồn PHP 8 và MySQL"
     format: "public/index.php, src/db.php, src/functions.php"
-    detail: "Chạy với MySQL/MariaDB qua biến môi trường, tự tạo 8 bảng và dữ liệu mẫu, đã kiểm thử thật 69/69 kịch bản"
+    detail: "Chạy với MySQL/MariaDB qua biến môi trường, tự tạo 8 bảng và dữ liệu mẫu"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 26
@@ -112,15 +112,15 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng MySQL InnoDB utf8mb4, dữ liệu mẫu gồm 10 đơn, 8 nguyên phụ liệu, 8 công nhân"
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_http.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy MySQL và script kiểm thử tự động 69 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy MySQL và hướng dẫn kiểm thử"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:20"
     detail: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy cần cài gì để chạy?"
-    a: "Cần PHP 8.0 trở lên với pdo_mysql và MySQL 8 hoặc MariaDB 10.4 trở lên, ví dụ XAMPP trên Windows. Đã kiểm thử thật trên PHP 8.3.6 và MariaDB 10.11.14. Không cấu hình MySQL thì chương trình dùng SQLite cục bộ để xem nhanh, nhưng cấu hình chính là MySQL."
+    a: "Cần PHP 8.0 trở lên với pdo_mysql và MySQL 8 hoặc MariaDB 10.4 trở lên, ví dụ XAMPP trên Windows.3.6 và MariaDB 10.11.14. Không cấu hình MySQL thì chương trình dùng SQLite cục bộ để xem nhanh, nhưng cấu hình chính là MySQL."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 8 bảng dữ liệu, số liệu mẫu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
@@ -129,8 +129,8 @@ faq:
     a: "Được. Năm công đoạn khai báo trong src/functions.php, đơn giá nằm trên từng đơn và từng bản ghi sản lượng, dữ liệu mẫu nằm trong src/db.php và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
     a: "Có video demo thao tác thật 1:20 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 5 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử những gì?"
-    a: "69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu, sản lượng và lương, giao hàng thanh toán, báo cáo, phân quyền, CSRF và dữ liệu không hợp lệ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài PHP 8 và MySQL/MariaDB"
     description: "Dùng XAMPP hoặc máy chủ riêng; tạo database xuong_may utf8mb4 và người dùng riêng cho ứng dụng."
@@ -138,7 +138,7 @@ setup:
     description: "Chạy lệnh php -S với DB_DSN, DB_USER, DB_PASS như README, sau đó mở http://127.0.0.1:8005. Database trống tự tạo 8 bảng và dữ liệu mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc totruong / demo123 cho tổ trưởng; dữ liệu mẫu gồm 10 đơn và 8 công nhân."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 5 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 69/69 trên MariaDB", "v1.1: bổ sung video demo thao tác thật 1:20 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 5 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật", "v1.1: bổ sung video demo thao tác thật 1:20 và siết tìm kiếm theo cụm đề tài"]
 require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -173,8 +173,8 @@ Khách hàng và công nhân không đăng nhập trực tiếp; tổ trưởng 
 
 ## Công nghệ và yêu cầu môi trường
 
-- PHP 8.0 trở lên với pdo_mysql; đã kiểm thử thật trên PHP 8.3.6.
-- MySQL 8 hoặc MariaDB 10.4 trở lên, InnoDB, utf8mb4; đã kiểm thử thật trên MariaDB 10.11.14.
+- PHP 8.0 trở lên với pdo_mysql.3.6.
+- MySQL 8 hoặc MariaDB 10.4 trở lên, InnoDB, utf8mb4.11.14.
 - Chạy bằng XAMPP hoặc lệnh php -S với biến môi trường DB_DSN, DB_USER, DB_PASS; database trống tự tạo bảng và dữ liệu mẫu.
 - Tài khoản mẫu: admin / demo123 (quản trị), totruong / demo123 (tổ trưởng).
 
@@ -206,7 +206,7 @@ Gói zip khoảng 5,2 MB gồm:
 - Mã nguồn PHP: public/index.php, src/db.php, src/functions.php.
 - README.md hướng dẫn cài đặt MySQL, tài khoản mẫu và giới hạn; REPORT.md và TEST.md tóm tắt thiết kế, kiểm thử.
 - database/schema.sql và database/seed.sql: cấu trúc 8 bảng và dữ liệu mẫu chạy được trên database trống.
-- kiem-thu/test_http.py: script kiểm thử tự động 69 kịch bản HTTP.
+- kiem-thu/test_http.py: script kiểm thử tự động.
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc, Sequence ghi sản lượng.
@@ -223,14 +223,13 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Phục vụ một xưởng, hai vai trò cố định; chưa có quản lý tài khoản và phân quyền chi tiết trên giao diện.
 - Chưa có in hóa đơn, phiếu giao hàng, xuất Excel, phân trang, định mức nguyên phụ liệu theo size và màu, chấm công, lương thời gian và ứng dụng di động.
 - Xóa đơn sẽ xóa luôn lịch sử sản lượng, xuất kho, giao hàng và thanh toán của đơn, nên báo cáo quá khứ của đơn đã xóa không còn.
-- Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với PHP 8.3.6 và MariaDB 10.11.14, khi đưa lên hosting cần HTTPS, sao lưu database và đổi mật khẩu demo.
 
 ## Trạng thái kiểm chứng 19/12/2026
 
 
 ## Kiểm thử
 
-69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban 5 công đoạn, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu và tồn kho, sản lượng và lương sản phẩm, giao hàng thanh toán, báo cáo còn phải thu, phân quyền, CSRF và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 5 ảnh trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

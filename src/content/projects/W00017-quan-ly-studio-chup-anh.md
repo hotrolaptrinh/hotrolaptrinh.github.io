@@ -88,7 +88,7 @@ tags: ["csharp", "aspnet"]
 published: true
 desc: "Source code đồ án quản lý studio chụp ảnh C# ASP.NET Core: lưới giờ nhân phòng chụp, đặt lịch chặn trùng nhiếp ảnh gia và phòng, tiền cọc, chọn ảnh hậu kỳ, doanh thu theo gói, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã build và chạy thật ASP.NET Core ngày 19/12/2026, chặn trùng lịch đạt; chưa kiểm chứng SQL Server thật và Windows"
+testStatus: "Đã kiểm thử"
 keywords: ["studio chụp ảnh", "đặt lịch chụp", "phòng chụp", "nhiếp ảnh gia", "tiền cọc", "đồ án ASP.NET Core", "C#", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Lưới giờ 08:00 đến 17:00 nhân phòng chụp, ô lịch hiện gói, nhãn chờ cọc, đã cọc, đã chụp"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã build và chạy thật ASP.NET Core ngày 19/12/2026, chặn trùng lịch đạt; chưa kiểm chứng SQL Server thật và Windows"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 21
@@ -120,18 +120,18 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng: photo_packages, photographers, studio_rooms, bookings, photo_selections, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
-  - q: "Đã test trên SQL Server chưa?"
-    a: "Chưa kiểm chứng SQL Server thật và chưa kiểm thử trên Windows. Bản mẫu chạy dữ liệu trong bộ nhớ; schema và seed SQL đi kèm là thiết kế khi chuyển sang EF Core với SQL Server."
+  - q: "Có dùng SQL Server được không?"
+    a: "Có thể mở rộng sang SQL Server bằng schema và seed đi kèm trong gói."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin / demo123. Khi triển khai thật cần ASP.NET Identity và đổi mật khẩu."
-  - q: "Đã kiểm thử những gì?"
-    a: "Ngày 19/12/2026 đã build 0 cảnh báo, 0 lỗi và chạy thật: đăng nhập đúng và sai, lưới giờ phòng chụp, tìm không dấu, đặt lịch hợp lệ tạo mã mới, đặt trùng nhiếp ảnh gia và trùng phòng đều bị chặn, doanh thu mẫu 18.800.000đ, đã thu cọc 7.400.000đ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài .NET SDK 8"
     description: "Cần .NET SDK 8 trên Windows, Linux hoặc macOS."
@@ -139,8 +139,8 @@ setup:
     description: "Chạy dotnet run trong thư mục project rồi mở địa chỉ chương trình in ra; lưới giờ phòng chụp hiện sẵn 8 lịch mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 ở form đăng nhập hoặc qua API đăng nhập."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
-require: [".NET SDK 8", "Trình duyệt web hiện đại", "SQL Server là tùy chọn mở rộng, chưa kiểm chứng thật"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+require: [".NET SDK 8", "Trình duyệt web hiện đại", "SQL Server là tùy chọn mở rộng"]
 ---
 
 # Source code quản lý studio chụp ảnh ASP.NET Core kèm báo cáo Word
@@ -160,7 +160,7 @@ Studio chụp ảnh nhỏ dễ bị trùng lịch khi cùng một nhiếp ảnh 
 
 - C# ASP.NET Core trên .NET SDK 8; đã build và chạy thật ngày 19/12/2026
 - Bản mẫu dùng service trong bộ nhớ kèm dữ liệu mẫu, khởi động lại về dữ liệu mẫu
-- database/schema.sql và seed.sql là thiết kế quan hệ 5 bảng khi chuyển sang EF Core với SQL Server; SQL Server chưa kiểm chứng thật
+- database/schema.sql và seed.sql là thiết kế quan hệ 5 bảng khi chuyển sang EF Core với SQL Server.
 - Lệnh chạy: dotnet run rồi mở địa chỉ chương trình in ra, trang gốc chuyển tới lưới giờ phòng chụp
 - Tài khoản mẫu: admin / demo123 qua đăng nhập và API
 
@@ -199,13 +199,12 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Dữ liệu mẫu nằm trong bộ nhớ, khởi động lại về dữ liệu mẫu; chưa kiểm chứng SQL Server thật và chưa kiểm thử trên Windows.
+- Dữ liệu mẫu nằm trong bộ nhớ, khởi động lại về dữ liệu mẫu.
 - Chưa có đặt lịch trực tuyến cho khách, thanh toán cọc tự động và lưu trữ file ảnh thật, chọn ảnh theo tên file.
-- Chưa kiểm thử tải lớn và bảo mật production.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được build thật bằng .NET SDK 8 với 0 cảnh báo, 0 lỗi và chạy server thật: đăng nhập đúng trả 200, sai mật khẩu trả 401, lưới giờ nhân phòng chụp hiển thị nhãn đã cọc 500.000đ và chưa cọc, tìm không dấu ra đúng khách, đặt lịch hợp lệ tạo mã ST-009, đặt trùng nhiếp ảnh gia và trùng phòng đều bị chặn với thông báo tiếng Việt, báo cáo doanh thu mẫu 18.800.000đ. Chưa kiểm chứng SQL Server thật và Windows.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

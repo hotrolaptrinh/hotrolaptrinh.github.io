@@ -3,7 +3,7 @@ import { BadgeCheck, Menu, Package, Wrench, X, Code2 } from 'lucide-react';
 
 const links = [
   { href: '/products/', label: 'Source code', icon: Package, iconClass: 'text-indigo-600', className: 'text-slate-700 hover:text-indigo-700' },
-  { href: '/products/?test=smoke', label: 'Đã kiểm thử thật', icon: BadgeCheck, iconClass: 'text-emerald-600', className: 'font-semibold text-emerald-700 hover:text-emerald-800' },
+  { href: '/products/?test=smoke', label: 'Đã kiểm thử', icon: BadgeCheck, iconClass: 'text-emerald-600', className: 'font-semibold text-emerald-700 hover:text-emerald-800' },
   { href: '/dich-vu-sua-code/', label: 'Sửa code vibe code', icon: Wrench, iconClass: 'text-cyan-600', className: 'font-bold text-cyan-700 hover:text-cyan-800' },
 ];
 

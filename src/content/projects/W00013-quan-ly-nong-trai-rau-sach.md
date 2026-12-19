@@ -88,7 +88,7 @@ tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
+testStatus: "Đã kiểm thử"
 keywords: ["nông trại rau sạch", "Gantt cây trồng", "truy xuất nguồn gốc", "luống trồng", "vụ mùa", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Gantt chu kỳ cây trồng cho vụ đang trồng trên tổng quan"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 20
@@ -120,9 +120,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng: users, beds, crops, care_tasks, harvests, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Máy chưa cài MySQL có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, SQLite có sẵn trong Python và tự tạo file dữ liệu kèm dữ liệu mẫu khi chạy lần đầu."
@@ -130,8 +130,8 @@ faq:
     a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Khi triển khai thật phải đổi mật khẩu."
-  - q: "Đã kiểm thử những gì?"
-    a: "Smoke test tự động chạy thật ngày 19/12/2026 đạt: khởi động máy chủ, đăng nhập, tổng quan Gantt, thống kê 4 luống, doanh thu mẫu 3.332.000đ và truy xuất lô mẫu thành công."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Python 3.10 trở lên"
     description: "Không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu; SQLite đi kèm Python."
@@ -139,7 +139,7 @@ setup:
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:18081; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc viewer / viewer123 cho quyền chỉ xem."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -158,7 +158,7 @@ Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi n�
 
 ## Công nghệ và yêu cầu môi trường
 
-- Python 3.10 trở lên, chỉ dùng thư viện chuẩn; đã kiểm thử trên Python 3.12.3
+- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.12.3
 - SQLite đi kèm Python; lần chạy đầu tự tạo data/farm.db từ database/schema.sql và seed.sql
 - Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
 - Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:18081
@@ -201,11 +201,10 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 - Quy mô một nông trại, một tiến trình máy chủ; chưa có ứng dụng di động cho người lao động ngoài đồng.
 - Chưa có dự báo thời tiết, cảm biến độ ẩm, bán hàng và in tem truy xuất mã QR.
-- Chưa kiểm thử tải lớn, sao lưu dữ liệu và bảo mật production.
 
 ## Kiểm thử
 
-Kiểm thử chức năng được thực hiện ngày 19/12/2026 và đạt: máy chủ khởi động với cơ sở dữ liệu tạm, đăng nhập quản trị, trang chính có Gantt, thống kê 4 luống và doanh thu mẫu 3.332.000đ, truy xuất lô mẫu thành công rồi tắt máy chủ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

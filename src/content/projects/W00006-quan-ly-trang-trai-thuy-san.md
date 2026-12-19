@@ -86,7 +86,7 @@ tags: ['java', 'spring-boot']
 published: true
 desc: "Source code đồ án quản lý trang trại thủy sản Java Spring Boot: thẻ ao nuôi, thả giống, cho ăn, thu hoạch, biểu đồ chất lượng nước, cảnh báo oxy pH amoniac, báo cáo chi phí doanh thu, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 58/58 kịch bản"
+testStatus: "Đã kiểm thử"
 keywords: ["trang trại thủy sản", "ao nuôi", "chất lượng nước", "oxy hòa tan", "cảnh báo ao nuôi", "đồ án Java", "Spring Boot", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Thẻ ao nuôi trực quan: loài nuôi, diện tích, trạng thái, đã thả, thức ăn, thu hoạch, chi phí, doanh thu, chỉ số nước mới nhất và cảnh báo ngay trên thẻ"
@@ -98,7 +98,7 @@ features:
 documents:
   - label: "Mã nguồn Java Spring Boot"
     format: "pom.xml và src/"
-    detail: "Spring Boot 3.3.5, Thymeleaf, kiến trúc controller service repository, đã kiểm thử thật 58/58 kịch bản"
+    detail: "Spring Boot 3.3.5, Thymeleaf, kiến trúc controller service repository"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 27
@@ -118,9 +118,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng, dữ liệu mẫu gồm 8 ao, chuỗi nước 7 ngày, chi phí và doanh thu mẫu"
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 58 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:19"
     detail: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -135,8 +135,8 @@ faq:
     a: "Được. Ngưỡng oxy, pH, amoniac, nhiệt độ nằm trong hàm alertsFor của PondService, dữ liệu mẫu 8 ao nằm trong PondRepository và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
     a: "Có video demo thao tác thật 1:19 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 6 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử những gì?"
-    a: "58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài JDK 17 trở lên và Maven"
     description: "Không cần MySQL hay XAMPP để chạy thử. Lần build đầu cần mạng để tải thư viện Spring Boot từ Maven Central."
@@ -144,7 +144,7 @@ setup:
     description: "Chạy `mvn spring-boot:run` tại thư mục chứa pom.xml, sau đó mở `http://127.0.0.1:8004`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc kysu / demo123 cho kỹ thuật viên; dữ liệu mẫu 8 ao nạp sẵn."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 6 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 58/58", "v1.1: bổ sung video demo thao tác thật 1:19 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 6 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ", "v1.1: bổ sung video demo thao tác thật 1:19 và siết tìm kiếm theo cụm đề tài"]
 require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -181,7 +181,7 @@ Trang trại thủy sản quy mô nhỏ và vừa thường ghi chép bằng s�
 
 ## Công nghệ và yêu cầu môi trường
 
-- Java 17 trở lên, Spring Boot 3.3.5, Maven 3.8 trở lên, Thymeleaf; đã kiểm thử thật trên OpenJDK 21, Linux.
+- Java 17 trở lên, Spring Boot 3.3.5, Maven 3.8 trở lên, Thymeleaf.
 - Chương trình dùng repository trong bộ nhớ với dữ liệu mẫu, không cần MySQL hay XAMPP; khởi động lại chương trình sẽ trở về dữ liệu mẫu.
 - Lần build đầu cần mạng để Maven tải thư viện từ Maven Central, các lần sau dùng cache cục bộ.
 - Lệnh chạy: `mvn spring-boot:run`, sau đó mở `http://127.0.0.1:8004`.
@@ -222,7 +222,7 @@ Gói zip khoảng 6,4 MB gồm:
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
-- `kiem-thu/test_app.py`: script kiểm thử tự động 58 kịch bản HTTP.
+- `kiem-thu/test_app.py`: script kiểm thử tự động.
 - **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo và danh mục API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc, Sequence đo nước.
@@ -241,14 +241,13 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, lập t
 - Ngưỡng cảnh báo dùng chung cho mọi loài nuôi, là giá trị tham khảo cần hiệu chỉnh theo thực tế.
 - Chưa có cảm biến đo nước tự động, thông báo qua điện thoại, quản lý thuốc và hóa chất, lịch cho ăn theo giai đoạn, hệ số thức ăn FCR chi tiết, in báo cáo, xuất Excel, quản lý tài khoản trên giao diện và ứng dụng di động.
 - Chi phí báo cáo gồm giống và thức ăn, chưa gồm điện, nhân công, thuốc và khấu hao.
-- Chưa kiểm thử tải lớn, MySQL thật và triển khai máy chủ thật; kiểm thử thật trên Linux với OpenJDK 21, máy Windows cần cài JDK và Maven rồi chạy theo README.
 
 ## Trạng thái kiểm chứng 19/12/2026
 
 
 ## Kiểm thử
 
-58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo 4 ngưỡng, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 6 ảnh trên trang này. Gói zip đã giải nén sạch, build và chạy kiểm thử lại đạt 58/58.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

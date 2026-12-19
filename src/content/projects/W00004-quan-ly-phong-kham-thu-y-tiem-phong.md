@@ -92,7 +92,7 @@ tags: ['nodejs', 'javascript']
 published: true
 desc: "Source code đồ án quản lý phòng khám thú y và lịch tiêm phòng Node.js: lịch tuần, đặt lịch chặn trùng giờ bác sĩ, thú cưng, chủ nuôi, tồn kho vắc xin, nhắc tiêm 30 ngày, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 64/64 kịch bản"
+testStatus: "Đã kiểm thử"
 keywords: ["phòng khám thú y", "tiêm phòng thú cưng", "lịch khám thú y", "quản lý thú cưng", "vắc xin", "nhắc tiêm", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Lịch tuần 7 ngày, chuyển tuần trước/sau, đặt lịch khám, tiêm phòng, tái khám; chặn trùng giờ của cùng bác sĩ và cập nhật Đã khám, Hủy"
@@ -104,7 +104,7 @@ features:
 documents:
   - label: "Mã nguồn Node.js"
     format: "server.js"
-    detail: "Chạy bằng một lệnh, không dependency, đã kiểm thử thật 64/64 kịch bản"
+    detail: "Chạy bằng một lệnh, không dependency"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 27
@@ -124,9 +124,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng quan hệ tương đương, dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 vắc xin, 14 lịch hẹn, 9 mũi tiêm"
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và tests/test_api.js"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 64 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:18"
     detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -141,8 +141,8 @@ faq:
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
     a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử những gì?"
-    a: "64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install, MySQL hay XAMPP. Chương trình chỉ dùng module có sẵn của Node.js."
@@ -150,7 +150,7 @@ setup:
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc bacsi / demo123 cho bác sĩ; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 64/64", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -186,7 +186,7 @@ Chủ nuôi không đăng nhập trực tiếp; nhân viên phòng khám gọi n
 
 ## Công nghệ và yêu cầu môi trường
 
-- Node.js 18 trở lên, chỉ dùng module có sẵn; đã kiểm thử thật trên Node.js v24.22.1, không cần `npm install`.
+- Node.js 18 trở lên, chỉ dùng module có sẵn.js v24.22.1, không cần `npm install`.
 - Dữ liệu chạy thật lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; chương trình không chạy SQLite trực tiếp.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `node server.js`, sau đó mở `http://127.0.0.1:8002`.
@@ -227,7 +227,7 @@ Gói zip gồm:
 - `source/README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
 - `source/REPORT.md` và `source/TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `source/database/schema.sql` và `source/database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
-- `tests/test_api.js`: script kiểm thử tự động 64 kịch bản HTTP.
+- `tests/test_api.js`: script kiểm thử tự động.
 - **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
@@ -247,14 +247,13 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Chưa có hóa đơn/thanh toán, bệnh án chi tiết, đặt lịch trực tuyến cho chủ nuôi, gửi SMS/Zalo tự động, in phiếu tiêm và ứng dụng di động.
 - Chưa có quản lý tài khoản trên giao diện; sửa/xóa chủ nuôi và vắc xin trên giao diện chưa có, thêm loại vắc xin mới hiện qua API.
 - Lịch sử tiêm hiển thị 10 mũi gần nhất; danh sách thú cưng chưa phân trang.
-- Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với Node.js v24.22.1, Windows chạy bằng `node server.js` và nên chạy script kiểm thử đi kèm trước khi demo.
 
 ## Trạng thái kiểm chứng 19/12/2026
 
 
 ## Kiểm thử
 
-64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 7 ảnh trên trang này.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

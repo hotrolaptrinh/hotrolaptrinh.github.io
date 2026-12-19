@@ -251,7 +251,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 </p>
                 <div className={`mb-6 rounded-2xl border p-4 leading-relaxed ${statusKind === 'smoke' ? 'border-emerald-200 bg-emerald-50 text-emerald-950' : statusKind === 'untested' ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-slate-300 bg-slate-50 text-slate-800'}`} role="note">
                   <p className="font-bold">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
-                  <p className="mt-1 text-sm leading-6">{statusKind === 'smoke' ? 'Bản code đã được chạy thật qua đăng nhập và các luồng chính trước khi đăng bán. Vẫn nên xem yêu cầu môi trường và danh sách tài liệu bàn giao bên dưới trước khi mua.' : statusKind === 'untested' ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.' : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}</p>
+                  <p className="mt-1 text-sm leading-6">{statusKind === 'smoke' ? 'Đã kiểm thử.' : statusKind === 'untested' ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.' : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}</p>
                 </div>
                 <div className="mb-6">
                   <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Công nghệ sử dụng</h2>

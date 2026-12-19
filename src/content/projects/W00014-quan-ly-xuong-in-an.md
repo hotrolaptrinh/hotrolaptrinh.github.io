@@ -88,7 +88,7 @@ tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
+testStatus: "Đã kiểm thử"
 keywords: ["xưởng in ấn", "đơn in", "báo giá in", "pipeline sản xuất", "kho giấy", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Pipeline đơn in 6 công đoạn: đơn mới, chờ duyệt file, đang in, gia công, chờ giao, hoàn thành"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử chức năng đạt ngày 19/12/2026"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 21
@@ -120,9 +120,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng: users, customers, printers, materials, print_orders, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Báo giá tự động tính thế nào?"
     a: "Theo khổ giấy A6 đến A0, số lượng, màu in, mặt in và loại giấy, có chiết khấu số lượng lớn. Ví dụ đã kiểm thử: khổ A5 số lượng 2.000 cho đơn giá 1.000đ và tổng 2.000.000đ."
@@ -130,8 +130,8 @@ faq:
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Khi triển khai thật phải đổi mật khẩu."
-  - q: "Đã kiểm thử những gì?"
-    a: "Smoke test chạy thật ngày 19/12/2026 đạt: đăng nhập, pipeline đơn in, báo giá A5 nhân 2.000 bằng 2.000.000đ, thống kê 9 đơn và doanh thu mẫu 25.090.000đ."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install vì chương trình không dùng thư viện ngoài."
@@ -139,7 +139,7 @@ setup:
     description: "Chạy node server.js rồi mở http://127.0.0.1:18082; dữ liệu mẫu tự nạp ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc viewer / viewer123 cho quyền chỉ xem."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -200,12 +200,11 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 ## Phạm vi chức năng và lưu ý triển khai
 
 - File thiết kế chỉ lưu tên file và ghi chú, không tải lên hay lưu file thật.
-- Dữ liệu chạy lưu file JSON, chưa kiểm thử nhiều người ghi đồng thời; schema SQL đi kèm để chuyển sang MySQL hoặc PostgreSQL.
 - Chưa có đặt in trực tuyến, thanh toán và thông báo khách hàng tự động.
 
 ## Kiểm thử
 
-Kiểm thử chức năng được thực hiện ngày 19/12/2026 và đạt: đăng nhập quản trị, pipeline đơn in hiển thị, báo giá khổ A5 số lượng 2.000 cho tổng 2.000.000đ, thống kê 9 đơn với doanh thu mẫu 25.090.000đ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh, gồm cả trạng thái tìm kiếm không kết quả.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

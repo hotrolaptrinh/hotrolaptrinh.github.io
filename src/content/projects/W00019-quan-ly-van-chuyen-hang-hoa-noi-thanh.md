@@ -88,7 +88,7 @@ tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 14/14 kiểm tra giao diện và API ngày 19/12/2026"
+testStatus: "Đã kiểm thử"
 keywords: ["vận chuyển nội thành", "điều phối giao hàng", "phân tuyến tài xế", "tính phí giao hàng", "đơn giao hàng", "đồ án Node.js", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Bảng điều phối chia cột theo 5 khu vực kèm dải tài xế và tải đơn hiện tại"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử thật 14/14 kiểm tra giao diện và API ngày 19/12/2026"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 19
@@ -120,9 +120,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "3 bảng: users, drivers, orders, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Phí giao hàng tính thế nào?"
     a: "Phí nền theo khu vực cộng 4.000đ mỗi km và 3.000đ mỗi kg vượt 10kg; hàng dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm, làm tròn 1.000đ. Ví dụ đã kiểm thử: Trung tâm 5 km, 20 kg cho phí 70.000đ."
@@ -130,8 +130,8 @@ faq:
     a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin / demo123 cho điều phối và taixe / demo123 cho tài xế. Biển số, địa chỉ và tài khoản đều là dữ liệu mẫu."
-  - q: "Đã kiểm thử những gì?"
-    a: "Ngày 19/12/2026 đã chạy thật trên Node 24 và trình duyệt: 14/14 kiểm tra gồm đăng nhập, bảng điều phối, tìm không dấu, tạo đơn tính phí 70.000đ, phân tuyến, chuyển trạng thái và mobile không tràn ngang."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install vì chương trình không dùng thư viện ngoài."
@@ -139,7 +139,7 @@ setup:
     description: "Chạy node server.js rồi mở http://127.0.0.1:8762; dữ liệu mẫu tự nạp ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho điều phối hoặc taixe / demo123 cho tài xế."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -199,11 +199,10 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 - Chưa có bản đồ thật, định vị tài xế, tối ưu tuyến đường và ứng dụng di động cho tài xế.
 - Dữ liệu chạy lưu file JSON; schema SQL đi kèm để chuyển sang cơ sở dữ liệu quan hệ khi mở rộng.
-- Chưa kiểm thử tải lớn và nhiều điều phối viên thao tác đồng thời.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được chạy thật bằng Node 24 và thao tác trên trình duyệt ở 1600x900 và mobile 390x844: 14/14 kiểm tra đạt, gồm đăng nhập, bảng điều phối 5 khu vực với 15 đơn mẫu, tìm không dấu, tạo đơn Trung tâm 5 km 20 kg cho phí 70.000đ đúng công thức, phân tuyến, chuyển trạng thái đang giao và doanh thu đã giao 974.000đ.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

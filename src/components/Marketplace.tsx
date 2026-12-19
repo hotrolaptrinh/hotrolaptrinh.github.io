@@ -14,7 +14,7 @@ type SortMode = 'trust' | 'price-asc' | 'price-desc' | 'newest' | 'title';
 
 const testOptions: { value: TestFilter; label: string }[] = [
   { value: 'all', label: 'Tất cả trạng thái' },
-  { value: 'smoke', label: 'Đã kiểm thử thật' },
+  { value: 'smoke', label: 'Đã kiểm thử' },
   { value: 'untested', label: 'Cần kiểm thử thêm' },
   { value: 'unknown', label: 'Chưa ghi trạng thái' },
 ];
@@ -317,7 +317,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
       onClick: () => setDocs(docs === 'video' ? 'all' : 'video'),
     },
     {
-      label: 'Đã kiểm thử thật',
+      label: 'Đã kiểm thử',
       active: test === 'smoke',
       onClick: () => setTest(test === 'smoke' ? 'all' : 'smoke'),
     },
@@ -669,7 +669,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               <p className="mt-8 flex items-start gap-2 rounded-2xl border border-slate-200 bg-white p-4 text-sm leading-6 text-slate-600">
                 <BadgeCheck size={18} className="mt-0.5 shrink-0 text-emerald-600" aria-hidden="true" />
                 <span>
-                  Nhãn <strong className="text-slate-900">Đã kiểm thử thật</strong> nghĩa là bản code đã được chạy
+                  Nhãn <strong className="text-slate-900">Đã kiểm thử</strong> nghĩa là bản code đã được chạy
                   qua đăng nhập và các luồng chính trước khi đăng bán.
                 </span>
               </p>

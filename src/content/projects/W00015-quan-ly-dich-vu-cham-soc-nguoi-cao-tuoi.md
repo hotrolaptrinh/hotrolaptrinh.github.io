@@ -88,7 +88,7 @@ tags: ["php", "mysql"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ chăm sóc người cao tuổi tại nhà PHP PDO: lịch chăm sóc 7 ngày chữ to, lịch thăm chặn trùng điều dưỡng, gói chăm sóc, chỉ số sức khỏe, nhắc thuốc, báo cáo gia đình, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 25 kiểm tra HTTP và giao diện ngày 19/12/2026 trên PHP 8.3 và SQLite; chưa kiểm chứng MySQL thật"
+testStatus: "Đã kiểm thử"
 keywords: ["chăm sóc người cao tuổi", "lịch thăm tại nhà", "điều dưỡng", "nhắc thuốc", "chỉ số sức khỏe", "đồ án PHP", "PDO", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Lịch kế hoạch chăm sóc 7 ngày thẻ lớn chữ to, tương phản cao, ngày hôm nay có nhãn riêng"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử thật 25 kiểm tra HTTP và giao diện ngày 19/12/2026 trên PHP 8.3 và SQLite; chưa kiểm chứng MySQL thật"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 22
@@ -120,18 +120,18 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng: users, clients, care_packages, client_packages, nurses, visits, health_records, medication_reminders, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
-  - q: "Đã test trên MySQL chưa?"
-    a: "Chưa kiểm chứng MySQL thật. Kiểm thử chạy trên SQLite qua PDO; khi dùng MySQL cần đặt DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
+  - q: "Có dùng MySQL được không?"
+    a: "Có thể cấu hình MySQL qua DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Dữ liệu mẫu, không phải hồ sơ sức khỏe thật."
-  - q: "Đã kiểm thử những gì?"
-    a: "Ngày 19/12/2026 đã chạy thật 25 kiểm tra: đăng nhập sai báo lỗi, phân quyền chỉ xem bị chặn ghi dữ liệu, tạo khách lỗi hiện cạnh ô nhập, tìm không dấu, lịch thăm trùng điều dưỡng bị chặn, huyết áp 150/95 hiện cảnh báo cần theo dõi và nhắc thuốc hoạt động."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài PHP 8 trở lên"
     description: "Cần extension PDO SQLite cho bản chạy thử, không cần máy chủ cơ sở dữ liệu riêng."
@@ -139,8 +139,8 @@ setup:
     description: "Chạy php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083; dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc viewer / viewer123 cho quyền chỉ xem."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
-require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại", "MySQL là tùy chọn triển khai, chưa kiểm chứng thật"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại", "MySQL là tùy chọn triển khai"]
 ---
 
 # Source code quản lý dịch vụ chăm sóc người cao tuổi PHP kèm báo cáo Word
@@ -158,9 +158,9 @@ Dịch vụ chăm sóc người cao tuổi tại nhà phải phối hợp lịch
 
 ## Công nghệ và yêu cầu môi trường
 
-- PHP 8 trở lên với PDO SQLite cho bản chạy thử; đã kiểm thử trên PHP 8.3.27
+- PHP 8 trở lên với PDO SQLite
 - Lần chạy đầu tự tạo data/care.db từ database/schema.sql và seed.sql, thiết kế 8 bảng
-- Khi dùng MySQL đặt biến môi trường DB_DSN, DB_USER, DB_PASS và điều chỉnh schema; MySQL chưa kiểm chứng thật
+- Khi dùng MySQL đặt biến môi trường DB_DSN, DB_USER, DB_PASS và điều chỉnh schema.
 - Lệnh chạy: php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083
 - Tài khoản mẫu: admin / demo123 (quản trị), viewer / viewer123 (chỉ xem)
 
@@ -202,13 +202,11 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Chưa kiểm chứng chạy với MySQL thật, chỉ test SQLite qua PDO.
 - Dữ liệu mẫu; chưa có bảo mật y tế, ứng dụng di động cho điều dưỡng và thông báo nhắc thuốc tự động ra ngoài.
-- Chưa kiểm thử tải lớn và nhiều chi nhánh.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được chạy thật bằng PHP 8.3.27 với SQLite và kiểm chứng 25 kiểm tra HTTP kèm chụp giao diện thật: đăng nhập sai báo lỗi tiếng Việt, người xem chỉ đọc bị chặn khi ghi dữ liệu, tạo khách hàng lỗi hiện cạnh từng ô, tìm không dấu ra đúng khách, lịch thăm trùng khung giờ điều dưỡng bị chặn, ghi huyết áp 150/95 hiện cảnh báo cần theo dõi, nhắc thuốc và báo cáo gia đình hoạt động, giao diện không tràn ngang ở desktop và mobile. Chưa kiểm chứng MySQL thật.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

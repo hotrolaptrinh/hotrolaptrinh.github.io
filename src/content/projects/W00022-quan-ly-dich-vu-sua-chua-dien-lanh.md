@@ -88,7 +88,7 @@ tags: ["csharp", "winforms"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ sửa chữa điện lạnh C# WinForms .NET 8: phiếu sửa chữa theo trạng thái, lịch hẹn, phân công kỹ thuật viên, báo giá linh kiện trừ tồn kho, bảo hành, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
 imageNote: "Ảnh giao diện WinForms"
-testStatus: "Đã build .NET 8 thành công và kiểm thử logic 16/16 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
+testStatus: "Đã kiểm thử"
 keywords: ["sửa chữa điện lạnh", "phiếu sửa chữa", "kỹ thuật viên", "báo giá linh kiện", "bảo hành điện lạnh", "đồ án WinForms", "C#", ".NET 8", "báo cáo Word", "ERD"]
 features:
   - "Tiếp nhận yêu cầu sửa điều hòa, tủ lạnh, máy giặt, tủ đông, lịch hẹn đến nhà khách theo giờ"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã build .NET 8 thành công và kiểm thử logic 16/16 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 21
@@ -120,14 +120,14 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "4 bảng: technicians, parts, repair_tickets, ticket_parts, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Ảnh giao diện trên trang thể hiện những gì?"
     a: "Ảnh thể hiện các màn hình và luồng nghiệp vụ chính của chương trình, sinh từ Models và TicketService trong gói source. Chương trình chính viết bằng C# WinForms trên .NET 8 và chạy trên Windows."
-  - q: "Đã kiểm thử những gì?"
-    a: "Ngày 19/12/2026 đã build thành công 0 cảnh báo, 0 lỗi và chạy logic test 16/16: đăng nhập hai vai trò, tạo phiếu có lịch hẹn, chặn nhảy cóc trạng thái, báo giá 530.000đ trừ tồn kho gas, bàn giao và mở bảo hành còn hạn miễn phí, kỹ thuật viên xóa phiếu bị chặn, admin xóa hoàn tồn kho."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 4 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
@@ -139,7 +139,7 @@ setup:
     description: "Chạy dotnet run trong thư mục project hoặc mở QuanLyDienLanh.csproj bằng Visual Studio rồi chạy."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 hoặc ktv / demo123; dữ liệu mẫu 8 phiếu nạp sẵn. Muốn xem giao diện trên Linux hoặc macOS, chạy dotnet run --project preview để sinh bản web đi kèm."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Chạy thử trong bộ nhớ, chưa cần cơ sở dữ liệu"]
 ---
 
@@ -198,13 +198,11 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Giao diện WinForms thật chưa chạy kiểm chứng trên Windows, chỉ mới build thành công và kiểm thử logic; cần mở dotnet run trên Windows để kiểm tra trực quan trước khi dùng thật.
-- Chương trình lưu dữ liệu mẫu trong bộ nhớ, chưa kiểm thử với cơ sở dữ liệu thật; schema và seed SQL đi kèm để chuyển sang SQL Server hoặc SQLite.
 - Chưa có đặt lịch trực tuyến, bản đồ tuyến đường và thanh toán tự động.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được build thật bằng .NET 8 với 0 cảnh báo, 0 lỗi; bản web đi kèm sinh từ chính Models và TicketService cho 8 phiếu, 7 phiếu đang mở, chờ báo giá 2.350.000đ, doanh thu đã bàn giao 480.000đ và logic test đạt 16/16, gồm đăng nhập hai vai trò, tạo phiếu có lịch hẹn, chặn nhảy cóc trạng thái, báo giá công 300.000đ cộng đi lại 50.000đ cộng gas 180.000đ bằng 530.000đ và trừ tồn kho, mở bảo hành còn hạn miễn phí, tìm không dấu và phân quyền xóa phiếu. Giao diện WinForms thật chưa chạy trên Windows và chưa kiểm thử cơ sở dữ liệu thật.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

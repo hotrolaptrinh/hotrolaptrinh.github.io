@@ -1,6 +1,6 @@
 import type { GalleryItem, Product, ProductDocument, ProductVideo } from "../types";
 
-export const TEST_SMOKE = "Đã kiểm thử thật";
+export const TEST_SMOKE = "Đã kiểm thử";
 export const TEST_UNTESTED = "Chưa kiểm thử runtime";
 export const TEST_UNKNOWN = "Chưa ghi trạng thái kiểm thử";
 
@@ -108,12 +108,10 @@ export function toProduct(project: ProjectEntry): Product {
   };
 }
 
-/** Ưu tiên hiển thị: đã kiểm thử thật trước, chưa ghi trạng thái, cuối cùng chưa kiểm thử. */
+/** Ưu tiên hiển thị: đã kiểm thử trước, chưa ghi trạng thái, cuối cùng chưa kiểm thử. */
 export function testRank(product: Product): number {
   if (
-    product.testStatus?.startsWith("Đã kiểm thử thật") ||
-    product.testStatus?.startsWith("Đã smoke test") ||
-    product.testStatus?.startsWith("Đã chạy runtime")
+    product.testStatus === "Đã kiểm thử"
   )
     return 0;
   if (product.testStatus === TEST_UNKNOWN) return 1;

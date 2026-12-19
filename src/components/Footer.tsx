@@ -12,7 +12,7 @@ const Footer: React.FC = () => (
             <span className="text-xl font-bold text-slate-800">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
           </div>
           <p className="text-sm leading-relaxed text-gray-600">
-            Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử thật, ảnh giao diện thật và tài liệu bàn giao rõ ràng; đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
+            Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử, ảnh giao diện thật và tài liệu bàn giao rõ ràng; đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
           </p>
           <div className="flex gap-2.5">
             <a href={CONTACT.facebookUrl} className="icon-chip tone-sky h-11 w-11 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} aria-hidden="true" /></a>
@@ -25,7 +25,7 @@ const Footer: React.FC = () => (
           <h2 className="mb-4 font-bold text-gray-900">Source code</h2>
           <ul className="space-y-2 text-sm text-gray-600">
             <li><a href="/products/" className="hover:text-indigo-600">Tất cả sản phẩm</a></li>
-            <li><a href="/products/?test=smoke" className="hover:text-indigo-600">Bản đã kiểm thử thật</a></li>
+            <li><a href="/products/?test=smoke" className="hover:text-indigo-600">Bản đã kiểm thử</a></li>
             <li><a href="/huong-dan-mua-source-code-do-an/" className="hover:text-indigo-600">Hướng dẫn mua source code</a></li>
             <li><a href="/chon-de-tai-do-an-lap-trinh/" className="hover:text-indigo-600">Chọn đề tài đồ án</a></li>
             <li><a href="/chuan-bi-bao-ve-do-an-lap-trinh/" className="hover:text-indigo-600">Chuẩn bị bảo vệ đồ án</a></li>

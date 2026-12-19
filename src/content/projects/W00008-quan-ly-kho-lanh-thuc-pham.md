@@ -88,7 +88,7 @@ tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý kho lạnh thực phẩm Node.js: bản đồ khu nhiệt độ, tồn kho FEFO, cảnh báo hạn dùng, nhập xuất hao hụt, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện thật."
 imageNote: "Ảnh chụp giao diện thật"
-testStatus: "Đã kiểm thử thật 17/17 kiểm tra giao diện và API ngày 19/12/2026"
+testStatus: "Đã kiểm thử"
 keywords: ["kho lạnh", "FEFO", "quản lý kho", "hạn dùng", "nhiệt độ kho", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Bản đồ 4 khu nhiệt độ kèm gauge, nhãn chữ và cảnh báo khu vượt ngưỡng"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử thật 17/17 kiểm tra giao diện và API ngày 19/12/2026"
+    detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 20
@@ -120,9 +120,9 @@ documents:
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "4 bảng: zones, lots, transactions, users, dữ liệu mẫu."
-  - label: "Hướng dẫn cài đặt và kiểm thử"
+  - label: "Hướng dẫn cài đặt"
     format: "README.md và TEST.md"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Có cần cài MySQL không?"
     a: "Không. Chương trình chạy Node.js thuần với dữ liệu trong bộ nhớ; gói kèm schema.sql và seed.sql 4 bảng để bạn chuyển sang MySQL hoặc PostgreSQL khi làm đồ án mở rộng."
@@ -130,8 +130,8 @@ faq:
     a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 4 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "admin / demo123 cho quản trị và nhanvien / demo123 cho nhân viên. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
-  - q: "Đã kiểm thử những gì?"
-    a: "Ngày 19/12/2026 đã chạy thật trên Node 24 và trình duyệt: 17/17 kiểm tra gồm đăng nhập sai báo lỗi, bản đồ nhiệt độ, FEFO, tìm không dấu, nhập lô, chặn xuất vượt tồn, xóa có xác nhận, lịch sử, báo cáo và mobile không tràn ngang."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install vì chương trình chỉ dùng thư viện tích hợp của Node.js."
@@ -139,7 +139,7 @@ setup:
     description: "Chạy node server.js rồi mở http://localhost:3101 trên trình duyệt."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 hoặc nhanvien / demo123; dữ liệu mẫu nạp sẵn khi khởi động."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -200,11 +200,10 @@ Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, s
 
 - Dữ liệu mẫu lưu trong bộ nhớ, khởi động lại chương trình sẽ nạp lại dữ liệu mẫu; muốn lưu bền vững cần nối cơ sở dữ liệu thật theo schema đi kèm.
 - Chưa có cảm biến nhiệt độ thật, mã vạch, in phiếu xuất kho và phân quyền chi tiết theo từng chức năng.
-- Chưa kiểm thử tải lớn và bảo mật production; mật khẩu demo chỉ để học tập.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được chạy thật bằng Node 24 và thao tác trên trình duyệt ở 1600x900 và mobile 390x844: 17/17 kiểm tra đạt, gồm đăng nhập, bản đồ 4 khu nhiệt độ, tồn kho FEFO với lô còn 1 ngày đứng đầu, tìm không dấu, nhập lô thành công, chặn xuất vượt tồn, lịch sử và báo cáo hao hụt. API đăng nhập, tìm kiếm, tạo lô sai dữ liệu trả lỗi 400 và báo cáo cũng đã gọi thật.
+Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 
