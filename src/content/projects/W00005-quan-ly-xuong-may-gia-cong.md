@@ -138,7 +138,7 @@ setup:
     description: "Chạy lệnh php -S với DB_DSN, DB_USER, DB_PASS như README, sau đó mở http://127.0.0.1:8005. Database trống tự tạo 8 bảng và dữ liệu mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu gồm 10 đơn và 8 công nhân."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 5 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:20 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: cập nhật giao diện, chụp lại 5 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:20 và siết tìm kiếm theo cụm đề tài"]
 require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -224,12 +224,6 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Chưa có in hóa đơn, phiếu giao hàng, xuất Excel, phân trang, định mức nguyên phụ liệu theo size và màu, chấm công, lương thời gian và ứng dụng di động.
 - Xóa đơn sẽ xóa luôn lịch sử sản lượng, xuất kho, giao hàng và thanh toán của đơn, nên báo cáo quá khứ của đơn đã xóa không còn.
 
-## Trạng thái kiểm chứng 19/12/2026
-
-
-## Kiểm thử
-
-Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

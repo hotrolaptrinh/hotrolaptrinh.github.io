@@ -150,7 +150,7 @@ setup:
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -186,7 +186,7 @@ Chủ nuôi không đăng nhập trực tiếp; nhân viên phòng khám gọi n
 
 ## Công nghệ và yêu cầu môi trường
 
-- Node.js 18 trở lên, chỉ dùng module có sẵn.js v24.22.1, không cần `npm install`.
+- Node.js 18 trở lên, chỉ dùng module có sẵn của Node.js, không cần `npm install`.
 - Dữ liệu chương trình lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; chương trình không chạy SQLite trực tiếp.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `node server.js`, sau đó mở `http://127.0.0.1:8002`.
@@ -247,12 +247,6 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Chưa có quản lý tài khoản trên giao diện; sửa/xóa chủ nuôi và vắc xin trên giao diện chưa có, thêm loại vắc xin mới hiện qua API.
 - Lịch sử tiêm hiển thị 10 mũi gần nhất; danh sách thú cưng chưa phân trang.
 
-## Trạng thái kiểm chứng 19/12/2026
-
-
-## Kiểm thử
-
-Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

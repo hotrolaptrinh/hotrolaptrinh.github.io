@@ -144,7 +144,7 @@ setup:
     description: "Chạy `mvn spring-boot:run` tại thư mục chứa pom.xml, sau đó mở `http://127.0.0.1:8004`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu 8 ao nạp sẵn."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 6 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:19 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: cập nhật giao diện, chụp lại 6 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:19 và siết tìm kiếm theo cụm đề tài"]
 require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -241,12 +241,6 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, lập t
 - Chưa có cảm biến đo nước tự động, thông báo qua điện thoại, quản lý thuốc và hóa chất, lịch cho ăn theo giai đoạn, hệ số thức ăn FCR chi tiết, in báo cáo, xuất Excel, quản lý tài khoản trên giao diện và ứng dụng di động.
 - Chi phí báo cáo gồm giống và thức ăn, chưa gồm điện, nhân công, thuốc và khấu hao.
 
-## Trạng thái kiểm chứng 19/12/2026
-
-
-## Kiểm thử
-
-Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

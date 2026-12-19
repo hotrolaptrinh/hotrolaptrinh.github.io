@@ -132,7 +132,7 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp khi khởi động."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
@@ -215,12 +215,6 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET,
 - Mật khẩu mặc định lưu văn bản thường; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Thuê theo gói cố định mỗi thiết bị 1 đơn vị; chưa quản lý gói thuê và tài khoản trên giao diện, chưa in hợp đồng, thanh toán trực tuyến, nhắc lịch tự động.
 
-## Trạng thái kiểm chứng 19/12/2026
-
-
-## Kiểm thử
-
-Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 

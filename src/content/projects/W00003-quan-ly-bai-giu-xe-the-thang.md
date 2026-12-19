@@ -150,7 +150,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:8001`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -247,12 +247,6 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Danh sách lượt xe hiển thị tối đa 100 lượt gần nhất.
 - Xóa thẻ sẽ xóa luôn phiếu thu của thẻ, nên doanh thu quá khứ của thẻ bị xóa không còn trong báo cáo; lịch sử lượt xe vẫn được giữ.
 
-## Cập nhật giao diện 19/12/2026
-
-
-## Kiểm thử
-
-Đã kiểm thử.
 
 ## Hỗ trợ và bàn giao
 
