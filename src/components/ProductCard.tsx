@@ -7,6 +7,7 @@ import { documentLabel, formatPrice } from '../lib/products';
 interface ProductCardProps {
   product: Product;
   featured?: boolean;
+  featuredLabel?: string;
   priority?: boolean;
 }
 
@@ -17,7 +18,7 @@ function shortFeature(feature: string): string {
 
 /** Thẻ sản phẩm kiểu sàn mua bán. Khi chỉ có một kết quả, thẻ chuyển
  *  thành khối nổi bật ngang rộng để ảnh và gói bàn giao dễ đánh giá. */
-const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, priority = false }) => {
+const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, featuredLabel = 'Sản phẩm nổi bật', priority = false }) => {
   const isPlaceholder = product.image.includes('noimage');
   const isIllustration = product.image.includes('/img/covers/');
   const imageLabel = isIllustration
@@ -44,8 +45,8 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
 
   if (featured) {
     return (
-      <article className="group overflow-hidden rounded-3xl border border-indigo-200 bg-white shadow-lg shadow-indigo-950/5 transition hover:border-indigo-300 hover:shadow-xl hover:shadow-indigo-950/10 lg:grid lg:grid-cols-[minmax(0,1.12fr)_minmax(340px,0.88fr)]">
-        <a href={`/products/${product.id}/`} className="block bg-[#e8e6df]" aria-label={`Xem chi tiết ${product.title}`}>
+      <article className="group relative overflow-hidden rounded-3xl border border-indigo-200 bg-white shadow-lg shadow-indigo-950/5 transition hover:border-indigo-300 hover:shadow-xl hover:shadow-indigo-950/10 lg:grid lg:grid-cols-[minmax(0,1.12fr)_minmax(340px,0.88fr)]">
+        <div className="block bg-[#e8e6df]">
           <span className="relative block aspect-[16/10] overflow-hidden lg:h-full lg:min-h-[390px] lg:aspect-auto">
             <img
               src={product.image}
@@ -65,18 +66,18 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
               {imageLabel}
             </span>
           )}
-        </a>
+        </div>
 
         <div className="flex min-w-0 flex-col p-5 sm:p-7">
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-600 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-white">
-              <BadgeCheck size={14} aria-hidden="true" /> Sản phẩm nổi bật
+              <BadgeCheck size={14} aria-hidden="true" /> {featuredLabel}
             </span>
             <TestStatusBadge status={product.testStatus} />
           </div>
 
           <h3 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-[28px]">
-            <a href={`/products/${product.id}/`} className="transition hover:text-indigo-700">
+            <a href={`/products/${product.id}/`} className="transition after:absolute after:inset-0 hover:text-indigo-700">
               {product.title}
             </a>
           </h3>
@@ -95,10 +96,10 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
 
           <div className="mt-5 flex flex-wrap gap-1.5" aria-label="Công nghệ và tài liệu kèm theo">
             <span className="rounded-md bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">{product.category}</span>
-            {product.techStack.map((tech) => (
+            {product.techStack.slice(0, 3).map((tech) => (
               <span key={tech} className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">{tech}</span>
             ))}
-            {deliverables.map(({ icon: Icon, label, chip, iconClass }) => (
+            {deliverables.slice(0, 3).map(({ icon: Icon, label, chip, iconClass }) => (
               <span key={label} className={`inline-flex items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-bold ${chip}`}>
                 <Icon size={13} className={iconClass} aria-hidden="true" /> {label}
               </span>
@@ -111,16 +112,13 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
               <span className="mt-1 flex flex-wrap items-baseline gap-x-2">
                 <span className="text-3xl font-extrabold tracking-tight text-indigo-600">{formatPrice(product.price)}</span>
                 {product.originalPrice > product.price && (
-                  <span className="text-sm font-medium text-slate-400 line-through">{formatPrice(product.originalPrice)}</span>
+                  <span className="text-sm font-medium text-slate-500 line-through">{formatPrice(product.originalPrice)}</span>
                 )}
               </span>
             </p>
-            <a
-              href={`/products/${product.id}/`}
-              className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 font-bold text-white shadow-md shadow-indigo-600/20 transition hover:bg-indigo-700"
-            >
+            <span className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 font-bold text-white shadow-md shadow-indigo-600/20 transition group-hover:bg-indigo-700">
               Xem chi tiết <ArrowRight size={18} aria-hidden="true" />
-            </a>
+            </span>
           </div>
         </div>
       </article>
@@ -128,10 +126,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
   }
 
   return (
-    <a
-      href={`/products/${product.id}/`}
-      className="group flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-lg hover:shadow-slate-300/40"
-    >
+    <article className="group relative flex h-full min-w-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-lg hover:shadow-slate-300/40">
       <div className="relative aspect-[16/10] overflow-hidden bg-[#e8e6df]">
         <img
           src={product.image}
@@ -153,27 +148,22 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
       )}
 
       <div className="flex flex-1 flex-col p-4">
-        <div className="mb-2 flex flex-wrap items-center gap-1.5">
+        <div className="mb-2">
           <TestStatusBadge status={product.testStatus} />
-          <span className="inline-flex items-center gap-1 rounded-full border border-sky-200 bg-sky-50 px-2.5 py-1 text-xs font-semibold text-sky-800">
-            <FileText size={13} className="text-sky-600" aria-hidden="true" />
-            {documentLabel(product)}
-          </span>
         </div>
 
         <h3 className="line-clamp-3 text-[15px] font-bold leading-[1.4rem] text-slate-950 transition group-hover:text-indigo-700">
-          {product.title}
+          <a href={`/products/${product.id}/`} className="after:absolute after:inset-0">{product.title}</a>
         </h3>
+        <p className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-slate-600">
+          <FileText size={13} className="shrink-0 text-sky-600" aria-hidden="true" />
+          {documentLabel(product)}
+        </p>
 
-        <div className="mb-3 mt-2.5 flex flex-wrap gap-1.5">
-          <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[11px] font-bold text-indigo-700">{product.category}</span>
-          {product.techStack.slice(0, 2).map((tech) => (
-            <span key={tech} className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">{tech}</span>
-          ))}
-          {product.techStack.length > 2 && (
-            <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">+{product.techStack.length - 2}</span>
-          )}
-        </div>
+        <p className="mb-3 mt-2 text-xs font-semibold text-slate-600">
+          <span className="text-indigo-700">{product.category}</span>
+          {product.techStack.length > 0 && <> · {product.techStack.slice(0, 2).join(' · ')}{product.techStack.length > 2 ? ` · +${product.techStack.length - 2}` : ''}</>}
+        </p>
 
         <div className="mt-auto flex items-end justify-between gap-2 border-t border-slate-100 pt-3">
           <p className="min-w-0">
@@ -181,7 +171,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
             <span className="mt-0.5 flex flex-wrap items-baseline gap-x-1.5">
               <span className="text-xl font-extrabold tracking-tight text-indigo-600">{formatPrice(product.price)}</span>
               {product.originalPrice > product.price && (
-                <span className="text-xs font-medium text-slate-400 line-through">{formatPrice(product.originalPrice)}</span>
+                <span className="text-xs font-medium text-slate-500 line-through">{formatPrice(product.originalPrice)}</span>
               )}
             </span>
           </p>
@@ -190,7 +180,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
           </span>
         </div>
       </div>
-    </a>
+    </article>
   );
 };
 

@@ -162,3 +162,11 @@ main article h2::before {
   background: linear-gradient(180deg, #6366f1, #06b6d4);
   flex-shrink: 0;
 }
+
+/* Hàng chip lọc cuộn ngang: mờ dần ở mép phải để gợi ý còn nội dung. */
+.chip-scroll {
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
+}
+.chip-scroll::-webkit-scrollbar { display: none; }

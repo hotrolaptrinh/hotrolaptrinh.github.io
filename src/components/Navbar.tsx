@@ -37,7 +37,7 @@ const Navbar: React.FC = () => {
             ))}
             <a
               href="/dich-vu-sua-code/#gui-yeu-cau"
-              className="hidden rounded-xl bg-cyan-600 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-cyan-600/20 transition hover:bg-cyan-700 lg:inline-flex"
+              className="hidden rounded-xl bg-cyan-700 px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-cyan-700/20 transition hover:bg-cyan-800 lg:inline-flex"
             >
               Gửi code để chẩn đoán
             </a>
@@ -73,7 +73,7 @@ const Navbar: React.FC = () => {
             <a
               href="/dich-vu-sua-code/#gui-yeu-cau"
               onClick={() => setIsOpen(false)}
-              className="mt-1 rounded-xl bg-cyan-600 px-4 py-3 text-center text-base font-bold text-white"
+              className="mt-1 rounded-xl bg-cyan-700 px-4 py-3 text-center text-base font-bold text-white"
             >
               Gửi code để chẩn đoán
             </a>

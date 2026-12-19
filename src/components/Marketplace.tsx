@@ -200,7 +200,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               onChange={() => onChange(option.value)}
             />
             <span className="min-w-0 flex-1">{option.label}</span>
-            {option.count !== undefined && <span className="text-xs text-slate-400">{option.count}</span>}
+            {option.count !== undefined && <span className="text-xs text-slate-600">{option.count}</span>}
           </label>
         ))}
       </div>
@@ -229,7 +229,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               type="button"
               aria-pressed={tech === t}
               onClick={() => setTech(t)}
-              className={`rounded-full px-3 py-1.5 text-[13px] font-semibold transition ${
+              className={`inline-flex min-h-11 items-center rounded-full px-3.5 py-2 text-[13px] font-semibold transition ${
                 tech === t
                   ? 'bg-indigo-600 text-white shadow-sm shadow-indigo-600/30'
                   : 'border border-slate-200 bg-white text-slate-600 hover:border-indigo-300 hover:text-indigo-700'
@@ -342,7 +342,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/3 h-72 w-72 rounded-full bg-cyan-400/15 blur-2xl" />
         <div className="relative mx-auto max-w-7xl px-4 pb-5 pt-20 sm:px-6 sm:pb-6 lg:px-8">
           {variant === 'products' && (
-            <nav aria-label="Breadcrumb" className="mb-2 text-sm text-indigo-200">
+            <nav aria-label="Breadcrumb" className="mb-2 text-sm text-indigo-100">
               <a href="/" className="hover:text-white">Trang chủ</a>
               <span className="mx-2" aria-hidden="true">/</span>
               <span aria-current="page" className="font-semibold text-white">Source code</span>
@@ -374,7 +374,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
             }}
           >
-            <Search className="ml-2 h-5 w-5 shrink-0 text-slate-400" aria-hidden="true" />
+            <Search className="ml-2 h-5 w-5 shrink-0 text-slate-600" aria-hidden="true" />
             <label className="sr-only" htmlFor={`marketplace-search-${variant}`}>
               Tìm theo tên đề tài, mã code, công nghệ hoặc chức năng
             </label>
@@ -404,7 +404,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               Tìm code
             </button>
           </form>
-          <p className="mt-2 text-xs font-medium text-indigo-200">Gõ có dấu hoặc không dấu đều được.</p>
+          <p className="mt-2 text-xs font-medium text-indigo-100">Gõ có dấu hoặc không dấu đều được.</p>
         </div>
       </div>
 
@@ -418,14 +418,14 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 {hasFilter && <span className="hidden sm:inline"> trong {products.length} đang bán</span>}
               </p>
 
-              <div className="hidden min-w-0 flex-1 flex-wrap gap-1.5 px-1 py-0.5 sm:flex" aria-label="Lọc nhanh">
+              <div className="chip-scroll order-3 flex min-w-0 basis-full gap-1.5 overflow-x-auto px-1 py-0.5 lg:order-none lg:basis-auto lg:flex-1" aria-label="Lọc nhanh">
                 {quickFilters.map((filter) => (
                   <button
                     key={filter.label}
                     type="button"
                     aria-pressed={filter.active}
                     onClick={filter.onClick}
-                    className={`shrink-0 rounded-full px-3 py-1.5 text-[13px] font-bold transition ${
+                    className={`inline-flex min-h-11 shrink-0 items-center rounded-full px-3.5 py-2 text-[13px] font-bold transition ${
                       filter.active
                         ? 'bg-indigo-600 text-white shadow-sm shadow-indigo-600/25'
                         : 'border border-slate-300 bg-white text-slate-700 hover:border-indigo-300 hover:text-indigo-700'
@@ -469,6 +469,23 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               </label>
             </div>
 
+            {activeChips.length > 0 && (
+              <div className="mt-2 flex flex-wrap items-center gap-1.5" aria-label="Bộ lọc đang áp dụng">
+                <span className="text-xs font-bold text-slate-600">Đang lọc:</span>
+                {activeChips.map((chip) => (
+                  <button
+                    key={chip.label}
+                    type="button"
+                    onClick={chip.clear}
+                    className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-full bg-indigo-100 py-1.5 pl-3 pr-2 text-xs font-bold text-indigo-800 transition hover:bg-indigo-200"
+                    aria-label={`Bỏ lọc ${chip.label}`}
+                  >
+                    {chip.label} <X size={13} aria-hidden="true" />
+                  </button>
+                ))}
+              </div>
+            )}
+
             <div className="mt-2 flex items-center gap-2 md:hidden">
               <label className="flex items-center gap-2 text-sm text-slate-600">
                 <span className="font-medium">Sắp xếp</span>
@@ -485,21 +502,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   <option value="title">Tên A đến Z</option>
                 </select>
               </label>
-              {activeChips.length > 0 && (
-                <div className="flex min-w-0 flex-1 flex-wrap gap-1.5">
-                  {activeChips.map((chip) => (
-                    <button
-                      key={chip.label}
-                      type="button"
-                      onClick={chip.clear}
-                      className="inline-flex shrink-0 items-center gap-1 rounded-full bg-indigo-100 py-1 pl-2.5 pr-1.5 text-xs font-bold text-indigo-800"
-                      aria-label={`Bỏ lọc ${chip.label}`}
-                    >
-                      {chip.label} <X size={13} aria-hidden="true" />
-                    </button>
-                  ))}
-                </div>
-              )}
+
             </div>
           </div>
 
@@ -522,7 +525,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
 
             {visible.length > 0 ? (
               visible.length === 1 ? (
-                <ProductCard product={visible[0]} featured priority />
+                <ProductCard product={visible[0]} featured featuredLabel="Kết quả duy nhất" priority />
               ) : (
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
                   {visible.map((product, index) => (
@@ -623,7 +626,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                         <li key={title} className="rounded-2xl border border-slate-100 bg-white/85 p-4 shadow-sm">
                           <span className="flex items-center gap-2">
                             <IconBadge icon={Icon} tone={tone} size={18} className="h-9 w-9 rounded-xl" />
-                            <span className="text-xs font-extrabold uppercase tracking-wider text-slate-400">Bước {index + 1}</span>
+                            <span className="text-xs font-extrabold uppercase tracking-wider text-slate-600">Bước {index + 1}</span>
                           </span>
                           <h3 className="mt-3 font-extrabold text-slate-950">{title}</h3>
                           <p className="mt-1 text-sm leading-6 text-slate-600">{text}</p>

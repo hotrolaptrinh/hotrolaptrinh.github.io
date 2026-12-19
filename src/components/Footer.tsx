@@ -11,19 +11,19 @@ const Footer: React.FC = () => (
             <div className="icon-chip tone-indigo rounded-lg p-1.5"><Code2 size={20} aria-hidden="true" /></div>
             <span className="text-xl font-bold text-slate-800">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
           </div>
-          <p className="text-sm leading-relaxed text-gray-500">
+          <p className="text-sm leading-relaxed text-gray-600">
             Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử thật, ảnh giao diện thật và tài liệu bàn giao rõ ràng; đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
           </p>
           <div className="flex gap-2.5">
-            <a href={CONTACT.facebookUrl} className="icon-chip tone-sky h-9 w-9 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} aria-hidden="true" /></a>
-            <a href={CONTACT.zaloUrl} className="icon-chip tone-cyan h-9 w-9 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Zalo"><MessageCircle size={18} aria-hidden="true" /></a>
-            <a href={CONTACT.telegramUrl} className="icon-chip tone-violet h-9 w-9 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Telegram"><Send size={18} aria-hidden="true" /></a>
+            <a href={CONTACT.facebookUrl} className="icon-chip tone-sky h-11 w-11 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} aria-hidden="true" /></a>
+            <a href={CONTACT.zaloUrl} className="icon-chip tone-cyan h-11 w-11 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Zalo"><MessageCircle size={18} aria-hidden="true" /></a>
+            <a href={CONTACT.telegramUrl} className="icon-chip tone-violet h-11 w-11 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Telegram"><Send size={18} aria-hidden="true" /></a>
           </div>
         </div>
 
         <div>
-          <h4 className="mb-4 font-bold text-gray-900">Source code</h4>
-          <ul className="space-y-2 text-sm text-gray-500">
+          <h2 className="mb-4 font-bold text-gray-900">Source code</h2>
+          <ul className="space-y-2 text-sm text-gray-600">
             <li><a href="/products/" className="hover:text-indigo-600">Tất cả sản phẩm</a></li>
             <li><a href="/products/?test=smoke" className="hover:text-indigo-600">Bản đã kiểm thử thật</a></li>
             <li><a href="/huong-dan-mua-source-code-do-an/" className="hover:text-indigo-600">Hướng dẫn mua source code</a></li>
@@ -33,8 +33,8 @@ const Footer: React.FC = () => (
         </div>
 
         <div>
-          <h4 className="mb-4 font-bold text-gray-900">Theo công nghệ</h4>
-          <ul className="space-y-2 text-sm text-gray-500">
+          <h2 className="mb-4 font-bold text-gray-900">Theo công nghệ</h2>
+          <ul className="space-y-2 text-sm text-gray-600">
             <li><a href="/source-code/python/" className="hover:text-indigo-600">Source code Python</a></li>
             <li><a href="/source-code/php/" className="hover:text-indigo-600">Source code PHP</a></li>
             <li><a href="/source-code/java/" className="hover:text-indigo-600">Source code Java</a></li>
@@ -44,8 +44,8 @@ const Footer: React.FC = () => (
         </div>
 
         <div>
-          <h4 className="mb-4 font-bold text-gray-900">Dịch vụ</h4>
-          <ul className="space-y-2 text-sm text-gray-500">
+          <h2 className="mb-4 font-bold text-gray-900">Dịch vụ</h2>
+          <ul className="space-y-2 text-sm text-gray-600">
             <li><a href="/dich-vu-sua-code/" className="hover:text-indigo-600">Sửa code vibe code</a></li>
             <li><a href="/dich-vu-sua-code/#gui-yeu-cau" className="hover:text-indigo-600">Chẩn đoán 25.000đ cho 5 khách đầu</a></li>
             <li><a href="/products/" className="hover:text-indigo-600">Mua source code</a></li>
@@ -53,8 +53,8 @@ const Footer: React.FC = () => (
         </div>
 
         <div>
-          <h4 className="mb-4 font-bold text-gray-900">Liên hệ</h4>
-          <ul className="space-y-3 text-sm text-gray-500">
+          <h2 className="mb-4 font-bold text-gray-900">Liên hệ</h2>
+          <ul className="space-y-3 text-sm text-gray-600">
             <li className="flex items-center gap-3">
               <span className="icon-chip tone-cyan h-8 w-8 rounded-lg" aria-hidden="true"><Phone size={16} /></span>
               <a href={CONTACT.zaloUrl} className="hover:text-indigo-600" target="_blank" rel="noreferrer">{CONTACT.zaloDisplay} (Zalo)</a>
@@ -71,14 +71,14 @@ const Footer: React.FC = () => (
         </div>
       </div>
 
-      <div className="flex flex-col items-center justify-between gap-3 border-t border-gray-100 pt-8 text-sm text-gray-400 md:flex-row">
+      <div className="flex flex-col items-center justify-between gap-3 border-t border-gray-100 pt-8 text-sm text-gray-600 md:flex-row">
         <p>© {new Date().getFullYear()} Hỗ Trợ Lập Trình.</p>
         <p>Giá và phạm vi hỗ trợ được xác nhận trước khi thanh toán.</p>
         {GA_MEASUREMENT_ID && (
           <p>Trang dùng Google Analytics để thống kê lượt truy cập, phục vụ cải thiện nội dung.</p>
         )}
       </div>
-      <p className="pt-4 text-center text-xs text-gray-400">
+      <p className="pt-4 text-center text-xs text-gray-600">
         Nhạc nền video demo: “Carefree” của Kevin MacLeod (
         <a href="https://incompetech.com" target="_blank" rel="noreferrer" className="underline hover:text-indigo-600">incompetech.com</a>
         ), giấy phép{' '}

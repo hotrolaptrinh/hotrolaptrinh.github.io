@@ -46,6 +46,13 @@ const TECH_LABELS: Record<string, string> = {
   csharp: "C#",
   aspnet: "ASP.NET",
   winforms: "WinForms",
+  javascript: "JavaScript",
+  typescript: "TypeScript",
+  react: "React",
+  html: "HTML",
+  css: "CSS",
+  sqlserver: "SQL Server",
+  "sql-server": "SQL Server",
 };
 
 export function techLabel(tag: string): string {

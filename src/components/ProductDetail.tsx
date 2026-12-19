@@ -82,7 +82,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
           <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
               {/* Cột ảnh: ảnh thật kèm chú thích từng màn hình */}
-              <div id="product-gallery" className="order-1 min-w-0 scroll-mt-24 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
+              <div id="product-gallery" className="order-2 min-w-0 lg:order-1 scroll-mt-24 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
                 <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước">
                   {groups.map(({ key, label, icon: Icon, iconClass }) => {
                     const count = key === 'video' ? 1 : gallery.filter((item) => item.group === key).length;
@@ -189,7 +189,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 </div>
               </div>
 
-              <div className="order-2 flex min-w-0 flex-col p-5 sm:p-6 lg:p-8">
+              <div className="order-1 flex min-w-0 flex-col p-5 sm:p-6 lg:order-2 lg:p-8">
                 <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-slate-500">
                   <span>Mã code: <span className="font-mono font-bold text-indigo-700">{product.code}</span></span>
                   <span aria-hidden="true">•</span><span>{product.category}</span>
@@ -199,39 +199,10 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <p className="mb-5 leading-7 text-slate-600">{product.desc}</p>
                 <div className="mb-6 flex flex-wrap items-end gap-x-3 gap-y-1 border-y border-slate-100 py-5">
                   <span className="text-4xl font-extrabold tracking-tight text-indigo-600">{formatPrice(product.price)}</span>
-                  {product.originalPrice > product.price && (<span className="mb-1 text-lg text-slate-400 line-through">{formatPrice(product.originalPrice)}</span>)}
+                  {product.originalPrice > product.price && (<span className="mb-1 text-lg text-slate-500 line-through">{formatPrice(product.originalPrice)}</span>)}
                   <span className="mb-1.5 w-full text-sm text-slate-500 sm:w-auto">Xác nhận lại giá, tài liệu và cách bàn giao qua Zalo trước khi thanh toán</span>
                 </div>
-                <div className={`mb-6 rounded-2xl border p-4 leading-relaxed ${statusKind === 'smoke' ? 'border-emerald-200 bg-emerald-50 text-emerald-950' : statusKind === 'untested' ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-slate-300 bg-slate-50 text-slate-800'}`} role="note">
-                  <p className="font-bold">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
-                  <p className="mt-1 text-sm leading-6">{statusKind === 'smoke' ? 'Bản code đã được chạy thật qua đăng nhập và các luồng chính trước khi đăng bán. Vẫn nên xem yêu cầu môi trường và danh sách tài liệu bàn giao bên dưới trước khi mua.' : statusKind === 'untested' ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.' : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}</p>
-                </div>
-                <div className="mb-6">
-                  <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Công nghệ sử dụng</h2>
-                  <div className="flex flex-wrap gap-2">
-                    {product.techStack.map((tech) => (
-                      <a key={tech} href={`/products/?tech=${encodeURIComponent(tech)}`} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700">{tech}</a>
-                    ))}
-                  </div>
-                </div>
-                {product.documents.length > 0 && (
-                  <div className="mb-8">
-                    <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Bạn nhận được gì</h2>
-                    <ul className="space-y-2">
-                      {product.documents.map((doc) => (
-                        <li key={doc.label} className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-3">
-                          <span className="icon-chip tone-sky mt-0.5 h-7 w-7 rounded-lg" aria-hidden="true"><FileText size={15} /></span>
-                          <span className="min-w-0">
-                            <span className="block font-bold text-slate-900">{doc.label}</span>
-                            {documentMeta(doc) && (<span className="mt-0.5 block text-sm leading-6 text-slate-600">{documentMeta(doc)}</span>)}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-                <div className="mt-auto flex flex-col gap-3 sm:flex-row">
+                <div className="mb-6 flex flex-col gap-3 sm:flex-row">
                   <button
                     type="button"
                     onClick={() => setIsContactModalOpen(true)}
@@ -272,6 +243,36 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <p className="mt-3 text-sm leading-6 text-slate-500">
                   Nhắn mã {product.code} để xác nhận tài liệu bàn giao, cách thanh toán và phạm vi hỗ trợ cài đặt trước khi chuyển tiền.
                 </p>
+                <div className={`mb-6 rounded-2xl border p-4 leading-relaxed ${statusKind === 'smoke' ? 'border-emerald-200 bg-emerald-50 text-emerald-950' : statusKind === 'untested' ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-slate-300 bg-slate-50 text-slate-800'}`} role="note">
+                  <p className="font-bold">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
+                  <p className="mt-1 text-sm leading-6">{statusKind === 'smoke' ? 'Bản code đã được chạy thật qua đăng nhập và các luồng chính trước khi đăng bán. Vẫn nên xem yêu cầu môi trường và danh sách tài liệu bàn giao bên dưới trước khi mua.' : statusKind === 'untested' ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.' : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}</p>
+                </div>
+                <div className="mb-6">
+                  <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Công nghệ sử dụng</h2>
+                  <div className="flex flex-wrap gap-2">
+                    {product.techStack.map((tech) => (
+                      <a key={tech} href={`/products/?tech=${encodeURIComponent(tech)}`} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-sm font-semibold text-slate-700 transition hover:border-indigo-300 hover:text-indigo-700">{tech}</a>
+                    ))}
+                  </div>
+                </div>
+                {product.documents.length > 0 && (
+                  <div className="mb-8">
+                    <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Bạn nhận được gì</h2>
+                    <ul className="space-y-2">
+                      {product.documents.map((doc) => (
+                        <li key={doc.label} className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-3">
+                          <span className="icon-chip tone-sky mt-0.5 h-7 w-7 rounded-lg" aria-hidden="true"><FileText size={15} /></span>
+                          <span className="min-w-0">
+                            <span className="block font-bold text-slate-900">{doc.label}</span>
+                            {documentMeta(doc) && (<span className="mt-0.5 block text-sm leading-6 text-slate-600">{documentMeta(doc)}</span>)}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+
+
               </div>
             </div>
 
