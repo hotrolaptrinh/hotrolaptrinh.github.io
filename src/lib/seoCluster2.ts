@@ -29,6 +29,13 @@ export const DE_TAI_DE_LAM: SeoArticle = {
     {
       id: "nhom-de-tai",
       heading: "Các nhóm đề tài đồ án CNTT dễ làm theo nghiệp vụ",
+      image: {
+        src: "/img/w00020-v2/02-the-lop-diem-danh.webp",
+        alt: "Giao diện điểm danh theo lớp của phần mềm quản lý trường mầm non Laravel",
+        caption: "Đề tài quản lý trường mầm non: điểm danh học sinh theo lớp, nghiệp vụ quen thuộc và dễ trình bày.",
+        width: 1600,
+        height: 900,
+      },
       paragraphs: [
         `Dưới đây là các nhóm đề tài quản lý thực tế, mỗi nhóm kèm ví dụ đề tài đang có sẵn ${link("/code-do-an/", "code đồ án")} kèm báo cáo để bạn hình dung phạm vi. Chọn nhóm gần với trải nghiệm của bạn nhất để viết báo cáo tự nhiên và trả lời phản biện tự tin.`,
       ],
@@ -45,6 +52,13 @@ export const DE_TAI_DE_LAM: SeoArticle = {
     {
       id: "pham-vi",
       heading: "Chốt phạm vi chức năng thế nào để kịp tiến độ?",
+      image: {
+        src: "/img/w00013-v2/02-tong-quan-gantt.webp",
+        alt: "Biểu đồ Gantt vụ mùa của phần mềm quản lý nông trại rau sạch",
+        caption: "Đề tài nông trại rau sạch với biểu đồ Gantt vụ mùa, phạm vi chức năng rõ theo từng giai đoạn.",
+        width: 1600,
+        height: 900,
+      },
       paragraphs: [
         "Hãy viết ra danh sách chức năng theo ba mức: bắt buộc để demo, nên có nếu còn thời gian, và để dành phần hướng phát triển trong báo cáo. Tuần đầu chốt đề tài và thiết kế cơ sở dữ liệu, các tuần giữa làm chức năng cốt lõi, tuần cuối dành cho kiểm thử, viết báo cáo và luyện demo. Đừng để báo cáo đến sát hạn mới viết, vì sơ đồ và ảnh giao diện cần khớp với chương trình cuối cùng.",
         `Nếu bạn chưa chắc về công nghệ, bài ${link("/code-do-an-theo-cong-nghe/", "so sánh code đồ án theo công nghệ")} giúp cân nhắc giữa Python, PHP, Java, ASP.NET và Node.js theo máy tính và môn học.`,
@@ -94,6 +108,13 @@ export const BAO_CAO: SeoArticle = {
     {
       id: "cau-truc",
       heading: "Cấu trúc báo cáo đồ án CNTT chuẩn gồm các chương nào?",
+      image: {
+        src: "/img/w00018-v2/preview-word-p2.webp",
+        alt: "Trang mục lục báo cáo Word của đồ án quản lý phòng lab xét nghiệm mẫu",
+        caption: "Mục lục báo cáo đồ án phòng lab xét nghiệm mẫu theo cấu trúc chương chuẩn.",
+        width: 765,
+        height: 990,
+      },
       paragraphs: [
         "Mẫu báo cáo của mỗi trường có thể khác nhau về tên chương và định dạng, nhưng khung nội dung thường thống nhất. Hãy lấy mẫu của trường làm chuẩn trình bày, còn nội dung viết theo khung dưới đây để không thiếu phần hội đồng quan tâm.",
       ],
@@ -114,6 +135,13 @@ export const BAO_CAO: SeoArticle = {
     {
       id: "so-do",
       heading: "Sơ đồ nào cần có trong báo cáo đồ án CNTT?",
+      image: {
+        src: "/img/w00018-v2/preview-so-do-erd.webp",
+        alt: "Sơ đồ ERD cơ sở dữ liệu phòng lab xét nghiệm mẫu trong báo cáo đồ án",
+        caption: "Sơ đồ ERD của đề tài phòng lab, một trong các sơ đồ thiết kế cần có trong báo cáo.",
+        width: 1800,
+        height: 1150,
+      },
       paragraphs: [
         "Bốn sơ đồ thường được hội đồng xem kỹ nhất là Use Case thể hiện ai làm được gì, ERD thể hiện bảng dữ liệu và quan hệ, Activity thể hiện luồng nghiệp vụ chính, và Sequence thể hiện tương tác giữa giao diện, xử lý và cơ sở dữ liệu. Mỗi sơ đồ nên có đoạn giải thích ngắn ngay bên dưới: sơ đồ này mô tả điều gì, điểm nào cần chú ý.",
       ],
@@ -188,6 +216,13 @@ export const PHAN_BIEN: SeoArticle = {
     {
       id: "co-so-du-lieu",
       heading: "Nhóm câu hỏi về cơ sở dữ liệu và thiết kế",
+      image: {
+        src: "/img/w00015-v2/preview-so-do-erd.webp",
+        alt: "Sơ đồ ERD cơ sở dữ liệu chăm sóc người cao tuổi dùng để trả lời câu hỏi phản biện",
+        caption: "Sơ đồ ERD đề tài chăm sóc người cao tuổi: nhìn vào đây trả lời được quan hệ giữa các bảng.",
+        width: 1800,
+        height: 1230,
+      },
       paragraphs: [
         `Đây là nhóm câu hỏi phân loại rõ nhất. Hãy thuộc sơ đồ ERD của mình: bảng chính, khóa chính, khóa ngoại, quan hệ nhiều nhiều xử lý ra sao, dữ liệu mẫu lấy từ đâu. Nếu dùng SQLite hay lưu file thay vì database server, giải thích lý do phù hợp quy mô đề tài và giới hạn khi nhiều người dùng cùng lúc. Nội dung này cũng nên khớp với ${link("/bao-cao-do-an-cntt-gom-nhung-gi/", "báo cáo đồ án CNTT")} bạn đã nộp.`,
       ],
@@ -213,6 +248,13 @@ export const PHAN_BIEN: SeoArticle = {
     {
       id: "demo",
       heading: "Chuẩn bị demo để trả lời bằng chương trình thật",
+      image: {
+        src: "/img/w00018-v2/02-workflow-mau.webp",
+        alt: "Giao diện quy trình xử lý mẫu của phần mềm quản lý phòng lab xét nghiệm",
+        caption: "Demo quy trình xử lý mẫu của chương trình phòng lab khi trả lời phản biện.",
+        width: 1600,
+        height: 900,
+      },
       paragraphs: [
         `Cách trả lời thuyết phục nhất là mở đúng màn hình và thao tác ngay. Hãy luyện kịch bản demo theo thứ tự: đăng nhập, tạo dữ liệu mới, xử lý nghiệp vụ chính, tìm kiếm, xem thống kê. Chuẩn bị sẵn dữ liệu mẫu và tài khoản theo vai trò. Bài ${link("/chuan-bi-bao-ve-do-an-lap-trinh/", "chuẩn bị bảo vệ đồ án lập trình")} có checklist luyện demo và xử lý sự cố trong phòng bảo vệ.`,
         `Nếu chương trình đang lỗi sát ngày bảo vệ, bạn có thể tham khảo ${link("/dich-vu-sua-code/", "dịch vụ sửa code")} để chẩn đoán và gỡ lỗi theo phạm vi rõ ràng.`,
@@ -254,6 +296,13 @@ export const THEO_CONG_NGHE: SeoArticle = {
     {
       id: "so-sanh",
       heading: "So sánh nhanh các công nghệ làm code đồ án",
+      image: {
+        src: "/img/w00005-v4/01-kanban-cong-doan.webp",
+        alt: "Giao diện kanban công đoạn của phần mềm quản lý xưởng may viết bằng PHP",
+        caption: "Code đồ án PHP: bảng kanban công đoạn của đề tài quản lý xưởng may gia công.",
+        width: 1600,
+        height: 900,
+      },
       paragraphs: [
         "Bảng dưới đây tóm tắt điểm mạnh, yêu cầu máy và tình huống phù hợp của từng stack. Không có công nghệ nào tốt nhất cho mọi người; stack bạn hiểu rõ nhất thường là stack bảo vệ tốt nhất.",
       ],
@@ -271,6 +320,13 @@ export const THEO_CONG_NGHE: SeoArticle = {
     {
       id: "tung-cong-nghe",
       heading: "Danh sách code đồ án theo từng công nghệ",
+      image: {
+        src: "/img/w00006-v4/01-tong-quan-ao.webp",
+        alt: "Giao diện tổng quan ao nuôi của phần mềm quản lý trang trại thủy sản Java Spring Boot",
+        caption: "Code đồ án Java Spring Boot: tổng quan ao nuôi của đề tài quản lý trang trại thủy sản.",
+        width: 1600,
+        height: 900,
+      },
       paragraphs: [
         `Mỗi trang công nghệ liệt kê đề tài đang bán, giá, tài liệu kèm theo và điểm cần kiểm tra khi cài đặt: ${link("/source-code/python/", "code đồ án Python")}, ${link("/source-code/php/", "code đồ án PHP")}, ${link("/source-code/java/", "code đồ án Java")}, ${link("/source-code/asp-net/", "code đồ án ASP.NET")} và ${link("/source-code/nodejs/", "code đồ án Node.js")}. Nếu chưa chốt đề tài, xem trước ${link("/de-tai-do-an-cntt-de-lam/", "gợi ý đề tài đồ án CNTT dễ làm")} rồi quay lại chọn stack.`,
       ],

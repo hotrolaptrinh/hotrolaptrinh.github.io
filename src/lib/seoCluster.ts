@@ -5,6 +5,7 @@ export interface SeoSection {
   bullets?: string[];
   table?: { head: string[]; rows: string[][] };
   productTable?: boolean;
+  image?: { src: string; alt: string; caption: string; width: number; height: number };
 }
 
 export interface SeoArticle {
@@ -35,6 +36,13 @@ export const CODE_DO_AN: SeoArticle = {
     {
       id: "code-do-an-tron-bo-gom-gi",
       heading: "Code đồ án trọn bộ gồm những gì?",
+      image: {
+        src: "/img/w00003-v4/01-so-do-o-xe.webp",
+        alt: "Giao diện sơ đồ ô xe của phần mềm quản lý bãi giữ xe thẻ tháng viết bằng Python",
+        caption: "Giao diện quản lý bãi giữ xe thẻ tháng: sơ đồ ô xe theo khu vực và trạng thái từng ô.",
+        width: 1600,
+        height: 900,
+      },
       paragraphs: [
         "Một bộ code đồ án trọn bộ thường gồm năm phần: mã nguồn đã kiểm thử, cơ sở dữ liệu kèm dữ liệu mẫu để demo ngay, báo cáo Word mô tả bài toán và thiết kế, slide thuyết trình cho buổi bảo vệ, và hướng dẫn cài đặt kèm tài khoản mẫu. Thiếu một trong các phần này, bạn sẽ tốn thêm thời gian tự viết báo cáo, tự vẽ sơ đồ hoặc tự mò cách chạy chương trình.",
         `Tại Hỗ Trợ Lập Trình, mỗi sản phẩm ghi rõ tài liệu bàn giao ngay trên trang chi tiết: báo cáo Word bao nhiêu trang, slide bao nhiêu trang, có sơ đồ nào. Bạn nên đọc bài ${link("/huong-dan-mua-source-code-do-an/", "hướng dẫn mua source code đồ án")} để biết cách đối chiếu gói bàn giao trước khi trả tiền, dù mua ở bất kỳ nơi nào.`,
@@ -58,6 +66,13 @@ export const CODE_DO_AN: SeoArticle = {
     {
       id: "chon-theo-cong-nghe",
       heading: "Chọn code đồ án theo công nghệ nào?",
+      image: {
+        src: "/img/diagrams/W00003-erd.png",
+        alt: "Sơ đồ ERD cơ sở dữ liệu bãi giữ xe gồm người dùng, khu vực, ô xe, thẻ tháng và thanh toán",
+        caption: "Sơ đồ ERD của đề tài bãi giữ xe, phần tài liệu thiết kế thường kèm theo code đồ án.",
+        width: 1960,
+        height: 1260,
+      },
       paragraphs: [
         `Công nghệ nên khớp với môn học và thứ bạn đã học, vì khi bảo vệ bạn phải giải thích được kiến trúc và sửa được lỗi nhỏ. Nếu trường dạy PHP và MySQL, chọn code PHP hoặc Laravel; học Java thì chọn Spring Boot; quen C# thì ASP.NET hoặc WinForms; muốn nhẹ máy và dễ cài thì Python SQLite. Bài ${link("/code-do-an-theo-cong-nghe/", "so sánh code đồ án PHP, Java, Python, ASP.NET và Node.js")} phân tích ưu nhược điểm và yêu cầu máy của từng stack.`,
       ],
@@ -141,6 +156,13 @@ export const DO_AN_CNTT: SeoArticle = {
     {
       id: "do-an-cntt-gom-nhung-gi",
       heading: "Một đồ án CNTT hoàn chỉnh gồm những thành phần nào?",
+      image: {
+        src: "/img/w00004-v2/preview-word-muc-luc.webp",
+        alt: "Trang mục lục báo cáo Word của đồ án quản lý phòng khám thú y",
+        caption: "Mục lục báo cáo đồ án quản lý phòng khám thú y, từ tổng quan đến kiểm thử.",
+        width: 935,
+        height: 1210,
+      },
       paragraphs: [
         `Một đồ án hoàn chỉnh không chỉ là đoạn code. Nó là bộ sản phẩm gồm chương trình, dữ liệu mẫu để demo, báo cáo mô tả bài toán và thiết kế, sơ đồ phân tích, slide trình bày và hướng dẫn cài đặt. Bài ${link("/bao-cao-do-an-cntt-gom-nhung-gi/", "báo cáo đồ án CNTT gồm những phần nào")} đi sâu vào cấu trúc từng chương của báo cáo.`,
       ],
@@ -180,6 +202,13 @@ export const DO_AN_CNTT: SeoArticle = {
     {
       id: "bao-ve",
       heading: "Chuẩn bị bảo vệ đồ án CNTT ra sao?",
+      image: {
+        src: "/img/w00004-v2/preview-slide-demo.webp",
+        alt: "Slide demo chương trình quản lý phòng khám thú y dùng khi bảo vệ đồ án",
+        caption: "Slide demo chương trình trong bộ slide bảo vệ đồ án phòng khám thú y.",
+        width: 1467,
+        height: 825,
+      },
       paragraphs: [
         `Buổi bảo vệ thường xoay quanh ba việc: trình bày bài toán và giải pháp, demo chương trình theo kịch bản đã luyện, và trả lời câu hỏi về thiết kế, cơ sở dữ liệu, kiểm thử. Hãy chạy thử toàn bộ luồng demo trên đúng máy sẽ trình bày, chuẩn bị dữ liệu mẫu và phương án khi mạng hoặc máy chiếu trục trặc. Bài ${link("/chuan-bi-bao-ve-do-an-lap-trinh/", "chuẩn bị bảo vệ đồ án lập trình")} và ${link("/cau-hoi-phan-bien-do-an-cntt/", "câu hỏi phản biện đồ án CNTT thường gặp")} giúp bạn luyện trước các tình huống này.`,
       ],
