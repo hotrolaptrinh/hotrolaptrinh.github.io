@@ -1,10 +1,10 @@
 ---
 title: "Source code quản lý phòng khám thú y lịch tiêm phòng Node.js kèm báo cáo Word"
-date: 2026-12-18
+date: 2026-12-19
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w00004-v2/01-lich-tuan.webp"
+thumbnail: "/img/w00004-v4/01-lich-tuan.webp"
 video:
   src: "/video/W00004-demo-phong-kham-thu-y.mp4"
   poster: "/video/W00004-poster.webp"
@@ -12,56 +12,50 @@ video:
   durationSeconds: 78
   caption: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày."
 images:
-  - "/img/w00004-v2/01-lich-tuan.webp"
-  - "/img/w00004-v2/02-thu-cung-chu-nuoi.webp"
-  - "/img/w00004-v2/04-vac-xin-ton-kho.webp"
-  - "/img/w00004-v2/05-thong-ke.webp"
-  - "/img/w00004-v2/06-dat-lich-trung-va-nhac-tiem.webp"
-  - "/img/w00004-v2/03-loc-meo.webp"
-  - "/img/w00004-v2/07-phan-quyen-bac-si.webp"
-  - "/img/w00004-v2/08-dang-nhap.webp"
+  - "/img/w00004-v4/01-lich-tuan.webp"
+  - "/img/w00004-v4/02-thu-cung-chu-nuoi.webp"
+  - "/img/w00004-v4/03-vac-xin-tiem-phong.webp"
+  - "/img/w00004-v4/04-dat-lich.webp"
+  - "/img/w00004-v4/05-thong-ke.webp"
+  - "/img/w00004-v4/06-dang-nhap.webp"
+  - "/img/w00004-v4/07-lich-tuan-mobile.webp"
 imageCaptions:
-  - "Lịch tuần 7 ngày với 14 lịch hẹn mẫu, 10 thú cưng, 5 nhắc tiêm trong 30 ngày và 2 vắc xin sắp hết"
-  - "Quản lý thú cưng và chủ nuôi: tìm kiếm, thêm thú cưng, thêm chủ nuôi, bảng 10 thú cưng kèm cân nặng và nút sửa, xóa"
-  - "Tồn kho 5 loại vắc xin: loại 5 bệnh chó còn 8 liều sắp hết, cúm chó hết kho, biểu mẫu ghi mũi tiêm tự trừ tồn"
-  - "Thống kê theo loài, loại lịch, trạng thái lịch, giá trị tồn kho 20.550.000đ và nhắc tiêm quá hạn"
-  - "Đặt lịch trùng giờ bác sĩ bị chặn kèm thông báo, phía dưới là nhắc tiêm 30 ngày với 2 mũi quá hạn"
-  - "Lọc loài mèo cho ra đúng 5 thú cưng: Miu, Sữa, Kem, Mochi và Tôm"
-  - "Bác sĩ thử xóa thú cưng bị hệ thống chặn: chỉ quản trị mới được xóa thú cưng"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và bác sĩ bacsi"
+  - "Lịch tuần phòng khám: 8 thú cưng đang quản lý, 3 lịch hẹn hôm nay, 4 nhắc tiêm trong 30 ngày"
+  - "Danh sách thú cưng và chủ nuôi, tìm kiếm có dấu/không dấu, lọc theo loài"
+  - "Tồn kho vắc xin, cảnh báo sắp hết và biểu mẫu ghi nhận tiêm phòng trừ kho"
+  - "Đặt lịch mới thành công và danh sách nhắc tiêm đến hạn trong 30 ngày"
+  - "Thống kê phòng khám: chủ nuôi, thú cưng, lịch hẹn, tồn kho vắc xin 18.720.000đ"
+  - "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và bác sĩ"
+  - "Lịch tuần hiển thị trên điện thoại 390px, không tràn ngang"
 gallery:
-  - src: "/img/w00004-v2/01-lich-tuan.webp"
-    caption: "Lịch tuần 7 ngày với 14 lịch hẹn mẫu, 10 thú cưng, 5 nhắc tiêm trong 30 ngày và 2 vắc xin sắp hết"
+  - src: "/img/w00004-v4/01-lich-tuan.webp"
+    caption: "Lịch tuần phòng khám: 8 thú cưng đang quản lý, 3 lịch hẹn hôm nay, 4 nhắc tiêm trong 30 ngày"
     group: "ui"
     label: "Lịch tuần"
-  - src: "/img/w00004-v2/02-thu-cung-chu-nuoi.webp"
-    caption: "Quản lý thú cưng và chủ nuôi: tìm kiếm, thêm thú cưng, thêm chủ nuôi, bảng 10 thú cưng kèm cân nặng và nút sửa, xóa"
+  - src: "/img/w00004-v4/02-thu-cung-chu-nuoi.webp"
+    caption: "Danh sách thú cưng và chủ nuôi, tìm kiếm có dấu/không dấu, lọc theo loài"
     group: "ui"
     label: "Thú cưng và chủ nuôi"
-  - src: "/img/w00004-v2/03-loc-meo.webp"
-    caption: "Lọc loài mèo cho ra đúng 5 thú cưng: Miu, Sữa, Kem, Mochi và Tôm"
+  - src: "/img/w00004-v4/03-vac-xin-tiem-phong.webp"
+    caption: "Tồn kho vắc xin, cảnh báo sắp hết và biểu mẫu ghi nhận tiêm phòng trừ kho"
     group: "ui"
-    label: "Lọc theo loài mèo"
-  - src: "/img/w00004-v2/04-vac-xin-ton-kho.webp"
-    caption: "Tồn kho 5 loại vắc xin: loại 5 bệnh chó còn 8 liều sắp hết, cúm chó hết kho, biểu mẫu ghi mũi tiêm tự trừ tồn"
+    label: "Vắc xin và tiêm phòng"
+  - src: "/img/w00004-v4/04-dat-lich.webp"
+    caption: "Đặt lịch mới thành công và danh sách nhắc tiêm đến hạn trong 30 ngày"
     group: "ui"
-    label: "Tồn kho vắc xin"
-  - src: "/img/w00004-v2/05-thong-ke.webp"
-    caption: "Thống kê theo loài, loại lịch, trạng thái lịch, giá trị tồn kho 20.550.000đ và nhắc tiêm quá hạn"
+    label: "Đặt lịch hẹn"
+  - src: "/img/w00004-v4/05-thong-ke.webp"
+    caption: "Thống kê phòng khám: chủ nuôi, thú cưng, lịch hẹn, tồn kho vắc xin 18.720.000đ"
     group: "ui"
-    label: "Thống kê phòng khám"
-  - src: "/img/w00004-v2/06-dat-lich-trung-va-nhac-tiem.webp"
-    caption: "Đặt lịch trùng giờ bác sĩ bị chặn kèm thông báo, phía dưới là nhắc tiêm 30 ngày với 2 mũi quá hạn"
-    group: "ui"
-    label: "Chặn trùng lịch và nhắc tiêm"
-  - src: "/img/w00004-v2/07-phan-quyen-bac-si.webp"
-    caption: "Bác sĩ thử xóa thú cưng bị hệ thống chặn: chỉ quản trị mới được xóa thú cưng"
-    group: "ui"
-    label: "Phân quyền bác sĩ"
-  - src: "/img/w00004-v2/08-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và bác sĩ bacsi"
+    label: "Thống kê"
+  - src: "/img/w00004-v4/06-dang-nhap.webp"
+    caption: "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và bác sĩ"
     group: "ui"
     label: "Đăng nhập"
+  - src: "/img/w00004-v4/07-lich-tuan-mobile.webp"
+    caption: "Lịch tuần hiển thị trên điện thoại 390px, không tràn ngang"
+    group: "ui"
+    label: "Lịch tuần trên điện thoại"
   - src: "/img/w00004-v2/preview-word-bia.webp"
     caption: "Ảnh xem trước báo cáo Word 27 trang: trang bìa đồ án"
     group: "word"
@@ -74,10 +68,6 @@ gallery:
     caption: "Ảnh xem trước báo cáo Word 27 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00004-v2/preview-word-giao-dien.webp"
-    caption: "Ảnh xem trước báo cáo Word 27 trang: chương giao diện với ảnh màn hình và chú thích"
-    group: "word"
-    label: "Trang giao diện trong báo cáo"
   - src: "/img/w00004-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -90,10 +80,6 @@ gallery:
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 6 bảng"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00004-v2/preview-slide-demo.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: demo màn hình lịch tuần"
-    group: "slide"
-    label: "Slide demo giao diện"
   - src: "/img/w00004-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản trị và bác sĩ"
     group: "diagram"
@@ -134,7 +120,7 @@ documents:
     detail: "Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống và Sequence đặt lịch"
   - label: "Ảnh giao diện thật"
     format: "PNG và WebP"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng quan hệ tương đương, dữ liệu demo hư cấu gồm 8 chủ nuôi, 10 thú cưng, 5 vắc xin, 14 lịch hẹn, 9 mũi tiêm"
@@ -154,7 +140,7 @@ faq:
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -164,7 +150,7 @@ setup:
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc bacsi / demo123 cho bác sĩ; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 64/64", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 64/64", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -245,9 +231,9 @@ Gói zip gồm:
 - **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
-- **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
+- **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -265,11 +251,11 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 
 ## Trạng thái kiểm chứng 19/12/2026
 
-Sản phẩm giữ nguyên bản đã kiểm thử thật 64/64 kịch bản và 8 ảnh giao diện thật trên trang này. Đợt rà soát giao diện 19/12/2026 chưa thay đổi mã nguồn của sản phẩm này, vì vậy ảnh và video vẫn khớp với gói bàn giao hiện tại.
+Ảnh trên trang này chụp từ bản giao diện đã sửa ngày 19/12/2026 và đã kiểm thử lại luồng chính. Video demo quay trên bản giao diện trước nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi. Ảnh xem trước trang giao diện trong Word và slide demo cũ đã gỡ khỏi gallery; báo cáo Word, slide và video trong gói sẽ cập nhật theo giao diện mới ở đợt đóng gói tiếp theo.
 
 ## Kiểm thử
 
-64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 7 ảnh trên trang này.
 
 ## Hỗ trợ và bàn giao
 

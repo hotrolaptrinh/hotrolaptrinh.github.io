@@ -1,10 +1,10 @@
 ---
 title: "Source code quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite kèm báo cáo Word"
-date: 2026-12-18
+date: 2026-12-19
 category: "web"
 price: 99000
 sale: 0
-thumbnail: "/img/w00009-v2/02-tuyen-viec.webp"
+thumbnail: "/img/w00009-v4/01-tong-quan.webp"
 video:
   src: "/video/W00009-demo-ve-sinh-cong-nghiep.mp4"
   poster: "/video/W00009-poster.webp"
@@ -12,56 +12,50 @@ video:
   durationSeconds: 84
   caption: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết."
 images:
-  - "/img/w00009-v2/02-tuyen-viec.webp"
-  - "/img/w00009-v2/03-ca-checklist.webp"
-  - "/img/w00009-v2/06-nghiem-thu-bi-chan.webp"
-  - "/img/w00009-v2/07-vat-tu-bao-cao.webp"
-  - "/img/w00009-v2/05-hop-dong.webp"
-  - "/img/w00009-v2/04-tim-kiem-loc.webp"
-  - "/img/w00009-v2/08-phan-quyen-nhan-vien.webp"
-  - "/img/w00009-v2/01-dang-nhap.webp"
+  - "/img/w00009-v4/01-tong-quan.webp"
+  - "/img/w00009-v4/02-ca-lam-checklist.webp"
+  - "/img/w00009-v4/03-chi-tiet-ca.webp"
+  - "/img/w00009-v4/04-hop-dong.webp"
+  - "/img/w00009-v4/05-vat-tu-bao-cao.webp"
+  - "/img/w00009-v4/06-dang-nhap.webp"
+  - "/img/w00009-v4/07-tong-quan-mobile.webp"
 imageCaptions:
-  - "Tuyến việc theo ca và thống kê: 6 hợp đồng, 8 ca, 1 ca đang làm, 1 ca đã nghiệm thu, giá trị hợp đồng 102.000.000đ, 2 vật tư sắp hết"
-  - "Danh sách ca kèm checklist từng mục, thanh tiến độ và trạng thái đã lên lịch, đang làm, đã nghiệm thu"
-  - "Nghiệm thu ca khi checklist 0/4 bị hệ thống chặn: Chưa đủ checklist nghiệm thu (0/4)"
-  - "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng, chi phí vật tư, tiến độ checklist 5/26 mục"
-  - "Danh sách 6 hợp đồng vệ sinh kèm tần suất, giá trị, trạng thái và biểu mẫu tạo hợp đồng mới"
-  - "Tìm kiếm Bệnh viện cho ra ca khu khám mẫu của Bệnh viện Mẫu An, checklist 0/4"
-  - "Nhân viên thử xóa hợp đồng bị hệ thống chặn: chỉ quản lý mới được thực hiện thao tác này"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản lý admin và nhân viên nhanvien"
+  - "Tổng quan vận hành: 3 hợp đồng đang chạy 55.000.000đ, ca hôm nay, tuyến việc và vật tư sắp hết"
+  - "Bảng ca làm với thanh tiến độ checklist và trạng thái nghiệm thu từng ca"
+  - "Ngăn chi tiết ca: tick checklist từng mục, đủ 100% mới nghiệm thu được"
+  - "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới có nhãn rõ ràng"
+  - "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng"
+  - "Màn hình đăng nhập SạchPro với tài khoản demo hư cấu"
+  - "Tổng quan vận hành hiển thị trên điện thoại 390px, không tràn ngang"
 gallery:
-  - src: "/img/w00009-v2/02-tuyen-viec.webp"
-    caption: "Tuyến việc theo ca và thống kê: 6 hợp đồng, 8 ca, 1 ca đang làm, 1 ca đã nghiệm thu, giá trị hợp đồng 102.000.000đ, 2 vật tư sắp hết"
+  - src: "/img/w00009-v4/01-tong-quan.webp"
+    caption: "Tổng quan vận hành: 3 hợp đồng đang chạy 55.000.000đ, ca hôm nay, tuyến việc và vật tư sắp hết"
     group: "ui"
-    label: "Tuyến việc theo ca"
-  - src: "/img/w00009-v2/03-ca-checklist.webp"
-    caption: "Danh sách ca kèm checklist từng mục, thanh tiến độ và trạng thái đã lên lịch, đang làm, đã nghiệm thu"
+    label: "Tổng quan vận hành"
+  - src: "/img/w00009-v4/02-ca-lam-checklist.webp"
+    caption: "Bảng ca làm với thanh tiến độ checklist và trạng thái nghiệm thu từng ca"
     group: "ui"
-    label: "Ca và checklist"
-  - src: "/img/w00009-v2/06-nghiem-thu-bi-chan.webp"
-    caption: "Nghiệm thu ca khi checklist 0/4 bị hệ thống chặn: Chưa đủ checklist nghiệm thu (0/4)"
+    label: "Ca làm và checklist"
+  - src: "/img/w00009-v4/03-chi-tiet-ca.webp"
+    caption: "Ngăn chi tiết ca: tick checklist từng mục, đủ 100% mới nghiệm thu được"
     group: "ui"
-    label: "Chặn nghiệm thu thiếu checklist"
-  - src: "/img/w00009-v2/07-vat-tu-bao-cao.webp"
-    caption: "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng, chi phí vật tư, tiến độ checklist 5/26 mục"
+    label: "Chi tiết ca"
+  - src: "/img/w00009-v4/04-hop-dong.webp"
+    caption: "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới có nhãn rõ ràng"
+    group: "ui"
+    label: "Hợp đồng"
+  - src: "/img/w00009-v4/05-vat-tu-bao-cao.webp"
+    caption: "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng"
     group: "ui"
     label: "Vật tư và báo cáo"
-  - src: "/img/w00009-v2/05-hop-dong.webp"
-    caption: "Danh sách 6 hợp đồng vệ sinh kèm tần suất, giá trị, trạng thái và biểu mẫu tạo hợp đồng mới"
-    group: "ui"
-    label: "Hợp đồng vệ sinh"
-  - src: "/img/w00009-v2/04-tim-kiem-loc.webp"
-    caption: "Tìm kiếm Bệnh viện cho ra ca khu khám mẫu của Bệnh viện Mẫu An, checklist 0/4"
-    group: "ui"
-    label: "Tìm kiếm và lọc ca"
-  - src: "/img/w00009-v2/08-phan-quyen-nhan-vien.webp"
-    caption: "Nhân viên thử xóa hợp đồng bị hệ thống chặn: chỉ quản lý mới được thực hiện thao tác này"
-    group: "ui"
-    label: "Phân quyền nhân viên"
-  - src: "/img/w00009-v2/01-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản lý admin và nhân viên nhanvien"
+  - src: "/img/w00009-v4/06-dang-nhap.webp"
+    caption: "Màn hình đăng nhập SạchPro với tài khoản demo hư cấu"
     group: "ui"
     label: "Đăng nhập"
+  - src: "/img/w00009-v4/07-tong-quan-mobile.webp"
+    caption: "Tổng quan vận hành hiển thị trên điện thoại 390px, không tràn ngang"
+    group: "ui"
+    label: "Tổng quan trên điện thoại"
   - src: "/img/w00009-v2/preview-word-bia.webp"
     caption: "Ảnh xem trước báo cáo Word 26 trang: trang bìa đồ án"
     group: "word"
@@ -74,10 +68,6 @@ gallery:
     caption: "Ảnh xem trước báo cáo Word 26 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00009-v2/preview-word-giao-dien.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: chương giao diện với ảnh màn hình và chú thích"
-    group: "word"
-    label: "Trang giao diện trong báo cáo"
   - src: "/img/w00009-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -90,10 +80,6 @@ gallery:
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 5 bảng"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00009-v2/preview-slide-demo.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: demo màn hình tuyến việc theo ca"
-    group: "slide"
-    label: "Slide demo giao diện"
   - src: "/img/w00009-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản lý dịch vụ và nhân viên vệ sinh"
     group: "diagram"
@@ -134,7 +120,7 @@ documents:
     detail: "Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống và Sequence nghiệm thu"
   - label: "Ảnh giao diện thật"
     format: "PNG và WebP"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng SQLite, dữ liệu demo hư cấu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
@@ -154,7 +140,7 @@ faq:
   - q: "Checklist mỗi ca có sửa được không?"
     a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công, checklist nghiệm thu, vật tư, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -164,7 +150,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản lý hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 74/74", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 74/74", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -245,9 +231,9 @@ Gói zip khoảng 6,7 MB gồm:
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
-- **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 4 trang Word, 4 slide, 2 sơ đồ.
+- **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -263,11 +249,11 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 
 ## Trạng thái kiểm chứng 19/12/2026
 
-Sản phẩm giữ nguyên bản đã kiểm thử thật 74/74 kịch bản và 8 ảnh giao diện thật trên trang này. Đợt rà soát giao diện 19/12/2026 chưa thay đổi mã nguồn của sản phẩm này, vì vậy ảnh và video vẫn khớp với gói bàn giao hiện tại.
+Ảnh trên trang này chụp từ bản giao diện đã sửa ngày 19/12/2026 và đã kiểm thử lại luồng chính. Video demo quay trên bản giao diện trước nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi. Ảnh xem trước trang giao diện trong Word và slide demo cũ đã gỡ khỏi gallery; báo cáo Word, slide và video trong gói sẽ cập nhật theo giao diện mới ở đợt đóng gói tiếp theo.
 
 ## Kiểm thử
 
-74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công chống trùng giờ, checklist nghiệm thu có điều kiện, vật tư cảnh báo sắp hết, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công chống trùng giờ, checklist nghiệm thu có điều kiện, vật tư cảnh báo sắp hết, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 7 ảnh trên trang này.
 
 ## Hỗ trợ và bàn giao
 

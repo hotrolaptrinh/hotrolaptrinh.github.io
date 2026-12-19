@@ -1,10 +1,10 @@
 ---
 title: "Source code quản lý xưởng may gia công PHP MySQL kèm báo cáo Word"
-date: 2026-12-18
+date: 2026-12-19
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w00005-v2/01-kanban-don-san-xuat.webp"
+thumbnail: "/img/w00005-v4/01-kanban-cong-doan.webp"
 video:
   src: "/video/W00005-demo-xuong-may-gia-cong.mp4"
   poster: "/video/W00005-poster.webp"
@@ -12,56 +12,38 @@ video:
   durationSeconds: 80
   caption: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật."
 images:
-  - "/img/w00005-v2/01-kanban-don-san-xuat.webp"
-  - "/img/w00005-v2/02-danh-sach-don-hang.webp"
-  - "/img/w00005-v2/03-sua-don-san-xuat.webp"
-  - "/img/w00005-v2/04-nguyen-phu-lieu-ton-kho.webp"
-  - "/img/w00005-v2/05-giao-hang-thanh-toan.webp"
-  - "/img/w00005-v2/06-bao-cao-luong-san-pham.webp"
-  - "/img/w00005-v2/07-cong-nhan-theo-to.webp"
-  - "/img/w00005-v2/08-dang-nhap.webp"
+  - "/img/w00005-v4/01-kanban-cong-doan.webp"
+  - "/img/w00005-v4/02-danh-sach-don-hang.webp"
+  - "/img/w00005-v4/03-nguyen-phu-lieu.webp"
+  - "/img/w00005-v4/04-dang-nhap.webp"
+  - "/img/w00005-v4/05-kanban-mobile.webp"
 imageCaptions:
-  - "Kanban 5 công đoạn chờ cắt, đang may, kiểm tra, đóng gói, hoàn thành: 10 đơn, 3.450 sản phẩm, 1 đơn trễ hạn DH009, tổng giá trị 307.860.000đ, đã thu 61.560.000đ"
-  - "Danh sách 10 đơn gia công kèm tiến độ, công đoạn, giá trị đơn, hạn giao, cảnh báo trễ hạn và nút sửa, xóa"
-  - "Biểu mẫu sửa đơn DH001 áo thun cổ tròn: đã làm 320/500 sản phẩm tương đương 64%, chặn sửa trùng mã và giảm số lượng dưới đã làm"
-  - "8 nguyên phụ liệu với tồn kho, tồn tối thiểu, giá trị tồn; cúc áo và túi đóng gói cảnh báo sắp hết, nhập kho nhanh"
-  - "Đã giao, còn chưa giao, đã thu, còn phải thu từng đơn; DH010 đã giao và thu đủ, DH004 đã giao chờ thu 8.000.000đ"
-  - "Báo cáo lương sản phẩm tháng 12/2026 tổng 5.232.000đ theo công nhân, còn phải thu 246.300.000đ, đơn trễ hạn và mặt hàng sắp hết"
-  - "8 công nhân thuộc tổ cắt, tổ may 1, tổ may 2, tổ kiểm tra, tổ đóng gói kèm tay nghề, sản lượng và lương tháng"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và tổ trưởng totruong"
+  - "Bảng công đoạn sản xuất 5 cột chờ cắt đến hoàn thành, đơn trễ hạn và giá trị đơn chưa xong"
+  - "Danh sách đơn hàng gia công với tiến độ, hạn giao và trạng thái từng đơn"
+  - "Nguyên phụ liệu và tồn kho phục vụ đơn sản xuất"
+  - "Màn hình đăng nhập quản trị xưởng demo"
+  - "Bảng công đoạn hiển thị trên điện thoại 390px"
 gallery:
-  - src: "/img/w00005-v2/01-kanban-don-san-xuat.webp"
-    caption: "Kanban 5 công đoạn chờ cắt, đang may, kiểm tra, đóng gói, hoàn thành: 10 đơn, 3.450 sản phẩm, 1 đơn trễ hạn DH009, tổng giá trị 307.860.000đ, đã thu 61.560.000đ"
+  - src: "/img/w00005-v4/01-kanban-cong-doan.webp"
+    caption: "Bảng công đoạn sản xuất 5 cột chờ cắt đến hoàn thành, đơn trễ hạn và giá trị đơn chưa xong"
     group: "ui"
-    label: "Kanban đơn sản xuất"
-  - src: "/img/w00005-v2/02-danh-sach-don-hang.webp"
-    caption: "Danh sách 10 đơn gia công kèm tiến độ, công đoạn, giá trị đơn, hạn giao, cảnh báo trễ hạn và nút sửa, xóa"
+    label: "Bảng công đoạn"
+  - src: "/img/w00005-v4/02-danh-sach-don-hang.webp"
+    caption: "Danh sách đơn hàng gia công với tiến độ, hạn giao và trạng thái từng đơn"
     group: "ui"
     label: "Danh sách đơn hàng"
-  - src: "/img/w00005-v2/03-sua-don-san-xuat.webp"
-    caption: "Biểu mẫu sửa đơn DH001 áo thun cổ tròn: đã làm 320/500 sản phẩm tương đương 64%, chặn sửa trùng mã và giảm số lượng dưới đã làm"
+  - src: "/img/w00005-v4/03-nguyen-phu-lieu.webp"
+    caption: "Nguyên phụ liệu và tồn kho phục vụ đơn sản xuất"
     group: "ui"
-    label: "Sửa đơn sản xuất"
-  - src: "/img/w00005-v2/04-nguyen-phu-lieu-ton-kho.webp"
-    caption: "8 nguyên phụ liệu với tồn kho, tồn tối thiểu, giá trị tồn; cúc áo và túi đóng gói cảnh báo sắp hết, nhập kho nhanh"
-    group: "ui"
-    label: "Nguyên phụ liệu tồn kho"
-  - src: "/img/w00005-v2/05-giao-hang-thanh-toan.webp"
-    caption: "Đã giao, còn chưa giao, đã thu, còn phải thu từng đơn; DH010 đã giao và thu đủ, DH004 đã giao chờ thu 8.000.000đ"
-    group: "ui"
-    label: "Giao hàng và thanh toán"
-  - src: "/img/w00005-v2/06-bao-cao-luong-san-pham.webp"
-    caption: "Báo cáo lương sản phẩm tháng 12/2026 tổng 5.232.000đ theo công nhân, còn phải thu 246.300.000đ, đơn trễ hạn và mặt hàng sắp hết"
-    group: "ui"
-    label: "Báo cáo lương sản phẩm"
-  - src: "/img/w00005-v2/07-cong-nhan-theo-to.webp"
-    caption: "8 công nhân thuộc tổ cắt, tổ may 1, tổ may 2, tổ kiểm tra, tổ đóng gói kèm tay nghề, sản lượng và lương tháng"
-    group: "ui"
-    label: "Công nhân theo tổ"
-  - src: "/img/w00005-v2/08-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và tổ trưởng totruong"
+    label: "Nguyên phụ liệu"
+  - src: "/img/w00005-v4/04-dang-nhap.webp"
+    caption: "Màn hình đăng nhập quản trị xưởng demo"
     group: "ui"
     label: "Đăng nhập"
+  - src: "/img/w00005-v4/05-kanban-mobile.webp"
+    caption: "Bảng công đoạn hiển thị trên điện thoại 390px"
+    group: "ui"
+    label: "Bảng công đoạn trên điện thoại"
   - src: "/img/w00005-v2/preview-word-bia.webp"
     caption: "Ảnh xem trước báo cáo Word 26 trang: trang bìa đồ án"
     group: "word"
@@ -74,10 +56,6 @@ gallery:
     caption: "Ảnh xem trước báo cáo Word 26 trang: chương cơ sở dữ liệu và sơ đồ ERD 8 bảng"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00005-v2/preview-word-giao-dien.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: chương giao diện với ảnh Kanban thật và chú thích"
-    group: "word"
-    label: "Trang giao diện trong báo cáo"
   - src: "/img/w00005-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -90,10 +68,6 @@ gallery:
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 8 bảng MySQL"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00005-v2/preview-slide-demo.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: demo màn hình Kanban đơn sản xuất"
-    group: "slide"
-    label: "Slide demo giao diện"
   - src: "/img/w00005-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản trị xưởng và tổ trưởng sản xuất"
     group: "diagram"
@@ -134,7 +108,7 @@ documents:
     detail: "Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc hệ thống và Sequence ghi sản lượng"
   - label: "Ảnh giao diện thật"
     format: "PNG và WebP"
-    detail: "8 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
+    detail: "5 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng MySQL InnoDB utf8mb4, dữ liệu demo hư cấu gồm 10 đơn, 8 nguyên phụ liệu, 8 công nhân"
@@ -154,7 +128,7 @@ faq:
   - q: "Có sửa được công đoạn, đơn giá và dữ liệu mẫu không?"
     a: "Được. Năm công đoạn khai báo trong src/functions.php, đơn giá nằm trên từng đơn và từng bản ghi sản lượng, dữ liệu mẫu nằm trong src/db.php và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:20 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:20 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 5 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu, sản lượng và lương, giao hàng thanh toán, báo cáo, phân quyền, CSRF và dữ liệu không hợp lệ."
 setup:
@@ -164,7 +138,7 @@ setup:
     description: "Chạy lệnh php -S với DB_DSN, DB_USER, DB_PASS như README, sau đó mở http://127.0.0.1:8005. Database trống tự tạo 8 bảng và dữ liệu mẫu."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc totruong / demo123 cho tổ trưởng; dữ liệu mẫu hư cấu gồm 10 đơn và 8 công nhân."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 69/69 trên MariaDB", "v1.1: bổ sung video demo thao tác thật 1:20 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 5 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 69/69 trên MariaDB", "v1.1: bổ sung video demo thao tác thật 1:20 và siết tìm kiếm theo cụm đề tài"]
 require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -236,9 +210,9 @@ Gói zip khoảng 5,2 MB gồm:
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc, Sequence ghi sản lượng.
-- **8 ảnh giao diện thật** 1600x900 bản PNG và WebP kèm file chú thích và alt.
+- **5 ảnh giao diện thật** 1600x900 bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:20 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:20 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 5 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -253,11 +227,11 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 
 ## Trạng thái kiểm chứng 19/12/2026
 
-Ảnh và video trên trang này thuộc bản đã kiểm thử thật 69/69 kịch bản trên MariaDB. Một bản sửa biểu tượng giao diện đã được chuẩn bị riêng nhưng chưa chạy kiểm thử lại trên PHP/MySQL trong đợt 19/12/2026, nên chưa đưa vào gói bàn giao và chưa thay ảnh. Khi mua, gói nhận được là bản khớp với ảnh, video và kết quả kiểm thử đã công bố.
+Ảnh trên trang này chụp từ bản giao diện đã sửa ngày 19/12/2026 và đã kiểm thử lại luồng chính. Video demo quay trên bản giao diện trước nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi. Ảnh xem trước trang giao diện trong Word và slide demo cũ đã gỡ khỏi gallery; báo cáo Word, slide và video trong gói sẽ cập nhật theo giao diện mới ở đợt đóng gói tiếp theo.
 
 ## Kiểm thử
 
-69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban 5 công đoạn, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu và tồn kho, sản lượng và lương sản phẩm, giao hàng thanh toán, báo cáo còn phải thu, phân quyền, CSRF và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban 5 công đoạn, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu và tồn kho, sản lượng và lương sản phẩm, giao hàng thanh toán, báo cáo còn phải thu, phân quyền, CSRF và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 5 ảnh trên trang này.
 
 ## Hỗ trợ và bàn giao
 

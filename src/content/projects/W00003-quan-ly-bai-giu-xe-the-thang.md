@@ -1,10 +1,10 @@
 ---
 title: "Source code quản lý bãi giữ xe thẻ tháng Python SQLite kèm báo cáo Word"
-date: 2026-12-18
+date: 2026-12-19
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w00003-v3/01-so-do-o-xe.webp"
+thumbnail: "/img/w00003-v4/01-so-do-o-xe.webp"
 video:
   src: "/video/W00003-demo-bai-giu-xe-the-thang.mp4"
   poster: "/video/W00003-poster.webp"
@@ -12,56 +12,50 @@ video:
   durationSeconds: 78
   caption: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu."
 images:
-  - "/img/w00003-v3/01-so-do-o-xe.webp"
-  - "/img/w00003-v3/02-danh-sach-the-thang.webp"
-  - "/img/w00003-v3/03-bao-cao-doanh-thu.webp"
-  - "/img/w00003-v3/04-xe-vao-ra.webp"
-  - "/img/w00003-v3/05-sua-the-thang.webp"
-  - "/img/w00003-v3/06-loc-the-het-han.webp"
-  - "/img/w00003-v3/07-phan-quyen-nhan-vien.webp"
-  - "/img/w00003-v3/08-dang-nhap.webp"
+  - "/img/w00003-v4/01-so-do-o-xe.webp"
+  - "/img/w00003-v4/02-the-thang.webp"
+  - "/img/w00003-v4/03-cho-xe-vao.webp"
+  - "/img/w00003-v4/04-the-het-han.webp"
+  - "/img/w00003-v4/05-bao-cao-doanh-thu.webp"
+  - "/img/w00003-v4/06-dang-nhap.webp"
+  - "/img/w00003-v4/07-so-do-o-xe-mobile.webp"
 imageCaptions:
-  - "Sơ đồ ô xe trọn 3 khu A xe máy, B ô tô, C xe đạp điện: 23 ô trống, 10 xe trong bãi, 1 thẻ hết hạn, doanh thu mẫu 4.550.000đ"
-  - "Danh sách 10 thẻ tháng mẫu kèm biển số, chủ xe, ô cố định, hạn thẻ, trạng thái, phí quá hạn và nút sửa, gia hạn, xóa"
-  - "Báo cáo doanh thu theo tháng và loại phiếu thu, kèm tổng doanh thu, số phiếu, thẻ hết hạn và phí quá hạn chưa thu"
-  - "Cho xe vãng lai 52Z-222.22 vào ô A06 thành công và bảng xe đang trong bãi có nút Cho xe ra"
-  - "Biểu mẫu sửa thẻ TM001: mã thẻ khóa không đổi, sửa biển số, chủ xe, số điện thoại, loại xe và hạn thẻ"
-  - "Lọc thẻ hết hạn cho ra thẻ TM002 quá hạn 10 ngày, phí quá hạn 1.500.000đ"
-  - "Nhân viên thử xóa thẻ bị hệ thống chặn: chỉ quản trị mới được xóa thẻ"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhan_vien"
+  - "Sơ đồ ô xe theo khu A B C: 26 ô trống, 7 xe đang trong bãi, thẻ hết hạn 2/10, doanh thu đã thu 8.910.000đ"
+  - "Danh sách thẻ tháng có tìm kiếm có dấu/không dấu, lọc trạng thái, thêm thẻ và gia hạn 1 tháng"
+  - "Cho xe vào bãi theo ô trống và danh sách xe đang trong bãi kèm nút cho xe ra"
+  - "Lọc thẻ đã hết hạn: hiện số ngày quá hạn và phí phải thu từng thẻ"
+  - "Báo cáo doanh thu theo tháng và loại phiếu, tổng đã thu 8.910.000đ"
+  - "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
+  - "Sơ đồ ô xe hiển thị trên điện thoại 390px, không tràn ngang"
 gallery:
-  - src: "/img/w00003-v3/01-so-do-o-xe.webp"
-    caption: "Sơ đồ ô xe trọn 3 khu A xe máy, B ô tô, C xe đạp điện: 23 ô trống, 10 xe trong bãi, 1 thẻ hết hạn, doanh thu mẫu 4.550.000đ"
+  - src: "/img/w00003-v4/01-so-do-o-xe.webp"
+    caption: "Sơ đồ ô xe theo khu A B C: 26 ô trống, 7 xe đang trong bãi, thẻ hết hạn 2/10, doanh thu đã thu 8.910.000đ"
     group: "ui"
     label: "Sơ đồ ô xe"
-  - src: "/img/w00003-v3/02-danh-sach-the-thang.webp"
-    caption: "Danh sách 10 thẻ tháng mẫu kèm biển số, chủ xe, ô cố định, hạn thẻ, trạng thái, phí quá hạn và nút sửa, gia hạn, xóa"
+  - src: "/img/w00003-v4/02-the-thang.webp"
+    caption: "Danh sách thẻ tháng có tìm kiếm có dấu/không dấu, lọc trạng thái, thêm thẻ và gia hạn 1 tháng"
     group: "ui"
-    label: "Danh sách thẻ tháng"
-  - src: "/img/w00003-v3/03-bao-cao-doanh-thu.webp"
-    caption: "Báo cáo doanh thu theo tháng và loại phiếu thu, kèm tổng doanh thu, số phiếu, thẻ hết hạn và phí quá hạn chưa thu"
+    label: "Thẻ tháng"
+  - src: "/img/w00003-v4/03-cho-xe-vao.webp"
+    caption: "Cho xe vào bãi theo ô trống và danh sách xe đang trong bãi kèm nút cho xe ra"
+    group: "ui"
+    label: "Cho xe vào bãi"
+  - src: "/img/w00003-v4/04-the-het-han.webp"
+    caption: "Lọc thẻ đã hết hạn: hiện số ngày quá hạn và phí phải thu từng thẻ"
+    group: "ui"
+    label: "Thẻ hết hạn"
+  - src: "/img/w00003-v4/05-bao-cao-doanh-thu.webp"
+    caption: "Báo cáo doanh thu theo tháng và loại phiếu, tổng đã thu 8.910.000đ"
     group: "ui"
     label: "Báo cáo doanh thu"
-  - src: "/img/w00003-v3/04-xe-vao-ra.webp"
-    caption: "Cho xe vãng lai 52Z-222.22 vào ô A06 thành công và bảng xe đang trong bãi có nút Cho xe ra"
-    group: "ui"
-    label: "Xe vào và xe ra"
-  - src: "/img/w00003-v3/05-sua-the-thang.webp"
-    caption: "Biểu mẫu sửa thẻ TM001: mã thẻ khóa không đổi, sửa biển số, chủ xe, số điện thoại, loại xe và hạn thẻ"
-    group: "ui"
-    label: "Sửa thẻ tháng"
-  - src: "/img/w00003-v3/06-loc-the-het-han.webp"
-    caption: "Lọc thẻ hết hạn cho ra thẻ TM002 quá hạn 10 ngày, phí quá hạn 1.500.000đ"
-    group: "ui"
-    label: "Lọc thẻ hết hạn"
-  - src: "/img/w00003-v3/07-phan-quyen-nhan-vien.webp"
-    caption: "Nhân viên thử xóa thẻ bị hệ thống chặn: chỉ quản trị mới được xóa thẻ"
-    group: "ui"
-    label: "Phân quyền nhân viên"
-  - src: "/img/w00003-v3/08-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhan_vien"
+  - src: "/img/w00003-v4/06-dang-nhap.webp"
+    caption: "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
     group: "ui"
     label: "Đăng nhập"
+  - src: "/img/w00003-v4/07-so-do-o-xe-mobile.webp"
+    caption: "Sơ đồ ô xe hiển thị trên điện thoại 390px, không tràn ngang"
+    group: "ui"
+    label: "Sơ đồ ô xe trên điện thoại"
   - src: "/img/w00003-v2/preview-word-bia.webp"
     caption: "Ảnh xem trước báo cáo Word 28 trang: trang bìa đồ án"
     group: "word"
@@ -74,10 +68,6 @@ gallery:
     caption: "Ảnh xem trước báo cáo Word 28 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00003-v2/preview-word-giao-dien.webp"
-    caption: "Ảnh xem trước báo cáo Word 28 trang: chương giao diện với ảnh màn hình và chú thích"
-    group: "word"
-    label: "Trang giao diện trong báo cáo"
   - src: "/img/w00003-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -90,10 +80,6 @@ gallery:
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 6 bảng"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00003-v2/preview-slide-demo.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: demo màn hình sơ đồ ô xe"
-    group: "slide"
-    label: "Slide demo giao diện"
   - src: "/img/w00003-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản trị và nhân viên trực bãi"
     group: "diagram"
@@ -134,7 +120,7 @@ documents:
     detail: "Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống và Sequence xe vào/ra"
   - label: "Ảnh giao diện thật"
     format: "PNG và WebP"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQLite, dữ liệu demo hư cấu gồm 36 ô, 10 thẻ tháng và doanh thu mẫu"
@@ -154,7 +140,7 @@ faq:
   - q: "Có sửa được đơn giá, tên khu và số ô không?"
     a: "Được. Đơn giá nằm tại đầu file app.py, dữ liệu khu và ô nằm trong phần nạp dữ liệu mẫu và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -164,7 +150,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:8001`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
-changelog: ["v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 51/51", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 51/51", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -246,9 +232,9 @@ Gói zip khoảng 4,7 MB gồm:
 - **Báo cáo Word .docx 28 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống, Sequence xe vào/ra.
-- **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
+- **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -265,11 +251,11 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 
 ## Cập nhật giao diện 19/12/2026
 
-Bản giao diện trên trang này đã thay biểu tượng emoji ở thanh điều hướng bằng biểu tượng SVG màu, sửa tràn ngang trên điện thoại và chụp lại 8 ảnh giao diện thật. Bộ kiểm thử HTTP 51/51 kịch bản đạt trên bản đã sửa giao diện. Video demo vẫn quay trên bản giao diện trước, nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi.
+Ảnh trên trang này chụp từ bản giao diện đã sửa ngày 19/12/2026 và đã kiểm thử lại luồng chính. Video demo quay trên bản giao diện trước nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi. Ảnh xem trước trang giao diện trong Word và slide demo cũ đã gỡ khỏi gallery; báo cáo Word, slide và video trong gói sẽ cập nhật theo giao diện mới ở đợt đóng gói tiếp theo.
 
 ## Kiểm thử
 
-51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 7 ảnh trên trang này.
 
 ## Hỗ trợ và bàn giao
 

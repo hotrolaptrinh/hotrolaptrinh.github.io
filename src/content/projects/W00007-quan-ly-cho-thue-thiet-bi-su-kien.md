@@ -1,10 +1,10 @@
 ---
 title: "Source code quản lý cho thuê thiết bị sự kiện ASP.NET Core kèm báo cáo Word"
-date: 2026-12-18
+date: 2026-12-19
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w00007-v2/01-dong-thoi-gian-dat-lich.webp"
+thumbnail: "/img/w00007-v4/01-dong-thoi-gian-dat-lich.webp"
 video:
   src: "/video/W00007-demo-thiet-bi-su-kien.mp4"
   poster: "/video/W00007-poster.webp"
@@ -12,56 +12,32 @@ video:
   durationSeconds: 84
   caption: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu."
 images:
-  - "/img/w00007-v2/01-dong-thoi-gian-dat-lich.webp"
-  - "/img/w00007-v2/02-dat-goi-tiec-nho.webp"
-  - "/img/w00007-v2/03-trung-lich-bi-chan.webp"
-  - "/img/w00007-v2/04-thiet-bi-va-goi-thue.webp"
-  - "/img/w00007-v2/05-sua-thiet-bi.webp"
-  - "/img/w00007-v2/06-bao-cao-doanh-thu.webp"
-  - "/img/w00007-v2/07-phan-quyen-nhan-vien.webp"
-  - "/img/w00007-v2/08-dang-nhap.webp"
+  - "/img/w00007-v4/01-dong-thoi-gian-dat-lich.webp"
+  - "/img/w00007-v4/02-thiet-bi-va-goi-thue.webp"
+  - "/img/w00007-v4/03-dang-nhap.webp"
+  - "/img/w00007-v4/04-dong-thoi-gian-mobile.webp"
 imageCaptions:
-  - "Dòng thời gian đặt thiết bị: 5 đơn đã đặt chờ giao, 1 đơn đang giao, cọc đang giữ 51.000.000đ, doanh thu mẫu 33.970.000đ"
-  - "Đặt Gói tiệc nhỏ demo thành công: tiền thuê 1.200.000đ theo giá gói, tiền cọc cần thu 3.500.000đ theo từng thiết bị"
-  - "Đặt trùng lịch bị chặn: loa kéo demo 500W chỉ còn 1 trong khoảng thời gian đã chọn vì các đơn giao nhau đã giữ 3 trong 4 chiếc"
-  - "Danh sách 12 loại thiết bị theo nhóm âm thanh, ánh sáng, bàn ghế với kho, giá thuê mỗi ngày, cọc và trạng thái sẵn sàng"
-  - "Sửa thiết bị DEN01 đèn sân khấu LED; máy chiếu đang bảo trì và thảm đỏ đang hỏng sẽ bị chặn khi đặt"
-  - "Báo cáo doanh thu theo tháng, cọc đang giữ, phí hư hỏng và thiết bị được thuê nhiều nhất"
-  - "Nhân viên thử xóa thiết bị bị hệ thống chặn: chỉ quản trị mới được xóa thiết bị"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhanvien"
+  - "Dòng thời gian đặt lịch thiết bị sự kiện, chống trùng lịch theo khoảng thời gian thuê"
+  - "Danh sách thiết bị và gói thuê kèm giá thuê, tiền cọc và tồn kho"
+  - "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
+  - "Dòng thời gian đặt lịch hiển thị trên điện thoại 390px"
 gallery:
-  - src: "/img/w00007-v2/01-dong-thoi-gian-dat-lich.webp"
-    caption: "Dòng thời gian đặt thiết bị: 5 đơn đã đặt chờ giao, 1 đơn đang giao, cọc đang giữ 51.000.000đ, doanh thu mẫu 33.970.000đ"
+  - src: "/img/w00007-v4/01-dong-thoi-gian-dat-lich.webp"
+    caption: "Dòng thời gian đặt lịch thiết bị sự kiện, chống trùng lịch theo khoảng thời gian thuê"
     group: "ui"
     label: "Dòng thời gian đặt lịch"
-  - src: "/img/w00007-v2/02-dat-goi-tiec-nho.webp"
-    caption: "Đặt Gói tiệc nhỏ demo thành công: tiền thuê 1.200.000đ theo giá gói, tiền cọc cần thu 3.500.000đ theo từng thiết bị"
-    group: "ui"
-    label: "Đặt gói tiệc nhỏ"
-  - src: "/img/w00007-v2/03-trung-lich-bi-chan.webp"
-    caption: "Đặt trùng lịch bị chặn: loa kéo demo 500W chỉ còn 1 trong khoảng thời gian đã chọn vì các đơn giao nhau đã giữ 3 trong 4 chiếc"
-    group: "ui"
-    label: "Trùng lịch bị chặn"
-  - src: "/img/w00007-v2/04-thiet-bi-va-goi-thue.webp"
-    caption: "Danh sách 12 loại thiết bị theo nhóm âm thanh, ánh sáng, bàn ghế với kho, giá thuê mỗi ngày, cọc và trạng thái sẵn sàng"
+  - src: "/img/w00007-v4/02-thiet-bi-va-goi-thue.webp"
+    caption: "Danh sách thiết bị và gói thuê kèm giá thuê, tiền cọc và tồn kho"
     group: "ui"
     label: "Thiết bị và gói thuê"
-  - src: "/img/w00007-v2/05-sua-thiet-bi.webp"
-    caption: "Sửa thiết bị DEN01 đèn sân khấu LED; máy chiếu đang bảo trì và thảm đỏ đang hỏng sẽ bị chặn khi đặt"
-    group: "ui"
-    label: "Sửa thiết bị"
-  - src: "/img/w00007-v2/06-bao-cao-doanh-thu.webp"
-    caption: "Báo cáo doanh thu theo tháng, cọc đang giữ, phí hư hỏng và thiết bị được thuê nhiều nhất"
-    group: "ui"
-    label: "Báo cáo doanh thu"
-  - src: "/img/w00007-v2/07-phan-quyen-nhan-vien.webp"
-    caption: "Nhân viên thử xóa thiết bị bị hệ thống chặn: chỉ quản trị mới được xóa thiết bị"
-    group: "ui"
-    label: "Phân quyền nhân viên"
-  - src: "/img/w00007-v2/08-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhanvien"
+  - src: "/img/w00007-v4/03-dang-nhap.webp"
+    caption: "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
     group: "ui"
     label: "Đăng nhập"
+  - src: "/img/w00007-v4/04-dong-thoi-gian-mobile.webp"
+    caption: "Dòng thời gian đặt lịch hiển thị trên điện thoại 390px"
+    group: "ui"
+    label: "Dòng thời gian trên điện thoại"
   - src: "/img/w00007-v2/preview-word-bia.webp"
     caption: "Ảnh xem trước báo cáo Word 26 trang: trang bìa đồ án"
     group: "word"
@@ -74,10 +50,6 @@ gallery:
     caption: "Ảnh xem trước báo cáo Word 26 trang: chương cơ sở dữ liệu và sơ đồ ERD 6 bảng"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00007-v2/preview-word-giao-dien.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: chương giao diện với ảnh màn hình và chú thích"
-    group: "word"
-    label: "Trang giao diện trong báo cáo"
   - src: "/img/w00007-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -90,10 +62,6 @@ gallery:
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 6 bảng"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00007-v2/preview-slide-demo.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: demo dòng thời gian đặt lịch"
-    group: "slide"
-    label: "Slide demo giao diện"
   - src: "/img/w00007-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản trị và nhân viên cho thuê thiết bị sự kiện"
     group: "diagram"
@@ -134,7 +102,7 @@ documents:
     detail: "Use Case, ERD, Activity đặt thuê, Activity vòng đời đơn, kiến trúc hệ thống và Sequence đặt trả"
   - label: "Ảnh giao diện thật"
     format: "PNG và WebP"
-    detail: "8 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
+    detail: "4 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQL Server để chuyển đổi; bản demo lưu trong bộ nhớ với 12 thiết bị, 3 gói thuê, 10 đơn hư cấu"
@@ -154,7 +122,7 @@ faq:
   - q: "Chống trùng lịch hoạt động thế nào?"
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 4 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -164,7 +132,7 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp khi khởi động."
-changelog: ["v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ và kiểm thử 63/63", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện thật (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ và kiểm thử 63/63", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
@@ -233,9 +201,9 @@ Gói zip khoảng 6,7 MB gồm:
 - `kiem-thu/test_app.py` và `run-tests.sh`: script kiểm thử tự động tự build, chạy và đếm kịch bản.
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, giới hạn, phụ lục demo và API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid** và **8 ảnh giao diện thật** PNG, WebP kèm chú thích và alt.
+- **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện thật** PNG, WebP kèm chú thích và alt.
 
-Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 4 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -250,11 +218,11 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET,
 
 ## Trạng thái kiểm chứng 19/12/2026
 
-Ảnh và video trên trang này thuộc bản đã kiểm thử thật 63/63 kịch bản. Một bản sửa biểu tượng giao diện đã được chuẩn bị riêng nhưng chưa chạy kiểm thử lại trên ASP.NET Core trong đợt 19/12/2026, nên chưa đưa vào gói bàn giao và chưa thay ảnh. Khi mua, gói nhận được là bản khớp với ảnh, video và kết quả kiểm thử đã công bố.
+Ảnh trên trang này chụp từ bản giao diện đã sửa ngày 19/12/2026 và đã kiểm thử lại luồng chính. Video demo quay trên bản giao diện trước nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi. Ảnh xem trước trang giao diện trong Word và slide demo cũ đã gỡ khỏi gallery; báo cáo Word, slide và video trong gói sẽ cập nhật theo giao diện mới ở đợt đóng gói tiếp theo.
 
 ## Kiểm thử
 
-63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, tìm kiếm lọc, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.
+63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, tìm kiếm lọc, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 4 ảnh trên trang này.
 
 ## Hỗ trợ và bàn giao
 

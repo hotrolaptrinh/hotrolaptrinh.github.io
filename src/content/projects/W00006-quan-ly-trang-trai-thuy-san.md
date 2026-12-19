@@ -1,10 +1,10 @@
 ---
 title: "Source code quản lý trang trại thủy sản Java Spring Boot kèm báo cáo Word"
-date: 2026-12-18
+date: 2026-12-19
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w00006-v2/01-the-ao-nuoi.webp"
+thumbnail: "/img/w00006-v4/01-tong-quan-ao.webp"
 video:
   src: "/video/W00006-demo-trang-trai-thuy-san.mp4"
   poster: "/video/W00006-poster.webp"
@@ -12,56 +12,44 @@ video:
   durationSeconds: 79
   caption: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí."
 images:
-  - "/img/w00006-v2/01-the-ao-nuoi.webp"
-  - "/img/w00006-v2/02-bieu-do-chat-luong-nuoc.webp"
-  - "/img/w00006-v2/03-nghiep-vu-tha-giong-cho-an-thu-hoach.webp"
-  - "/img/w00006-v2/04-bao-cao-chi-phi-doanh-thu.webp"
-  - "/img/w00006-v2/05-tim-kiem-loc-ao.webp"
-  - "/img/w00006-v2/06-chi-tiet-ao.webp"
-  - "/img/w00006-v2/07-phan-quyen-ky-thuat-vien.webp"
-  - "/img/w00006-v2/08-dang-nhap.webp"
+  - "/img/w00006-v4/01-tong-quan-ao.webp"
+  - "/img/w00006-v4/02-bieu-do-va-bang.webp"
+  - "/img/w00006-v4/03-form-chi-so-nuoc.webp"
+  - "/img/w00006-v4/04-trang-thai-trong.webp"
+  - "/img/w00006-v4/05-dang-nhap.webp"
+  - "/img/w00006-v4/06-tong-quan-mobile.webp"
 imageCaptions:
-  - "Thẻ ao nuôi: 8 ao, 5 ao đang nuôi, tổng diện tích 20.200 m2, 5 cảnh báo nước, doanh thu mẫu 173.400.000đ, ao AO04 cảnh báo oxy thấp"
-  - "Biểu đồ chất lượng nước ao AO04: oxy hòa tan giảm còn 3.4 mg/L, pH 8.6, amoniac 0.45 mg/L kèm 3 cảnh báo"
-  - "Ba biểu mẫu thả giống, cho ăn và thu hoạch (quản trị) với dữ liệu mẫu ao AO01"
-  - "Báo cáo chi phí 128.510.000đ, doanh thu 173.400.000đ, chênh lệch 44.890.000đ và hiệu quả từng ao"
-  - "Tìm kiếm không dấu tom the lọc trạng thái Đang nuôi cho ra 2 ao AO01 và AO06"
-  - "Chi tiết ao AO01: lịch sử thả giống 80.000 con, cho ăn và chất lượng nước 7 ngày"
-  - "Kỹ thuật viên kysu thử xóa ao bị hệ thống chặn: Chỉ quản trị mới được xóa ao"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và kỹ thuật viên kysu"
+  - "Tổng quan các ao nuôi với trạng thái và chỉ số chính của trang trại thủy sản"
+  - "Biểu đồ chất lượng nước kèm bảng số liệu theo ao"
+  - "Biểu mẫu ghi chỉ số nước cho ao nuôi"
+  - "Trạng thái trống khi chưa có dữ liệu, có hướng dẫn thao tác tiếp theo"
+  - "Màn hình đăng nhập quản trị trang trại demo"
+  - "Tổng quan ao nuôi hiển thị trên điện thoại 390px"
 gallery:
-  - src: "/img/w00006-v2/01-the-ao-nuoi.webp"
-    caption: "Thẻ ao nuôi: 8 ao, 5 ao đang nuôi, tổng diện tích 20.200 m2, 5 cảnh báo nước, doanh thu mẫu 173.400.000đ, ao AO04 cảnh báo oxy thấp"
+  - src: "/img/w00006-v4/01-tong-quan-ao.webp"
+    caption: "Tổng quan các ao nuôi với trạng thái và chỉ số chính của trang trại thủy sản"
     group: "ui"
-    label: "Thẻ ao nuôi"
-  - src: "/img/w00006-v2/02-bieu-do-chat-luong-nuoc.webp"
-    caption: "Biểu đồ chất lượng nước ao AO04: oxy hòa tan giảm còn 3.4 mg/L, pH 8.6, amoniac 0.45 mg/L kèm 3 cảnh báo"
+    label: "Tổng quan ao nuôi"
+  - src: "/img/w00006-v4/02-bieu-do-va-bang.webp"
+    caption: "Biểu đồ chất lượng nước kèm bảng số liệu theo ao"
     group: "ui"
-    label: "Biểu đồ chất lượng nước"
-  - src: "/img/w00006-v2/03-nghiep-vu-tha-giong-cho-an-thu-hoach.webp"
-    caption: "Ba biểu mẫu thả giống, cho ăn và thu hoạch (quản trị) với dữ liệu mẫu ao AO01"
+    label: "Biểu đồ và bảng số liệu"
+  - src: "/img/w00006-v4/03-form-chi-so-nuoc.webp"
+    caption: "Biểu mẫu ghi chỉ số nước cho ao nuôi"
     group: "ui"
-    label: "Thả giống, cho ăn, thu hoạch"
-  - src: "/img/w00006-v2/04-bao-cao-chi-phi-doanh-thu.webp"
-    caption: "Báo cáo chi phí 128.510.000đ, doanh thu 173.400.000đ, chênh lệch 44.890.000đ và hiệu quả từng ao"
+    label: "Nhập chỉ số nước"
+  - src: "/img/w00006-v4/04-trang-thai-trong.webp"
+    caption: "Trạng thái trống khi chưa có dữ liệu, có hướng dẫn thao tác tiếp theo"
     group: "ui"
-    label: "Báo cáo chi phí doanh thu"
-  - src: "/img/w00006-v2/05-tim-kiem-loc-ao.webp"
-    caption: "Tìm kiếm không dấu tom the lọc trạng thái Đang nuôi cho ra 2 ao AO01 và AO06"
-    group: "ui"
-    label: "Tìm kiếm và lọc ao"
-  - src: "/img/w00006-v2/06-chi-tiet-ao.webp"
-    caption: "Chi tiết ao AO01: lịch sử thả giống 80.000 con, cho ăn và chất lượng nước 7 ngày"
-    group: "ui"
-    label: "Chi tiết ao"
-  - src: "/img/w00006-v2/07-phan-quyen-ky-thuat-vien.webp"
-    caption: "Kỹ thuật viên kysu thử xóa ao bị hệ thống chặn: Chỉ quản trị mới được xóa ao"
-    group: "ui"
-    label: "Phân quyền kỹ thuật viên"
-  - src: "/img/w00006-v2/08-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và kỹ thuật viên kysu"
+    label: "Trạng thái trống"
+  - src: "/img/w00006-v4/05-dang-nhap.webp"
+    caption: "Màn hình đăng nhập quản trị trang trại demo"
     group: "ui"
     label: "Đăng nhập"
+  - src: "/img/w00006-v4/06-tong-quan-mobile.webp"
+    caption: "Tổng quan ao nuôi hiển thị trên điện thoại 390px"
+    group: "ui"
+    label: "Tổng quan trên điện thoại"
   - src: "/img/w00006-v2/preview-word-bia.webp"
     caption: "Ảnh xem trước báo cáo Word 27 trang: trang bìa đồ án"
     group: "word"
@@ -74,10 +62,6 @@ gallery:
     caption: "Ảnh xem trước báo cáo Word 27 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00006-v2/preview-word-giao-dien.webp"
-    caption: "Ảnh xem trước báo cáo Word 27 trang: chương giao diện với ảnh màn hình và chú thích"
-    group: "word"
-    label: "Trang giao diện trong báo cáo"
   - src: "/img/w00006-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -90,10 +74,6 @@ gallery:
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 6 bảng"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00006-v2/preview-slide-demo.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: demo màn hình thẻ ao nuôi"
-    group: "slide"
-    label: "Slide demo giao diện"
   - src: "/img/w00006-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản trị và kỹ thuật viên trang trại thủy sản"
     group: "diagram"
@@ -134,7 +114,7 @@ documents:
     detail: "Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc hệ thống và Sequence đo nước"
   - label: "Ảnh giao diện thật"
     format: "PNG và WebP"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "6 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng, dữ liệu demo hư cấu gồm 8 ao, chuỗi nước 7 ngày, chi phí và doanh thu mẫu"
@@ -154,7 +134,7 @@ faq:
   - q: "Có sửa được ngưỡng cảnh báo và dữ liệu mẫu không?"
     a: "Được. Ngưỡng oxy, pH, amoniac, nhiệt độ nằm trong hàm alertsFor của PondService, dữ liệu mẫu 8 ao nằm trong PondRepository và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:19 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 8 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:19 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 6 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -164,7 +144,7 @@ setup:
     description: "Chạy `mvn spring-boot:run` tại thư mục chứa pom.xml, sau đó mở `http://127.0.0.1:8004`."
   - title: "Đăng nhập demo"
     description: "Dùng admin / demo123 cho quản trị hoặc kysu / demo123 cho kỹ thuật viên; dữ liệu mẫu hư cấu 8 ao nạp sẵn."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 58/58", "v1.1: bổ sung video demo thao tác thật 1:19 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 6 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 58/58", "v1.1: bổ sung video demo thao tác thật 1:19 và siết tìm kiếm theo cụm đề tài"]
 require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -246,9 +226,9 @@ Gói zip khoảng 6,4 MB gồm:
 - **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo và danh mục API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc, Sequence đo nước.
-- **8 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 4 trang Word, 4 slide, 2 sơ đồ.
+- **6 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video demo thao tác thật 1:19 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 8 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:19 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 6 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -265,11 +245,11 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, lập t
 
 ## Trạng thái kiểm chứng 19/12/2026
 
-Ảnh và video trên trang này thuộc bản đã kiểm thử thật 58/58 kịch bản. Một bản sửa biểu tượng giao diện đã được chuẩn bị riêng nhưng chưa chạy kiểm thử lại trên Java/Spring Boot trong đợt 19/12/2026, nên chưa đưa vào gói bàn giao và chưa thay ảnh. Khi mua, gói nhận được là bản khớp với ảnh, video và kết quả kiểm thử đã công bố.
+Ảnh trên trang này chụp từ bản giao diện đã sửa ngày 19/12/2026 và đã kiểm thử lại luồng chính. Video demo quay trên bản giao diện trước nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi. Ảnh xem trước trang giao diện trong Word và slide demo cũ đã gỡ khỏi gallery; báo cáo Word, slide và video trong gói sẽ cập nhật theo giao diện mới ở đợt đóng gói tiếp theo.
 
 ## Kiểm thử
 
-58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo 4 ngưỡng, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này. Gói zip đã giải nén sạch, build và chạy kiểm thử lại đạt 58/58.
+58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo 4 ngưỡng, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 6 ảnh trên trang này. Gói zip đã giải nén sạch, build và chạy kiểm thử lại đạt 58/58.
 
 ## Hỗ trợ và bàn giao
 
