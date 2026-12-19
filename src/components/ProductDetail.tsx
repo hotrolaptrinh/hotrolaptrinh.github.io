@@ -6,6 +6,8 @@ import {
 } from 'lucide-react';
 import Markdown from 'react-markdown';
 import ContactModal from './ContactModal';
+import IconBadge from './IconBadge';
+import { ArrowRight } from 'lucide-react';
 import ProductCard from './ProductCard';
 import TestStatusBadge, { testStatusKind } from './TestStatusBadge';
 import { documentLabel, formatPrice } from '../lib/products';
@@ -21,11 +23,11 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
     ? product.gallery
     : product.images.map((src, i) => ({ src, caption: product.imageCaptions[i] || product.title, group: 'ui' as const, label: undefined }));
   const groupMeta = [
-    ...(product.video ? [{ key: 'video', label: 'Video demo', icon: PlayCircle } as const] : []),
-    { key: 'ui', label: 'Giao diện phần mềm', icon: Images },
-    { key: 'word', label: 'Báo cáo Word', icon: FileTextIcon },
-    { key: 'slide', label: 'Slide thuyết trình', icon: Presentation },
-    { key: 'diagram', label: 'Sơ đồ', icon: Shapes },
+    ...(product.video ? [{ key: 'video', label: 'Video demo', icon: PlayCircle, iconClass: 'text-rose-500' } as const] : []),
+    { key: 'ui', label: 'Giao diện phần mềm', icon: Images, iconClass: 'text-violet-500' },
+    { key: 'word', label: 'Báo cáo Word', icon: FileTextIcon, iconClass: 'text-sky-500' },
+    { key: 'slide', label: 'Slide thuyết trình', icon: Presentation, iconClass: 'text-orange-500' },
+    { key: 'diagram', label: 'Sơ đồ', icon: Shapes, iconClass: 'text-fuchsia-500' },
   ] as const;
   const groups = groupMeta.filter((g) => g.key === 'video' || gallery.some((item) => item.group === g.key));
   const [activeGroup, setActiveGroup] = useState<(typeof groupMeta)[number]['key']>('ui');
@@ -82,13 +84,13 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
               {/* Cột ảnh: ảnh thật kèm chú thích từng màn hình */}
               <div id="product-gallery" className="order-1 min-w-0 scroll-mt-24 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
                 <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước">
-                  {groups.map(({ key, label, icon: Icon }) => {
+                  {groups.map(({ key, label, icon: Icon, iconClass }) => {
                     const count = key === 'video' ? 1 : gallery.filter((item) => item.group === key).length;
                     return (
                       <button key={key} type="button" role="tab" aria-selected={activeGroup === key}
                         onClick={() => selectGroup(key)}
                         className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-bold transition ${activeGroup === key ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/25' : 'border border-slate-300 bg-white text-slate-700 hover:border-indigo-400 hover:text-indigo-700'}`}>
-                        <Icon size={16} aria-hidden="true" /> {label}
+                        <Icon size={16} className={activeGroup === key ? 'text-white' : iconClass} aria-hidden="true" /> {label}
                         <span className={`rounded-full px-1.5 text-xs ${activeGroup === key ? 'bg-white/20' : 'bg-slate-100'}`}>{count}</span>
                       </button>
                     );
@@ -158,7 +160,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         aria-label={`Xem ảnh ${index + 1}: ${item.caption}`}
                         className={`w-36 shrink-0 snap-start overflow-hidden rounded-xl border-2 bg-white text-left transition sm:w-44 ${selectedIndex === index ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-slate-200 opacity-80 hover:border-indigo-300 hover:opacity-100'}`}>
                         <span className="block aspect-video bg-slate-100">
-                          <img src={item.src} alt="" width="440" height="248" loading="lazy" decoding="async"
+                          <img src={item.src} alt="" width="440" height="248" loading="eager" decoding="async"
                             className={`h-full w-full ${item.group === 'word' || item.group === 'diagram' ? 'object-contain' : 'object-cover object-top'}`} />
                         </span>
                         <span className="block px-2.5 py-2 text-xs font-bold leading-4 text-slate-700">{item.label || `Ảnh ${index + 1}`}</span>
@@ -169,19 +171,19 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
                 <div className="mt-6 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2">
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <CheckCircle2 className={`h-8 w-8 shrink-0 ${statusKind === 'smoke' ? 'text-emerald-600' : 'text-slate-400'}`} aria-hidden="true" />
+                    <IconBadge icon={CheckCircle2} tone={statusKind === 'smoke' ? 'emerald' : 'indigo'} size={20} className="h-11 w-11 rounded-xl" />
                     <div><p className="text-sm font-bold text-slate-900">Trạng thái kiểm thử</p><p className="text-xs leading-5 text-slate-500">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p></div>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <FileText className="h-8 w-8 shrink-0 text-indigo-600" aria-hidden="true" />
+                    <IconBadge icon={FileText} tone="sky" size={20} className="h-11 w-11 rounded-xl" />
                     <div><p className="text-sm font-bold text-slate-900">Tài liệu bàn giao</p><p className="text-xs leading-5 text-slate-500">{documentLabel(product)}</p></div>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <LifeBuoy className="h-8 w-8 shrink-0 text-indigo-600" aria-hidden="true" />
+                    <IconBadge icon={LifeBuoy} tone="amber" size={20} className="h-11 w-11 rounded-xl" />
                     <div><p className="text-sm font-bold text-slate-900">Hỗ trợ cài đặt</p><p className="text-xs leading-5 text-slate-500">Theo hướng dẫn trong gói, trao đổi qua Zalo</p></div>
                   </div>
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <Monitor className="h-8 w-8 shrink-0 text-indigo-600" aria-hidden="true" />
+                    <IconBadge icon={Monitor} tone="violet" size={20} className="h-11 w-11 rounded-xl" />
                     <div><p className="text-sm font-bold text-slate-900">Yêu cầu môi trường</p><p className="text-xs leading-5 text-slate-500">{product.require[0] || 'Xem trong hướng dẫn của gói'}</p></div>
                   </div>
                 </div>
@@ -218,7 +220,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     <ul className="space-y-2">
                       {product.documents.map((doc) => (
                         <li key={doc.label} className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-3">
-                          <FileText size={18} className="mt-0.5 shrink-0 text-indigo-600" aria-hidden="true" />
+                          <span className="icon-chip tone-sky mt-0.5 h-7 w-7 rounded-lg" aria-hidden="true"><FileText size={15} /></span>
                           <span className="min-w-0">
                             <span className="block font-bold text-slate-900">{doc.label}</span>
                             {documentMeta(doc) && (<span className="mt-0.5 block text-sm leading-6 text-slate-600">{documentMeta(doc)}</span>)}
@@ -280,7 +282,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <ul className="grid gap-3 sm:grid-cols-2">
                   {product.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-2.5 rounded-xl bg-slate-50 px-4 py-3 leading-6 text-slate-700">
-                      <CheckCircle2 size={18} className="mt-1 shrink-0 text-indigo-600" aria-hidden="true" />
+                      <IconBadge icon={CheckCircle2} tone="violet" size={15} className="mt-0.5 h-6 w-6 rounded-md" />
                       <span>{feature}</span>
                     </li>
                   ))}
@@ -325,7 +327,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 {activeTab === 'setup' && (
                   <div className="max-w-4xl">
                     <div className="flex gap-3 rounded-xl border border-indigo-200 bg-indigo-50 p-4">
-                      <Monitor className="shrink-0 text-indigo-600" aria-hidden="true" />
+                      <IconBadge icon={Monitor} tone="violet" size={18} className="h-9 w-9 rounded-lg" />
                       <div>
                         <h3 className="font-bold text-indigo-950">Yêu cầu hệ thống</h3>
                         <ul className="mt-1 list-disc space-y-1 pl-5 text-slate-700">
@@ -399,7 +401,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
       <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="related-heading">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-3">
           <h2 id="related-heading" className="text-2xl font-extrabold text-slate-950">Source code liên quan</h2>
-          <a href="/products/" className="font-bold text-indigo-700 hover:underline">Xem tất cả sản phẩm →</a>
+          <a href="/products/" className="inline-flex items-center gap-1.5 font-bold text-indigo-700 hover:underline">Xem tất cả sản phẩm <ArrowRight size={16} aria-hidden="true" /></a>
         </div>
         {related.length > 0 ? (
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
@@ -443,7 +445,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
               <button type="button" onClick={() => move(1)} aria-label="Ảnh tiếp theo" className="absolute right-1 top-1/2 -translate-y-1/2 rounded-full bg-white/12 p-3 text-white backdrop-blur transition hover:bg-indigo-600"><ChevronRight size={26} aria-hidden="true" /></button>
             </>)}
           </div>
-          <p className="pt-3 text-center text-xs text-white/60">Dùng phím ← → để chuyển ảnh, Esc để đóng</p>
+          <p className="pt-3 text-center text-xs text-white/60">Dùng phím <kbd className="rounded bg-white/15 px-1.5 py-0.5 font-sans font-bold text-white">←</kbd> <kbd className="rounded bg-white/15 px-1.5 py-0.5 font-sans font-bold text-white">→</kbd> để chuyển ảnh, <kbd className="rounded bg-white/15 px-1.5 py-0.5 font-sans font-bold text-white">Esc</kbd> để đóng</p>
         </div>
       )}
 

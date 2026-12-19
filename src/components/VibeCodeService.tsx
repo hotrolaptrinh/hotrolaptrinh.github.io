@@ -1,15 +1,16 @@
 import React from 'react';
-import { ArrowRight, Bug, CheckCircle2, Rocket, ShieldCheck, Wrench } from 'lucide-react';
+import { ArrowRight, Bug, Database, Layers, Rocket, ShieldCheck, Timer, Wrench } from 'lucide-react';
+import IconBadge, { type IconTone } from './IconBadge';
 
-const painPoints = [
-  'AI viết xong nhưng chạy không được, sửa chỗ này lại hỏng chỗ khác',
-  'Đăng nhập, database, thanh toán hoặc deploy cứ lỗi vòng vòng',
-  'Code chắp vá, trùng lặp, không biết nên giữ phần nào',
-  'Sắp demo hoặc nộp bài mà luồng chính vẫn chưa ổn',
+const painPoints: { icon: typeof Bug; tone: IconTone; text: string }[] = [
+  { icon: Bug, tone: 'rose', text: 'AI viết xong nhưng chạy không được, sửa chỗ này lại hỏng chỗ khác' },
+  { icon: Database, tone: 'amber', text: 'Đăng nhập, database, thanh toán hoặc deploy cứ lỗi vòng vòng' },
+  { icon: Layers, tone: 'violet', text: 'Code chắp vá, trùng lặp, không biết nên giữ phần nào' },
+  { icon: Timer, tone: 'cyan', text: 'Sắp demo hoặc nộp bài mà luồng chính vẫn chưa ổn' },
 ];
 
 const VibeCodeService: React.FC = () => (
-  <section className="bg-slate-900 py-12 text-white md:py-14">
+  <section className="pattern-grid-light relative overflow-hidden bg-slate-900 py-12 text-white md:py-14">
     <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
       <div>
         <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan-300">
@@ -35,13 +36,13 @@ const VibeCodeService: React.FC = () => (
         </p>
       </div>
 
-      <div className="rounded-3xl border border-slate-800 bg-slate-900 p-6 shadow-2xl md:p-8">
-        <h3 className="flex items-center gap-2 text-xl font-bold"><Bug className="text-rose-400" /> Những ca thường gặp</h3>
+        <div className="pattern-dots-light relative rounded-3xl border border-slate-700/70 bg-slate-900/95 p-6 shadow-2xl md:p-8">
+        <h3 className="flex items-center gap-3 text-xl font-bold"><IconBadge icon={Bug} tone="rose" size={20} className="h-10 w-10 rounded-xl" /> Những ca thường gặp</h3>
         <ul className="mt-6 space-y-4">
-          {painPoints.map((item) => (
-            <li key={item} className="flex gap-3 text-slate-200">
-              <CheckCircle2 className="mt-0.5 shrink-0 text-emerald-400" size={20} />
-              <span>{item}</span>
+          {painPoints.map(({ icon: Icon, tone, text }) => (
+            <li key={text} className="flex items-start gap-3 text-slate-200">
+              <IconBadge icon={Icon} tone={tone} size={16} className="mt-0.5 h-8 w-8 rounded-lg" />
+              <span className="leading-6">{text}</span>
             </li>
           ))}
         </ul>

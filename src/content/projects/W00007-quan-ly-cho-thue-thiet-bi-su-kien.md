@@ -248,6 +248,10 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET,
 - Thuê theo gói cố định mỗi thiết bị 1 đơn vị; chưa quản lý gói thuê và tài khoản trên giao diện, chưa in hợp đồng, thanh toán trực tuyến, nhắc lịch tự động.
 - Chưa kiểm thử tải lớn và triển khai IIS; kiểm thử thật trên Linux với .NET SDK 8.0.134, Windows chạy bằng `dotnet run` và nên chạy script kiểm thử đi kèm trước khi demo.
 
+## Trạng thái kiểm chứng 19/12/2026
+
+Ảnh và video trên trang này thuộc bản đã kiểm thử thật 63/63 kịch bản. Một bản sửa biểu tượng giao diện đã được chuẩn bị riêng nhưng chưa chạy kiểm thử lại trên ASP.NET Core trong đợt 19/12/2026, nên chưa đưa vào gói bàn giao và chưa thay ảnh. Khi mua, gói nhận được là bản khớp với ảnh, video và kết quả kiểm thử đã công bố.
+
 ## Kiểm thử
 
 63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, tìm kiếm lọc, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.

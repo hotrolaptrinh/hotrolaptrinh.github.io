@@ -263,6 +263,10 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, lập t
 - Chi phí báo cáo gồm giống và thức ăn, chưa gồm điện, nhân công, thuốc và khấu hao.
 - Chưa kiểm thử tải lớn, MySQL thật và triển khai máy chủ thật; kiểm thử thật trên Linux với OpenJDK 21, máy Windows cần cài JDK và Maven rồi chạy theo README.
 
+## Trạng thái kiểm chứng 19/12/2026
+
+Ảnh và video trên trang này thuộc bản đã kiểm thử thật 58/58 kịch bản. Một bản sửa biểu tượng giao diện đã được chuẩn bị riêng nhưng chưa chạy kiểm thử lại trên Java/Spring Boot trong đợt 19/12/2026, nên chưa đưa vào gói bàn giao và chưa thay ảnh. Khi mua, gói nhận được là bản khớp với ảnh, video và kết quả kiểm thử đã công bố.
+
 ## Kiểm thử
 
 58 kịch bản HTTP tự động đạt 58/58: đăng nhập theo vai trò, thẻ ao, tìm kiếm lọc, thêm sửa xóa ao, thả giống, cho ăn, ghi chỉ số nước và cảnh báo 4 ngưỡng, thu hoạch, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này. Gói zip đã giải nén sạch, build và chạy kiểm thử lại đạt 58/58.

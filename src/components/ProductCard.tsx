@@ -36,11 +36,11 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
   const slides = product.documents.find((d) => d.slides);
   const diagrams = Math.max(0, ...product.documents.map((d) => d.diagrams || 0));
   const deliverables = [
-    word?.pages ? { icon: FileText, label: `Word ${word.pages} trang` } : null,
-    slides?.slides ? { icon: MonitorPlay, label: `Slide ${slides.slides} trang` } : null,
-    diagrams ? { icon: Shapes, label: `${diagrams} sơ đồ` } : null,
-    product.video ? { icon: PlayCircle, label: `Video demo ${product.video.duration}` } : null,
-  ].filter(Boolean) as { icon: typeof FileText; label: string }[];
+    word?.pages ? { icon: FileText, label: `Word ${word.pages} trang`, chip: 'border-sky-200 bg-sky-50 text-sky-800', iconClass: 'text-sky-600' } : null,
+    slides?.slides ? { icon: MonitorPlay, label: `Slide ${slides.slides} trang`, chip: 'border-orange-200 bg-orange-50 text-orange-800', iconClass: 'text-orange-600' } : null,
+    diagrams ? { icon: Shapes, label: `${diagrams} sơ đồ`, chip: 'border-violet-200 bg-violet-50 text-violet-800', iconClass: 'text-violet-600' } : null,
+    product.video ? { icon: PlayCircle, label: `Video demo ${product.video.duration}`, chip: 'border-rose-200 bg-rose-50 text-rose-800', iconClass: 'text-rose-600' } : null,
+  ].filter(Boolean) as { icon: typeof FileText; label: string; chip: string; iconClass: string }[];
 
   if (featured) {
     return (
@@ -50,7 +50,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
             <img
               src={product.image}
               alt={alt}
-              loading={priority ? 'eager' : 'lazy'}
+              loading="eager"
               fetchPriority={priority ? 'high' : 'auto'}
               decoding="async"
               width="1280"
@@ -86,7 +86,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
             <ul className="mt-4 space-y-2 text-sm leading-6 text-slate-700">
               {product.features.slice(0, 3).map((feature) => (
                 <li key={feature} className="flex gap-2">
-                  <Check size={17} className="mt-1 shrink-0 text-emerald-600" aria-hidden="true" />
+                  <span className="icon-chip tone-violet mt-0.5 h-5 w-5 rounded-md" aria-hidden="true"><Check size={13} strokeWidth={3} /></span>
                   <span>{shortFeature(feature)}</span>
                 </li>
               ))}
@@ -98,9 +98,9 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
             {product.techStack.map((tech) => (
               <span key={tech} className="rounded-md bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">{tech}</span>
             ))}
-            {deliverables.map(({ icon: Icon, label }) => (
-              <span key={label} className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2.5 py-1 text-xs font-bold text-slate-700">
-                <Icon size={13} aria-hidden="true" /> {label}
+            {deliverables.map(({ icon: Icon, label, chip, iconClass }) => (
+              <span key={label} className={`inline-flex items-center gap-1 rounded-md border px-2.5 py-1 text-xs font-bold ${chip}`}>
+                <Icon size={13} className={iconClass} aria-hidden="true" /> {label}
               </span>
             ))}
           </div>
@@ -136,7 +136,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
         <img
           src={product.image}
           alt={alt}
-          loading={priority ? 'eager' : 'lazy'}
+          loading="eager"
           fetchPriority={priority ? 'high' : 'auto'}
           decoding="async"
           width="960"
@@ -155,15 +155,10 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
       <div className="flex flex-1 flex-col p-4">
         <div className="mb-2 flex flex-wrap items-center gap-1.5">
           <TestStatusBadge status={product.testStatus} />
-          <span className="inline-flex items-center gap-1 rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-xs font-semibold text-slate-600">
-            <FileText size={13} aria-hidden="true" />
+          <span className="inline-flex items-center gap-1 rounded-full border border-sky-200 bg-sky-50 px-2.5 py-1 text-xs font-semibold text-sky-800">
+            <FileText size={13} className="text-sky-600" aria-hidden="true" />
             {documentLabel(product)}
           </span>
-          {product.video && (
-            <span className="inline-flex items-center gap-1 rounded-full border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-bold text-indigo-700">
-              <PlayCircle size={13} aria-hidden="true" /> Video demo {product.video.duration}
-            </span>
-          )}
         </div>
 
         <h3 className="line-clamp-3 text-[15px] font-bold leading-[1.4rem] text-slate-950 transition group-hover:text-indigo-700">
@@ -172,11 +167,11 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, pr
 
         <div className="mb-3 mt-2.5 flex flex-wrap gap-1.5">
           <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[11px] font-bold text-indigo-700">{product.category}</span>
-          {product.techStack.slice(0, 3).map((tech) => (
+          {product.techStack.slice(0, 2).map((tech) => (
             <span key={tech} className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">{tech}</span>
           ))}
-          {product.techStack.length > 3 && (
-            <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">+{product.techStack.length - 3}</span>
+          {product.techStack.length > 2 && (
+            <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">+{product.techStack.length - 2}</span>
           )}
         </div>
 

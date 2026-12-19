@@ -107,3 +107,58 @@ select:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Hoa văn nhẹ + chip icon nhiều màu (đợt nâng cấp icon 19/12/2026).
+   Chỉ dùng CSS gradient tự chứa, không tải ảnh/icon từ mạng. */
+.pattern-dots-light {
+  background-image: radial-gradient(rgba(255,255,255,0.16) 1.2px, transparent 1.35px);
+  background-size: 22px 22px;
+}
+.pattern-dots {
+  background-image: radial-gradient(rgba(79,70,229,0.10) 1.2px, transparent 1.35px);
+  background-size: 20px 20px;
+}
+.pattern-grid-light {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.055) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+.pattern-grid {
+  background-image:
+    linear-gradient(rgba(100,116,139,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(100,116,139,0.08) 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+.icon-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 0.8rem;
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 6px 14px -6px rgba(15,23,42,0.45);
+}
+.tone-indigo { background: linear-gradient(135deg, #6366f1, #7c3aed); }
+.tone-violet { background: linear-gradient(135deg, #8b5cf6, #d946ef); }
+.tone-sky    { background: linear-gradient(135deg, #0ea5e9, #2563eb); }
+.tone-cyan   { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+.tone-amber  { background: linear-gradient(135deg, #f59e0b, #ea580c); }
+.tone-orange { background: linear-gradient(135deg, #fb923c, #e11d48); }
+.tone-rose   { background: linear-gradient(135deg, #f43f5e, #be185d); }
+.tone-emerald{ background: linear-gradient(135deg, #10b981, #059669); }
+
+/* Thanh màu trang trí trước tiêu đề mục trong bài hướng dẫn */
+main article h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+main article h2::before {
+  content: "";
+  width: 0.35rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #6366f1, #06b6d4);
+  flex-shrink: 0;
+}

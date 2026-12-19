@@ -263,6 +263,10 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Lịch sử tiêm hiển thị 10 mũi gần nhất; danh sách thú cưng chưa phân trang.
 - Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với Node.js v24.22.1, Windows chạy bằng `node server.js` và nên chạy script kiểm thử đi kèm trước khi demo.
 
+## Trạng thái kiểm chứng 19/12/2026
+
+Sản phẩm giữ nguyên bản đã kiểm thử thật 64/64 kịch bản và 8 ảnh giao diện thật trên trang này. Đợt rà soát giao diện 19/12/2026 chưa thay đổi mã nguồn của sản phẩm này, vì vậy ảnh và video vẫn khớp với gói bàn giao hiện tại.
+
 ## Kiểm thử
 
 64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.

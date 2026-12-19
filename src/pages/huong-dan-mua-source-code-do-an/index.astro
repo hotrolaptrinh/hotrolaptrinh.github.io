@@ -71,7 +71,7 @@ const faqJsonLd = {
   <div class="min-h-screen bg-white font-sans text-gray-900">
     <Navbar client:load />
     <main>
-      <section class="bg-[#4f46e5]">
+      <section class="pattern-dots-light relative overflow-hidden bg-[#4f46e5]">
         <div class="mx-auto max-w-4xl px-4 pb-10 pt-24 sm:px-6 lg:px-8">
           <nav aria-label="Breadcrumb" class="mb-3 text-sm text-indigo-200">
             <a href="/" class="hover:text-white">Trang chủ</a>
@@ -90,7 +90,7 @@ const faqJsonLd = {
       </section>
 
       <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
-        <nav aria-label="Mục lục" class="rounded-3xl border border-slate-200 bg-slate-50 p-6">
+        <nav aria-label="Mục lục" class="pattern-dots rounded-3xl border border-slate-200 bg-slate-50 p-6">
           <h2 class="font-extrabold text-slate-950">Mục lục</h2>
           <ol class="mt-3 list-decimal space-y-1.5 pl-5 text-slate-600">
             {toc.map(([id, label]) => (

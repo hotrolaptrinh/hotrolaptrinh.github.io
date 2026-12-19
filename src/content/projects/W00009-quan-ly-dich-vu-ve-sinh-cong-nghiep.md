@@ -261,6 +261,10 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Chưa có sinh ca tự động theo tần suất hợp đồng, quản lý tài khoản trên giao diện, phân trang và xuất báo cáo Excel/PDF.
 - Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với Python 3.12, Windows chạy bằng `py app.py` và nên chạy script kiểm thử đi kèm trước khi demo.
 
+## Trạng thái kiểm chứng 19/12/2026
+
+Sản phẩm giữ nguyên bản đã kiểm thử thật 74/74 kịch bản và 8 ảnh giao diện thật trên trang này. Đợt rà soát giao diện 19/12/2026 chưa thay đổi mã nguồn của sản phẩm này, vì vậy ảnh và video vẫn khớp với gói bàn giao hiện tại.
+
 ## Kiểm thử
 
 74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công chống trùng giờ, checklist nghiệm thu có điều kiện, vật tư cảnh báo sắp hết, báo cáo, phân quyền và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.

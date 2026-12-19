@@ -4,7 +4,7 @@ date: 2026-12-18
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w00003-v2/01-so-do-o-xe.webp"
+thumbnail: "/img/w00003-v3/01-so-do-o-xe.webp"
 video:
   src: "/video/W00003-demo-bai-giu-xe-the-thang.mp4"
   poster: "/video/W00003-poster.webp"
@@ -12,54 +12,54 @@ video:
   durationSeconds: 78
   caption: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu."
 images:
-  - "/img/w00003-v2/01-so-do-o-xe.webp"
-  - "/img/w00003-v2/02-danh-sach-the-thang.webp"
-  - "/img/w00003-v2/03-bao-cao-doanh-thu.webp"
-  - "/img/w00003-v2/04-xe-vao-ra.webp"
-  - "/img/w00003-v2/05-sua-the-thang.webp"
-  - "/img/w00003-v2/06-loc-the-het-han.webp"
-  - "/img/w00003-v2/07-phan-quyen-nhan-vien.webp"
-  - "/img/w00003-v2/08-dang-nhap.webp"
+  - "/img/w00003-v3/01-so-do-o-xe.webp"
+  - "/img/w00003-v3/02-danh-sach-the-thang.webp"
+  - "/img/w00003-v3/03-bao-cao-doanh-thu.webp"
+  - "/img/w00003-v3/04-xe-vao-ra.webp"
+  - "/img/w00003-v3/05-sua-the-thang.webp"
+  - "/img/w00003-v3/06-loc-the-het-han.webp"
+  - "/img/w00003-v3/07-phan-quyen-nhan-vien.webp"
+  - "/img/w00003-v3/08-dang-nhap.webp"
 imageCaptions:
   - "Sơ đồ ô xe trọn 3 khu A xe máy, B ô tô, C xe đạp điện: 23 ô trống, 10 xe trong bãi, 1 thẻ hết hạn, doanh thu mẫu 4.550.000đ"
   - "Danh sách 10 thẻ tháng mẫu kèm biển số, chủ xe, ô cố định, hạn thẻ, trạng thái, phí quá hạn và nút sửa, gia hạn, xóa"
   - "Báo cáo doanh thu theo tháng và loại phiếu thu, kèm tổng doanh thu, số phiếu, thẻ hết hạn và phí quá hạn chưa thu"
-  - "Cho xe vãng lai 52Z-111.11 vào ô A06 thành công và bảng xe đang trong bãi có nút Cho xe ra"
+  - "Cho xe vãng lai 52Z-222.22 vào ô A06 thành công và bảng xe đang trong bãi có nút Cho xe ra"
   - "Biểu mẫu sửa thẻ TM001: mã thẻ khóa không đổi, sửa biển số, chủ xe, số điện thoại, loại xe và hạn thẻ"
   - "Lọc thẻ hết hạn cho ra thẻ TM002 quá hạn 10 ngày, phí quá hạn 1.500.000đ"
   - "Nhân viên thử xóa thẻ bị hệ thống chặn: chỉ quản trị mới được xóa thẻ"
-  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhanvien"
+  - "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhan_vien"
 gallery:
-  - src: "/img/w00003-v2/01-so-do-o-xe.webp"
+  - src: "/img/w00003-v3/01-so-do-o-xe.webp"
     caption: "Sơ đồ ô xe trọn 3 khu A xe máy, B ô tô, C xe đạp điện: 23 ô trống, 10 xe trong bãi, 1 thẻ hết hạn, doanh thu mẫu 4.550.000đ"
     group: "ui"
     label: "Sơ đồ ô xe"
-  - src: "/img/w00003-v2/02-danh-sach-the-thang.webp"
+  - src: "/img/w00003-v3/02-danh-sach-the-thang.webp"
     caption: "Danh sách 10 thẻ tháng mẫu kèm biển số, chủ xe, ô cố định, hạn thẻ, trạng thái, phí quá hạn và nút sửa, gia hạn, xóa"
     group: "ui"
     label: "Danh sách thẻ tháng"
-  - src: "/img/w00003-v2/03-bao-cao-doanh-thu.webp"
+  - src: "/img/w00003-v3/03-bao-cao-doanh-thu.webp"
     caption: "Báo cáo doanh thu theo tháng và loại phiếu thu, kèm tổng doanh thu, số phiếu, thẻ hết hạn và phí quá hạn chưa thu"
     group: "ui"
     label: "Báo cáo doanh thu"
-  - src: "/img/w00003-v2/04-xe-vao-ra.webp"
-    caption: "Cho xe vãng lai 52Z-111.11 vào ô A06 thành công và bảng xe đang trong bãi có nút Cho xe ra"
+  - src: "/img/w00003-v3/04-xe-vao-ra.webp"
+    caption: "Cho xe vãng lai 52Z-222.22 vào ô A06 thành công và bảng xe đang trong bãi có nút Cho xe ra"
     group: "ui"
     label: "Xe vào và xe ra"
-  - src: "/img/w00003-v2/05-sua-the-thang.webp"
+  - src: "/img/w00003-v3/05-sua-the-thang.webp"
     caption: "Biểu mẫu sửa thẻ TM001: mã thẻ khóa không đổi, sửa biển số, chủ xe, số điện thoại, loại xe và hạn thẻ"
     group: "ui"
     label: "Sửa thẻ tháng"
-  - src: "/img/w00003-v2/06-loc-the-het-han.webp"
+  - src: "/img/w00003-v3/06-loc-the-het-han.webp"
     caption: "Lọc thẻ hết hạn cho ra thẻ TM002 quá hạn 10 ngày, phí quá hạn 1.500.000đ"
     group: "ui"
     label: "Lọc thẻ hết hạn"
-  - src: "/img/w00003-v2/07-phan-quyen-nhan-vien.webp"
+  - src: "/img/w00003-v3/07-phan-quyen-nhan-vien.webp"
     caption: "Nhân viên thử xóa thẻ bị hệ thống chặn: chỉ quản trị mới được xóa thẻ"
     group: "ui"
     label: "Phân quyền nhân viên"
-  - src: "/img/w00003-v2/08-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhanvien"
+  - src: "/img/w00003-v3/08-dang-nhap.webp"
+    caption: "Màn hình đăng nhập với hai tài khoản demo hư cấu: quản trị admin và nhân viên nhan_vien"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00003-v2/preview-word-bia.webp"
@@ -150,7 +150,7 @@ faq:
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 28 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, đơn giá, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản demo là gì?"
-    a: "Quản trị admin / demo123 và nhân viên nhanvien / demo123. Đây là tài khoản hư cấu chỉ để demo; triển khai thật phải đổi mật khẩu và băm mật khẩu."
+    a: "Quản trị admin / demo123 và nhân viên nhan_vien / demo123. Đây là tài khoản hư cấu chỉ để demo; triển khai thật phải đổi mật khẩu và băm mật khẩu."
   - q: "Có sửa được đơn giá, tên khu và số ô không?"
     a: "Được. Đơn giá nằm tại đầu file app.py, dữ liệu khu và ô nằm trong phần nạp dữ liệu mẫu và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
@@ -262,6 +262,10 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Danh sách lượt xe hiển thị tối đa 100 lượt gần nhất.
 - Xóa thẻ sẽ xóa luôn phiếu thu của thẻ, nên doanh thu quá khứ của thẻ bị xóa không còn trong báo cáo; lịch sử lượt xe vẫn được giữ.
 - Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với Python 3.12.3, Windows chạy bằng `py app.py` và nên chạy script kiểm thử đi kèm trước khi demo.
+
+## Cập nhật giao diện 19/12/2026
+
+Bản giao diện trên trang này đã thay biểu tượng emoji ở thanh điều hướng bằng biểu tượng SVG màu, sửa tràn ngang trên điện thoại và chụp lại 8 ảnh giao diện thật. Bộ kiểm thử HTTP 51/51 kịch bản đạt trên bản đã sửa giao diện. Video demo vẫn quay trên bản giao diện trước, nên biểu tượng trong video có thể khác ảnh chụp mới; chức năng và dữ liệu mẫu không đổi.
 
 ## Kiểm thử
 

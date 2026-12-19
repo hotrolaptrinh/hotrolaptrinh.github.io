@@ -3,21 +3,21 @@ import { Code2, Facebook, Mail, MessageCircle, Phone, Send } from 'lucide-react'
 import { CONTACT, GA_MEASUREMENT_ID } from '../consts';
 
 const Footer: React.FC = () => (
-  <footer className="border-t border-gray-100 bg-white pb-8 pt-12">
+  <footer className="pattern-dots relative border-t border-gray-100 bg-white pb-8 pt-12">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div className="mb-9 grid grid-cols-1 gap-9 md:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr_1fr]">
         <div className="space-y-4">
           <div className="flex items-center gap-2">
-            <div className="rounded-lg bg-indigo-600 p-1.5 text-white shadow-lg shadow-indigo-600/20"><Code2 size={20} /></div>
+            <div className="icon-chip tone-indigo rounded-lg p-1.5"><Code2 size={20} aria-hidden="true" /></div>
             <span className="text-xl font-bold text-slate-800">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
           </div>
           <p className="text-sm leading-relaxed text-gray-500">
             Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử thật, ảnh giao diện thật và tài liệu bàn giao rõ ràng; đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
           </p>
-          <div className="flex space-x-4">
-            <a href={CONTACT.facebookUrl} className="text-gray-400 hover:text-indigo-600" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={20} /></a>
-            <a href={CONTACT.zaloUrl} className="text-gray-400 hover:text-indigo-600" target="_blank" rel="noreferrer" aria-label="Zalo"><MessageCircle size={20} /></a>
-            <a href={CONTACT.telegramUrl} className="text-gray-400 hover:text-indigo-600" target="_blank" rel="noreferrer" aria-label="Telegram"><Send size={20} /></a>
+          <div className="flex gap-2.5">
+            <a href={CONTACT.facebookUrl} className="icon-chip tone-sky h-9 w-9 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} aria-hidden="true" /></a>
+            <a href={CONTACT.zaloUrl} className="icon-chip tone-cyan h-9 w-9 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Zalo"><MessageCircle size={18} aria-hidden="true" /></a>
+            <a href={CONTACT.telegramUrl} className="icon-chip tone-violet h-9 w-9 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Telegram"><Send size={18} aria-hidden="true" /></a>
           </div>
         </div>
 
@@ -56,15 +56,15 @@ const Footer: React.FC = () => (
           <h4 className="mb-4 font-bold text-gray-900">Liên hệ</h4>
           <ul className="space-y-3 text-sm text-gray-500">
             <li className="flex items-center gap-3">
-              <Phone size={18} className="text-indigo-600" />
+              <span className="icon-chip tone-cyan h-8 w-8 rounded-lg" aria-hidden="true"><Phone size={16} /></span>
               <a href={CONTACT.zaloUrl} className="hover:text-indigo-600" target="_blank" rel="noreferrer">{CONTACT.zaloDisplay} (Zalo)</a>
             </li>
             <li className="flex items-center gap-3">
-              <Mail size={18} className="text-indigo-600" />
+              <span className="icon-chip tone-amber h-8 w-8 rounded-lg" aria-hidden="true"><Mail size={16} /></span>
               <a href={`mailto:${CONTACT.email}`} className="hover:text-indigo-600">{CONTACT.email}</a>
             </li>
             <li className="flex items-center gap-3">
-              <Facebook size={18} className="text-indigo-600" />
+              <span className="icon-chip tone-sky h-8 w-8 rounded-lg" aria-hidden="true"><Facebook size={16} /></span>
               <a href={CONTACT.messengerUrl} className="hover:text-indigo-600" target="_blank" rel="noreferrer">Nhắn qua Messenger</a>
             </li>
           </ul>

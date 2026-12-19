@@ -251,6 +251,10 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 - Xóa đơn sẽ xóa luôn lịch sử sản lượng, xuất kho, giao hàng và thanh toán của đơn, nên báo cáo quá khứ của đơn đã xóa không còn.
 - Chưa kiểm thử tải lớn và triển khai máy chủ thật; kiểm thử thật trên Linux với PHP 8.3.6 và MariaDB 10.11.14, khi đưa lên hosting cần HTTPS, sao lưu database và đổi mật khẩu demo.
 
+## Trạng thái kiểm chứng 19/12/2026
+
+Ảnh và video trên trang này thuộc bản đã kiểm thử thật 69/69 kịch bản trên MariaDB. Một bản sửa biểu tượng giao diện đã được chuẩn bị riêng nhưng chưa chạy kiểm thử lại trên PHP/MySQL trong đợt 19/12/2026, nên chưa đưa vào gói bàn giao và chưa thay ảnh. Khi mua, gói nhận được là bản khớp với ảnh, video và kết quả kiểm thử đã công bố.
+
 ## Kiểm thử
 
 69 kịch bản HTTP tự động đạt 69/69 trên MariaDB thật: đăng nhập theo vai trò, Kanban 5 công đoạn, thêm sửa xóa tìm kiếm lọc đơn, chuyển công đoạn, nguyên phụ liệu và tồn kho, sản lượng và lương sản phẩm, giao hàng thanh toán, báo cáo còn phải thu, phân quyền, CSRF và dữ liệu không hợp lệ. Giao diện cũng đã thao tác thật trên trình duyệt để chụp 8 ảnh trên trang này.

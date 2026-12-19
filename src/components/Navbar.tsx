@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Menu, X, Code2 } from 'lucide-react';
+import { BadgeCheck, Menu, Package, Wrench, X, Code2 } from 'lucide-react';
 
 const links = [
-  { href: '/products/', label: 'Source code', className: 'text-slate-700 hover:text-indigo-700' },
-  { href: '/products/?test=smoke', label: 'Đã kiểm thử thật', className: 'font-semibold text-emerald-700 hover:text-emerald-800' },
-  { href: '/dich-vu-sua-code/', label: 'Sửa code vibe code', className: 'font-bold text-cyan-700 hover:text-cyan-800' },
+  { href: '/products/', label: 'Source code', icon: Package, iconClass: 'text-indigo-600', className: 'text-slate-700 hover:text-indigo-700' },
+  { href: '/products/?test=smoke', label: 'Đã kiểm thử thật', icon: BadgeCheck, iconClass: 'text-emerald-600', className: 'font-semibold text-emerald-700 hover:text-emerald-800' },
+  { href: '/dich-vu-sua-code/', label: 'Sửa code vibe code', icon: Wrench, iconClass: 'text-cyan-600', className: 'font-bold text-cyan-700 hover:text-cyan-800' },
 ];
 
 const Navbar: React.FC = () => {
@@ -15,7 +15,7 @@ const Navbar: React.FC = () => {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between gap-4">
           <a href="/" className="group flex shrink-0 items-center gap-2.5" aria-label="Hỗ Trợ Lập Trình, về trang chủ">
-            <span className="rounded-xl bg-indigo-600 p-2 text-white shadow-md shadow-indigo-600/25 transition group-hover:scale-105">
+            <span className="icon-chip tone-indigo rounded-xl p-2 transition group-hover:scale-105">
               <Code2 size={22} strokeWidth={2.5} aria-hidden="true" />
             </span>
             <span className="flex flex-col">
@@ -30,7 +30,8 @@ const Navbar: React.FC = () => {
 
           <div className="hidden items-center gap-7 text-sm font-medium md:flex">
             {links.map((link) => (
-              <a key={link.href} href={link.href} className={`py-2 transition ${link.className}`}>
+              <a key={link.href} href={link.href} className={`inline-flex items-center gap-1.5 py-2 transition ${link.className}`}>
+                <link.icon size={16} className={link.iconClass} aria-hidden="true" />
                 {link.label}
               </a>
             ))}
@@ -63,8 +64,9 @@ const Navbar: React.FC = () => {
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className={`rounded-xl px-4 py-3 text-base font-bold transition hover:bg-indigo-50 ${link.className}`}
+                className={`flex items-center gap-2.5 rounded-xl px-4 py-3 text-base font-bold transition hover:bg-indigo-50 ${link.className}`}
               >
+                <link.icon size={18} className={link.iconClass} aria-hidden="true" />
                 {link.label}
               </a>
             ))}

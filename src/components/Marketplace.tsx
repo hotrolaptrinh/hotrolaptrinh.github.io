@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import ProductCard from './ProductCard';
 import type { Product } from '../types';
-import { ArrowRight, BadgeCheck, CheckCircle2, FileText, ImageIcon, MessageCircle, PackageCheck, Search, SearchX, ShieldCheck, SlidersHorizontal, X } from 'lucide-react';
+import { ArrowRight, BadgeCheck, CheckCircle2, ChevronDown, Eye, FileText, ImageIcon, MessageCircle, MousePointerClick, PackageCheck, PackageOpen, Search, SearchX, ShieldCheck, SlidersHorizontal, X } from 'lucide-react';
+import IconBadge, { type IconTone } from './IconBadge';
 import { testStatusKind } from './TestStatusBadge';
 import { searchProducts } from '../lib/search';
 
@@ -336,8 +337,10 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   return (
     <section aria-label={variant === 'home' ? 'Sàn source code' : 'Danh sách source code'}>
       {/* Masthead thấp: một ô tìm kiếm chính, sản phẩm ngay bên dưới */}
-      <div className="bg-[#4f46e5]">
-        <div className="mx-auto max-w-7xl px-4 pb-5 pt-20 sm:px-6 sm:pb-6 lg:px-8">
+      <div className="pattern-dots-light relative overflow-hidden bg-[#4f46e5]">
+        <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full border-[28px] border-white/10" />
+        <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/3 h-72 w-72 rounded-full bg-cyan-400/15 blur-2xl" />
+        <div className="relative mx-auto max-w-7xl px-4 pb-5 pt-20 sm:px-6 sm:pb-6 lg:px-8">
           {variant === 'products' && (
             <nav aria-label="Breadcrumb" className="mb-2 text-sm text-indigo-200">
               <a href="/" className="hover:text-white">Trang chủ</a>
@@ -356,10 +359,10 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 Chỉ mở bán sản phẩm đã chạy kiểm thử thật, có ảnh giao diện thật và liệt kê rõ tài liệu bàn giao.
               </p>
             </div>
-            <ul className="hidden gap-2 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Chuẩn mở bán">
-              <li className="flex items-center gap-2"><CheckCircle2 size={17} className="text-emerald-300" aria-hidden="true" /> Kiểm thử luồng chính</li>
-              <li className="flex items-center gap-2"><ImageIcon size={17} className="text-indigo-200" aria-hidden="true" /> Ảnh chụp giao diện thật</li>
-              <li className="flex items-center gap-2"><FileText size={17} className="text-indigo-200" aria-hidden="true" /> Word, slide và sơ đồ ghi rõ</li>
+            <ul className="hidden gap-2.5 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Chuẩn mở bán">
+              <li className="flex items-center gap-2.5"><IconBadge icon={CheckCircle2} tone="emerald" size={16} className="h-7 w-7 rounded-lg" /> Kiểm thử luồng chính</li>
+              <li className="flex items-center gap-2.5"><IconBadge icon={ImageIcon} tone="violet" size={16} className="h-7 w-7 rounded-lg" /> Ảnh chụp giao diện thật</li>
+              <li className="flex items-center gap-2.5"><IconBadge icon={FileText} tone="amber" size={16} className="h-7 w-7 rounded-lg" /> Word, slide và sơ đồ ghi rõ</li>
             </ul>
           </div>
 
@@ -409,13 +412,13 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
         <div className="mx-auto max-w-7xl px-4 pb-12 sm:px-6 lg:px-8">
           {/* Toolbar gọn thay sidebar: lọc nhanh, drawer đầy đủ, sắp xếp */}
           <div className="sticky top-16 z-40 -mx-4 border-b border-slate-200 bg-[#f6f8f7]/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               <p className="shrink-0 text-sm text-slate-600" role="status">
                 <strong className="text-base font-extrabold text-slate-950">{filtered.length}</strong> sản phẩm
                 {hasFilter && <span className="hidden sm:inline"> trong {products.length} đang bán</span>}
               </p>
 
-              <div className="scrollbar-hide flex min-w-0 flex-1 gap-1.5 overflow-x-auto px-1 py-0.5" aria-label="Lọc nhanh">
+              <div className="hidden min-w-0 flex-1 flex-wrap gap-1.5 px-1 py-0.5 sm:flex" aria-label="Lọc nhanh">
                 {quickFilters.map((filter) => (
                   <button
                     key={filter.label}
@@ -483,7 +486,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 </select>
               </label>
               {activeChips.length > 0 && (
-                <div className="scrollbar-hide flex min-w-0 flex-1 gap-1.5 overflow-x-auto">
+                <div className="flex min-w-0 flex-1 flex-wrap gap-1.5">
                   {activeChips.map((chip) => (
                     <button
                       key={chip.label}
@@ -528,8 +531,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 </div>
               )
             ) : (
-              <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-14 text-center">
-                <SearchX size={36} className="mx-auto mb-4 text-slate-400" aria-hidden="true" />
+              <div className="pattern-dots rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-14 text-center">
+                <span className="mb-4 flex justify-center"><IconBadge icon={SearchX} tone="violet" size={26} className="h-14 w-14 rounded-2xl" /></span>
                 <h3 className="text-lg font-extrabold text-slate-950">Không tìm thấy code phù hợp</h3>
                 <p className="mx-auto mt-2 max-w-md leading-6 text-slate-600">
                   Thử bỏ bớt bộ lọc, gõ đúng cụm đề tài, mã code hoặc tên công nghệ, ví dụ “xưởng may”, “W00005”, “PHP” hay “Python”.
@@ -570,27 +573,31 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                     {[
                       {
                         icon: ShieldCheck,
+                        tone: 'emerald' as IconTone,
                         title: 'Kiểm thử trước khi bán',
                         text: 'Đăng nhập và luồng chính được chạy thật; kết quả ghi ngay trên thẻ và trang chi tiết.',
                       },
                       {
                         icon: ImageIcon,
+                        tone: 'violet' as IconTone,
                         title: 'Ảnh giao diện thật',
                         text: 'Xem màn hình chương trình, báo cáo và slide trước khi quyết định mua.',
                       },
                       {
                         icon: FileText,
+                        tone: 'sky' as IconTone,
                         title: 'Tài liệu ghi rõ từng mục',
                         text: 'Số trang Word, số slide, sơ đồ và hướng dẫn cài đặt không ghi chung chung.',
                       },
                       {
                         icon: PackageCheck,
+                        tone: 'amber' as IconTone,
                         title: 'Bàn giao có hướng dẫn',
                         text: 'Nhận source, dữ liệu mẫu và tài liệu theo đúng danh sách đã công bố.',
                       },
-                    ].map(({ icon: Icon, title, text }) => (
-                      <article key={title} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-                        <Icon size={22} className="text-indigo-600" aria-hidden="true" />
+                    ].map(({ icon: Icon, tone, title, text }) => (
+                      <article key={title} className="pattern-dots rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
+                        <IconBadge icon={Icon} tone={tone} />
                         <h3 className="mt-3 font-extrabold text-slate-950">{title}</h3>
                         <p className="mt-1.5 text-sm leading-6 text-slate-600">{text}</p>
                       </article>
@@ -599,7 +606,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   <h2 id="buying-standard" className="sr-only">Chuẩn mở bán và bàn giao</h2>
                 </section>
 
-                <section aria-labelledby="buying-steps" className="mt-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
+                <section aria-labelledby="buying-steps" className="pattern-grid mt-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
                   <div className="grid gap-6 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
                     <div>
                       <h2 id="buying-steps" className="text-2xl font-extrabold tracking-tight text-slate-950">Mua và nhận code thế nào?</h2>
@@ -609,12 +616,15 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                     </div>
                     <ol className="grid gap-3 sm:grid-cols-3">
                       {[
-                        ['1', 'Xem ảnh và tài liệu', 'Mở trang chi tiết, xem giao diện, Word, slide và giới hạn của code.'],
-                        ['2', 'Xác nhận gói bàn giao', 'Nhắn mã code để chốt giá, file nhận được và yêu cầu môi trường.'],
-                        ['3', 'Nhận và chạy thử', 'Nhận gói theo thỏa thuận, cài theo hướng dẫn và báo lại nếu lỗi khi chạy.'],
-                      ].map(([number, title, text]) => (
-                        <li key={number} className="rounded-2xl bg-indigo-50/70 p-4">
-                          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-indigo-600 font-extrabold text-white">{number}</span>
+                        { icon: Eye, tone: 'sky' as IconTone, title: 'Xem ảnh và tài liệu', text: 'Mở trang chi tiết, xem giao diện, Word, slide và giới hạn của code.' },
+                        { icon: MousePointerClick, tone: 'violet' as IconTone, title: 'Xác nhận gói bàn giao', text: 'Nhắn mã code để chốt giá, file nhận được và yêu cầu môi trường.' },
+                        { icon: PackageOpen, tone: 'amber' as IconTone, title: 'Nhận và chạy thử', text: 'Nhận gói theo thỏa thuận, cài theo hướng dẫn và báo lại nếu lỗi khi chạy.' },
+                      ].map(({ icon: Icon, tone, title, text }, index) => (
+                        <li key={title} className="rounded-2xl border border-slate-100 bg-white/85 p-4 shadow-sm">
+                          <span className="flex items-center gap-2">
+                            <IconBadge icon={Icon} tone={tone} size={18} className="h-9 w-9 rounded-xl" />
+                            <span className="text-xs font-extrabold uppercase tracking-wider text-slate-400">Bước {index + 1}</span>
+                          </span>
                           <h3 className="mt-3 font-extrabold text-slate-950">{title}</h3>
                           <p className="mt-1 text-sm leading-6 text-slate-600">{text}</p>
                         </li>
@@ -624,8 +634,9 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 </section>
 
                 <section aria-labelledby="home-faq" className="mt-6 grid gap-4 lg:grid-cols-[0.8fr_1.2fr]">
-                  <div className="rounded-3xl bg-indigo-950 p-6 text-white sm:p-7">
-                    <MessageCircle size={26} className="text-cyan-300" aria-hidden="true" />
+                  <div className="pattern-dots-light relative overflow-hidden rounded-3xl bg-indigo-950 p-6 text-white sm:p-7">
+                    <div aria-hidden="true" className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full border-[20px] border-cyan-400/15" />
+                    <IconBadge icon={MessageCircle} tone="cyan" size={24} className="relative h-12 w-12 rounded-2xl" />
                     <h2 id="home-faq" className="mt-3 text-2xl font-extrabold">Chưa thấy đề tài phù hợp?</h2>
                     <p className="mt-2 leading-7 text-indigo-100">
                       Gian hàng chỉ mở dần sản phẩm đã hoàn thiện. Nếu bạn đã có code nhưng đang lỗi, gửi tình trạng để được chẩn đoán trước.
@@ -650,8 +661,9 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                       ],
                     ].map(([question, answer]) => (
                       <details key={question} className="group rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
-                        <summary className="cursor-pointer list-none font-extrabold text-slate-950 marker:hidden">
-                          {question}
+                        <summary className="flex cursor-pointer list-none items-center justify-between gap-3 font-extrabold text-slate-950 marker:hidden">
+                          <span>{question}</span>
+                          <ChevronDown size={18} className="shrink-0 text-indigo-600 transition-transform group-open:rotate-180" aria-hidden="true" />
                         </summary>
                         <p className="mt-2 leading-7 text-slate-600">{answer}</p>
                       </details>
