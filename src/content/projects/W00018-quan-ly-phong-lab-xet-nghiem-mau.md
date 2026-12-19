@@ -86,7 +86,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["python", "sqlite"]
 published: true
-desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["phòng lab", "xét nghiệm mẫu", "workflow mẫu", "kiểm soát chất lượng QC", "kết quả xét nghiệm", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
@@ -109,11 +109,11 @@ documents:
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence,"
+    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence"
   - label: "Ảnh giao diện"
     format: "PNG"
     detail: "8 ảnh giao diện."

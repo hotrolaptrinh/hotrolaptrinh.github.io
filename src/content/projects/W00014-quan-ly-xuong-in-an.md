@@ -86,7 +86,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["nodejs"]
 published: true
-desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["xưởng in ấn", "đơn in", "báo giá in", "pipeline sản xuất", "kho giấy", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
@@ -109,11 +109,11 @@ documents:
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence,"
+    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence"
   - label: "Ảnh giao diện"
     format: "PNG"
     detail: "8 ảnh giao diện."

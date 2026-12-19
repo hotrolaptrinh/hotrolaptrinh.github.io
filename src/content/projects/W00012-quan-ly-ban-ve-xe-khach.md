@@ -86,7 +86,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["csharp", "winforms"]
 published: true
-desc: "Source code đồ án quản lý bán vé xe khách C# WinForms .NET 8: sơ đồ ghế 40 chỗ khóa ghế đã bán, bán vé chống trùng ghế, hủy vé, tìm hành khách, doanh thu theo chuyến, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý bán vé xe khách C# WinForms .NET 8: sơ đồ ghế 40 chỗ khóa ghế đã bán, bán vé chống trùng ghế, hủy vé, tìm hành khách, doanh thu theo chuyến, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
 imageNote: "Ảnh giao diện WinForms"
 testStatus: "Đã kiểm thử"
 keywords: ["bán vé xe khách", "sơ đồ ghế", "chống trùng ghế", "quản lý chuyến xe", "đồ án WinForms", "C#", ".NET 8", "báo cáo Word", "ERD", "Use Case"]
@@ -109,11 +109,11 @@ documents:
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence,"
+    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence"
   - label: "Ảnh giao diện"
     format: "PNG"
     detail: "8 ảnh giao diện WinForms."
