@@ -64,7 +64,7 @@ const ServiceIntakeForm: React.FC = () => {
           <input id="service-tool" name="tool" type="text" autoComplete="off" className={inputClass} value={form.tool} onChange={update('tool')} placeholder="Cursor, Lovable, v0, Bolt, AI Studio..." />
         </div>
         <div>
-          <label className={labelClass} htmlFor="service-link">Link repo hoặc bản demo</label>
+          <label className={labelClass} htmlFor="service-link">Link repo hoặc bản chạy thử</label>
           <input id="service-link" name="link" type="url" autoComplete="url" inputMode="url" className={inputClass} value={form.link} onChange={update('link')} placeholder="GitHub, Vercel... hoặc để trống nếu gửi zip" />
         </div>
         <div className="md:col-span-2">

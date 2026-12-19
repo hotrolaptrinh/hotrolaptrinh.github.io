@@ -87,7 +87,7 @@ gallery:
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 14/14 kiểm tra giao diện và API ngày 19/12/2026"
 keywords: ["vận chuyển nội thành", "điều phối giao hàng", "phân tuyến tài xế", "tính phí giao hàng", "đơn giao hàng", "đồ án Node.js", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -119,17 +119,17 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "3 bảng: users, drivers, orders, dữ liệu demo hư cấu."
+    detail: "3 bảng: users, drivers, orders, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Phí giao hàng tính thế nào?"
     a: "Phí nền theo khu vực cộng 4.000đ mỗi km và 3.000đ mỗi kg vượt 10kg; hàng dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm, làm tròn 1.000đ. Ví dụ đã kiểm thử: Trung tâm 5 km, 20 kg cho phí 70.000đ."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin / demo123 cho điều phối và taixe / demo123 cho tài xế. Biển số, địa chỉ và tài khoản đều là mẫu hư cấu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin / demo123 cho điều phối và taixe / demo123 cho tài xế. Biển số, địa chỉ và tài khoản đều là dữ liệu mẫu."
   - q: "Đã kiểm thử những gì?"
     a: "Ngày 19/12/2026 đã chạy thật trên Node 24 và trình duyệt: 14/14 kiểm tra gồm đăng nhập, bảng điều phối, tìm không dấu, tạo đơn tính phí 70.000đ, phân tuyến, chuyển trạng thái và mobile không tràn ngang."
 setup:
@@ -137,7 +137,7 @@ setup:
     description: "Không cần npm install vì chương trình không dùng thư viện ngoài."
   - title: "Chạy chương trình"
     description: "Chạy node server.js rồi mở http://127.0.0.1:8762; dữ liệu mẫu tự nạp ở lần chạy đầu."
-  - title: "Đăng nhập demo"
+  - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho điều phối hoặc taixe / demo123 cho tài xế."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
@@ -162,7 +162,7 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 - Dữ liệu chạy lưu data/store.json khởi tạo từ data/seed.json; database/schema.sql và seed.sql là bản SQL tương đương 3 bảng
 - Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
 - Lệnh chạy: node server.js, sau đó mở http://127.0.0.1:8762
-- Tài khoản demo hư cấu: admin / demo123 (điều phối), taixe / demo123 (tài xế)
+- Tài khoản mẫu: admin / demo123 (điều phối), taixe / demo123 (tài xế)
 
 ## Cơ sở dữ liệu
 
@@ -190,12 +190,12 @@ Gói zip khoảng 3,1 MB gồm:
 - **Báo cáo Word .docx 19 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Chưa có bản đồ thật, định vị tài xế, tối ưu tuyến đường và ứng dụng di động cho tài xế.
 - Dữ liệu chạy lưu file JSON; schema SQL đi kèm để chuyển sang cơ sở dữ liệu quan hệ khi mở rộng.

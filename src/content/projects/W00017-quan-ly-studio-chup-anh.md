@@ -55,7 +55,7 @@ gallery:
   - src: "/img/w00017-v2/01-dang-nhap-demo.webp"
     caption: "Màn hình đăng nhập demo studio chụp ảnh"
     group: "ui"
-    label: "Đăng nhập demo"
+    label: "Đăng nhập bằng tài khoản mẫu"
   - src: "/img/w00017-v2/preview-word-p1.webp"
     caption: "Ảnh xem trước báo cáo Word 21 trang: trang bìa"
     group: "word"
@@ -87,7 +87,7 @@ gallery:
 tags: ["csharp", "aspnet"]
 published: true
 desc: "Source code đồ án quản lý studio chụp ảnh C# ASP.NET Core: lưới giờ nhân phòng chụp, đặt lịch chặn trùng nhiếp ảnh gia và phòng, tiền cọc, chọn ảnh hậu kỳ, doanh thu theo gói, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã build và chạy thật ASP.NET Core ngày 19/12/2026, chặn trùng lịch đạt; chưa kiểm chứng SQL Server thật và Windows"
 keywords: ["studio chụp ảnh", "đặt lịch chụp", "phòng chụp", "nhiếp ảnh gia", "tiền cọc", "đồ án ASP.NET Core", "C#", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -119,17 +119,17 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng: photo_packages, photographers, studio_rooms, bookings, photo_selections, dữ liệu demo hư cấu."
+    detail: "5 bảng: photo_packages, photographers, studio_rooms, bookings, photo_selections, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Đã test trên SQL Server chưa?"
     a: "Chưa kiểm chứng SQL Server thật và chưa test trên Windows. Bản mẫu chạy dữ liệu trong bộ nhớ; schema và seed SQL đi kèm là thiết kế khi chuyển sang EF Core với SQL Server."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin / demo123. Đây là tài khoản hư cấu; triển khai thật cần ASP.NET Identity và đổi mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin / demo123. Khi triển khai thật cần ASP.NET Identity và đổi mật khẩu."
   - q: "Đã kiểm thử những gì?"
     a: "Ngày 19/12/2026 đã build 0 cảnh báo, 0 lỗi và chạy thật: đăng nhập đúng và sai, lưới giờ phòng chụp, tìm không dấu, đặt lịch hợp lệ tạo mã mới, đặt trùng nhiếp ảnh gia và trùng phòng đều bị chặn, doanh thu mẫu 18.800.000đ, đã thu cọc 7.400.000đ."
 setup:
@@ -137,15 +137,15 @@ setup:
     description: "Cần .NET SDK 8 trên Windows, Linux hoặc macOS."
   - title: "Chạy chương trình"
     description: "Chạy dotnet run trong thư mục project rồi mở địa chỉ chương trình in ra; lưới giờ phòng chụp hiện sẵn 8 lịch mẫu."
-  - title: "Đăng nhập demo"
+  - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 ở form đăng nhập demo hoặc qua API đăng nhập."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện ghi nhãn trung thực, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "SQL Server là tùy chọn mở rộng, chưa kiểm chứng thật"]
 ---
 
 # Source code quản lý studio chụp ảnh ASP.NET Core kèm báo cáo Word
 
-Studio chụp ảnh nhỏ dễ bị trùng lịch khi cùng một nhiếp ảnh gia hoặc cùng một phòng được đặt hai buổi chồng giờ, tiền cọc và số ảnh hậu kỳ trong gói cũng khó theo dõi bằng sổ tay. Phần mềm này hiển thị lưới giờ nhân phòng chụp cho 8 lịch mẫu, đặt lịch mới tự chặn trùng nhiếp ảnh gia và phòng, theo dõi cọc, số còn lại, chọn ảnh hậu kỳ theo gói và báo cáo doanh thu. Chương trình viết bằng C# ASP.NET Core kèm REST API, dữ liệu demo trong bộ nhớ.
+Studio chụp ảnh nhỏ dễ bị trùng lịch khi cùng một nhiếp ảnh gia hoặc cùng một phòng được đặt hai buổi chồng giờ, tiền cọc và số ảnh hậu kỳ trong gói cũng khó theo dõi bằng sổ tay. Phần mềm này hiển thị lưới giờ nhân phòng chụp cho 8 lịch mẫu, đặt lịch mới tự chặn trùng nhiếp ảnh gia và phòng, theo dõi cọc, số còn lại, chọn ảnh hậu kỳ theo gói và báo cáo doanh thu. Chương trình viết bằng C# ASP.NET Core kèm REST API, dữ liệu mẫu trong bộ nhớ.
 
 ## Chức năng chính
 
@@ -159,10 +159,10 @@ Studio chụp ảnh nhỏ dễ bị trùng lịch khi cùng một nhiếp ảnh 
 ## Công nghệ và yêu cầu môi trường
 
 - C# ASP.NET Core trên .NET SDK 8; đã build và chạy thật ngày 19/12/2026
-- Bản mẫu dùng service trong bộ nhớ kèm dữ liệu seed hư cấu, khởi động lại về dữ liệu mẫu
+- Bản mẫu dùng service trong bộ nhớ kèm dữ liệu mẫu, khởi động lại về dữ liệu mẫu
 - database/schema.sql và seed.sql là thiết kế quan hệ 5 bảng khi chuyển sang EF Core với SQL Server; SQL Server chưa kiểm chứng thật
 - Lệnh chạy: dotnet run rồi mở địa chỉ chương trình in ra, trang gốc chuyển tới lưới giờ phòng chụp
-- Tài khoản demo hư cấu: admin / demo123 qua đăng nhập demo và API
+- Tài khoản mẫu: admin / demo123 qua đăng nhập demo và API
 
 ## Cơ sở dữ liệu
 
@@ -192,14 +192,14 @@ Gói zip khoảng 3,2 MB gồm:
 - **Báo cáo Word .docx 21 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh giao diện ghi nhãn trung thực, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
-- Dữ liệu demo nằm trong bộ nhớ, khởi động lại về dữ liệu mẫu; chưa kiểm chứng SQL Server thật và chưa test trên Windows.
+- Dữ liệu mẫu nằm trong bộ nhớ, khởi động lại về dữ liệu mẫu; chưa kiểm chứng SQL Server thật và chưa test trên Windows.
 - Chưa có đặt lịch trực tuyến cho khách, thanh toán cọc tự động và lưu trữ file ảnh thật, chọn ảnh theo tên file.
 - Chưa kiểm thử tải lớn và bảo mật production.
 

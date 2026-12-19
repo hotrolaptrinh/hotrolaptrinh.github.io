@@ -87,7 +87,7 @@ gallery:
 tags: ["php", "mysql"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ chăm sóc người cao tuổi tại nhà PHP PDO: lịch chăm sóc 7 ngày chữ to, lịch thăm chặn trùng điều dưỡng, gói chăm sóc, chỉ số sức khỏe, nhắc thuốc, báo cáo gia đình, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 25 kiểm tra HTTP và giao diện ngày 19/12/2026 trên PHP 8.3 và SQLite; chưa kiểm chứng MySQL thật"
 keywords: ["chăm sóc người cao tuổi", "lịch thăm tại nhà", "điều dưỡng", "nhắc thuốc", "chỉ số sức khỏe", "đồ án PHP", "PDO", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -119,17 +119,17 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "8 bảng: users, clients, care_packages, client_packages, nurses, visits, health_records, medication_reminders, dữ liệu demo hư cấu."
+    detail: "8 bảng: users, clients, care_packages, client_packages, nurses, visits, health_records, medication_reminders, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Đã test trên MySQL chưa?"
     a: "Chưa kiểm chứng MySQL thật. Kiểm thử chạy trên SQLite qua PDO; khi dùng MySQL cần đặt DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Dữ liệu mẫu hoàn toàn hư cấu, không phải hồ sơ sức khỏe thật."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Dữ liệu mẫu, không phải hồ sơ sức khỏe thật."
   - q: "Đã kiểm thử những gì?"
     a: "Ngày 19/12/2026 đã chạy thật 25 kiểm tra: đăng nhập sai báo lỗi, phân quyền chỉ xem bị chặn ghi dữ liệu, tạo khách lỗi hiện cạnh ô nhập, tìm không dấu, lịch thăm trùng điều dưỡng bị chặn, huyết áp 150/95 hiện cảnh báo cần theo dõi và nhắc thuốc hoạt động."
 setup:
@@ -137,9 +137,9 @@ setup:
     description: "Cần extension PDO SQLite cho bản chạy thử, không cần máy chủ cơ sở dữ liệu riêng."
   - title: "Chạy chương trình"
     description: "Chạy php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083; dữ liệu mẫu tự tạo ở lần chạy đầu."
-  - title: "Đăng nhập demo"
+  - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc viewer / viewer123 cho quyền chỉ xem."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện ghi nhãn trung thực, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại", "MySQL là tùy chọn triển khai, chưa kiểm chứng thật"]
 ---
 
@@ -162,7 +162,7 @@ Dịch vụ chăm sóc người cao tuổi tại nhà phải phối hợp lịch
 - Lần chạy đầu tự tạo data/care.db từ database/schema.sql và seed.sql, thiết kế 8 bảng
 - Khi dùng MySQL đặt biến môi trường DB_DSN, DB_USER, DB_PASS và điều chỉnh schema; MySQL chưa kiểm chứng thật
 - Lệnh chạy: php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083
-- Tài khoản demo hư cấu: admin / demo123 (quản trị), viewer / viewer123 (chỉ xem)
+- Tài khoản mẫu: admin / demo123 (quản trị), viewer / viewer123 (chỉ xem)
 
 ## Cơ sở dữ liệu
 
@@ -195,15 +195,15 @@ Gói zip khoảng 3,0 MB gồm:
 - **Báo cáo Word .docx 22 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh giao diện ghi nhãn trung thực, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Chưa kiểm chứng chạy với MySQL thật, chỉ test SQLite qua PDO.
-- Dữ liệu mẫu hư cấu, không dùng cho hồ sơ sức khỏe thật; chưa có bảo mật y tế, ứng dụng di động cho điều dưỡng và thông báo nhắc thuốc tự động ra ngoài.
+- Dữ liệu mẫu; chưa có bảo mật y tế, ứng dụng di động cho điều dưỡng và thông báo nhắc thuốc tự động ra ngoài.
 - Chưa kiểm thử tải lớn và nhiều chi nhánh.
 
 ## Kiểm thử

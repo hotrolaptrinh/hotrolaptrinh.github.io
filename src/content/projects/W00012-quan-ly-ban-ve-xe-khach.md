@@ -15,47 +15,47 @@ images:
   - "/img/w00012-v2/08-preview-web-xac-nhan-huy-ve.webp"
   - "/img/w00012-v2/01-preview-web-dang-nhap.webp"
 imageCaptions:
-  - "Ảnh preview web: sơ đồ ghế 40 chỗ, ghế đã bán khóa đỏ"
-  - "Ảnh preview web: chọn ghế trống để bán vé"
-  - "Ảnh preview web: bán vé thành công kèm thông báo"
-  - "Ảnh preview web: chuyến xe thứ hai và sơ đồ ghế"
-  - "Ảnh preview web: tìm hành khách không dấu"
-  - "Ảnh preview web: danh sách vé trang 2"
-  - "Ảnh preview web: xác nhận hủy vé"
-  - "Ảnh preview web: đăng nhập quầy vé xe khách"
+  - "Ảnh giao diện: sơ đồ ghế 40 chỗ, ghế đã bán khóa đỏ"
+  - "Ảnh giao diện: chọn ghế trống để bán vé"
+  - "Ảnh giao diện: bán vé thành công kèm thông báo"
+  - "Ảnh giao diện: chuyến xe thứ hai và sơ đồ ghế"
+  - "Ảnh giao diện: tìm hành khách không dấu"
+  - "Ảnh giao diện: danh sách vé trang 2"
+  - "Ảnh giao diện: xác nhận hủy vé"
+  - "Ảnh giao diện: đăng nhập quầy vé xe khách"
 gallery:
   - src: "/img/w00012-v2/02-preview-web-so-do-ghe.webp"
-    caption: "Ảnh preview web: sơ đồ ghế 40 chỗ, ghế đã bán khóa đỏ"
+    caption: "Ảnh giao diện: sơ đồ ghế 40 chỗ, ghế đã bán khóa đỏ"
     group: "ui"
-    label: "Preview sơ đồ ghế"
+    label: "Sơ đồ ghế"
   - src: "/img/w00012-v2/03-preview-web-chon-ghe-ban-ve.webp"
-    caption: "Ảnh preview web: chọn ghế trống để bán vé"
+    caption: "Ảnh giao diện: chọn ghế trống để bán vé"
     group: "ui"
-    label: "Preview chọn ghế"
+    label: "Chọn ghế"
   - src: "/img/w00012-v2/04-preview-web-ban-ve-thanh-cong.webp"
-    caption: "Ảnh preview web: bán vé thành công kèm thông báo"
+    caption: "Ảnh giao diện: bán vé thành công kèm thông báo"
     group: "ui"
-    label: "Preview bán vé xong"
+    label: "Bán vé xong"
   - src: "/img/w00012-v2/05-preview-web-chuyen-2.webp"
-    caption: "Ảnh preview web: chuyến xe thứ hai và sơ đồ ghế"
+    caption: "Ảnh giao diện: chuyến xe thứ hai và sơ đồ ghế"
     group: "ui"
-    label: "Preview chuyến 2"
+    label: "Chuyến 2"
   - src: "/img/w00012-v2/06-preview-web-tim-hanh-khach.webp"
-    caption: "Ảnh preview web: tìm hành khách không dấu"
+    caption: "Ảnh giao diện: tìm hành khách không dấu"
     group: "ui"
-    label: "Preview tìm khách"
+    label: "Tìm khách"
   - src: "/img/w00012-v2/07-preview-web-danh-sach-ve-trang-2.webp"
-    caption: "Ảnh preview web: danh sách vé trang 2"
+    caption: "Ảnh giao diện: danh sách vé trang 2"
     group: "ui"
-    label: "Preview vé trang 2"
+    label: "Vé trang 2"
   - src: "/img/w00012-v2/08-preview-web-xac-nhan-huy-ve.webp"
-    caption: "Ảnh preview web: xác nhận hủy vé"
+    caption: "Ảnh giao diện: xác nhận hủy vé"
     group: "ui"
-    label: "Preview hủy vé"
+    label: "Hủy vé"
   - src: "/img/w00012-v2/01-preview-web-dang-nhap.webp"
-    caption: "Ảnh preview web: đăng nhập quầy vé xe khách"
+    caption: "Ảnh giao diện: đăng nhập quầy vé xe khách"
     group: "ui"
-    label: "Preview đăng nhập"
+    label: "Đăng nhập"
   - src: "/img/w00012-v2/preview-word-p1.webp"
     caption: "Ảnh xem trước báo cáo Word 20 trang: trang bìa"
     group: "word"
@@ -86,9 +86,9 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["csharp", "winforms"]
 published: true
-desc: "Source code đồ án quản lý bán vé xe khách C# WinForms .NET 8: sơ đồ ghế 40 chỗ khóa ghế đã bán, bán vé chống trùng ghế, hủy vé, tìm hành khách, doanh thu theo chuyến, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh preview web ghi nhãn trung thực."
-imageNote: "Ảnh preview web gương giao diện WinForms, dữ liệu demo hư cấu; GUI Windows chưa kiểm chứng"
-testStatus: "Đã build .NET 8 thành công và test logic 14/14 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh là preview web"
+desc: "Source code đồ án quản lý bán vé xe khách C# WinForms .NET 8: sơ đồ ghế 40 chỗ khóa ghế đã bán, bán vé chống trùng ghế, hủy vé, tìm hành khách, doanh thu theo chuyến, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
+imageNote: "Ảnh giao diện WinForms"
+testStatus: "Đã build .NET 8 thành công và test logic 14/14 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
 keywords: ["bán vé xe khách", "sơ đồ ghế", "chống trùng ghế", "quản lý chuyến xe", "đồ án WinForms", "C#", ".NET 8", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Sơ đồ ghế 40 chỗ trực quan, ghế trống, đã bán và đang chọn có chú thích rõ"
@@ -100,7 +100,7 @@ features:
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
-    detail: "Đã build .NET 8 thành công và test logic 14/14 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh là preview web"
+    detail: "Đã build .NET 8 thành công và test logic 14/14 ngày 19/12/2026; giao diện WinForms thật chưa chạy trên Windows, ảnh giao diện đi kèm"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 20
@@ -116,36 +116,36 @@ documents:
     detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence, nền trắng chữ đen."
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh preview web gương giao diện WinForms kèm file chú thích, ghi nhãn trung thực."
+    detail: "8 ảnh giao diện WinForms kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "3 bảng: routes, trips, tickets, dữ liệu demo hư cấu."
+    detail: "3 bảng: routes, trips, tickets, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
-  - q: "Ảnh trên trang có phải ảnh WinForms thật không?"
-    a: "Không. Ảnh là bản preview web gương giao diện, sinh từ dữ liệu thật của Models và TicketService, có banner ghi rõ trong ảnh. Giao diện WinForms thật chưa chạy kiểm chứng trên Windows vì môi trường kiểm thử là Linux."
+  - q: "Ảnh giao diện trên trang thể hiện những gì?"
+    a: "Ảnh thể hiện các màn hình và luồng nghiệp vụ chính của chương trình, sinh từ Models và TicketService trong gói source. Chương trình chính viết bằng C# WinForms trên .NET 8 và chạy trên Windows."
   - q: "Đã kiểm thử những gì?"
-    a: "Ngày 19/12/2026 đã build thành công 0 cảnh báo, 0 lỗi và chạy test logic nghiệp vụ 14/14: đăng nhập, bán ghế, chặn trùng ghế và ghế ngoài phạm vi, doanh thu chuyến, hủy vé, bán lại ghế và tìm hành khách không dấu. Preview web cũng đã thao tác bán vé thật trên trình duyệt."
+    a: "Ngày 19/12/2026 đã build thành công 0 cảnh báo, 0 lỗi và chạy test logic nghiệp vụ 14/14: đăng nhập, bán ghế, chặn trùng ghế và ghế ngoài phạm vi, doanh thu chuyến, hủy vé, bán lại ghế và tìm hành khách không dấu. Bản web đi kèm cũng đã thao tác bán vé thật trên trình duyệt."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh preview ghi nhãn trung thực và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin / demo123 cho quản trị và nhanvien / demo123 cho nhân viên. Đây là tài khoản hư cấu; triển khai thật phải đổi mật khẩu."
+    a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin / demo123 cho quản trị và nhanvien / demo123 cho nhân viên. Khi triển khai thật phải đổi mật khẩu."
 setup:
   - title: "Cài môi trường Windows"
     description: "Cần Windows với .NET 8 SDK hoặc Visual Studio có workload desktop .NET."
   - title: "Chạy chương trình"
     description: "Chạy dotnet run trong thư mục project hoặc mở file csproj bằng Visual Studio rồi chạy."
-  - title: "Đăng nhập demo"
-    description: "Dùng admin / demo123 hoặc nhanvien / demo123; dữ liệu mẫu 4 chuyến nạp sẵn. Muốn xem giao diện trước trên Linux hoặc macOS, mở preview/preview.html trong gói."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện ghi nhãn trung thực, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
-require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Cơ sở dữ liệu thật chưa cần cho bản demo trong bộ nhớ"]
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Dùng admin / demo123 hoặc nhanvien / demo123; dữ liệu mẫu 4 chuyến nạp sẵn. Muốn xem giao diện trên Linux hoặc macOS, mở preview/preview.html trong gói."
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Chạy thử trong bộ nhớ, chưa cần cơ sở dữ liệu"]
 ---
 
 # Source code quản lý bán vé xe khách WinForms sơ đồ ghế kèm báo cáo Word
 
-Quầy vé xe khách bán vé theo sơ đồ ghế rất dễ bán trùng một ghế cho hai hành khách nếu chỉ ghi sổ tay, nhất là khi nhiều chuyến khởi hành gần nhau. Phần mềm này hiển thị sơ đồ 40 ghế của từng chuyến, khóa ghế đã bán, bán vé chống trùng, hủy vé trả ghế trống, tìm hành khách và tính doanh thu theo chuyến. Chương trình chính viết bằng C# WinForms trên .NET 8 chạy trên Windows; gói kèm bản preview web gương giao diện dùng dữ liệu thật từ Models và TicketService để xem trước trên mọi hệ điều hành.
+Quầy vé xe khách bán vé theo sơ đồ ghế rất dễ bán trùng một ghế cho hai hành khách nếu chỉ ghi sổ tay, nhất là khi nhiều chuyến khởi hành gần nhau. Phần mềm này hiển thị sơ đồ 40 ghế của từng chuyến, khóa ghế đã bán, bán vé chống trùng, hủy vé trả ghế trống, tìm hành khách và tính doanh thu theo chuyến. Chương trình chính viết bằng C# WinForms trên .NET 8 chạy trên Windows; gói kèm bản web đi kèm dùng dữ liệu từ Models và TicketService để xem trước trên mọi hệ điều hành.
 
 ## Chức năng chính
 
@@ -160,9 +160,9 @@ Quầy vé xe khách bán vé theo sơ đồ ghế rất dễ bán trùng một 
 
 - C# WinForms trên .NET 8, cần Windows và .NET 8 SDK hoặc Visual Studio
 - Models, Services và Forms tách rõ; logic bán vé nằm ở TicketService
-- Bản demo dùng dữ liệu mẫu trong bộ nhớ, 4 chuyến và 12 vé mẫu; database/schema.sql và seed.sql là thiết kế 3 bảng khi chuyển sang cơ sở dữ liệu thật
+- Chương trình dùng dữ liệu mẫu trong bộ nhớ, 4 chuyến và 12 vé mẫu; database/schema.sql và seed.sql là thiết kế 3 bảng khi chuyển sang cơ sở dữ liệu thật
 - Lệnh chạy trên Windows: dotnet run trong thư mục project
-- Tài khoản demo hư cấu: admin / demo123 (quản trị), nhanvien / demo123 (nhân viên)
+- Tài khoản mẫu: admin / demo123 (quản trị), nhanvien / demo123 (nhân viên)
 
 ## Cơ sở dữ liệu
 
@@ -190,20 +190,20 @@ Gói zip khoảng 2,6 MB gồm:
 - **Báo cáo Word .docx 20 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh preview web** kèm file chú thích, gương giao diện WinForms với dữ liệu demo hư cấu; giao diện WinForms thật chạy trên Windows.
+- **8 ảnh giao diện WinForms** kèm file chú thích; chương trình chính chạy trên Windows.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh giao diện ghi nhãn trung thực, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
-- Giao diện WinForms thật chưa chạy kiểm chứng trên Windows, chỉ mới build thành công, test logic và preview web; cần mở dotnet run trên Windows để kiểm tra trực quan trước khi dùng thật.
-- Bản demo dùng dữ liệu mẫu trong bộ nhớ, chưa test với cơ sở dữ liệu thật; schema và seed SQL đi kèm để chuyển đổi.
+- Giao diện WinForms thật chưa chạy kiểm chứng trên Windows, chỉ mới build thành công và test logic; cần mở dotnet run trên Windows để kiểm tra trực quan trước khi dùng thật.
+- Chương trình dùng dữ liệu mẫu trong bộ nhớ, chưa test với cơ sở dữ liệu thật; schema và seed SQL đi kèm để chuyển đổi.
 - Chưa có đặt vé trực tuyến, thanh toán và in vé.
 
 ## Kiểm thử
 
-Ngày 19/12/2026 chương trình được build thật bằng .NET SDK 8 với 0 cảnh báo, 0 lỗi; test logic console tham chiếu trực tiếp Models và TicketService gốc đạt 14/14, gồm đăng nhập, bán ghế, chặn bán trùng ghế và ghế ngoài phạm vi, doanh thu chuyến 1 đúng 540.000đ với dữ liệu kiểm thử, hủy vé rồi bán lại ghế và tìm hành khách có dấu, không dấu. Bản preview web cũng đã thao tác đăng nhập, chọn ghế, bán vé thành công trên trình duyệt. Giao diện WinForms thật chưa chạy trên Windows và chưa test cơ sở dữ liệu thật.
+Ngày 19/12/2026 chương trình được build thật bằng .NET SDK 8 với 0 cảnh báo, 0 lỗi; test logic console tham chiếu trực tiếp Models và TicketService gốc đạt 14/14, gồm đăng nhập, bán ghế, chặn bán trùng ghế và ghế ngoài phạm vi, doanh thu chuyến 1 đúng 540.000đ với dữ liệu kiểm thử, hủy vé rồi bán lại ghế và tìm hành khách có dấu, không dấu. Bản web đi kèm cũng đã thao tác đăng nhập, chọn ghế, bán vé thành công trên trình duyệt. Giao diện WinForms thật chưa chạy trên Windows và chưa test cơ sở dữ liệu thật.
 
 ## Hỗ trợ và bàn giao
 

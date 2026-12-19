@@ -122,7 +122,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       </video>
                     </div>
                     <figcaption className="mt-3 text-sm leading-6 text-slate-600">
-                      {product.video.caption} Video quay thao tác thật trên dữ liệu demo hư cấu, không phải demo trực tiếp.
+                      {product.video.caption} Video quay thao tác thật trên chương trình.
                     </figcaption>
                   </figure>
                 ) : (

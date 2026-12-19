@@ -14,9 +14,9 @@ setup:
   - title: "Đọc tài liệu đi kèm"
     description: "Đọc README, báo cáo và hướng dẫn cài đặt trong gói source trước khi chạy."
   - title: "Chuẩn bị môi trường"
-    description: "Cài môi trường Java Spring Boot và cơ sở dữ liệu theo tài liệu, nhập schema và dữ liệu mẫu hư cấu."
+    description: "Cài môi trường Java Spring Boot và cơ sở dữ liệu theo tài liệu, nhập schema và dữ liệu mẫu."
   - title: "Chạy và kiểm tra"
-    description: "Khởi động ứng dụng, đăng nhập tài khoản demo hư cấu trong tài liệu và kiểm tra các luồng chính."
+    description: "Khởi động ứng dụng, đăng nhập tài khoản mẫu trong tài liệu và kiểm tra các luồng chính."
 changelog: ["v1.0: phát hành source kèm báo cáo và hướng dẫn cài đặt"]
 require: ["Java Spring Boot", "Xem yêu cầu chi tiết trong tài liệu đi kèm"]
 ---
@@ -31,4 +31,4 @@ require: ["Java Spring Boot", "Xem yêu cầu chi tiết trong tài liệu đi k
 
 Đã cài môi trường và chạy runtime trên Linux, đăng nhập demo và kiểm tra luồng chính đạt.
 
-Gói source gồm mã nguồn, schema và dữ liệu mẫu hư cấu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Ảnh hiển thị là ảnh minh họa theo chức năng, không phải ảnh chụp giao diện thật. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.
+Gói source gồm mã nguồn, schema và dữ liệu mẫu, báo cáo kèm sơ đồ, mô tả đăng bán và hướng dẫn cài đặt. Liên hệ qua kênh trên trang để được tư vấn trước khi mua và hỗ trợ cài đặt theo hướng dẫn.

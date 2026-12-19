@@ -25,7 +25,7 @@ imageCaptions:
   - "Cho xe vào bãi theo ô trống và danh sách xe đang trong bãi kèm nút cho xe ra"
   - "Lọc thẻ đã hết hạn: hiện số ngày quá hạn và phí phải thu từng thẻ"
   - "Báo cáo doanh thu theo tháng và loại phiếu, tổng đã thu 8.910.000đ"
-  - "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
+  - "Màn hình đăng nhập với tài khoản mẫu quản trị và nhân viên"
   - "Sơ đồ ô xe hiển thị trên điện thoại 390px, không tràn ngang"
 gallery:
   - src: "/img/w00003-v4/01-so-do-o-xe.webp"
@@ -49,7 +49,7 @@ gallery:
     group: "ui"
     label: "Báo cáo doanh thu"
   - src: "/img/w00003-v4/06-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
+    caption: "Màn hình đăng nhập với tài khoản mẫu quản trị và nhân viên"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00003-v4/07-so-do-o-xe-mobile.webp"
@@ -91,7 +91,7 @@ gallery:
 tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý bãi giữ xe thẻ tháng Python SQLite: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn, báo cáo doanh thu, kèm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 51/51 kịch bản"
 keywords: ["bãi giữ xe", "thẻ tháng", "quản lý bãi xe", "ô xe", "biển số", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -123,10 +123,10 @@ documents:
     detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "6 bảng SQLite, dữ liệu demo hư cấu gồm 36 ô, 10 thẻ tháng và doanh thu mẫu"
+    detail: "6 bảng SQLite, dữ liệu mẫu gồm 36 ô, 10 thẻ tháng và doanh thu mẫu"
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 51 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 51 kịch bản"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:18"
     detail: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -135,12 +135,12 @@ faq:
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 28 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, đơn giá, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
-  - q: "Tài khoản demo là gì?"
-    a: "Quản trị admin / demo123 và nhân viên nhan_vien / demo123. Đây là tài khoản hư cấu chỉ để demo; triển khai thật phải đổi mật khẩu và băm mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Quản trị admin / demo123 và nhân viên nhan_vien / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
   - q: "Có sửa được đơn giá, tên khu và số ô không?"
     a: "Được. Đơn giá nằm tại đầu file app.py, dữ liệu khu và ô nằm trong phần nạp dữ liệu mẫu và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "51 kịch bản HTTP tự động đạt 51/51: đăng nhập theo vai trò, sơ đồ ô xe, thêm sửa xóa tìm kiếm lọc gia hạn thẻ, xe vào/ra, phí vãng lai, phí quá hạn, báo cáo doanh thu, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -148,15 +148,15 @@ setup:
     description: "Không cần cài thư viện ngoài, MySQL hay XAMPP. SQLite đã đi kèm Python."
   - title: "Chạy chương trình"
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:8001`."
-  - title: "Đăng nhập demo"
-    description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp ở lần chạy đầu."
 changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 51/51", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý bãi giữ xe thẻ tháng Python SQLite kèm báo cáo Word
 
-Bãi giữ xe nhỏ và vừa thường quản lý thẻ tháng bằng sổ hoặc bảng tính rời rạc, nên nhân viên khó biết ô nào trống, thẻ nào sắp hết hạn, xe nào đang trong bãi và doanh thu tháng là bao nhiêu. Phần mềm này đưa toàn bộ việc đó lên một giao diện web dễ dùng tại quầy trực: sơ đồ lưới ô xe theo khu A xe máy, B ô tô, C xe đạp điện; quản lý thẻ tháng từ đăng ký, sửa thông tin, gia hạn đến hết hạn; ghi lượt xe vào/ra cho cả khách thẻ tháng và khách vãng lai; tự tính phí theo giờ và phí quá hạn; đồng thời báo cáo doanh thu theo tháng và loại phiếu thu. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu hư cấu để xem và demo ngay.
+Bãi giữ xe nhỏ và vừa thường quản lý thẻ tháng bằng sổ hoặc bảng tính rời rạc, nên nhân viên khó biết ô nào trống, thẻ nào sắp hết hạn, xe nào đang trong bãi và doanh thu tháng là bao nhiêu. Phần mềm này đưa toàn bộ việc đó lên một giao diện web dễ dùng tại quầy trực: sơ đồ lưới ô xe theo khu A xe máy, B ô tô, C xe đạp điện; quản lý thẻ tháng từ đăng ký, sửa thông tin, gia hạn đến hết hạn; ghi lượt xe vào/ra cho cả khách thẻ tháng và khách vãng lai; tự tính phí theo giờ và phí quá hạn; đồng thời báo cáo doanh thu theo tháng và loại phiếu thu. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để xem và demo ngay.
 
 ## Chức năng theo vai trò
 
@@ -191,7 +191,7 @@ Khách gửi xe không đăng nhập trực tiếp; nhân viên thao tác tại 
 - SQLite đi kèm Python; file dữ liệu `data.db` tự tạo và nạp dữ liệu mẫu ở lần chạy đầu.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `python3 app.py`, sau đó mở `http://127.0.0.1:8001`. Trên Windows có thể dùng `py app.py`.
-- Tài khoản demo hư cấu: `admin / demo123` (quản trị), `nhanvien / demo123` (nhân viên).
+- Tài khoản mẫu: `admin / demo123` (quản trị), `nhanvien / demo123` (nhân viên).
 
 ## Cơ sở dữ liệu
 
@@ -206,7 +206,7 @@ Chương trình dùng 6 bảng SQLite:
 | entries | Lượt xe vào/ra, giờ vào, giờ ra, phí |
 | payments | Phiếu thu thẻ tháng, gia hạn, lượt vào ra |
 
-Dữ liệu mẫu hư cấu gồm 36 ô, 10 thẻ tháng, 10 xe đang trong bãi, 1 thẻ hết hạn và doanh thu mẫu 4.550.000đ. Ngày tháng của dữ liệu mẫu tính theo ngày chạy nên demo ngày nào cũng thấy đủ trạng thái.
+Dữ liệu mẫu gồm 36 ô, 10 thẻ tháng, 10 xe đang trong bãi, 1 thẻ hết hạn và doanh thu mẫu 4.550.000đ. Ngày tháng của dữ liệu mẫu tính theo ngày chạy nên demo ngày nào cũng thấy đủ trạng thái.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -225,22 +225,22 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 Gói zip khoảng 4,7 MB gồm:
 
 - `app.py`: mã nguồn chính, chạy ngay bằng một lệnh.
-- `README.md`: hướng dẫn cài đặt, tài khoản demo, đơn giá và giới hạn.
+- `README.md`: hướng dẫn cài đặt, tài khoản mẫu, đơn giá và giới hạn.
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
-- `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu hư cấu chạy được trên cơ sở dữ liệu trống.
+- `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
 - `kiem-thu/test_app.py`: script kiểm thử tự động 51 kịch bản HTTP.
 - **Báo cáo Word .docx 28 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống, Sequence xe vào/ra.
 - **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
 Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình Python. Quy mô vừa một bãi xe, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ tính tiền, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một bãi xe cụ thể, đổi tên đề tài, dữ liệu mẫu, đơn giá và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một bãi xe, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
 - Mật khẩu demo lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.

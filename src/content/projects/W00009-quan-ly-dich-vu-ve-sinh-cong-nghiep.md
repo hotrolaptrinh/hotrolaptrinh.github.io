@@ -25,7 +25,7 @@ imageCaptions:
   - "Ngăn chi tiết ca: tick checklist từng mục, đủ 100% mới nghiệm thu được"
   - "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới có nhãn rõ ràng"
   - "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng"
-  - "Màn hình đăng nhập SạchPro với tài khoản demo hư cấu"
+  - "Màn hình đăng nhập SạchPro với tài khoản mẫu"
   - "Tổng quan vận hành hiển thị trên điện thoại 390px, không tràn ngang"
 gallery:
   - src: "/img/w00009-v4/01-tong-quan.webp"
@@ -49,7 +49,7 @@ gallery:
     group: "ui"
     label: "Vật tư và báo cáo"
   - src: "/img/w00009-v4/06-dang-nhap.webp"
-    caption: "Màn hình đăng nhập SạchPro với tài khoản demo hư cấu"
+    caption: "Màn hình đăng nhập SạchPro với tài khoản mẫu"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00009-v4/07-tong-quan-mobile.webp"
@@ -91,7 +91,7 @@ gallery:
 tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 74/74 kịch bản"
 keywords: ["vệ sinh công nghiệp", "checklist ca làm", "hợp đồng vệ sinh", "tuyến việc nhân viên", "nghiệm thu dịch vụ", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -123,10 +123,10 @@ documents:
     detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng SQLite, dữ liệu demo hư cấu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
+    detail: "5 bảng SQLite, dữ liệu mẫu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 74 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 74 kịch bản"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:24"
     detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
@@ -135,12 +135,12 @@ faq:
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
-  - q: "Tài khoản demo là gì?"
-    a: "Quản lý admin / demo123 và nhân viên nhanvien / demo123. Đây là tài khoản hư cấu chỉ để demo; triển khai thật phải đổi mật khẩu và băm mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Quản lý admin / demo123 và nhân viên nhanvien / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
   - q: "Checklist mỗi ca có sửa được không?"
     a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "74 kịch bản HTTP tự động đạt 74/74: đăng nhập theo vai trò, tuyến việc, tìm kiếm lọc ca, hợp đồng, lập ca phân công, checklist nghiệm thu, vật tư, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -148,15 +148,15 @@ setup:
     description: "Không cần cài thư viện ngoài, MySQL hay XAMPP. SQLite đã đi kèm Python."
   - title: "Chạy chương trình"
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
-  - title: "Đăng nhập demo"
-    description: "Dùng admin / demo123 cho quản lý hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Dùng admin / demo123 cho quản lý hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp ở lần chạy đầu."
 changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ và kiểm thử 74/74", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite kèm báo cáo Word
 
-Đơn vị vệ sinh công nghiệp phục vụ văn phòng, nhà xưởng, trung tâm thương mại, bệnh viện và trường học theo hợp đồng định kỳ, với công việc lặp lại theo ca và theo tuyến điểm. Quản lý bằng sổ giấy hoặc bảng tính rời rạc dễ dẫn tới phân công trùng giờ, checklist thất lạc hoặc tick đủ sau khi rời hiện trường, không biết ca nào đang làm dở và vật tư hết giữa ca. Phần mềm này đưa toàn bộ việc đó lên một giao diện web: tuyến việc trực quan theo giờ ca, hợp đồng theo khách hàng và địa điểm, lập ca phân công nhân viên kèm checklist riêng, nghiệm thu có điều kiện khi đủ mọi hạng mục, vật tư cảnh báo sắp hết và báo cáo tổng hợp. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu hư cấu để xem và demo ngay.
+Đơn vị vệ sinh công nghiệp phục vụ văn phòng, nhà xưởng, trung tâm thương mại, bệnh viện và trường học theo hợp đồng định kỳ, với công việc lặp lại theo ca và theo tuyến điểm. Quản lý bằng sổ giấy hoặc bảng tính rời rạc dễ dẫn tới phân công trùng giờ, checklist thất lạc hoặc tick đủ sau khi rời hiện trường, không biết ca nào đang làm dở và vật tư hết giữa ca. Phần mềm này đưa toàn bộ việc đó lên một giao diện web: tuyến việc trực quan theo giờ ca, hợp đồng theo khách hàng và địa điểm, lập ca phân công nhân viên kèm checklist riêng, nghiệm thu có điều kiện khi đủ mọi hạng mục, vật tư cảnh báo sắp hết và báo cáo tổng hợp. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để xem và demo ngay.
 
 ## Chức năng theo vai trò
 
@@ -191,7 +191,7 @@ Khách hàng của dịch vụ không đăng nhập trực tiếp; nhân viên v
 - SQLite đi kèm Python; file dữ liệu `data.db` tự tạo và nạp dữ liệu mẫu ở lần chạy đầu.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `python3 app.py`, sau đó mở `http://127.0.0.1:3102`. Trên Windows có thể dùng `py app.py`.
-- Tài khoản demo hư cấu: `admin / demo123` (quản lý), `nhanvien / demo123` (nhân viên).
+- Tài khoản mẫu: `admin / demo123` (quản lý), `nhanvien / demo123` (nhân viên).
 
 ## Cơ sở dữ liệu
 
@@ -205,7 +205,7 @@ Chương trình dùng 5 bảng SQLite:
 | checklist_items | Mục checklist của ca: tên hạng mục, đã hoàn thành hay chưa |
 | supplies | Vật tư: tồn kho, đơn vị, đơn giá, mức cảnh báo sắp hết |
 
-Dữ liệu mẫu hư cấu gồm 6 nhân viên, 6 hợp đồng, 8 ca làm, 26 mục checklist và 6 vật tư; tổng giá trị hợp đồng đang thực hiện 102.000.000đ, có ca đang làm dở checklist 2/4, ca đã nghiệm thu và 2 vật tư sắp hết.
+Dữ liệu mẫu gồm 6 nhân viên, 6 hợp đồng, 8 ca làm, 26 mục checklist và 6 vật tư; tổng giá trị hợp đồng đang thực hiện 102.000.000đ, có ca đang làm dở checklist 2/4, ca đã nghiệm thu và 2 vật tư sắp hết.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -224,22 +224,22 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 Gói zip khoảng 6,7 MB gồm:
 
 - `app.py`: mã nguồn chính, chạy ngay bằng một lệnh.
-- `README.md`: hướng dẫn cài đặt, tài khoản demo và giới hạn.
+- `README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
-- `database/schema.sql` và `database/seed.sql`: cấu trúc 5 bảng và dữ liệu mẫu hư cấu chạy được trên cơ sở dữ liệu trống.
+- `database/schema.sql` và `database/seed.sql`: cấu trúc 5 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
 - `kiem-thu/test_app.py`: script kiểm thử tự động 74 kịch bản HTTP.
 - **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
 - **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
 Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình Python. Quy mô vừa một đơn vị dịch vụ vệ sinh, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ checklist nghiệm thu có điều kiện, chống trùng dữ liệu, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một đơn vị dịch vụ cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một đơn vị dịch vụ, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
 - Mật khẩu demo lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.

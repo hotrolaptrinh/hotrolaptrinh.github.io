@@ -87,7 +87,7 @@ gallery:
 tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã chạy smoke test thật đạt ngày 19/12/2026"
 keywords: ["nông trại rau sạch", "Gantt cây trồng", "truy xuất nguồn gốc", "luống trồng", "vụ mùa", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -119,17 +119,17 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng: users, beds, crops, care_tasks, harvests, dữ liệu demo hư cấu."
+    detail: "5 bảng: users, beds, crops, care_tasks, harvests, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Máy chưa cài MySQL có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, SQLite có sẵn trong Python và tự tạo file dữ liệu kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Đây là tài khoản hư cấu; triển khai thật phải đổi mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Khi triển khai thật phải đổi mật khẩu."
   - q: "Đã kiểm thử những gì?"
     a: "Smoke test tự động chạy thật ngày 19/12/2026 đạt: khởi động máy chủ, đăng nhập, tổng quan Gantt, thống kê 4 luống, doanh thu mẫu 3.332.000đ và truy xuất lô mẫu thành công."
 setup:
@@ -137,7 +137,7 @@ setup:
     description: "Không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu; SQLite đi kèm Python."
   - title: "Chạy chương trình"
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:18081; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
-  - title: "Đăng nhập demo"
+  - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123 cho quản trị hoặc viewer / viewer123 cho quyền chỉ xem."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
@@ -145,7 +145,7 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 
 # Source code quản lý nông trại rau sạch Python SQLite kèm báo cáo Word
 
-Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi nào thu hoạch, đã tưới bón ra sao và lô rau bán ra truy xuất từ vụ nào. Phần mềm này quản lý 4 luống mẫu, vụ mùa theo chu kỳ với biểu đồ Gantt, việc chăm sóc hằng ngày, thu hoạch sinh mã lô và trang truy xuất nguồn gốc cho từng lô. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, lần chạy đầu tự tạo cơ sở dữ liệu và dữ liệu mẫu hư cấu.
+Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi nào thu hoạch, đã tưới bón ra sao và lô rau bán ra truy xuất từ vụ nào. Phần mềm này quản lý 4 luống mẫu, vụ mùa theo chu kỳ với biểu đồ Gantt, việc chăm sóc hằng ngày, thu hoạch sinh mã lô và trang truy xuất nguồn gốc cho từng lô. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, lần chạy đầu tự tạo cơ sở dữ liệu và dữ liệu mẫu.
 
 ## Chức năng chính
 
@@ -162,7 +162,7 @@ Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi n�
 - SQLite đi kèm Python; lần chạy đầu tự tạo data/farm.db từ database/schema.sql và seed.sql
 - Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
 - Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:18081
-- Tài khoản demo hư cấu: admin / demo123 (quản trị), viewer / viewer123 (chỉ xem)
+- Tài khoản mẫu: admin / demo123 (quản trị), viewer / viewer123 (chỉ xem)
 
 ## Cơ sở dữ liệu
 
@@ -192,12 +192,12 @@ Gói zip khoảng 2,9 MB gồm:
 - **Báo cáo Word .docx 20 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Quy mô một nông trại, một tiến trình máy chủ; chưa có ứng dụng di động cho người lao động ngoài đồng.
 - Chưa có dự báo thời tiết, cảm biến độ ẩm, bán hàng và in tem truy xuất mã QR.

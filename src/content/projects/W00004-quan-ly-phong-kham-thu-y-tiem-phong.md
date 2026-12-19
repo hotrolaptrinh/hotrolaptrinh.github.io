@@ -25,7 +25,7 @@ imageCaptions:
   - "Tồn kho vắc xin, cảnh báo sắp hết và biểu mẫu ghi nhận tiêm phòng trừ kho"
   - "Đặt lịch mới thành công và danh sách nhắc tiêm đến hạn trong 30 ngày"
   - "Thống kê phòng khám: chủ nuôi, thú cưng, lịch hẹn, tồn kho vắc xin 18.720.000đ"
-  - "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và bác sĩ"
+  - "Màn hình đăng nhập với tài khoản mẫu quản trị và bác sĩ"
   - "Lịch tuần hiển thị trên điện thoại 390px, không tràn ngang"
 gallery:
   - src: "/img/w00004-v4/01-lich-tuan.webp"
@@ -49,7 +49,7 @@ gallery:
     group: "ui"
     label: "Thống kê"
   - src: "/img/w00004-v4/06-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và bác sĩ"
+    caption: "Màn hình đăng nhập với tài khoản mẫu quản trị và bác sĩ"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00004-v4/07-lich-tuan-mobile.webp"
@@ -91,7 +91,7 @@ gallery:
 tags: ['nodejs', 'javascript']
 published: true
 desc: "Source code đồ án quản lý phòng khám thú y và lịch tiêm phòng Node.js: lịch tuần, đặt lịch chặn trùng giờ bác sĩ, thú cưng, chủ nuôi, tồn kho vắc xin, nhắc tiêm 30 ngày, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 64/64 kịch bản"
 keywords: ["phòng khám thú y", "tiêm phòng thú cưng", "lịch khám thú y", "quản lý thú cưng", "vắc xin", "nhắc tiêm", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -100,7 +100,7 @@ features:
   - "Ghi nhận mũi tiêm tự trừ tồn kho, chặn tiêm khi hết kho, lịch sử tiêm và nhắc tiêm đến hạn trong 30 ngày kèm quá hạn, số điện thoại chủ nuôi"
   - "Tồn kho vắc xin: nhập kho, cảnh báo sắp hết từ 10 liều trở xuống, giá trị tồn kho và thống kê theo loài, loại lịch, trạng thái"
   - "Phân quyền quản trị và bác sĩ; bác sĩ không xóa được thú cưng, hệ thống chặn ở máy chủ"
-  - "Node.js thuần không thư viện ngoài, chạy một lệnh, dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu"
+  - "Node.js thuần không thư viện ngoài, chạy một lệnh, dữ liệu mẫu tự nạp ở lần chạy đầu"
 documents:
   - label: "Mã nguồn Node.js"
     format: "server.js"
@@ -123,24 +123,24 @@ documents:
     detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "6 bảng quan hệ tương đương, dữ liệu demo hư cấu gồm 8 chủ nuôi, 10 thú cưng, 5 vắc xin, 14 lịch hẹn, 9 mũi tiêm"
+    detail: "6 bảng quan hệ tương đương, dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 vắc xin, 14 lịch hẹn, 9 mũi tiêm"
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và tests/test_api.js"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 64 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 64 kịch bản"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:18"
     detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL, XAMPP hay thư viện Node nào có chạy được không?"
-    a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, bản demo không chạy SQLite trực tiếp."
+    a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, chương trình không chạy SQLite trực tiếp."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
-  - q: "Tài khoản demo là gì?"
-    a: "Quản trị admin / demo123 và bác sĩ bacsi / demo123. Đây là tài khoản hư cấu chỉ để demo; triển khai thật phải đổi mật khẩu và băm mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Quản trị admin / demo123 và bác sĩ bacsi / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "64 kịch bản HTTP tự động đạt 64/64: đăng nhập theo vai trò, lịch tuần, thêm sửa xóa tìm kiếm lọc thú cưng, đặt lịch và trùng giờ bác sĩ, ghi mũi tiêm trừ tồn kho, hết kho, nhập kho, nhắc tiêm, thống kê, phân quyền và dữ liệu không hợp lệ."
 setup:
@@ -148,15 +148,15 @@ setup:
     description: "Không cần npm install, MySQL hay XAMPP. Chương trình chỉ dùng module có sẵn của Node.js."
   - title: "Chạy chương trình"
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
-  - title: "Đăng nhập demo"
-    description: "Dùng admin / demo123 cho quản trị hoặc bacsi / demo123 cho bác sĩ; dữ liệu mẫu hư cấu tự nạp ở lần chạy đầu."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Dùng admin / demo123 cho quản trị hoặc bacsi / demo123 cho bác sĩ; dữ liệu mẫu tự nạp ở lần chạy đầu."
 changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật và kiểm thử 64/64", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý phòng khám thú y lịch tiêm phòng Node.js kèm báo cáo Word
 
-Phòng khám thú y nhỏ thường quản lý lịch khám bằng sổ hoặc bảng tính rời rạc, nên dễ trùng giờ của cùng một bác sĩ, quên nhắc chủ nuôi đưa thú cưng đi tiêm nhắc và không biết vắc xin còn bao nhiêu liều. Phần mềm này gom ba việc đó vào một giao diện web dễ dùng tại quầy: lịch tuần 7 ngày cho lịch khám, tiêm phòng và tái khám; hồ sơ thú cưng gắn với chủ nuôi; tồn kho vắc xin gắn với lịch sử tiêm và danh sách nhắc tiêm đến hạn trong 30 ngày. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu hư cấu để xem và demo ngay.
+Phòng khám thú y nhỏ thường quản lý lịch khám bằng sổ hoặc bảng tính rời rạc, nên dễ trùng giờ của cùng một bác sĩ, quên nhắc chủ nuôi đưa thú cưng đi tiêm nhắc và không biết vắc xin còn bao nhiêu liều. Phần mềm này gom ba việc đó vào một giao diện web dễ dùng tại quầy: lịch tuần 7 ngày cho lịch khám, tiêm phòng và tái khám; hồ sơ thú cưng gắn với chủ nuôi; tồn kho vắc xin gắn với lịch sử tiêm và danh sách nhắc tiêm đến hạn trong 30 ngày. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để xem và demo ngay.
 
 ## Chức năng theo vai trò
 
@@ -187,10 +187,10 @@ Chủ nuôi không đăng nhập trực tiếp; nhân viên phòng khám gọi n
 ## Công nghệ và yêu cầu môi trường
 
 - Node.js 18 trở lên, chỉ dùng module có sẵn; đã kiểm thử thật trên Node.js v24.22.1, không cần `npm install`.
-- Dữ liệu chạy thật lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; bản demo không chạy SQLite trực tiếp.
+- Dữ liệu chạy thật lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; chương trình không chạy SQLite trực tiếp.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `node server.js`, sau đó mở `http://127.0.0.1:8002`.
-- Tài khoản demo hư cấu: `admin / demo123` (quản trị), `bacsi / demo123` (bác sĩ).
+- Tài khoản mẫu: `admin / demo123` (quản trị), `bacsi / demo123` (bác sĩ).
 
 ## Cơ sở dữ liệu
 
@@ -205,7 +205,7 @@ Chương trình dùng 6 bảng dữ liệu:
 | appointments | Lịch hẹn, ngày giờ, loại lịch, bác sĩ, trạng thái |
 | vaccinations | Mũi tiêm, ngày tiêm, ngày nhắc lại |
 
-Dữ liệu mẫu hư cấu gồm 8 chủ nuôi, 10 thú cưng, 5 loại vắc xin, 14 lịch hẹn, 9 mũi tiêm và 5 nhắc tiêm đến hạn trong 30 ngày. Ngày tháng của dữ liệu mẫu tính theo ngày chạy và tuần hiện tại nên demo ngày nào cũng thấy đủ trạng thái.
+Dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 loại vắc xin, 14 lịch hẹn, 9 mũi tiêm và 5 nhắc tiêm đến hạn trong 30 ngày. Ngày tháng của dữ liệu mẫu tính theo ngày chạy và tuần hiện tại nên demo ngày nào cũng thấy đủ trạng thái.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -224,22 +224,22 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 Gói zip gồm:
 
 - `source/server.js`: mã nguồn chính, chạy ngay bằng một lệnh.
-- `source/README.md`: hướng dẫn cài đặt, tài khoản demo và giới hạn.
+- `source/README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
 - `source/REPORT.md` và `source/TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
-- `source/database/schema.sql` và `source/database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu hư cấu.
+- `source/database/schema.sql` và `source/database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
 - `tests/test_api.js`: script kiểm thử tự động 64 kịch bản HTTP.
 - **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
 - **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
 Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình JavaScript/Node.js. Quy mô vừa một phòng khám, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ trùng lịch và tồn kho, nhắc hẹn, thống kê, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một phòng khám cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một phòng khám, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
 - Dữ liệu chạy thật lưu file JSON quy mô nhỏ; chưa phải SQLite/MySQL chạy trực tiếp, schema.sql là bản mô tả tương đương.

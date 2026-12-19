@@ -87,7 +87,7 @@ gallery:
 tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã chạy smoke test thật đạt ngày 19/12/2026"
 keywords: ["phòng lab", "xét nghiệm mẫu", "workflow mẫu", "kiểm soát chất lượng QC", "kết quả xét nghiệm", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -119,17 +119,17 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng: users, test_catalog, samples, sample_tests, qc_records, dữ liệu demo hư cấu."
+    detail: "5 bảng: users, test_catalog, samples, sample_tests, qc_records, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Có nối máy xét nghiệm hay máy quét mã vạch thật không?"
     a: "Chưa. Mã vạch nhập tay và kết quả nhập trên giao diện; chương trình tập trung vào workflow mẫu, kết quả và QC cho đồ án."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin, ktv và bacsi cùng mật khẩu demo123 theo vai trò quản trị, kỹ thuật viên và bác sĩ. Đây là tài khoản hư cấu; triển khai thật phải đổi mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin, ktv và bacsi cùng mật khẩu demo123 theo vai trò quản trị, kỹ thuật viên và bác sĩ. Khi triển khai thật phải đổi mật khẩu."
   - q: "Đã kiểm thử những gì?"
     a: "Smoke test chạy thật ngày 19/12/2026 đạt: 13 mẫu phủ 6 trạng thái, doanh thu chỉ định 1.525.000đ, QC 3 bản ghi có 1 không đạt, chuyển trạng thái và chặn QC khi thiếu kết quả đều đúng."
 setup:
@@ -137,7 +137,7 @@ setup:
     description: "Không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu; SQLite đi kèm Python."
   - title: "Chạy chương trình"
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:8761; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
-  - title: "Đăng nhập demo"
+  - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Dùng admin / demo123, ktv / demo123 hoặc bacsi / demo123 tùy vai trò muốn demo."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
@@ -145,7 +145,7 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 
 # Source code quản lý phòng lab xét nghiệm mẫu Python SQLite kèm báo cáo Word
 
-Phòng lab nhỏ cần theo dõi mẫu đang ở khâu nào, chỉ định nào chưa có kết quả và đợt kiểm soát chất lượng có đạt hay không. Phần mềm này quản lý 13 mẫu mẫu phủ đủ 6 trạng thái workflow, tiếp nhận mẫu với nhiều chỉ định, nhập kết quả có cờ cao thấp theo khoảng tham chiếu, QC tự tính độ lệch và thống kê doanh thu. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, dữ liệu mẫu hoàn toàn hư cấu.
+Phòng lab nhỏ cần theo dõi mẫu đang ở khâu nào, chỉ định nào chưa có kết quả và đợt kiểm soát chất lượng có đạt hay không. Phần mềm này quản lý 13 mẫu xét nghiệm phủ đủ 6 trạng thái workflow, tiếp nhận mẫu với nhiều chỉ định, nhập kết quả có cờ cao thấp theo khoảng tham chiếu, QC tự tính độ lệch và thống kê doanh thu. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, dữ liệu mẫu nạp sẵn.
 
 ## Chức năng chính
 
@@ -162,7 +162,7 @@ Phòng lab nhỏ cần theo dõi mẫu đang ở khâu nào, chỉ định nào 
 - SQLite đi kèm Python; lần chạy đầu tự tạo lab.db từ database/schema.sql và seed.sql
 - Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
 - Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:8761
-- Tài khoản demo hư cấu: admin / demo123 (quản trị), ktv / demo123 (kỹ thuật viên), bacsi / demo123 (chỉ xem và trả kết quả)
+- Tài khoản mẫu: admin / demo123 (quản trị), ktv / demo123 (kỹ thuật viên), bacsi / demo123 (chỉ xem và trả kết quả)
 
 ## Cơ sở dữ liệu
 
@@ -192,14 +192,14 @@ Gói zip khoảng 2,9 MB gồm:
 - **Báo cáo Word .docx 19 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
-- Dữ liệu mẫu hoàn toàn hư cấu, không dùng cho bệnh nhân thật; chưa có bảo mật y tế, chữ ký số và lưu trữ hồ sơ theo quy định.
+- Dữ liệu mẫu; chưa có bảo mật y tế, chữ ký số và lưu trữ hồ sơ theo quy định.
 - Mã vạch nhập tay, chưa nối máy quét và máy phân tích xét nghiệm.
 - Chưa kiểm thử tải lớn và triển khai nhiều chi nhánh.
 

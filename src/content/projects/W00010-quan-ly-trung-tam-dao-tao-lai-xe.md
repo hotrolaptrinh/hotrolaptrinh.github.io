@@ -87,7 +87,7 @@ gallery:
 tags: ["php", "laravel", "mysql"]
 published: true
 desc: "Source code đồ án quản lý trung tâm đào tạo lái xe PHP Laravel: học viên theo hạng bằng, ma trận lịch học tuần, chặn trùng xe và giáo viên, thi thử, học phí thu từng phần, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 12/12 kiểm tra giao diện ngày 19/12/2026 trên Laravel 13 và SQLite; chưa kiểm chứng MySQL thật và Laravel 11"
 keywords: ["trung tâm đào tạo lái xe", "ma trận lịch học", "học viên lái xe", "học phí", "thi thử lái xe", "đồ án Laravel", "PHP", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -119,10 +119,10 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng: courses, students, teachers, vehicles, schedules, dữ liệu demo hư cấu."
+    detail: "5 bảng: courses, students, teachers, vehicles, schedules, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Gói có sẵn skeleton Laravel đầy đủ không?"
     a: "Chưa. Gói gồm app, routes, resources, database và composer.json; bạn tạo project Laravel mới bằng Composer rồi chép mã nguồn vào theo README, cách này cũng là cách đã kiểm thử thật."
@@ -130,8 +130,8 @@ faq:
     a: "Chưa kiểm chứng MySQL thật và Laravel 11 thật. Kiểm thử chạy trên Laravel 13.48 với SQLite vì tại thời điểm test Composer chặn cài Laravel 11 do cảnh báo bảo mật; schema và seed đi kèm để chuyển sang MySQL."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin@example.test / demo123 với role admin. Đây là tài khoản hư cấu; khi tạo seeder nhớ đặt role admin để xóa được học viên."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin@example.test / demo123 với role admin. Khi tạo seeder nhớ đặt role admin để xóa được học viên."
 setup:
   - title: "Tạo project Laravel"
     description: "Tạo project Laravel 11 trở lên bằng Composer trên máy có PHP 8.2 trở lên, chép app, routes, resources, database của gói vào."
@@ -139,7 +139,7 @@ setup:
     description: "Cấu hình cơ sở dữ liệu trong file môi trường của Laravel, chạy php artisan migrate rồi nạp database/seed.sql, tạo user demo với role admin."
   - title: "Chạy chương trình"
     description: "Chạy php artisan serve, đăng nhập admin@example.test / demo123; mở ma trận lịch tuần 14/12/2026 để xem đúng dữ liệu mẫu."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện ghi nhãn trung thực, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên (đã test trên Laravel 13.48)", "SQLite để chạy thử hoặc MySQL khi triển khai, MySQL chưa kiểm chứng thật"]
 ---
 
@@ -162,7 +162,7 @@ Trung tâm đào tạo lái xe phải xếp lịch thực hành cho nhiều họ
 - Gói gồm app, routes, resources, database và composer.json, đặt vào project Laravel mới tạo bằng Composer rồi chạy migration và nạp seed
 - database/schema.sql và seed.sql gồm 5 bảng nghiệp vụ, kèm migration thêm cột role cho bảng users
 - Lệnh chạy sau khi cài: php artisan serve
-- Tài khoản demo hư cấu: admin@example.test / demo123 với role admin
+- Tài khoản mẫu: admin@example.test / demo123 với role admin
 
 ## Cơ sở dữ liệu
 
@@ -192,12 +192,12 @@ Gói zip khoảng 2,9 MB gồm:
 - **Báo cáo Word .docx 21 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh giao diện ghi nhãn trung thực, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Chưa kiểm chứng MySQL thật và Laravel 11 thật, chỉ test Laravel 13.48 với SQLite.
 - Gói chưa có skeleton Laravel đầy đủ, cần tạo project Laravel và chép mã nguồn vào khi cài đặt.

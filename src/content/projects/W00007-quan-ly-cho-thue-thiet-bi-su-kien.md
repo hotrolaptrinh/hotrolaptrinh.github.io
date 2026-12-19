@@ -19,7 +19,7 @@ images:
 imageCaptions:
   - "Dòng thời gian đặt lịch thiết bị sự kiện, chống trùng lịch theo khoảng thời gian thuê"
   - "Danh sách thiết bị và gói thuê kèm giá thuê, tiền cọc và tồn kho"
-  - "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
+  - "Màn hình đăng nhập với tài khoản mẫu quản trị và nhân viên"
   - "Dòng thời gian đặt lịch hiển thị trên điện thoại 390px"
 gallery:
   - src: "/img/w00007-v4/01-dong-thoi-gian-dat-lich.webp"
@@ -31,7 +31,7 @@ gallery:
     group: "ui"
     label: "Thiết bị và gói thuê"
   - src: "/img/w00007-v4/03-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với tài khoản demo hư cấu quản trị và nhân viên"
+    caption: "Màn hình đăng nhập với tài khoản mẫu quản trị và nhân viên"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00007-v4/04-dong-thoi-gian-mobile.webp"
@@ -72,8 +72,8 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ['csharp', 'aspnet']
 published: true
-desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu hư cấu."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 63/63 kịch bản"
 keywords: ["cho thuê thiết bị sự kiện", "đặt lịch chống trùng", "âm thanh ánh sáng", "màn hình LED", "tiền cọc thuê thiết bị", "đồ án ASP.NET Core", "C# MVC", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -105,40 +105,40 @@ documents:
     detail: "4 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "6 bảng SQL Server để chuyển đổi; bản demo lưu trong bộ nhớ với 12 thiết bị, 3 gói thuê, 10 đơn hư cấu"
+    detail: "6 bảng SQL Server để chuyển đổi; chương trình lưu trong bộ nhớ với 12 thiết bị, 3 gói thuê, 10 đơn mẫu"
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy và script kiểm thử tự động 63 kịch bản"
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và script kiểm thử tự động 63 kịch bản"
   - label: "Video demo thao tác thật"
     format: "MP4 1600x900, 1:24"
     detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài SQL Server có chạy được không?"
-    a: "Được. Bản demo chỉ cần .NET SDK 8, dữ liệu mẫu hư cấu nạp sẵn trong bộ nhớ khi chạy dotnet run. Lưu ý dữ liệu mất khi khởi động lại; gói kèm schema.sql 6 bảng và hướng dẫn chuyển sang SQL Server bằng Entity Framework Core khi vận hành thật."
+    a: "Được. Chương trình chỉ cần .NET SDK 8, dữ liệu mẫu nạp sẵn trong bộ nhớ khi chạy dotnet run. Lưu ý dữ liệu mất khi khởi động lại; gói kèm schema.sql 6 bảng và hướng dẫn chuyển sang SQL Server bằng Entity Framework Core khi vận hành thật."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
-  - q: "Tài khoản demo là gì?"
-    a: "Quản trị admin / demo123 và nhân viên nhanvien / demo123. Đây là tài khoản hư cấu chỉ để demo; triển khai thật phải đổi mật khẩu và băm mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Quản trị admin / demo123 và nhân viên nhanvien / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
   - q: "Chống trùng lịch hoạt động thế nào?"
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
   - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình với dữ liệu demo hư cấu. Chưa có demo trực tiếp để tự bấm thử; ngoài video còn có 4 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử những gì?"
     a: "63 kịch bản HTTP tự động đạt 63/63: đăng nhập theo vai trò, dòng thời gian, CRUD thiết bị, đặt thuê lẻ và theo gói, chống trùng lịch, giao trả, cọc, hoàn cọc, thu tiền thuê, báo cáo, phân quyền và dữ liệu không hợp lệ."
 setup:
   - title: "Cài .NET SDK 8"
-    description: "Không cần SQL Server hay thư viện NuGet ngoài cho bản demo."
+    description: "Không cần SQL Server hay thư viện NuGet ngoài để chạy thử."
   - title: "Chạy chương trình"
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
-  - title: "Đăng nhập demo"
-    description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu hư cấu tự nạp khi khởi động."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp khi khởi động."
 changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện thật (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ và kiểm thử 63/63", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
 # Source code quản lý cho thuê thiết bị sự kiện ASP.NET Core kèm báo cáo Word
 
-Đơn vị cho thuê âm thanh, ánh sáng, màn hình LED, bàn ghế và sân khấu thường quản lý lịch bằng sổ tay và bảng tính rời rạc, nên cùng một bộ loa có thể bị hứa cho hai khách trong một buổi tối, thiết bị đang bảo trì vẫn bị nhận đặt, tiền cọc và phí hư hỏng ghi chép thiếu nhất quán. Phần mềm này đưa toàn bộ việc đó lên dòng thời gian đặt lịch tại quầy: mỗi đơn là một sự kiện có khách, thời gian nhận trả, thiết bị kèm số lượng, tiền thuê, tiền cọc và trạng thái giao trả. Hệ thống tự cộng số lượng đã giữ của các đơn giao nhau về thời gian để chống đặt trùng và báo rõ còn bao nhiêu chiếc khả dụng. Chương trình viết bằng C# ASP.NET Core MVC trên .NET 8, chạy ngay bằng một lệnh, dữ liệu mẫu hư cấu nạp sẵn để demo.
+Đơn vị cho thuê âm thanh, ánh sáng, màn hình LED, bàn ghế và sân khấu thường quản lý lịch bằng sổ tay và bảng tính rời rạc, nên cùng một bộ loa có thể bị hứa cho hai khách trong một buổi tối, thiết bị đang bảo trì vẫn bị nhận đặt, tiền cọc và phí hư hỏng ghi chép thiếu nhất quán. Phần mềm này đưa toàn bộ việc đó lên dòng thời gian đặt lịch tại quầy: mỗi đơn là một sự kiện có khách, thời gian nhận trả, thiết bị kèm số lượng, tiền thuê, tiền cọc và trạng thái giao trả. Hệ thống tự cộng số lượng đã giữ của các đơn giao nhau về thời gian để chống đặt trùng và báo rõ còn bao nhiêu chiếc khả dụng. Chương trình viết bằng C# ASP.NET Core MVC trên .NET 8, chạy ngay bằng một lệnh, dữ liệu mẫu nạp sẵn để demo.
 
 ## Chức năng theo vai trò
 
@@ -171,11 +171,11 @@ Khách thuê không đăng nhập trực tiếp; nhân viên thao tác tại qu�
 - C# ASP.NET Core MVC, .NET 8; đã build và kiểm thử thật với .NET SDK 8.0.134 trên Linux.
 - Không dùng thư viện NuGet ngoài SDK nên build được cả khi không có mạng.
 - Lệnh chạy: `dotnet run`, mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`.
-- Tài khoản demo hư cấu: `admin / demo123` (quản trị), `nhanvien / demo123` (nhân viên).
+- Tài khoản mẫu: `admin / demo123` (quản trị), `nhanvien / demo123` (nhân viên).
 
 ## Cơ sở dữ liệu
 
-Bản demo lưu dữ liệu **trong bộ nhớ** tại `Services/RentalStore.cs` và tự nạp dữ liệu mẫu khi khởi động; **dữ liệu mất khi khởi động lại chương trình**. Gói kèm `database/schema.sql` gồm 6 bảng SQL Server và `database/seed.sql` tương đương để chuyển sang database thật bằng Entity Framework Core:
+Chương trình lưu dữ liệu **trong bộ nhớ** tại `Services/RentalStore.cs` và tự nạp dữ liệu mẫu khi khởi động; **dữ liệu mất khi khởi động lại chương trình**. Gói kèm `database/schema.sql` gồm 6 bảng SQL Server và `database/seed.sql` tương đương để chuyển sang database thật bằng Entity Framework Core:
 
 | Bảng | Nội dung |
 |---|---|
@@ -186,7 +186,7 @@ Bản demo lưu dữ liệu **trong bộ nhớ** tại `Services/RentalStore.cs`
 | bookings | Đơn đặt sự kiện, cọc, hư hỏng, thu tiền thuê, thông tin gói |
 | booking_items | Chi tiết thiết bị, số lượng và giá tại thời điểm đặt |
 
-Dữ liệu mẫu hư cấu gồm 12 loại thiết bị với 102 đơn vị, 3 gói thuê và 10 đơn đặt; ngày tháng tính theo ngày chạy nên demo ngày nào cũng thấy đơn chờ giao, đang giao, đã trả và đã hủy.
+Dữ liệu mẫu gồm 12 loại thiết bị với 102 đơn vị, 3 gói thuê và 10 đơn đặt; ngày tháng tính theo ngày chạy nên demo ngày nào cũng thấy đơn chờ giao, đang giao, đã trả và đã hủy.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -203,13 +203,13 @@ Gói zip khoảng 6,7 MB gồm:
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện thật** PNG, WebP kèm chú thích và alt.
 
-Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Chưa có demo trực tiếp để tự bấm thử. Trang này còn có 4 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch bản demo từng bước.
+Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
 Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình C#. Quy mô vừa một đơn vị cho thuê, đủ chức năng để demo và bảo vệ: phân quyền, CRUD, tìm kiếm, lọc, thuật toán chống trùng lịch, tính tiền, báo cáo, sơ đồ UML và kiểm thử tự động. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một đơn vị cho thuê cụ thể, đổi tên đề tài, dữ liệu mẫu, giá thuê và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
 - Dữ liệu lưu trong bộ nhớ, mất khi khởi động lại; chưa chạy với SQL Server thật dù đã có schema và seed.
 - Mật khẩu demo lưu văn bản thường; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.

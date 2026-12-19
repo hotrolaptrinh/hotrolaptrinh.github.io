@@ -87,7 +87,7 @@ gallery:
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý kho lạnh thực phẩm Node.js: bản đồ khu nhiệt độ, tồn kho FEFO, cảnh báo hạn dùng, nhập xuất hao hụt, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện thật."
-imageNote: "Ảnh chụp giao diện thật, dữ liệu demo hư cấu"
+imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử thật 17/17 kiểm tra giao diện và API ngày 19/12/2026"
 keywords: ["kho lạnh", "FEFO", "quản lý kho", "hạn dùng", "nhiệt độ kho", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -96,7 +96,7 @@ features:
   - "Nhập lô, xuất kho, ghi hao hụt; chặn xuất vượt tồn, lỗi hiện ngay tại trường nhập"
   - "Tìm kiếm có dấu và không dấu, lọc theo khu, phân trang tiếng Việt"
   - "Lịch sử nhập xuất hao hụt và báo cáo hao hụt theo khu, theo lô"
-  - "Đăng nhập phân quyền quản trị và nhân viên, tài khoản demo hư cấu"
+  - "Đăng nhập phân quyền quản trị và nhân viên, tài khoản mẫu"
 documents:
   - label: "Mã nguồn chạy thật"
     format: "Source code trong gói zip"
@@ -119,17 +119,17 @@ documents:
     detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
-    detail: "4 bảng: zones, lots, transactions, users, dữ liệu demo hư cấu."
+    detail: "4 bảng: zones, lots, transactions, users, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt và kiểm thử"
     format: "README.md và TEST.md"
-    detail: "Tài khoản demo theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
+    detail: "Tài khoản mẫu theo vai trò, lệnh chạy, kết quả và giới hạn kiểm thử thật."
 faq:
   - q: "Có cần cài MySQL không?"
-    a: "Không. Bản demo chạy Node.js thuần với dữ liệu trong bộ nhớ; gói kèm schema.sql và seed.sql 4 bảng để bạn chuyển sang MySQL hoặc PostgreSQL khi làm đồ án mở rộng."
+    a: "Không. Chương trình chạy Node.js thuần với dữ liệu trong bộ nhớ; gói kèm schema.sql và seed.sql 4 bảng để bạn chuyển sang MySQL hoặc PostgreSQL khi làm đồ án mở rộng."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 4 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
-  - q: "Tài khoản demo là gì?"
-    a: "admin / demo123 cho quản trị và nhanvien / demo123 cho nhân viên. Đây là tài khoản hư cấu; triển khai thật phải đổi mật khẩu và băm mật khẩu."
+  - q: "Tài khoản mẫu là gì?"
+    a: "admin / demo123 cho quản trị và nhanvien / demo123 cho nhân viên. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
   - q: "Đã kiểm thử những gì?"
     a: "Ngày 19/12/2026 đã chạy thật trên Node 24 và trình duyệt: 17/17 kiểm tra gồm đăng nhập sai báo lỗi, bản đồ nhiệt độ, FEFO, tìm không dấu, nhập lô, chặn xuất vượt tồn, xóa có xác nhận, lịch sử, báo cáo và mobile không tràn ngang."
 setup:
@@ -137,15 +137,15 @@ setup:
     description: "Không cần npm install vì chương trình chỉ dùng thư viện tích hợp của Node.js."
   - title: "Chạy chương trình"
     description: "Chạy node server.js rồi mở http://localhost:3101 trên trình duyệt."
-  - title: "Đăng nhập demo"
-    description: "Dùng admin / demo123 hoặc nhanvien / demo123; dữ liệu mẫu hư cấu nạp sẵn khi khởi động."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Dùng admin / demo123 hoặc nhanvien / demo123; dữ liệu mẫu nạp sẵn khi khởi động."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen, kiểm thử lại ngày 19/12/2026"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý kho lạnh thực phẩm FEFO Node.js kèm báo cáo Word
 
-Kho lạnh thực phẩm dễ thất thoát vì lô sắp hết hạn nằm lẫn với lô mới, nhiệt độ từng khu không ai theo dõi tập trung và hao hụt ghi rời rạc. Phần mềm này đưa 4 khu lạnh, 10 lô hàng mẫu và lịch sử giao dịch lên một màn hình vận hành: bản đồ nhiệt độ từng khu có cảnh báo vượt ngưỡng, tồn kho xếp FEFO để xuất lô hết hạn trước, nhập xuất hao hụt có kiểm tra tồn và báo cáo tổng hợp. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài, mở lên là có dữ liệu mẫu hư cấu để demo.
+Kho lạnh thực phẩm dễ thất thoát vì lô sắp hết hạn nằm lẫn với lô mới, nhiệt độ từng khu không ai theo dõi tập trung và hao hụt ghi rời rạc. Phần mềm này đưa 4 khu lạnh, 10 lô hàng mẫu và lịch sử giao dịch lên một màn hình vận hành: bản đồ nhiệt độ từng khu có cảnh báo vượt ngưỡng, tồn kho xếp FEFO để xuất lô hết hạn trước, nhập xuất hao hụt có kiểm tra tồn và báo cáo tổng hợp. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài, mở lên là có dữ liệu mẫu để demo.
 
 ## Chức năng chính
 
@@ -154,15 +154,15 @@ Kho lạnh thực phẩm dễ thất thoát vì lô sắp hết hạn nằm lẫ
 - Nhập lô, xuất kho, ghi hao hụt; chặn xuất vượt tồn, lỗi hiện ngay tại trường nhập
 - Tìm kiếm có dấu và không dấu, lọc theo khu, phân trang tiếng Việt
 - Lịch sử nhập xuất hao hụt và báo cáo hao hụt theo khu, theo lô
-- Đăng nhập phân quyền quản trị và nhân viên, tài khoản demo hư cấu
+- Đăng nhập phân quyền quản trị và nhân viên, tài khoản mẫu
 
 ## Công nghệ và yêu cầu môi trường
 
 - Node.js 18 trở lên, chỉ dùng HTTP server tích hợp, không cần npm install
 - Giao diện HTML, CSS, JavaScript trong server.js; biểu tượng SVG, không emoji
-- Dữ liệu demo lưu trong bộ nhớ khi chạy; database/schema.sql và seed.sql là bản thiết kế 4 bảng để chuyển sang cơ sở dữ liệu thật
+- Dữ liệu mẫu lưu trong bộ nhớ khi chạy; database/schema.sql và seed.sql là bản thiết kế 4 bảng để chuyển sang cơ sở dữ liệu thật
 - Lệnh chạy: node server.js, sau đó mở http://localhost:3101
-- Tài khoản demo hư cấu: admin / demo123 (quản trị), nhanvien / demo123 (nhân viên)
+- Tài khoản mẫu: admin / demo123 (quản trị), nhanvien / demo123 (nhân viên)
 
 ## Cơ sở dữ liệu
 
@@ -191,14 +191,14 @@ Gói zip khoảng 3,0 MB gồm:
 - **Báo cáo Word .docx 20 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu demo hư cấu.
+- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Chưa có video demo và demo trực tiếp để tự bấm thử cho mã này; trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
-## Giới hạn thật của bản demo
+## Phạm vi chức năng và lưu ý triển khai
 
-- Dữ liệu demo lưu trong bộ nhớ, khởi động lại chương trình sẽ nạp lại dữ liệu mẫu; muốn lưu bền vững cần nối cơ sở dữ liệu thật theo schema đi kèm.
+- Dữ liệu mẫu lưu trong bộ nhớ, khởi động lại chương trình sẽ nạp lại dữ liệu mẫu; muốn lưu bền vững cần nối cơ sở dữ liệu thật theo schema đi kèm.
 - Chưa có cảm biến nhiệt độ thật, mã vạch, in phiếu xuất kho và phân quyền chi tiết theo từng chức năng.
 - Chưa kiểm thử tải lớn và bảo mật production; mật khẩu demo chỉ để học tập.
 

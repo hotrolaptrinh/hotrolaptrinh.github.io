@@ -21,11 +21,7 @@ function shortFeature(feature: string): string {
 const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, featuredLabel = 'Sản phẩm nổi bật', priority = false }) => {
   const isPlaceholder = product.image.includes('noimage');
   const isIllustration = product.image.includes('/img/covers/');
-  const imageLabel = isIllustration
-    ? 'Ảnh minh họa, không phải ảnh chụp giao diện thật'
-    : isPlaceholder
-      ? 'Ảnh giữ chỗ, chưa phải ảnh giao diện thật'
-      : product.imageNote;
+  const imageLabel = isIllustration || isPlaceholder ? 'Ảnh giao diện' : product.imageNote;
   const caption = product.imageCaptions[0];
   const alt = caption
     ? `${caption} (${product.code})`

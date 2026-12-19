@@ -1,6 +1,6 @@
 import React from 'react';
 import { Code2, Facebook, Mail, MessageCircle, Phone, Send } from 'lucide-react';
-import { CONTACT, GA_MEASUREMENT_ID } from '../consts';
+import { CONTACT } from '../consts';
 
 const Footer: React.FC = () => (
   <footer className="pattern-dots relative border-t border-gray-100 bg-white pb-8 pt-12">
@@ -73,18 +73,8 @@ const Footer: React.FC = () => (
 
       <div className="flex flex-col items-center justify-between gap-3 border-t border-gray-100 pt-8 text-sm text-gray-600 md:flex-row">
         <p>© {new Date().getFullYear()} Hỗ Trợ Lập Trình.</p>
-        <p>Giá và phạm vi hỗ trợ được xác nhận trước khi thanh toán.</p>
-        {GA_MEASUREMENT_ID && (
-          <p>Trang dùng Google Analytics để thống kê lượt truy cập, phục vụ cải thiện nội dung.</p>
-        )}
+        <a href="/dieu-khoan-su-dung/" className="hover:text-indigo-600">Điều khoản sử dụng</a>
       </div>
-      <p className="pt-4 text-center text-xs text-gray-600">
-        Nhạc nền video demo: “Carefree” của Kevin MacLeod (
-        <a href="https://incompetech.com" target="_blank" rel="noreferrer" className="underline hover:text-indigo-600">incompetech.com</a>
-        ), giấy phép{' '}
-        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer" className="underline hover:text-indigo-600">Creative Commons BY 4.0</a>
-        ; bản nhạc đã được cắt ngắn và giảm âm lượng cho video.
-      </p>
     </div>
   </footer>
 );
