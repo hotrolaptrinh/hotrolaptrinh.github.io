@@ -76,6 +76,13 @@ const Footer: React.FC = () => (
           <p>Trang dùng Google Analytics để thống kê lượt truy cập, phục vụ cải thiện nội dung.</p>
         )}
       </div>
+      <p className="pt-4 text-center text-xs text-gray-400">
+        Nhạc nền video demo: “Carefree” của Kevin MacLeod (
+        <a href="https://incompetech.com" target="_blank" rel="noreferrer" className="underline hover:text-indigo-600">incompetech.com</a>
+        ), giấy phép{' '}
+        <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer" className="underline hover:text-indigo-600">Creative Commons BY 4.0</a>
+        ; bản nhạc đã được cắt ngắn và giảm âm lượng cho video.
+      </p>
     </div>
   </footer>
 );
