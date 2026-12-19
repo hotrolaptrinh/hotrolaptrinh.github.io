@@ -112,7 +112,7 @@ const breadcrumb = {
   extraJsonLd={[serviceJsonLd, faqJsonLd, breadcrumb]}
 >
   <div class="min-h-screen bg-white font-sans text-gray-900">
-    <Navbar client:load />
+    <Navbar client:idle />
     <main>
       <section class="pattern-grid-light relative overflow-hidden bg-slate-900 px-4 pb-16 pt-32 text-white sm:px-6 md:pb-20 lg:px-8">
         <div aria-hidden="true" class="absolute inset-0 bg-[radial-gradient(circle_at_88%_8%,rgba(99,102,241,0.30),transparent_34%),radial-gradient(circle_at_8%_95%,rgba(168,85,247,0.20),transparent_30%)]"></div>
@@ -226,7 +226,7 @@ const breadcrumb = {
         <div class="mx-auto max-w-5xl">
           <h2 class="text-3xl font-extrabold">Gửi yêu cầu sửa code</h2>
           <p class="mb-8 mt-3 text-lg text-slate-600">Điền ngắn gọn cũng được. Thông tin càng rõ, báo giá càng sát và đỡ phải hỏi lại.</p>
-          <ServiceIntakeForm client:load />
+          <ServiceIntakeForm client:visible />
         </div>
       </section>
 

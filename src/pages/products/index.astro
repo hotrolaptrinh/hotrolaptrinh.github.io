@@ -37,7 +37,7 @@ const breadcrumb = {
 
 <Base title={title} description={description} canonical={`${SITE_URL}/products/`} extraJsonLd={[itemList, breadcrumb]}>
     <div class="min-h-screen bg-white font-sans text-gray-900">
-        <Navbar client:load />
+        <Navbar client:idle />
         <main>
             <Marketplace client:load products={products.map(slimProduct)} variant="products" />
         </main>

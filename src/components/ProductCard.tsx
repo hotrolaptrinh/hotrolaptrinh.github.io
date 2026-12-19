@@ -51,8 +51,9 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, fe
             <img
               src={product.image}
               alt={alt}
-              loading="eager"
+              loading={priority ? 'eager' : 'lazy'}
               fetchPriority={priority ? 'high' : 'auto'}
+              sizes="(min-width: 1024px) 56vw, 100vw"
               decoding="async"
               width="1280"
               height="800"
@@ -131,8 +132,9 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, fe
         <img
           src={product.image}
           alt={alt}
-          loading="eager"
+          loading={priority ? 'eager' : 'lazy'}
           fetchPriority={priority ? 'high' : 'auto'}
+          sizes="(min-width: 1280px) 300px, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
           decoding="async"
           width="960"
           height="600"

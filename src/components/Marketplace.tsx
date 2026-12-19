@@ -5,6 +5,7 @@ import { ArrowRight, BadgeCheck, CheckCircle2, ChevronDown, Eye, FileText, Image
 import IconBadge, { type IconTone } from './IconBadge';
 import { testStatusKind } from './TestStatusBadge';
 import { searchProducts } from '../lib/search';
+import { useDialogFocus } from '../lib/useDialogFocus';
 
 type TestFilter = 'all' | 'smoke' | 'untested' | 'unknown';
 type PriceFilter = 'all' | 'under-100' | '100-150' | 'over-150';
@@ -74,6 +75,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const hydrated = useRef(false);
   const gridRef = useRef<HTMLDivElement>(null);
+  const drawerRef = useRef<HTMLDivElement>(null);
+  useDialogFocus(drawerOpen, drawerRef, () => setDrawerOpen(false));
 
   // Đọc bộ lọc từ URL khi vào trang (link chia sẻ, tìm kiếm từ thanh điều hướng).
   useEffect(() => {
@@ -160,20 +163,6 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   };
 
   const countFor = (fn: (p: Product) => boolean) => products.filter(fn).length;
-
-  useEffect(() => {
-    if (!drawerOpen) return;
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') setDrawerOpen(false);
-    };
-    const previousOverflow = document.body.style.overflow;
-    document.body.style.overflow = 'hidden';
-    window.addEventListener('keydown', onKey);
-    return () => {
-      document.body.style.overflow = previousOverflow;
-      window.removeEventListener('keydown', onKey);
-    };
-  }, [drawerOpen]);
 
   const radioGroup = <T extends string>(
     legend: string,
@@ -529,7 +518,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               ) : (
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 xl:grid-cols-4">
                   {visible.map((product, index) => (
-                    <ProductCard key={product.id} product={product} priority={index < 4} />
+                    <ProductCard key={product.id} product={product} priority={index === 0} />
                   ))}
                 </div>
               )
@@ -691,16 +680,16 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
 
       {/* Drawer lọc dùng chung desktop/mobile, không chiếm chỗ của lưới code */}
       {drawerOpen && (
-        <div className="fixed inset-0 z-[60]" role="dialog" aria-modal="true" aria-label="Bộ lọc sản phẩm">
+        <div className="fixed inset-0 z-[60]" role="dialog" aria-modal="true" aria-labelledby="filter-drawer-title">
           <button
             type="button"
             aria-label="Đóng bộ lọc"
             className="absolute inset-0 h-full w-full bg-slate-950/50"
             onClick={() => setDrawerOpen(false)}
           />
-          <div className="absolute inset-y-0 right-0 flex w-[min(22rem,92vw)] flex-col bg-white shadow-2xl">
+          <div ref={drawerRef} tabIndex={-1} className="absolute inset-y-0 right-0 flex w-[min(22rem,92vw)] flex-col bg-white shadow-2xl outline-none">
             <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
-              <h2 className="text-lg font-extrabold text-slate-950">Bộ lọc</h2>
+              <h2 id="filter-drawer-title" className="text-lg font-extrabold text-slate-950">Bộ lọc</h2>
               <button
                 type="button"
                 onClick={() => setDrawerOpen(false)}

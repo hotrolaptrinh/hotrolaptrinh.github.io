@@ -16,7 +16,7 @@ export default defineConfig({
     sitemap({
       serialize(item) {
         const url = new URL(item.url).pathname;
-        item.lastmod = "2026-12-19T09:37:53+07:00";
+        item.lastmod = new Date().toISOString(); // tự động theo lần build/deploy gần nhất
         item.priority =
           url === "/"
             ? 1.0

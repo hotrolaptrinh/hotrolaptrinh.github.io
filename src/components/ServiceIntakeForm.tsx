@@ -44,39 +44,44 @@ const ServiceIntakeForm: React.FC = () => {
   const labelClass = 'mb-2 block text-sm font-bold text-slate-700';
 
   return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-200/60 md:p-8">
+    <form
+      className="rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-200/60 md:p-8"
+      onSubmit={(event) => event.preventDefault()}
+      aria-label="Form gửi yêu cầu sửa code"
+    >
       <div className="grid gap-5 md:grid-cols-2">
         <div>
           <label className={labelClass} htmlFor="service-name">Tên của bạn</label>
-          <input id="service-name" className={inputClass} value={form.name} onChange={update('name')} placeholder="Ví dụ: Minh" />
+          <input id="service-name" name="name" type="text" autoComplete="name" className={inputClass} value={form.name} onChange={update('name')} placeholder="Ví dụ: Minh" />
         </div>
         <div>
           <label className={labelClass} htmlFor="service-contact">Zalo, Messenger hoặc email</label>
-          <input id="service-contact" className={inputClass} value={form.contact} onChange={update('contact')} placeholder="Cách liên hệ lại nhanh nhất" />
+          <input id="service-contact" name="contact" type="text" autoComplete="email" inputMode="email" aria-describedby="service-contact-hint" className={inputClass} value={form.contact} onChange={update('contact')} placeholder="Cách liên hệ lại nhanh nhất" />
+          <p id="service-contact-hint" className="mt-1.5 text-xs text-slate-500">Số Zalo, tên Messenger hoặc email đều được.</p>
         </div>
         <div>
           <label className={labelClass} htmlFor="service-tool">Bạn đã vibe code bằng công cụ nào?</label>
-          <input id="service-tool" className={inputClass} value={form.tool} onChange={update('tool')} placeholder="Cursor, Lovable, v0, Bolt, AI Studio..." />
+          <input id="service-tool" name="tool" type="text" autoComplete="off" className={inputClass} value={form.tool} onChange={update('tool')} placeholder="Cursor, Lovable, v0, Bolt, AI Studio..." />
         </div>
         <div>
           <label className={labelClass} htmlFor="service-link">Link repo hoặc bản demo</label>
-          <input id="service-link" className={inputClass} value={form.link} onChange={update('link')} placeholder="GitHub, Vercel... hoặc để trống nếu gửi zip" />
+          <input id="service-link" name="link" type="url" autoComplete="url" inputMode="url" className={inputClass} value={form.link} onChange={update('link')} placeholder="GitHub, Vercel... hoặc để trống nếu gửi zip" />
         </div>
         <div className="md:col-span-2">
           <label className={labelClass} htmlFor="service-problem">Đang lỗi hoặc kẹt ở đâu?</label>
-          <textarea id="service-problem" className={inputClass} rows={4} value={form.problem} onChange={update('problem')} placeholder="Mô tả thao tác dẫn tới lỗi, thông báo lỗi và phần bạn đã thử sửa." />
+          <textarea id="service-problem" name="problem" className={inputClass} rows={4} value={form.problem} onChange={update('problem')} placeholder="Mô tả thao tác dẫn tới lỗi, thông báo lỗi và phần bạn đã thử sửa." />
         </div>
         <div className="md:col-span-2">
           <label className={labelClass} htmlFor="service-goal">Bạn muốn dự án đạt trạng thái nào?</label>
-          <textarea id="service-goal" className={inputClass} rows={3} value={form.goal} onChange={update('goal')} placeholder="Ví dụ: đăng nhập được, thêm/sửa/xóa dữ liệu và deploy lên Vercel." />
+          <textarea id="service-goal" name="goal" className={inputClass} rows={3} value={form.goal} onChange={update('goal')} placeholder="Ví dụ: đăng nhập được, thêm/sửa/xóa dữ liệu và deploy lên Vercel." />
         </div>
         <div>
           <label className={labelClass} htmlFor="service-deadline">Thời hạn mong muốn</label>
-          <input id="service-deadline" className={inputClass} value={form.deadline} onChange={update('deadline')} placeholder="Ví dụ: tối thứ Năm" />
+          <input id="service-deadline" name="deadline" type="text" autoComplete="off" className={inputClass} value={form.deadline} onChange={update('deadline')} placeholder="Ví dụ: tối thứ Năm" />
         </div>
         <div>
           <label className={labelClass} htmlFor="service-budget">Ngân sách dự kiến</label>
-          <select id="service-budget" className={inputClass} value={form.budget} onChange={update('budget')}>
+          <select id="service-budget" name="budget" autoComplete="off" className={inputClass} value={form.budget} onChange={update('budget')}>
             <option value="">Nhờ báo giá sau khi xem</option>
             <option>Dưới 150.000đ</option>
             <option>150.000đ đến 400.000đ</option>
@@ -104,7 +109,8 @@ const ServiceIntakeForm: React.FC = () => {
           <Mail size={18} /> Gửi bằng email
         </a>
       </div>
-    </div>
+      <p className="sr-only" role="status" aria-live="polite">{copied ? 'Đã sao chép nội dung yêu cầu vào bộ nhớ tạm.' : ''}</p>
+    </form>
   );
 };
 

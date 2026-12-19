@@ -125,9 +125,9 @@ const faqJsonLd = product.faq.length
     extraJsonLd={[productJsonLd, breadcrumb, ...videoJsonLd, ...faqJsonLd]}
 >
     <div class="min-h-screen bg-white font-sans text-gray-900">
-        <Navbar client:load />
+        <Navbar client:idle />
         <main>
-            <ProductDetail client:load product={product} related={related} />
+            <ProductDetail client:idle product={product} related={related} />
         </main>
         <Footer />
     </div>

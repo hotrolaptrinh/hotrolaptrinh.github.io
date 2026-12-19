@@ -59,7 +59,7 @@ const faqJsonLd = {
 
 <Base title={tech.title} description={tech.description} canonical={canonical} extraJsonLd={[itemList, breadcrumb, faqJsonLd]}>
   <div class="min-h-screen bg-white font-sans text-gray-900">
-    <Navbar client:load />
+    <Navbar client:idle />
     <main>
       <section class="pattern-dots-light relative overflow-hidden bg-[#4f46e5]">
         <div class="mx-auto max-w-7xl px-4 pb-10 pt-24 sm:px-6 lg:px-8">

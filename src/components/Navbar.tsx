@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { BadgeCheck, Menu, Package, Wrench, X, Code2 } from 'lucide-react';
 
 const links = [
@@ -9,6 +9,19 @@ const links = [
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setIsOpen(false);
+        toggleRef.current?.focus();
+      }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [isOpen]);
 
   return (
     <nav className="fixed inset-x-0 top-0 z-50 w-full border-b border-slate-200/90 bg-white/95 shadow-[0_4px_24px_rgba(15,23,42,0.05)] backdrop-blur-xl" aria-label="Điều hướng chính">
@@ -44,6 +57,7 @@ const Navbar: React.FC = () => {
           </div>
 
           <button
+            ref={toggleRef}
             type="button"
             onClick={() => setIsOpen((open) => !open)}
             className="rounded-full p-2.5 text-slate-700 transition hover:bg-slate-100 hover:text-indigo-700 md:hidden"

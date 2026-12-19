@@ -11,6 +11,7 @@ import { ArrowRight } from 'lucide-react';
 import ProductCard from './ProductCard';
 import TestStatusBadge, { testStatusKind } from './TestStatusBadge';
 import { documentLabel, formatPrice } from '../lib/products';
+import { handleTabListKeyDown, useDialogFocus } from '../lib/useDialogFocus';
 
 interface ProductDetailProps {
   product: Product;
@@ -38,6 +39,8 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
   const [isContactModalOpen, setIsContactModalOpen] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const touchX = useRef<number | null>(null);
+  const fullscreenRef = useRef<HTMLDivElement>(null);
+  useDialogFocus(isFullscreen, fullscreenRef, () => setIsFullscreen(false));
   const current = items[Math.min(selectedIndex, Math.max(items.length - 1, 0))] || gallery[0];
   const move = (delta: number) => setSelectedIndex((i) => (i + delta + items.length) % items.length);
   const selectGroup = (key: (typeof groupMeta)[number]['key']) => { setActiveGroup(key); setSelectedIndex(0); };
@@ -45,13 +48,11 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
   useEffect(() => {
     if (!isFullscreen) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setIsFullscreen(false);
       if (e.key === 'ArrowRight') move(1);
       if (e.key === 'ArrowLeft') move(-1);
     };
     window.addEventListener('keydown', onKey);
-    document.body.style.overflow = 'hidden';
-    return () => { window.removeEventListener('keydown', onKey); document.body.style.overflow = ''; };
+    return () => window.removeEventListener('keydown', onKey);
   });
 
   const documentMeta = (doc: Product['documents'][number]) =>
@@ -83,11 +84,13 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
             <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
               {/* Cột ảnh: ảnh thật kèm chú thích từng màn hình */}
               <div id="product-gallery" className="order-2 min-w-0 lg:order-1 scroll-mt-24 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
-                <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước">
+                <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước" onKeyDown={(e) => handleTabListKeyDown(e, (i) => selectGroup(groups[i].key))}>
                   {groups.map(({ key, label, icon: Icon, iconClass }) => {
                     const count = key === 'video' ? 1 : gallery.filter((item) => item.group === key).length;
                     return (
-                      <button key={key} type="button" role="tab" aria-selected={activeGroup === key}
+                      <button key={key} type="button" role="tab" id={`gallery-tab-${key}`}
+                        aria-selected={activeGroup === key} aria-controls="gallery-panel"
+                        tabIndex={activeGroup === key ? 0 : -1}
                         onClick={() => selectGroup(key)}
                         className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-sm font-bold transition ${activeGroup === key ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/25' : 'border border-slate-300 bg-white text-slate-700 hover:border-indigo-400 hover:text-indigo-700'}`}>
                         <Icon size={16} className={activeGroup === key ? 'text-white' : iconClass} aria-hidden="true" /> {label}
@@ -97,6 +100,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                   })}
                 </div>
 
+                <div role="tabpanel" id="gallery-panel" aria-labelledby={`gallery-tab-${activeGroup}`}>
                 {activeGroup === 'video' && product.video ? (
                   <figure>
                     <div className="mb-2 flex items-center justify-between gap-3 text-sm">
@@ -137,7 +141,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
                     onTouchEnd={(e) => { if (touchX.current === null) return; const dx = e.changedTouches[0].clientX - touchX.current; if (Math.abs(dx) > 45) move(dx < 0 ? 1 : -1); touchX.current = null; }}>
                     <img key={current?.src} src={current?.src} alt={current?.caption || product.title}
-                      width="1900" height="1188" fetchPriority="high" decoding="async"
+                      width="1900" height="1188" fetchPriority="high" decoding="async" sizes="(min-width: 1024px) 52vw, 100vw"
                       className="h-full max-h-full w-full max-w-full cursor-zoom-in object-contain drop-shadow-sm"
                       onClick={() => setIsFullscreen(true)} />
                     <button type="button" onClick={() => setIsFullscreen(true)} aria-label="Phóng to xem toàn màn hình"
@@ -160,7 +164,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         aria-label={`Xem ảnh ${index + 1}: ${item.caption}`}
                         className={`w-36 shrink-0 snap-start overflow-hidden rounded-xl border-2 bg-white text-left transition sm:w-44 ${selectedIndex === index ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-slate-200 opacity-80 hover:border-indigo-300 hover:opacity-100'}`}>
                         <span className="block aspect-video bg-slate-100">
-                          <img src={item.src} alt="" width="440" height="248" loading="eager" decoding="async"
+                          <img src={item.src} alt="" width="440" height="248" loading="lazy" decoding="async" sizes="176px"
                             className={`h-full w-full ${item.group === 'word' || item.group === 'diagram' ? 'object-contain' : 'object-cover object-top'}`} />
                         </span>
                         <span className="block px-2.5 py-2 text-xs font-bold leading-4 text-slate-700">{item.label || `Ảnh ${index + 1}`}</span>
@@ -168,6 +172,8 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     ))}
                   </div>
                 )}
+
+                </div>
 
                 <div className="mt-6 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2">
                   <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
@@ -293,7 +299,8 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
             {/* Tab mô tả / cài đặt / changelog */}
             <div className="border-t border-slate-100">
-              <div className="flex overflow-x-auto border-b border-slate-200" role="tablist" aria-label="Thông tin sản phẩm">
+              <div className="flex overflow-x-auto border-b border-slate-200" role="tablist" aria-label="Thông tin sản phẩm"
+                onKeyDown={(e) => handleTabListKeyDown(e, (i) => setActiveTab((['desc', 'setup', 'changelog'] as const)[i]))}>
                 {(
                   [
                     ['desc', 'Mô tả chi tiết'],
@@ -305,7 +312,10 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     key={tab}
                     type="button"
                     role="tab"
+                    id={`info-tab-${tab}`}
                     aria-selected={activeTab === tab}
+                    aria-controls="info-panel"
+                    tabIndex={activeTab === tab ? 0 : -1}
                     onClick={() => setActiveTab(tab)}
                     className={`shrink-0 border-b-2 px-5 py-4 text-sm font-bold transition sm:px-8 ${
                       activeTab === tab
@@ -318,7 +328,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 ))}
               </div>
 
-              <div className="min-h-[300px] bg-white p-5 sm:p-8">
+              <div role="tabpanel" id="info-panel" aria-labelledby={`info-tab-${activeTab}`} className="min-h-[300px] bg-white p-5 sm:p-8">
                 {activeTab === 'desc' && (
                   <div id="desc" className="max-w-4xl">
                     <Markdown>{product.description}</Markdown>
@@ -429,7 +439,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
       </section>
 
       {isFullscreen && current && (
-        <div className="fixed inset-0 z-[70] flex flex-col bg-black/96 p-3 sm:p-6" role="dialog" aria-modal="true" aria-label={current.caption}
+        <div ref={fullscreenRef} tabIndex={-1} className="fixed inset-0 z-[70] flex flex-col bg-black/96 p-3 outline-none sm:p-6" role="dialog" aria-modal="true" aria-label={current.caption}
           onTouchStart={(e) => { touchX.current = e.touches[0].clientX; }}
           onTouchEnd={(e) => { if (touchX.current === null) return; const dx = e.changedTouches[0].clientX - touchX.current; if (Math.abs(dx) > 45) move(dx < 0 ? 1 : -1); touchX.current = null; }}>
           <div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 pb-3 text-white">

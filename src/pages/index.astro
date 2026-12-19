@@ -62,7 +62,7 @@ const itemList = {
 
 <Base title={title} description={description} canonical={`${SITE_URL}/`} extraJsonLd={[itemList, homeFaq]}>
     <div class="min-h-screen bg-white font-sans text-gray-900">
-        <Navbar client:load />
+        <Navbar client:idle />
         <main>
             <Marketplace client:load products={products.map(slimProduct)} variant="home" />
             <VibeCodeService client:visible />

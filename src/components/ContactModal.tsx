@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
+import { useDialogFocus } from '../lib/useDialogFocus';
 import { X, MessageCircle, Facebook, Copy } from 'lucide-react';
 import { CONTACT } from '../consts';
 import type { Product } from '../types';
@@ -11,6 +12,8 @@ interface ContactModalProps {
 
 const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product }) => {
     const [copied, setCopied] = useState(false);
+    const dialogRef = useRef<HTMLDivElement>(null);
+    useDialogFocus(isOpen, dialogRef, onClose);
     if (!isOpen) return null;
 
     const code = product ? product.id.split('-')[0].toUpperCase() : '';
@@ -25,10 +28,10 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product })
     };
 
     return (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-label="Liên hệ mua code">
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
             <div className="absolute inset-0" onClick={onClose}></div>
 
-            <div className="relative z-10 w-full max-w-sm overflow-hidden rounded-2xl bg-white shadow-2xl">
+            <div ref={dialogRef} tabIndex={-1} className="relative z-10 w-full max-w-sm overflow-hidden rounded-2xl bg-white shadow-2xl outline-none">
                 <button
                     type="button"
                     onClick={onClose}
@@ -42,7 +45,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product })
                     <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-indigo-50 text-indigo-600">
                         <MessageCircle size={24} />
                     </div>
-                    <h3 className="mb-1 text-xl font-bold text-gray-900">Liên hệ mua code</h3>
+                    <h3 id="contact-modal-title" className="mb-1 text-xl font-bold text-gray-900">Liên hệ mua code</h3>
                     {product ? (
                         <p className="mb-4 text-sm text-gray-600">
                             <strong>{code}</strong> · {product.price.toLocaleString('vi-VN')}đ · {product.testStatus}
@@ -84,6 +87,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product })
                         </a>
                     </div>
 
+                    <p className="sr-only" role="status" aria-live="polite">{copied ? 'Đã sao chép tin nhắn mẫu vào bộ nhớ tạm.' : ''}</p>
                     <p className="mt-5 border-t border-gray-50 pt-4 text-xs text-gray-500">
                         Giá, tài liệu đi kèm, cách thanh toán và phạm vi hỗ trợ được xác nhận trước khi chuyển tiền.
                     </p>
