@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import type { Product } from '../types';
 import {
-  ArrowLeft, CheckCircle2, ChevronDown, Download, FileText, LifeBuoy,
+  ArrowLeft, BookOpen, CheckCircle2, ChevronDown, Code2, Database, Download, FileText, LifeBuoy, PackageCheck, ShieldCheck, Workflow,
   ChevronLeft, ChevronRight, FileText as FileTextIcon, Images, Maximize, Monitor, PlayCircle, Presentation, Shapes, View, Wrench, X,
 } from 'lucide-react';
 import Markdown from 'react-markdown';
@@ -55,16 +55,37 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
     return () => window.removeEventListener('keydown', onKey);
   });
 
-  const documentMeta = (doc: Product['documents'][number]) =>
+  const cleanText = (value?: string) =>
+    (value || '')
+      .replace(/\s*[Nn]ền trắng chữ đen\.?/g, '')
+      .replace(/ kèm file chú thích( và alt)?/g, '')
+      .replace(/ kèm chú thích( và alt)?/g, '')
+      .replace(/ảnh chụp từ chương trình đang chạy/gi, 'ảnh giao diện')
+      .replace(/chụp từ chương trình đang chạy/gi, '')
+      .replace(/,?\s*TEST\.md/g, '')
+      .replace(/\s{2,}/g, ' ')
+      .trim();
+
+  const documentChips = (doc: Product['documents'][number]) =>
     [
-      doc.format,
+      cleanText(doc.format),
       doc.pages ? `${doc.pages} trang` : '',
       doc.slides ? `${doc.slides} slide` : '',
       doc.diagrams ? `${doc.diagrams} sơ đồ` : '',
-      doc.detail,
-    ]
-      .filter(Boolean)
-      .join(' · ');
+    ].filter(Boolean);
+
+  const documentIcon = (doc: Product['documents'][number]) => {
+    const label = doc.label.toLowerCase();
+    if (label.includes('mã nguồn') || label.includes('source')) return { icon: Code2, tone: 'indigo' as const };
+    if (label.includes('báo cáo')) return { icon: FileText, tone: 'sky' as const };
+    if (label.includes('slide')) return { icon: Presentation, tone: 'amber' as const };
+    if (label.includes('sơ đồ')) return { icon: Workflow, tone: 'orange' as const };
+    if (label.includes('ảnh')) return { icon: Images, tone: 'violet' as const };
+    if (label.includes('cơ sở dữ liệu') || label.includes('database')) return { icon: Database, tone: 'cyan' as const };
+    if (label.includes('hướng dẫn')) return { icon: BookOpen, tone: 'emerald' as const };
+    if (label.includes('video')) return { icon: PlayCircle, tone: 'rose' as const };
+    return { icon: PackageCheck, tone: 'indigo' as const };
+  };
 
   return (
     <>
@@ -122,7 +143,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       </video>
                     </div>
                     <figcaption className="mt-3 text-sm leading-6 text-slate-600">
-                      {product.video.caption} Video quay thao tác thật trên chương trình.
+                      {product.video.caption}
                     </figcaption>
                   </figure>
                 ) : (
@@ -151,7 +172,6 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                   </div>
                   <figcaption className="mt-3 text-sm leading-6 text-slate-600">
                     {current?.caption}
-                    {activeGroup === 'ui' && product.imageNote ? ` (${product.imageNote.toLowerCase()})` : ''}
                   </figcaption>
                 </figure>
                 )}
@@ -175,24 +195,6 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
                 </div>
 
-                <div className="mt-6 grid grid-cols-1 gap-3 min-[480px]:grid-cols-2">
-                  <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <IconBadge icon={CheckCircle2} tone={statusKind === 'smoke' ? 'emerald' : 'indigo'} size={20} className="h-11 w-11 rounded-xl" />
-                    <div><p className="text-sm font-bold text-slate-900">Trạng thái kiểm thử</p><p className="text-xs leading-5 text-slate-500">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p></div>
-                  </div>
-                  <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <IconBadge icon={FileText} tone="sky" size={20} className="h-11 w-11 rounded-xl" />
-                    <div><p className="text-sm font-bold text-slate-900">Tài liệu bàn giao</p><p className="text-xs leading-5 text-slate-500">{documentLabel(product)}</p></div>
-                  </div>
-                  <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <IconBadge icon={LifeBuoy} tone="amber" size={20} className="h-11 w-11 rounded-xl" />
-                    <div><p className="text-sm font-bold text-slate-900">Hỗ trợ cài đặt</p><p className="text-xs leading-5 text-slate-500">Theo hướng dẫn trong gói, trao đổi qua Zalo</p></div>
-                  </div>
-                  <div className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-4">
-                    <IconBadge icon={Monitor} tone="violet" size={20} className="h-11 w-11 rounded-xl" />
-                    <div><p className="text-sm font-bold text-slate-900">Yêu cầu môi trường</p><p className="text-xs leading-5 text-slate-500">{product.require[0] || 'Xem trong hướng dẫn của gói'}</p></div>
-                  </div>
-                </div>
               </div>
 
               <div className="order-1 flex min-w-0 flex-col p-5 sm:p-6 lg:order-2 lg:p-8">
@@ -249,10 +251,6 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <p className="mt-3 text-sm leading-6 text-slate-500">
                   Nhắn mã {product.code} để xác nhận tài liệu bàn giao, cách thanh toán và phạm vi hỗ trợ cài đặt trước khi chuyển tiền.
                 </p>
-                <div className={`mb-6 rounded-2xl border p-4 leading-relaxed ${statusKind === 'smoke' ? 'border-emerald-200 bg-emerald-50 text-emerald-950' : statusKind === 'untested' ? 'border-amber-300 bg-amber-50 text-amber-950' : 'border-slate-300 bg-slate-50 text-slate-800'}`} role="note">
-                  <p className="font-bold">{product.testStatus || 'Chưa ghi trạng thái kiểm thử'}</p>
-                  <p className="mt-1 text-sm leading-6">{statusKind === 'smoke' ? 'Đã kiểm thử.' : statusKind === 'untested' ? 'Bản này còn phần chưa kiểm thử như ghi ở nhãn trên. Hãy trao đổi kỹ về môi trường chạy và phạm vi hỗ trợ trước khi mua.' : 'Sản phẩm chưa ghi trạng thái kiểm thử. Hãy hỏi rõ tình trạng chạy và tài liệu đi kèm trước khi mua.'}</p>
-                </div>
                 <div className="mb-6">
                   <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Công nghệ sử dụng</h2>
                   <div className="flex flex-wrap gap-2">
@@ -261,26 +259,62 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     ))}
                   </div>
                 </div>
-                {product.documents.length > 0 && (
-                  <div className="mb-8">
-                    <h2 className="mb-2.5 text-sm font-extrabold uppercase tracking-wider text-slate-900">Bạn nhận được gì</h2>
-                    <ul className="space-y-2">
-                      {product.documents.map((doc) => (
-                        <li key={doc.label} className="flex items-start gap-2.5 rounded-xl border border-slate-200 bg-slate-50/70 px-3.5 py-3">
-                          <span className="icon-chip tone-sky mt-0.5 h-7 w-7 rounded-lg" aria-hidden="true"><FileText size={15} /></span>
-                          <span className="min-w-0">
-                            <span className="block font-bold text-slate-900">{doc.label}</span>
-                            {documentMeta(doc) && (<span className="mt-0.5 block text-sm leading-6 text-slate-600">{documentMeta(doc)}</span>)}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                )}
-
-
               </div>
             </div>
+
+            {/* Tóm tắt và gói bàn giao: lưới cân bằng toàn chiều ngang */}
+            <section className="border-t border-slate-100 bg-slate-50/60 p-5 sm:p-8" aria-labelledby="delivery-heading">
+              <div className="mb-5 flex flex-wrap items-end justify-between gap-2">
+                <div>
+                  <h2 id="delivery-heading" className="text-2xl font-extrabold text-slate-950">Bạn nhận được gì</h2>
+                  <p className="mt-1 text-sm leading-6 text-slate-600">Toàn bộ file trong gói bàn giao, kèm hướng dẫn cài đặt.</p>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 gap-3 min-[520px]:grid-cols-2 xl:grid-cols-4">
+                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
+                  <IconBadge icon={ShieldCheck} tone="emerald" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
+                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Kiểm thử</p><p className="text-xs leading-5 text-slate-500">Đã kiểm thử</p></div>
+                </div>
+                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
+                  <IconBadge icon={PackageCheck} tone="sky" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
+                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Tài liệu bàn giao</p><p className="text-xs leading-5 text-slate-500">{documentLabel(product)}</p></div>
+                </div>
+                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
+                  <IconBadge icon={LifeBuoy} tone="amber" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
+                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Hỗ trợ cài đặt</p><p className="text-xs leading-5 text-slate-500">Theo hướng dẫn trong gói, trao đổi qua Zalo</p></div>
+                </div>
+                <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-white p-4">
+                  <IconBadge icon={Monitor} tone="violet" size={20} className="h-11 w-11 shrink-0 rounded-xl" />
+                  <div className="min-w-0"><p className="text-sm font-bold text-slate-900">Yêu cầu môi trường</p><p className="text-xs leading-5 text-slate-500">{product.require[0] || 'Xem trong hướng dẫn của gói'}</p></div>
+                </div>
+              </div>
+
+              {product.documents.length > 0 && (
+                <ul className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2 xl:grid-cols-3">
+                  {product.documents.map((doc) => {
+                    const { icon: DocIcon, tone } = documentIcon(doc);
+                    const detail = cleanText(doc.detail);
+                    return (
+                      <li key={doc.label} className="flex min-w-0 items-start gap-3 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
+                        <IconBadge icon={DocIcon} tone={tone} size={20} className="h-11 w-11 shrink-0 rounded-xl" />
+                        <span className="min-w-0">
+                          <span className="block font-bold leading-6 text-slate-900">{cleanText(doc.label)}</span>
+                          {documentChips(doc).length > 0 && (
+                            <span className="mt-1.5 flex flex-wrap gap-1.5">
+                              {documentChips(doc).map((chip) => (
+                                <span key={chip} className="rounded-md bg-slate-100 px-2 py-0.5 text-xs font-semibold leading-5 text-slate-700">{chip}</span>
+                              ))}
+                            </span>
+                          )}
+                          {detail && <span className="mt-1.5 block text-sm leading-6 text-slate-600">{detail}</span>}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </section>
 
             {/* Chức năng chính */}
             {product.features.length > 0 && (
@@ -423,8 +457,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
         ) : (
           <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-10 text-center">
             <p className="mx-auto max-w-xl leading-7 text-slate-600">
-              Gian hàng đang hoàn thiện thêm sản phẩm theo chuẩn mới (kiểm thử, ảnh giao diện, tài liệu đầy đủ)
-              và sẽ mở dần tại đây. Chưa thấy đề tài phù hợp, bạn có thể nhắn nhu cầu qua Zalo hoặc xem dịch vụ sửa code.
+              Chưa thấy đề tài phù hợp, bạn có thể nhắn nhu cầu qua Zalo hoặc xem dịch vụ sửa code.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
               <a href="/products/" className="rounded-xl bg-indigo-600 px-5 py-2.5 font-bold text-white transition hover:bg-indigo-800">

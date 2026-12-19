@@ -91,7 +91,7 @@ gallery:
 tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["vệ sinh công nghiệp", "checklist ca làm", "hợp đồng vệ sinh", "tuyến việc nhân viên", "nghiệm thu dịch vụ", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -109,24 +109,24 @@ documents:
     format: "Word (.docx)"
     pages: 26
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ thật của chương trình"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
     detail: "Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống và Sequence nghiệm thu"
-  - label: "Ảnh giao diện thật"
+  - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "7 ảnh giao diện"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng SQLite, dữ liệu mẫu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
   - label: "Hướng dẫn cài đặt"
-    format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:24"
     detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
@@ -225,15 +225,14 @@ Gói zip khoảng 6,7 MB gồm:
 
 - `app.py`: mã nguồn chính, chạy ngay bằng một lệnh.
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
-- `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 5 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
 - `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
+- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
-- **7 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
+- **7 ảnh giao diện** bản PNG và WebP, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

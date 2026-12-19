@@ -12,7 +12,7 @@ const Footer: React.FC = () => (
             <span className="text-xl font-bold text-slate-800">Hỗ Trợ <span className="text-indigo-600">Lập Trình</span></span>
           </div>
           <p className="text-sm leading-relaxed text-gray-600">
-            Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử, ảnh giao diện thật và tài liệu bàn giao rõ ràng; đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
+            Source code đồ án kèm báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt; đồng thời nhận chẩn đoán và sửa dự án vibe code đang lỗi.
           </p>
           <div className="flex gap-2.5">
             <a href={CONTACT.facebookUrl} className="icon-chip tone-sky h-11 w-11 rounded-xl transition hover:-translate-y-0.5" target="_blank" rel="noreferrer" aria-label="Facebook"><Facebook size={18} aria-hidden="true" /></a>

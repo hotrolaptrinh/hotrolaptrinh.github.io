@@ -73,7 +73,7 @@ gallery:
 tags: ['csharp', 'aspnet']
 published: true
 desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["cho thuê thiết bị sự kiện", "đặt lịch chống trùng", "âm thanh ánh sáng", "màn hình LED", "tiền cọc thuê thiết bị", "đồ án ASP.NET Core", "C# MVC", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -91,24 +91,24 @@ documents:
     format: "Word (.docx)"
     pages: 26
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ thật của chương trình"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
     detail: "Use Case, ERD, Activity đặt thuê, Activity vòng đời đơn, kiến trúc hệ thống và Sequence đặt trả"
-  - label: "Ảnh giao diện thật"
+  - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "4 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
+    detail: "4 ảnh giao diện 1600x900"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQL Server để chuyển đổi; chương trình lưu trong bộ nhớ với 12 thiết bị, 3 gói thuê, 10 đơn mẫu"
   - label: "Hướng dẫn cài đặt"
-    format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:24"
     detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
@@ -197,13 +197,13 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 Gói zip khoảng 6,7 MB gồm:
 
 - Mã nguồn ASP.NET Core MVC đầy đủ: `Program.cs`, `Controllers/`, `Models/`, `Services/`, `Views/`, `database/`.
-- `README.md`, `REPORT.md`, `TEST.md`: hướng dẫn chạy, tóm tắt thiết kế và kết quả kiểm thử.
+- `README.md`: hướng dẫn cài đặt và chạy chương trình.
 - `kiem-thu/test_app.py` và `run-tests.sh`: script kiểm thử tự động tự build, chạy và đếm kịch bản.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, giới hạn, phụ lục vận hành và API.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện** PNG, WebP kèm chú thích và alt.
+- **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, giới hạn, phụ lục vận hành và API.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
+- **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện** PNG, WebP.
 
-Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

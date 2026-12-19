@@ -91,7 +91,7 @@ gallery:
 tags: ['nodejs', 'javascript']
 published: true
 desc: "Source code đồ án quản lý phòng khám thú y và lịch tiêm phòng Node.js: lịch tuần, đặt lịch chặn trùng giờ bác sĩ, thú cưng, chủ nuôi, tồn kho vắc xin, nhắc tiêm 30 ngày, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["phòng khám thú y", "tiêm phòng thú cưng", "lịch khám thú y", "quản lý thú cưng", "vắc xin", "nhắc tiêm", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -109,24 +109,24 @@ documents:
     format: "Word (.docx)"
     pages: 27
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ thật của chương trình"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
     detail: "Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống và Sequence đặt lịch"
-  - label: "Ảnh giao diện thật"
+  - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "7 ảnh giao diện"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng quan hệ tương đương, dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 vắc xin, 14 lịch hẹn, 9 mũi tiêm"
   - label: "Hướng dẫn cài đặt"
-    format: "README.md, TEST.md và tests/test_api.js"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:18"
     detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
@@ -187,7 +187,7 @@ Chủ nuôi không đăng nhập trực tiếp; nhân viên phòng khám gọi n
 ## Công nghệ và yêu cầu môi trường
 
 - Node.js 18 trở lên, chỉ dùng module có sẵn.js v24.22.1, không cần `npm install`.
-- Dữ liệu chạy thật lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; chương trình không chạy SQLite trực tiếp.
+- Dữ liệu chương trình lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; chương trình không chạy SQLite trực tiếp.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `node server.js`, sau đó mở `http://127.0.0.1:8002`.
 - Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
@@ -225,15 +225,14 @@ Gói zip gồm:
 
 - `source/server.js`: mã nguồn chính, chạy ngay bằng một lệnh.
 - `source/README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
-- `source/REPORT.md` và `source/TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `source/database/schema.sql` và `source/database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
 - `tests/test_api.js`: script kiểm thử tự động.
-- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
+- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
-- **7 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt.
+- **7 ảnh giao diện** bản PNG và WebP.
 
-Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
@@ -242,7 +241,7 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ s�
 ## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một phòng khám, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
-- Dữ liệu chạy thật lưu file JSON quy mô nhỏ; chưa phải SQLite/MySQL chạy trực tiếp, schema.sql là bản mô tả tương đương.
+- Dữ liệu chương trình lưu file JSON quy mô nhỏ; chưa phải SQLite/MySQL chạy trực tiếp, schema.sql là bản mô tả tương đương.
 - Mật khẩu mặc định lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Chưa có hóa đơn/thanh toán, bệnh án chi tiết, đặt lịch trực tuyến cho chủ nuôi, gửi SMS/Zalo tự động, in phiếu tiêm và ứng dụng di động.
 - Chưa có quản lý tài khoản trên giao diện; sửa/xóa chủ nuôi và vắc xin trên giao diện chưa có, thêm loại vắc xin mới hiện qua API.

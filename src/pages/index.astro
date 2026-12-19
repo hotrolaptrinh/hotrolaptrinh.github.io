@@ -13,7 +13,7 @@ const products = await getPublishedProducts();
 const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0;
 
 const title = "Mua source code đồ án có báo cáo Word, slide, video demo | Hỗ Trợ Lập Trình";
-const description = `Mua source code đồ án trọn bộ: code đã kiểm thử, database và dữ liệu mẫu, báo cáo Word, slide, sơ đồ, video demo thao tác thật, giá từ ${formatPrice(minPrice)}. Code vibe code AI đang lỗi? Chẩn đoán 25.000đ cho 5 khách đầu tiên.`;
+const description = `Mua source code đồ án trọn bộ: code đã kiểm thử, database và dữ liệu mẫu, báo cáo Word, slide, sơ đồ, video demo, giá từ ${formatPrice(minPrice)}. Code vibe code AI đang lỗi? Chẩn đoán 25.000đ cho 5 khách đầu tiên.`;
 
 // FAQPage schema khớp đúng 3 câu hỏi/đáp án đang hiển thị ở phần FAQ
 // trang chủ trong Marketplace.tsx; sửa nội dung hiển thị thì sửa cả ở đây.
@@ -22,10 +22,10 @@ const homeFaq = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Vì sao gian hàng hiện còn ít sản phẩm?",
+      name: "Chưa thấy đề tài phù hợp thì sao?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Sản phẩm chỉ được mở khi đã kiểm thử, có ảnh thật và tài liệu bàn giao rõ. Các đề tài còn lại đang hoàn thiện theo cùng chuẩn.",
+        text: "Hãy nhắn nhu cầu qua Zalo để được tư vấn đề tài gần nhất hoặc hướng xử lý phù hợp.",
       },
     },
     {

@@ -77,7 +77,7 @@ gallery:
     group: "slide"
     label: "Slide cơ sở dữ liệu"
   - src: "/img/w00019-v2/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case nền trắng chữ đen trong gói bàn giao"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w00019-v2/preview-so-do-erd.webp"
@@ -87,7 +87,7 @@ gallery:
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["vận chuyển nội thành", "điều phối giao hàng", "phân tuyến tài xế", "tính phí giao hàng", "đơn giao hàng", "đồ án Node.js", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -98,14 +98,14 @@ features:
   - "Tìm kiếm có dấu và không dấu, lọc trạng thái, danh sách đơn phân trang tiếng Việt"
   - "Quản lý tài xế và xe, báo cáo theo khu vực và theo tài xế"
 documents:
-  - label: "Mã nguồn chạy thật"
+  - label: "Mã nguồn"
     format: "Source code trong gói zip"
     detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 19
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -113,21 +113,21 @@ documents:
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence, nền trắng chữ đen."
-  - label: "Ảnh giao diện thật"
+    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence,"
+  - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
+    detail: "8 ảnh giao diện."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "3 bảng: users, drivers, orders, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt"
-    format: "README.md và TEST.md"
+    format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Phí giao hàng tính thế nào?"
     a: "Phí nền theo khu vực cộng 4.000đ mỗi km và 3.000đ mỗi kg vượt 10kg; hàng dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm, làm tròn 1.000đ. Ví dụ đã kiểm thử: Trung tâm 5 km, 20 kg cho phí 70.000đ."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 19 trang và slide 14 trang dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
@@ -139,7 +139,7 @@ setup:
     description: "Chạy node server.js rồi mở http://127.0.0.1:8762; dữ liệu mẫu tự nạp ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -160,7 +160,7 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 
 - Node.js 18 trở lên, không dependency ngoài, không cần npm install
 - Dữ liệu chạy lưu data/store.json khởi tạo từ data/seed.json; database/schema.sql và seed.sql là bản SQL tương đương 3 bảng
-- Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
+- Giao diện HTML, CSS, JavaScript
 - Lệnh chạy: node server.js, sau đó mở http://127.0.0.1:8762
 - Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
@@ -176,7 +176,7 @@ Thiết kế dữ liệu gồm 3 bảng:
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word](/img/w00019-v2/preview-so-do-use-case.webp)
 
@@ -187,11 +187,11 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 3,1 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 19 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
+- **Báo cáo Word .docx 19 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
-- `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
+- **8 ảnh giao diện**, với dữ liệu mẫu.
+- `database/schema.sql` và `database/seed.sql`, README.md.
 
 Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 

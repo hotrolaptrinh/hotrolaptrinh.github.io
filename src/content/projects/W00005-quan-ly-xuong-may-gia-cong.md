@@ -79,7 +79,7 @@ gallery:
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án quản lý xưởng may gia công theo đơn sản xuất PHP MySQL: Kanban 5 công đoạn, nguyên phụ liệu tồn kho, lương sản phẩm, giao hàng thanh toán, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["xưởng may gia công", "đơn sản xuất", "kanban công đoạn", "lương sản phẩm", "nguyên phụ liệu", "đồ án PHP", "MySQL", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -97,23 +97,23 @@ documents:
     format: "Word (.docx)"
     pages: 26
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "14 slide dùng ảnh giao diện và sơ đồ thật của chương trình"
+    detail: "14 slide dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
     detail: "Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc hệ thống và Sequence ghi sản lượng"
-  - label: "Ảnh giao diện thật"
+  - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "5 ảnh chụp 1600x900 từ chương trình đang chạy kèm chú thích và alt"
+    detail: "5 ảnh giao diện 1600x900"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng MySQL InnoDB utf8mb4, dữ liệu mẫu gồm 10 đơn, 8 nguyên phụ liệu, 8 công nhân"
   - label: "Hướng dẫn cài đặt"
-    format: "README.md, TEST.md và kiem-thu/test_http.py"
+    format: "README.md"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy MySQL và hướng dẫn kiểm thử"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:20"
@@ -204,15 +204,15 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 Gói zip khoảng 5,2 MB gồm:
 
 - Mã nguồn PHP: public/index.php, src/db.php, src/functions.php.
-- README.md hướng dẫn cài đặt MySQL, tài khoản mẫu và giới hạn; REPORT.md và TEST.md tóm tắt thiết kế, kiểm thử.
+- README.md hướng dẫn cài đặt MySQL, tài khoản mẫu và giới hạn; hướng dẫn cài đặt.
 - database/schema.sql và database/seed.sql: cấu trúc 8 bảng và dữ liệu mẫu chạy được trên database trống.
 - kiem-thu/test_http.py: script kiểm thử tự động.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
+- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc, Sequence ghi sản lượng.
-- **5 ảnh giao diện** 1600x900 bản PNG và WebP kèm file chú thích và alt.
+- **5 ảnh giao diện** 1600x900 bản PNG và WebP.
 
-Có video giới thiệu thao tác 1:20 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 5 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:20 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 5 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

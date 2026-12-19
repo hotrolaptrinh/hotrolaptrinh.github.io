@@ -85,7 +85,7 @@ gallery:
 tags: ['java', 'spring-boot']
 published: true
 desc: "Source code đồ án quản lý trang trại thủy sản Java Spring Boot: thẻ ao nuôi, thả giống, cho ăn, thu hoạch, biểu đồ chất lượng nước, cảnh báo oxy pH amoniac, báo cáo chi phí doanh thu, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["trang trại thủy sản", "ao nuôi", "chất lượng nước", "oxy hòa tan", "cảnh báo ao nuôi", "đồ án Java", "Spring Boot", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -103,24 +103,24 @@ documents:
     format: "Word (.docx)"
     pages: 27
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ thật của chương trình"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
     detail: "Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc hệ thống và Sequence đo nước"
-  - label: "Ảnh giao diện thật"
+  - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "6 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "6 ảnh giao diện"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng, dữ liệu mẫu gồm 8 ao, chuỗi nước 7 ngày, chi phí và doanh thu mẫu"
   - label: "Hướng dẫn cài đặt"
-    format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:19"
     detail: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
@@ -220,15 +220,14 @@ Gói zip khoảng 6,4 MB gồm:
 
 - `pom.xml` và `src/`: mã nguồn Java Spring Boot đầy đủ controller, service, repository, model, giao diện Thymeleaf và CSS.
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
-- `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
 - `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành và danh mục API.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
+- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành và danh mục API.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc, Sequence đo nước.
-- **6 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
+- **6 ảnh giao diện** bản PNG và WebP, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video giới thiệu thao tác 1:19 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 6 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:19 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 6 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

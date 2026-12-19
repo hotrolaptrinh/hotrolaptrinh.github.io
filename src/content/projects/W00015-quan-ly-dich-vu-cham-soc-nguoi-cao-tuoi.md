@@ -77,7 +77,7 @@ gallery:
     group: "slide"
     label: "Slide cơ sở dữ liệu"
   - src: "/img/w00015-v2/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case nền trắng chữ đen trong gói bàn giao"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w00015-v2/preview-so-do-erd.webp"
@@ -87,7 +87,7 @@ gallery:
 tags: ["php", "mysql"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ chăm sóc người cao tuổi tại nhà PHP PDO: lịch chăm sóc 7 ngày chữ to, lịch thăm chặn trùng điều dưỡng, gói chăm sóc, chỉ số sức khỏe, nhắc thuốc, báo cáo gia đình, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["chăm sóc người cao tuổi", "lịch thăm tại nhà", "điều dưỡng", "nhắc thuốc", "chỉ số sức khỏe", "đồ án PHP", "PDO", "báo cáo Word", "ERD", "Use Case"]
 features:
@@ -98,14 +98,14 @@ features:
   - "Nhắc thuốc theo giờ và tần suất, báo cáo gia đình gồm lịch thăm và chỉ số gần đây"
   - "Phân quyền quản trị và người xem chỉ đọc, tìm kiếm không dấu, phân trang tiếng Việt"
 documents:
-  - label: "Mã nguồn chạy thật"
+  - label: "Mã nguồn"
     format: "Source code trong gói zip"
     detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 22
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -113,21 +113,21 @@ documents:
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence, nền trắng chữ đen."
+    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence,"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
+    detail: "8 ảnh giao diện."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng: users, clients, care_packages, client_packages, nurses, visits, health_records, medication_reminders, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt"
-    format: "README.md và TEST.md"
+    format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Có dùng MySQL được không?"
     a: "Có thể cấu hình MySQL qua DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 22 trang và slide 14 trang dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
@@ -139,7 +139,7 @@ setup:
     description: "Chạy php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083; dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại", "MySQL là tùy chọn triển khai"]
 ---
 
@@ -181,7 +181,7 @@ Thiết kế dữ liệu gồm 8 bảng:
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case Source code quản lý dịch vụ chăm sóc người cao tuổi PHP kèm báo cáo Word](/img/w00015-v2/preview-so-do-use-case.webp)
 
@@ -192,11 +192,11 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 3,0 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 22 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
+- **Báo cáo Word .docx 22 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
-- `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
+- **8 ảnh giao diện**, với dữ liệu mẫu.
+- `database/schema.sql` và `database/seed.sql`, README.md.
 
 Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 

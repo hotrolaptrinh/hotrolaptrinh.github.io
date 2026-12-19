@@ -345,13 +345,13 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   : 'Tất cả source code đang bán'}
               </h1>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-indigo-100 sm:text-base">
-                Chỉ mở bán sản phẩm đã kiểm thử, có ảnh giao diện và liệt kê rõ tài liệu bàn giao.
+                Mỗi sản phẩm kèm ảnh giao diện, video giới thiệu và tài liệu bàn giao chi tiết.
               </p>
             </div>
-            <ul className="hidden gap-2.5 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Chuẩn mở bán">
-              <li className="flex items-center gap-2.5"><IconBadge icon={CheckCircle2} tone="emerald" size={16} className="h-7 w-7 rounded-lg" /> Kiểm thử luồng chính</li>
-              <li className="flex items-center gap-2.5"><IconBadge icon={ImageIcon} tone="violet" size={16} className="h-7 w-7 rounded-lg" /> Ảnh chụp giao diện thật</li>
-              <li className="flex items-center gap-2.5"><IconBadge icon={FileText} tone="amber" size={16} className="h-7 w-7 rounded-lg" /> Word, slide và sơ đồ ghi rõ</li>
+            <ul className="hidden gap-2.5 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Điểm nổi bật">
+              <li className="flex items-center gap-2.5"><IconBadge icon={CheckCircle2} tone="emerald" size={16} className="h-7 w-7 rounded-lg" /> Đã kiểm thử</li>
+              <li className="flex items-center gap-2.5"><IconBadge icon={ImageIcon} tone="violet" size={16} className="h-7 w-7 rounded-lg" /> Ảnh giao diện</li>
+              <li className="flex items-center gap-2.5"><IconBadge icon={FileText} tone="amber" size={16} className="h-7 w-7 rounded-lg" /> Word, slide, sơ đồ kèm theo</li>
             </ul>
           </div>
 
@@ -502,7 +502,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   {variant === 'home' ? 'Code đang mở bán' : 'Danh sách code'}
                 </h2>
                 <p className="mt-1 text-sm text-slate-600">
-                  Sản phẩm chưa đạt chuẩn kiểm thử, ảnh giao diện hoặc tài liệu chưa được hiển thị.
+                  Chọn đề tài phù hợp, xem ảnh giao diện và tài liệu kèm theo ở từng sản phẩm.
                 </p>
               </div>
               {hasFilter && (
@@ -566,26 +566,26 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                       {
                         icon: ShieldCheck,
                         tone: 'emerald' as IconTone,
-                        title: 'Kiểm thử trước khi bán',
-                        text: 'Đăng nhập và luồng chính được chạy thật; kết quả ghi ngay trên thẻ và trang chi tiết.',
+                        title: 'Đã kiểm thử',
+                        text: 'Đăng nhập và các luồng chính đã được kiểm tra trước khi bán.',
                       },
                       {
                         icon: ImageIcon,
                         tone: 'violet' as IconTone,
-                        title: 'Ảnh giao diện thật',
+                        title: 'Ảnh giao diện',
                         text: 'Xem màn hình chương trình, báo cáo và slide trước khi quyết định mua.',
                       },
                       {
                         icon: FileText,
                         tone: 'sky' as IconTone,
-                        title: 'Tài liệu ghi rõ từng mục',
-                        text: 'Số trang Word, số slide, sơ đồ và hướng dẫn cài đặt không ghi chung chung.',
+                        title: 'Tài liệu chi tiết',
+                        text: 'Báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt kèm theo.',
                       },
                       {
                         icon: PackageCheck,
                         tone: 'amber' as IconTone,
                         title: 'Bàn giao có hướng dẫn',
-                        text: 'Nhận source, dữ liệu mẫu và tài liệu theo đúng danh sách đã công bố.',
+                        text: 'Nhận mã nguồn, dữ liệu mẫu và toàn bộ tài liệu trong gói.',
                       },
                     ].map(({ icon: Icon, tone, title, text }) => (
                       <article key={title} className="pattern-dots rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md">
@@ -595,7 +595,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                       </article>
                     ))}
                   </div>
-                  <h2 id="buying-standard" className="sr-only">Chuẩn mở bán và bàn giao</h2>
+                  <h2 id="buying-standard" className="sr-only">Điểm nổi bật khi mua</h2>
                 </section>
 
                 <section aria-labelledby="buying-steps" className="pattern-grid mt-6 rounded-3xl border border-slate-200 bg-white p-5 shadow-sm sm:p-7">
@@ -631,7 +631,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                     <IconBadge icon={MessageCircle} tone="cyan" size={24} className="relative h-12 w-12 rounded-2xl" />
                     <h2 id="home-faq" className="mt-3 text-2xl font-extrabold">Chưa thấy đề tài phù hợp?</h2>
                     <p className="mt-2 leading-7 text-indigo-100">
-                      Gian hàng chỉ mở dần sản phẩm đã hoàn thiện. Nếu bạn đã có code nhưng đang lỗi, gửi tình trạng để được chẩn đoán trước.
+                      Nhắn nhu cầu để được tư vấn đề tài phù hợp. Nếu bạn đã có code nhưng đang lỗi, gửi tình trạng để được chẩn đoán trước.
                     </p>
                     <a href="/dich-vu-sua-code/" className="mt-5 inline-flex items-center gap-2 rounded-xl bg-cyan-400 px-5 py-3 font-bold text-slate-950 transition hover:bg-cyan-300">
                       Xem dịch vụ sửa code <ArrowRight size={18} aria-hidden="true" />
@@ -640,8 +640,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   <div className="space-y-3">
                     {[
                       [
-                        'Vì sao gian hàng hiện còn ít sản phẩm?',
-                        'Sản phẩm chỉ được mở khi đã kiểm thử, có ảnh giao diện và tài liệu bàn giao rõ. Các đề tài còn lại đang hoàn thiện theo cùng chuẩn.',
+                        'Chưa thấy đề tài phù hợp thì sao?',
+                        'Hãy nhắn nhu cầu qua Zalo để được tư vấn đề tài gần nhất hoặc hướng xử lý phù hợp.',
                       ],
                       [
                         'Báo cáo Word và slide có khớp code không?',
@@ -669,8 +669,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               <p className="mt-8 flex items-start gap-2 rounded-2xl border border-slate-200 bg-white p-4 text-sm leading-6 text-slate-600">
                 <BadgeCheck size={18} className="mt-0.5 shrink-0 text-emerald-600" aria-hidden="true" />
                 <span>
-                  Nhãn <strong className="text-slate-900">Đã kiểm thử</strong> nghĩa là bản code đã được chạy
-                  qua đăng nhập và các luồng chính trước khi đăng bán.
+                  Mỗi sản phẩm đều ghi rõ công nghệ, ảnh giao diện, tài liệu kèm theo và giá bán.
                 </span>
               </p>
             )}

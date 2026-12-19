@@ -91,7 +91,7 @@ gallery:
 tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý bãi giữ xe thẻ tháng Python SQLite: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn, báo cáo doanh thu, kèm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["bãi giữ xe", "thẻ tháng", "quản lý bãi xe", "ô xe", "biển số", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -109,24 +109,24 @@ documents:
     format: "Word (.docx)"
     pages: 28
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ thật của chương trình"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
     detail: "Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống và Sequence xe vào/ra"
-  - label: "Ảnh giao diện thật"
+  - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "7 ảnh chụp từ chương trình đang chạy kèm chú thích và alt"
+    detail: "7 ảnh giao diện"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQLite, dữ liệu mẫu gồm 36 ô, 10 thẻ tháng và doanh thu mẫu"
   - label: "Hướng dẫn cài đặt"
-    format: "README.md, TEST.md và kiem-thu/test_app.py"
-    detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:18"
     detail: "Đăng nhập, sơ đồ ô xe 3 khu A B C, tạo và gia hạn thẻ tháng, lọc thẻ hết hạn, ghi xe vào và xe ra, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
@@ -226,15 +226,14 @@ Gói zip khoảng 4,7 MB gồm:
 
 - `app.py`: mã nguồn chính, chạy ngay bằng một lệnh.
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu, đơn giá và giới hạn.
-- `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
 - `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 28 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
+- **Báo cáo Word .docx 28 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống, Sequence xe vào/ra.
-- **7 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt.
+- **7 ảnh giao diện** bản PNG và WebP.
 
-Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 

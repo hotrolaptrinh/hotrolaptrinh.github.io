@@ -24,7 +24,7 @@ export const TECH_PAGES: TechPage[] = [
     label: "Python",
     title: "Mua source code đồ án Python đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án Python đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Xem yêu cầu phiên bản Python, thư viện và dữ liệu mẫu trước khi mua.",
+      "Source code đồ án Python kèm ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Xem yêu cầu phiên bản Python, thư viện và dữ liệu mẫu trước khi mua.",
     h1: "Source code đồ án Python đã kiểm thử",
     intro: [
       "Code Python ở đây chạy trực tiếp trên máy cá nhân, không cần thuê hosting hay dựng server database riêng: các bản đang bán dùng SQLite, dữ liệu nằm trong một file .db đi kèm gói bàn giao. Bạn cài Python, cài thư viện theo file requirements, mở chương trình và đăng nhập bằng tài khoản mẫu ghi trong hướng dẫn.",
@@ -39,7 +39,7 @@ export const TECH_PAGES: TechPage[] = [
     faq: [
       {
         q: "Mua source code Python có cần cài MySQL hay SQL Server không?",
-        a: "Các bản Python đang mở bán trên trang này dùng SQLite nên không cần cài thêm hệ quản trị cơ sở dữ liệu; dữ liệu mẫu nằm trong file đi kèm. Nếu sau này có bản dùng database khác, trang chi tiết của bản đó sẽ ghi rõ yêu cầu cài đặt.",
+        a: "Các bản Python trên trang này dùng SQLite nên không cần cài thêm hệ quản trị cơ sở dữ liệu; dữ liệu mẫu nằm trong file đi kèm. Nếu sau này có bản dùng database khác, trang chi tiết của bản đó sẽ ghi rõ yêu cầu cài đặt.",
       },
       {
         q: "Máy em chưa cài Python thì chạy được không?",
@@ -90,7 +90,7 @@ export const TECH_PAGES: TechPage[] = [
     label: "Java",
     title: "Mua source code đồ án Java Spring Boot đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án Java Spring Boot đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra JDK, Maven và database yêu cầu trước khi mua.",
+      "Source code đồ án Java Spring Boot kèm ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra JDK, Maven và database yêu cầu trước khi mua.",
     h1: "Source code đồ án Java Spring Boot đã kiểm thử",
     intro: [
       "Đồ án Java Spring Boot chạy bằng JDK và công cụ build Maven hoặc Gradle. Lần build đầu tiên cần mạng để tải thư viện về máy; sau đó chương trình khởi động kèm server nhúng và mở trên localhost, không phải cài thêm Tomcat riêng như các đồ án Java web kiểu cũ.",
@@ -123,7 +123,7 @@ export const TECH_PAGES: TechPage[] = [
     label: "ASP.NET",
     title: "Mua source code đồ án ASP.NET C# đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án C# ASP.NET Core đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra .NET SDK và cách lưu dữ liệu trước khi mua.",
+      "Source code đồ án C# ASP.NET Core kèm ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra .NET SDK và cách lưu dữ liệu trước khi mua.",
     h1: "Source code đồ án ASP.NET C# đã kiểm thử",
     intro: [
       "Đồ án ASP.NET Core viết bằng C#, chạy bằng .NET SDK và mở tốt nhất trong Visual Studio hoặc VS Code. Khác với ASP.NET kiểu cũ chỉ chạy trên Windows, ASP.NET Core chạy được cả trên macOS và Linux, nhưng phiên bản SDK vẫn phải khớp với phiên bản project yêu cầu.",
@@ -156,7 +156,7 @@ export const TECH_PAGES: TechPage[] = [
     label: "Node.js",
     title: "Mua source code đồ án Node.js đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án Node.js đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản Node, lệnh npm và dữ liệu mẫu trước khi mua.",
+      "Source code đồ án Node.js kèm ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản Node, lệnh npm và dữ liệu mẫu trước khi mua.",
     h1: "Source code đồ án Node.js đã kiểm thử",
     intro: [
       "Đồ án Node.js chạy bằng Node và npm: cài thư viện theo package.json, chạy lệnh khởi động ghi trong hướng dẫn, rồi mở localhost trên trình duyệt. Không cần XAMPP hay server riêng, nhưng phiên bản Node lệch nhau vẫn có thể làm lệnh cài thư viện báo lỗi.",

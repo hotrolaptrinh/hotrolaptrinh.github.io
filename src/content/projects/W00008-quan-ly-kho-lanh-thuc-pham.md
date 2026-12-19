@@ -77,7 +77,7 @@ gallery:
     group: "slide"
     label: "Slide cơ sở dữ liệu"
   - src: "/img/w00008-v2/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case nền trắng chữ đen trong gói bàn giao"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w00008-v2/preview-so-do-erd.webp"
@@ -87,7 +87,7 @@ gallery:
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý kho lạnh thực phẩm Node.js: bản đồ khu nhiệt độ, tồn kho FEFO, cảnh báo hạn dùng, nhập xuất hao hụt, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
-imageNote: "Ảnh chụp giao diện thật"
+imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["kho lạnh", "FEFO", "quản lý kho", "hạn dùng", "nhiệt độ kho", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
@@ -98,14 +98,14 @@ features:
   - "Lịch sử nhập xuất hao hụt và báo cáo hao hụt theo khu, theo lô"
   - "Đăng nhập phân quyền quản trị và nhân viên, tài khoản mẫu"
 documents:
-  - label: "Mã nguồn chạy thật"
+  - label: "Mã nguồn"
     format: "Source code trong gói zip"
     detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 20
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -113,21 +113,21 @@ documents:
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence, nền trắng chữ đen."
-  - label: "Ảnh giao diện thật"
+    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence,"
+  - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh chụp từ chương trình đang chạy kèm file chú thích."
+    detail: "8 ảnh giao diện."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "4 bảng: zones, lots, transactions, users, dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt"
-    format: "README.md và TEST.md"
+    format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
 faq:
   - q: "Có cần cài MySQL không?"
     a: "Không. Chương trình chạy Node.js thuần với dữ liệu trong bộ nhớ; gói kèm schema.sql và seed.sql 4 bảng để bạn chuyển sang MySQL hoặc PostgreSQL khi làm đồ án mở rộng."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 4 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 20 trang và slide 14 trang dùng đúng chức năng, 4 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
@@ -139,7 +139,7 @@ setup:
     description: "Chạy node server.js rồi mở http://localhost:3101 trên trình duyệt."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu nạp sẵn khi khởi động."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -159,7 +159,7 @@ Kho lạnh thực phẩm dễ thất thoát vì lô sắp hết hạn nằm lẫ
 ## Công nghệ và yêu cầu môi trường
 
 - Node.js 18 trở lên, chỉ dùng HTTP server tích hợp, không cần npm install
-- Giao diện HTML, CSS, JavaScript trong server.js; biểu tượng SVG, không emoji
+- Giao diện HTML, CSS, JavaScript trong server.js
 - Dữ liệu mẫu lưu trong bộ nhớ khi chạy; database/schema.sql và seed.sql là bản thiết kế 4 bảng để chuyển sang cơ sở dữ liệu thật
 - Lệnh chạy: node server.js, sau đó mở http://localhost:3101
 - Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
@@ -177,7 +177,7 @@ Thiết kế dữ liệu gồm 4 bảng:
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case Source code quản lý kho lạnh thực phẩm FEFO Node.js kèm báo cáo Word](/img/w00008-v2/preview-so-do-use-case.webp)
 
@@ -188,11 +188,11 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 3,0 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 20 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
+- **Báo cáo Word .docx 20 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
-- `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
+- **8 ảnh giao diện**, với dữ liệu mẫu.
+- `database/schema.sql` và `database/seed.sql`, README.md.
 
 Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 

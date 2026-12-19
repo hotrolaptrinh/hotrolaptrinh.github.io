@@ -1,6 +1,6 @@
 export const SITE_URL = 'https://hotrolaptrinh.github.io';
 export const SITE_TITLE = 'Hỗ Trợ Lập Trình - Source code đồ án đã kiểm thử và sửa code vibe code';
-export const SITE_DESCRIPTION = 'Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử, ảnh giao diện thật và tài liệu bàn giao rõ ràng. Code AI đang lỗi? Gửi dự án để được chẩn đoán, báo giá trước rồi mới sửa.';
+export const SITE_DESCRIPTION = 'Source code đồ án kèm ảnh giao diện, báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt. Code AI đang lỗi? Gửi dự án để được chẩn đoán, báo giá trước rồi mới sửa.';
 export const PROJECTS_PER_PAGE = 8;
 
 // Token xác minh Google Search Console (phương thức thẻ HTML) cho thuộc tính
