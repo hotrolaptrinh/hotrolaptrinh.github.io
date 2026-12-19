@@ -91,7 +91,7 @@ documents:
     format: "Word (.docx)"
     pages: 26
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -109,20 +109,20 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
-  - label: "Video demo thao tác thật"
+  - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:24"
-    detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài SQL Server có chạy được không?"
     a: "Được. Chương trình chỉ cần .NET SDK 8, dữ liệu mẫu nạp sẵn trong bộ nhớ khi chạy dotnet run. Lưu ý dữ liệu mất khi khởi động lại; gói kèm schema.sql 6 bảng và hướng dẫn chuyển sang SQL Server bằng Entity Framework Core khi vận hành thật."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
-    a: "Quản trị admin / demo123 và nhân viên nhanvien / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Chống trùng lịch hoạt động thế nào?"
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
-  - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -131,14 +131,14 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 cho quản trị hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp khi khởi động."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện thật (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp khi khởi động."
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
 # Source code quản lý cho thuê thiết bị sự kiện ASP.NET Core kèm báo cáo Word
 
-Đơn vị cho thuê âm thanh, ánh sáng, màn hình LED, bàn ghế và sân khấu thường quản lý lịch bằng sổ tay và bảng tính rời rạc, nên cùng một bộ loa có thể bị hứa cho hai khách trong một buổi tối, thiết bị đang bảo trì vẫn bị nhận đặt, tiền cọc và phí hư hỏng ghi chép thiếu nhất quán. Phần mềm này đưa toàn bộ việc đó lên dòng thời gian đặt lịch tại quầy: mỗi đơn là một sự kiện có khách, thời gian nhận trả, thiết bị kèm số lượng, tiền thuê, tiền cọc và trạng thái giao trả. Hệ thống tự cộng số lượng đã giữ của các đơn giao nhau về thời gian để chống đặt trùng và báo rõ còn bao nhiêu chiếc khả dụng. Chương trình viết bằng C# ASP.NET Core MVC trên .NET 8, chạy ngay bằng một lệnh, dữ liệu mẫu nạp sẵn để demo.
+Đơn vị cho thuê âm thanh, ánh sáng, màn hình LED, bàn ghế và sân khấu thường quản lý lịch bằng sổ tay và bảng tính rời rạc, nên cùng một bộ loa có thể bị hứa cho hai khách trong một buổi tối, thiết bị đang bảo trì vẫn bị nhận đặt, tiền cọc và phí hư hỏng ghi chép thiếu nhất quán. Phần mềm này đưa toàn bộ việc đó lên dòng thời gian đặt lịch tại quầy: mỗi đơn là một sự kiện có khách, thời gian nhận trả, thiết bị kèm số lượng, tiền thuê, tiền cọc và trạng thái giao trả. Hệ thống tự cộng số lượng đã giữ của các đơn giao nhau về thời gian để chống đặt trùng và báo rõ còn bao nhiêu chiếc khả dụng. Chương trình viết bằng C# ASP.NET Core MVC trên .NET 8, chạy ngay bằng một lệnh, dữ liệu mẫu nạp sẵn để sử dụng.
 
 ## Chức năng theo vai trò
 
@@ -171,7 +171,7 @@ Khách thuê không đăng nhập trực tiếp; nhân viên thao tác tại qu�
 - C# ASP.NET Core MVC, .NET 8.
 - Không dùng thư viện NuGet ngoài SDK nên build được cả khi không có mạng.
 - Lệnh chạy: `dotnet run`, mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`.
-- Tài khoản mẫu: `admin / demo123` (quản trị), `nhanvien / demo123` (nhân viên).
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -186,7 +186,7 @@ Chương trình lưu dữ liệu **trong bộ nhớ** tại `Services/RentalStor
 | bookings | Đơn đặt sự kiện, cọc, hư hỏng, thu tiền thuê, thông tin gói |
 | booking_items | Chi tiết thiết bị, số lượng và giá tại thời điểm đặt |
 
-Dữ liệu mẫu gồm 12 loại thiết bị với 102 đơn vị, 3 gói thuê và 10 đơn đặt; ngày tháng tính theo ngày chạy nên demo ngày nào cũng thấy đơn chờ giao, đang giao, đã trả và đã hủy.
+Dữ liệu mẫu gồm 12 loại thiết bị với 102 đơn vị, 3 gói thuê và 10 đơn đặt; ngày tháng tính theo ngày chạy nên mở ngày nào cũng thấy đơn chờ giao, đang giao, đã trả và đã hủy.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -199,20 +199,20 @@ Gói zip khoảng 6,7 MB gồm:
 - Mã nguồn ASP.NET Core MVC đầy đủ: `Program.cs`, `Controllers/`, `Models/`, `Services/`, `Views/`, `database/`.
 - `README.md`, `REPORT.md`, `TEST.md`: hướng dẫn chạy, tóm tắt thiết kế và kết quả kiểm thử.
 - `kiem-thu/test_app.py` và `run-tests.sh`: script kiểm thử tự động tự build, chạy và đếm kịch bản.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, giới hạn, phụ lục demo và API.
+- **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, giới hạn, phụ lục vận hành và API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện thật** PNG, WebP kèm chú thích và alt.
+- **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện** PNG, WebP kèm chú thích và alt.
 
-Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
-Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình C#. Quy mô vừa một đơn vị cho thuê, đủ chức năng để demo và bảo vệ: phân quyền, CRUD, tìm kiếm, lọc, thuật toán chống trùng lịch, tính tiền, báo cáo, sơ đồ UML và kiểm thử tự động. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một đơn vị cho thuê cụ thể, đổi tên đề tài, dữ liệu mẫu, giá thuê và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
+Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình C#. Quy mô vừa một đơn vị cho thuê, đủ chức năng để trình bày và bảo vệ: phân quyền, CRUD, tìm kiếm, lọc, thuật toán chống trùng lịch, tính tiền, báo cáo, sơ đồ UML và kiểm thử tự động. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một đơn vị cho thuê cụ thể, đổi tên đề tài, dữ liệu mẫu, giá thuê và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
 - Dữ liệu lưu trong bộ nhớ, mất khi khởi động lại; chưa chạy với SQL Server thật dù đã có schema và seed.
-- Mật khẩu demo lưu văn bản thường; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
+- Mật khẩu mặc định lưu văn bản thường; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Thuê theo gói cố định mỗi thiết bị 1 đơn vị; chưa quản lý gói thuê và tài khoản trên giao diện, chưa in hợp đồng, thanh toán trực tuyến, nhắc lịch tự động.
 
 ## Trạng thái kiểm chứng 19/12/2026

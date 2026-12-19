@@ -23,7 +23,7 @@ imageCaptions:
   - "Biểu đồ chất lượng nước kèm bảng số liệu theo ao"
   - "Biểu mẫu ghi chỉ số nước cho ao nuôi"
   - "Trạng thái trống khi chưa có dữ liệu, có hướng dẫn thao tác tiếp theo"
-  - "Màn hình đăng nhập quản trị trang trại demo"
+  - "Màn hình đăng nhập quản trị trang trại"
   - "Tổng quan ao nuôi hiển thị trên điện thoại 390px"
 gallery:
   - src: "/img/w00006-v4/01-tong-quan-ao.webp"
@@ -43,7 +43,7 @@ gallery:
     group: "ui"
     label: "Trạng thái trống"
   - src: "/img/w00006-v4/05-dang-nhap.webp"
-    caption: "Màn hình đăng nhập quản trị trang trại demo"
+    caption: "Màn hình đăng nhập quản trị trang trại"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00006-v4/06-tong-quan-mobile.webp"
@@ -103,7 +103,7 @@ documents:
     format: "Word (.docx)"
     pages: 27
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -121,20 +121,20 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
-  - label: "Video demo thao tác thật"
+  - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:19"
-    detail: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "Đăng nhập, thẻ ao và cảnh báo nước AO04, biểu đồ oxy và pH 7 ngày, ghi chỉ số đo lại về ngưỡng an toàn, báo cáo doanh thu và chi phí. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần JDK 17 trở lên và Maven, dữ liệu mẫu nạp sẵn trong bộ nhớ. Lần build đầu cần mạng để Maven tải thư viện Spring Boot từ Maven Central. Schema và seed SQL đi kèm để chuyển sang database thật khi cần."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ngưỡng cảnh báo, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ngưỡng cảnh báo, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
-    a: "Quản trị admin / demo123 và kỹ thuật viên kysu / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được ngưỡng cảnh báo và dữ liệu mẫu không?"
     a: "Được. Ngưỡng oxy, pH, amoniac, nhiệt độ nằm trong hàm alertsFor của PondService, dữ liệu mẫu 8 ao nằm trong PondRepository và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
-  - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:19 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 6 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 1:19 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 6 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -143,14 +143,14 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy `mvn spring-boot:run` tại thư mục chứa pom.xml, sau đó mở `http://127.0.0.1:8004`."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 cho quản trị hoặc kysu / demo123 cho kỹ thuật viên; dữ liệu mẫu 8 ao nạp sẵn."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 6 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ", "v1.1: bổ sung video demo thao tác thật 1:19 và siết tìm kiếm theo cụm đề tài"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu 8 ao nạp sẵn."
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 6 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:19 và siết tìm kiếm theo cụm đề tài"]
 require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý trang trại thủy sản Java Spring Boot kèm báo cáo Word
 
-Trang trại thủy sản quy mô nhỏ và vừa thường ghi chép bằng sổ tay hoặc bảng tính rời rạc, nên người vận hành khó biết ao nào đang nuôi loài gì, đã thả bao nhiêu con, hôm nay cho ăn bao nhiêu ký, chỉ số oxy và pH của từng ao đang ở mức nào, ao nào sắp gặp rủi ro vì amoniac tăng cao và vụ này đã tốn bao nhiêu chi phí. Phần mềm này đưa toàn bộ việc đó lên giao diện thẻ ao trực quan: mỗi ao một thẻ hiển thị loài nuôi, diện tích, trạng thái, số lượng đã thả, thức ăn, thu hoạch, chi phí, doanh thu và chỉ số nước mới nhất kèm cảnh báo. Biểu đồ chất lượng nước vẽ đường oxy hòa tan và pH theo ngày giúp nhìn xu hướng, hệ thống tự cảnh báo khi chỉ số vượt ngưỡng an toàn. Chương trình viết bằng Java Spring Boot kiến trúc MVC rõ ràng, dữ liệu mẫu 8 ao nạp sẵn để demo ngay.
+Trang trại thủy sản quy mô nhỏ và vừa thường ghi chép bằng sổ tay hoặc bảng tính rời rạc, nên người vận hành khó biết ao nào đang nuôi loài gì, đã thả bao nhiêu con, hôm nay cho ăn bao nhiêu ký, chỉ số oxy và pH của từng ao đang ở mức nào, ao nào sắp gặp rủi ro vì amoniac tăng cao và vụ này đã tốn bao nhiêu chi phí. Phần mềm này đưa toàn bộ việc đó lên giao diện thẻ ao trực quan: mỗi ao một thẻ hiển thị loài nuôi, diện tích, trạng thái, số lượng đã thả, thức ăn, thu hoạch, chi phí, doanh thu và chỉ số nước mới nhất kèm cảnh báo. Biểu đồ chất lượng nước vẽ đường oxy hòa tan và pH theo ngày giúp nhìn xu hướng, hệ thống tự cảnh báo khi chỉ số vượt ngưỡng an toàn. Chương trình viết bằng Java Spring Boot kiến trúc MVC rõ ràng, dữ liệu mẫu 8 ao nạp sẵn để sử dụng ngay.
 
 ## Chức năng theo vai trò
 
@@ -171,7 +171,7 @@ Trang trại thủy sản quy mô nhỏ và vừa thường ghi chép bằng s�
 ## Nghiệp vụ nổi bật
 
 - **Thẻ ao và thống kê:** 8 ao mẫu, 5 ao đang nuôi, tổng diện tích 20.200 m2, 5 cảnh báo nước, doanh thu mẫu 173.400.000đ hiển thị ngay đầu trang.
-- **Cảnh báo 4 ngưỡng:** oxy hòa tan dưới 4 mg/L, pH ngoài khoảng 7,0-8,5, amoniac trên 0,3 mg/L, nhiệt độ ngoài 24-32 độ C, kèm gợi ý chạy quạt nước, thay nước, giảm cho ăn. Ao mẫu AO04 sinh sẵn 3 cảnh báo để demo.
+- **Cảnh báo 4 ngưỡng:** oxy hòa tan dưới 4 mg/L, pH ngoài khoảng 7,0-8,5, amoniac trên 0,3 mg/L, nhiệt độ ngoài 24-32 độ C, kèm gợi ý chạy quạt nước, thay nước, giảm cho ăn. Ao mẫu AO04 sinh sẵn 3 cảnh báo để sử dụng.
 - **Biểu đồ chất lượng nước:** đường oxy hòa tan và pH 7 ngày cho từng ao, ghi chỉ số mới và xem lịch sử đo.
 - **Vòng đời ao rõ ràng:** trống, đang nuôi, đã thu hoạch, bảo trì; thả giống và thu hoạch tự đổi trạng thái, ao bảo trì chặn thả giống và cho ăn, ao đang nuôi chặn xóa.
 - **Tìm kiếm không dấu:** gõ "tom the" lọc trạng thái Đang nuôi cho ra ao AO01 và AO06.
@@ -185,7 +185,7 @@ Trang trại thủy sản quy mô nhỏ và vừa thường ghi chép bằng s�
 - Chương trình dùng repository trong bộ nhớ với dữ liệu mẫu, không cần MySQL hay XAMPP; khởi động lại chương trình sẽ trở về dữ liệu mẫu.
 - Lần build đầu cần mạng để Maven tải thư viện từ Maven Central, các lần sau dùng cache cục bộ.
 - Lệnh chạy: `mvn spring-boot:run`, sau đó mở `http://127.0.0.1:8004`.
-- Tài khoản mẫu: `admin / demo123` (quản trị), `kysu / demo123` (kỹ thuật viên).
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -200,7 +200,7 @@ Chương trình thiết kế 6 bảng, schema và seed đi kèm để chuyển s
 | water_quality | Đo nước: nhiệt độ, pH, oxy hòa tan, amoniac, ghi chú |
 | harvests | Thu hoạch: ngày, sản lượng, doanh thu, người mua |
 
-Dữ liệu mẫu gồm 8 ao: tôm thẻ chân trắng, cá diêu hồng, tôm sú, cá rô đồng, ao ương giống, ao trống, ao cá tra đã thu hoạch và ao dự phòng bảo trì; chuỗi chỉ số nước 7 ngày cho các ao đang nuôi. Ngày tháng của dữ liệu mẫu tính theo ngày chạy nên demo ngày nào cũng thấy đủ trạng thái và cảnh báo.
+Dữ liệu mẫu gồm 8 ao: tôm thẻ chân trắng, cá diêu hồng, tôm sú, cá rô đồng, ao ương giống, ao trống, ao cá tra đã thu hoạch và ao dự phòng bảo trì; chuỗi chỉ số nước 7 ngày cho các ao đang nuôi. Ngày tháng của dữ liệu mẫu tính theo ngày chạy nên mở ngày nào cũng thấy đủ trạng thái và cảnh báo.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -223,21 +223,21 @@ Gói zip khoảng 6,4 MB gồm:
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
 - `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo và danh mục API.
+- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành và danh mục API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc, Sequence đo nước.
-- **6 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
+- **6 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video demo thao tác thật 1:19 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 6 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:19 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 6 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
-Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, lập trình Java, cơ sở dữ liệu và phân tích thiết kế hệ thống. Quy mô vừa một trang trại, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, biểu đồ, cảnh báo ngưỡng, báo cáo, REST API, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một trang trại cụ thể, đổi tên đề tài, dữ liệu mẫu, ngưỡng cảnh báo và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
+Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, lập trình Java, cơ sở dữ liệu và phân tích thiết kế hệ thống. Quy mô vừa một trang trại, đủ chức năng để trình bày và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, biểu đồ, cảnh báo ngưỡng, báo cáo, REST API, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một trang trại cụ thể, đổi tên đề tài, dữ liệu mẫu, ngưỡng cảnh báo và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một trang trại, một tiến trình máy chủ; dữ liệu lưu trong bộ nhớ nên khởi động lại chương trình sẽ trở về dữ liệu mẫu, phiên đăng nhập phải đăng nhập lại.
-- Mật khẩu demo lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
+- Mật khẩu mặc định lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Ngưỡng cảnh báo dùng chung cho mọi loài nuôi, là giá trị tham khảo cần hiệu chỉnh theo thực tế.
 - Chưa có cảm biến đo nước tự động, thông báo qua điện thoại, quản lý thuốc và hóa chất, lịch cho ăn theo giai đoạn, hệ số thức ăn FCR chi tiết, in báo cáo, xuất Excel, quản lý tài khoản trên giao diện và ứng dụng di động.
 - Chi phí báo cáo gồm giống và thức ăn, chưa gồm điện, nhân công, thuốc và khấu hao.

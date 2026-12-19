@@ -97,7 +97,7 @@ documents:
     format: "Word (.docx)"
     pages: 26
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -115,20 +115,20 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_http.py"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy MySQL và hướng dẫn kiểm thử"
-  - label: "Video demo thao tác thật"
+  - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:20"
-    detail: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy cần cài gì để chạy?"
     a: "Cần PHP 8.0 trở lên với pdo_mysql và MySQL 8 hoặc MariaDB 10.4 trở lên, ví dụ XAMPP trên Windows.3.6 và MariaDB 10.11.14. Không cấu hình MySQL thì chương trình dùng SQLite cục bộ để xem nhanh, nhưng cấu hình chính là MySQL."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 8 bảng dữ liệu, số liệu mẫu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 8 bảng dữ liệu, số liệu mẫu, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
-    a: "Quản trị admin / demo123 và tổ trưởng totruong / demo123. Mật khẩu lưu dạng băm; khi triển khai thật phải đổi mật khẩu và dùng HTTPS."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được công đoạn, đơn giá và dữ liệu mẫu không?"
     a: "Được. Năm công đoạn khai báo trong src/functions.php, đơn giá nằm trên từng đơn và từng bản ghi sản lượng, dữ liệu mẫu nằm trong src/db.php và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
-  - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:20 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 5 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 1:20 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 5 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -137,8 +137,8 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy lệnh php -S với DB_DSN, DB_USER, DB_PASS như README, sau đó mở http://127.0.0.1:8005. Database trống tự tạo 8 bảng và dữ liệu mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 cho quản trị hoặc totruong / demo123 cho tổ trưởng; dữ liệu mẫu gồm 10 đơn và 8 công nhân."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 5 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật", "v1.1: bổ sung video demo thao tác thật 1:20 và siết tìm kiếm theo cụm đề tài"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu gồm 10 đơn và 8 công nhân."
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 5 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:20 và siết tìm kiếm theo cụm đề tài"]
 require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -176,7 +176,7 @@ Khách hàng và công nhân không đăng nhập trực tiếp; tổ trưởng 
 - PHP 8.0 trở lên với pdo_mysql.3.6.
 - MySQL 8 hoặc MariaDB 10.4 trở lên, InnoDB, utf8mb4.11.14.
 - Chạy bằng XAMPP hoặc lệnh php -S với biến môi trường DB_DSN, DB_USER, DB_PASS; database trống tự tạo bảng và dữ liệu mẫu.
-- Tài khoản mẫu: admin / demo123 (quản trị), totruong / demo123 (tổ trưởng).
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -193,7 +193,7 @@ Chương trình dùng 8 bảng MySQL:
 | deliveries | Giao hàng từng đợt theo đơn |
 | payments | Thanh toán từng đợt theo đơn |
 
-Dữ liệu mẫu gồm 10 đơn với 3.450 sản phẩm, tổng giá trị 307.860.000đ, đã thu 61.560.000đ, 8 nguyên phụ liệu, 8 công nhân thuộc 5 tổ, 1 đơn trễ hạn và 2 mặt hàng sắp hết. Ngày mẫu tính theo ngày chạy nên demo ngày nào cũng thấy đủ trạng thái.
+Dữ liệu mẫu gồm 10 đơn với 3.450 sản phẩm, tổng giá trị 307.860.000đ, đã thu 61.560.000đ, 8 nguyên phụ liệu, 8 công nhân thuộc 5 tổ, 1 đơn trễ hạn và 2 mặt hàng sắp hết. Ngày mẫu tính theo ngày chạy nên mở ngày nào cũng thấy đủ trạng thái.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -207,16 +207,16 @@ Gói zip khoảng 5,2 MB gồm:
 - README.md hướng dẫn cài đặt MySQL, tài khoản mẫu và giới hạn; REPORT.md và TEST.md tóm tắt thiết kế, kiểm thử.
 - database/schema.sql và database/seed.sql: cấu trúc 8 bảng và dữ liệu mẫu chạy được trên database trống.
 - kiem-thu/test_http.py: script kiểm thử tự động.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
+- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc, Sequence ghi sản lượng.
-- **5 ảnh giao diện thật** 1600x900 bản PNG và WebP kèm file chú thích và alt.
+- **5 ảnh giao diện** 1600x900 bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:20 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 5 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:20 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 5 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
-Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình PHP. Quy mô vừa một xưởng may gia công, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, Kanban công đoạn, tồn kho, tính lương sản phẩm, giao hàng, thanh toán, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một xưởng cụ thể, đổi tên đề tài, dữ liệu mẫu, đơn giá và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
+Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình PHP. Quy mô vừa một xưởng may gia công, đủ chức năng để trình bày và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, Kanban công đoạn, tồn kho, tính lương sản phẩm, giao hàng, thanh toán, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung khảo sát thực tế tại một xưởng cụ thể, đổi tên đề tài, dữ liệu mẫu, đơn giá và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
 ## Phạm vi chức năng và lưu ý triển khai
 

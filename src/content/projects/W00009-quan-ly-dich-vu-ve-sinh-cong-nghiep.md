@@ -109,7 +109,7 @@ documents:
     format: "Word (.docx)"
     pages: 26
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -127,20 +127,20 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và kiem-thu/test_app.py"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
-  - label: "Video demo thao tác thật"
+  - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:24"
-    detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
-    a: "Quản lý admin / demo123 và nhân viên nhanvien / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Checklist mỗi ca có sửa được không?"
     a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
-  - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:24 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -149,8 +149,8 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 cho quản lý hoặc nhanvien / demo123 cho nhân viên; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật, preview Word/slide/sơ đồ", "v1.1: bổ sung video demo thao tác thật 1:24 và siết tìm kiếm theo cụm đề tài"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -191,7 +191,7 @@ Khách hàng của dịch vụ không đăng nhập trực tiếp; nhân viên v
 - SQLite đi kèm Python; file dữ liệu `data.db` tự tạo và nạp dữ liệu mẫu ở lần chạy đầu.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `python3 app.py`, sau đó mở `http://127.0.0.1:3102`. Trên Windows có thể dùng `py app.py`.
-- Tài khoản mẫu: `admin / demo123` (quản lý), `nhanvien / demo123` (nhân viên).
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -228,21 +228,21 @@ Gói zip khoảng 6,7 MB gồm:
 - `REPORT.md` và `TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 5 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
 - `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
+- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
-- **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
+- **7 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video demo thao tác thật 1:24 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
-Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình Python. Quy mô vừa một đơn vị dịch vụ vệ sinh, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ checklist nghiệm thu có điều kiện, chống trùng dữ liệu, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một đơn vị dịch vụ cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
+Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình Python. Quy mô vừa một đơn vị dịch vụ vệ sinh, đủ chức năng để trình bày và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ checklist nghiệm thu có điều kiện, chống trùng dữ liệu, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một đơn vị dịch vụ cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một đơn vị dịch vụ, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
-- Mật khẩu demo lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
+- Mật khẩu mặc định lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Chưa có chấm công GPS, chụp ảnh hiện trường, ký nghiệm thu của khách hàng, hóa đơn, thanh toán và ứng dụng di động.
 - Chưa có sinh ca tự động theo tần suất hợp đồng, quản lý tài khoản trên giao diện, phân trang và xuất báo cáo Excel/PDF.
 

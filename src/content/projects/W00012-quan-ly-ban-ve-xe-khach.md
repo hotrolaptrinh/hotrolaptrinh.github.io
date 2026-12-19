@@ -105,11 +105,11 @@ documents:
     format: "Word (.docx)"
     pages: 20
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện thật và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
@@ -131,14 +131,14 @@ faq:
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 20 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
-    a: "admin / demo123 cho quản trị và nhanvien / demo123 cho nhân viên. Khi triển khai thật phải đổi mật khẩu."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
 setup:
   - title: "Cài môi trường Windows"
     description: "Cần Windows với .NET 8 SDK hoặc Visual Studio có workload desktop .NET."
   - title: "Chạy chương trình"
     description: "Chạy dotnet run trong thư mục project hoặc mở file csproj bằng Visual Studio rồi chạy."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 hoặc nhanvien / demo123; dữ liệu mẫu 4 chuyến nạp sẵn. Muốn xem giao diện trên Linux hoặc macOS, mở preview/preview.html trong gói."
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu 4 chuyến nạp sẵn. Muốn xem giao diện trên Linux hoặc macOS, mở preview/preview.html trong gói."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Chạy thử trong bộ nhớ, chưa cần cơ sở dữ liệu"]
 ---
@@ -162,7 +162,7 @@ Quầy vé xe khách bán vé theo sơ đồ ghế rất dễ bán trùng một 
 - Models, Services và Forms tách rõ; logic bán vé nằm ở TicketService
 - Chương trình dùng dữ liệu mẫu trong bộ nhớ, 4 chuyến và 12 vé mẫu; database/schema.sql và seed.sql là thiết kế 3 bảng khi chuyển sang cơ sở dữ liệu thật
 - Lệnh chạy trên Windows: dotnet run trong thư mục project
-- Tài khoản mẫu: admin / demo123 (quản trị), nhanvien / demo123 (nhân viên)
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -187,7 +187,7 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 2,6 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 20 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
+- **Báo cáo Word .docx 20 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
 - **8 ảnh giao diện WinForms** kèm file chú thích; chương trình chính chạy trên Windows.

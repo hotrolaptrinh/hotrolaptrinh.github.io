@@ -105,11 +105,11 @@ documents:
     format: "Word (.docx)"
     pages: 21
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện thật và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
@@ -131,14 +131,14 @@ faq:
   - q: "Báo cáo và slide có khớp code không?"
     a: "Có. Báo cáo Word 21 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 4 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
-    a: "admin / demo123 cho tiếp nhận và xóa phiếu, ktv / demo123 cho kỹ thuật viên. "
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
 setup:
   - title: "Cài môi trường Windows"
     description: "Cần Windows với .NET 8 SDK hoặc Visual Studio có workload desktop .NET."
   - title: "Chạy chương trình"
     description: "Chạy dotnet run trong thư mục project hoặc mở QuanLyDienLanh.csproj bằng Visual Studio rồi chạy."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 hoặc ktv / demo123; dữ liệu mẫu 8 phiếu nạp sẵn. Muốn xem giao diện trên Linux hoặc macOS, chạy dotnet run --project preview để sinh bản web đi kèm."
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu 8 phiếu nạp sẵn. Muốn xem giao diện trên Linux hoặc macOS, chạy dotnet run --project preview để sinh bản web đi kèm."
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Chạy thử trong bộ nhớ, chưa cần cơ sở dữ liệu"]
 ---
@@ -162,7 +162,7 @@ Tiệm sửa chữa điện lạnh nhận phiếu qua điện thoại, hẹn gi�
 - Forms, Models và Services tách rõ; logic phiếu, báo giá và bảo hành nằm ở TicketService
 - Chương trình lưu dữ liệu mẫu trong bộ nhớ; database/schema.sql và seed.sql là thiết kế 4 bảng khi chuyển sang SQL Server hoặc SQLite
 - Lệnh chạy trên Windows: dotnet run hoặc mở QuanLyDienLanh.csproj bằng Visual Studio
-- Tài khoản mẫu: admin / demo123 (tiếp nhận, xóa phiếu), ktv / demo123 (kỹ thuật viên)
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -188,7 +188,7 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 3,7 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 21 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
+- **Báo cáo Word .docx 21 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
 - **8 ảnh giao diện WinForms** kèm file chú thích; chương trình chính chạy trên Windows.

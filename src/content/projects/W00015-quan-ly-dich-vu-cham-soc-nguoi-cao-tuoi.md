@@ -86,7 +86,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["php", "mysql"]
 published: true
-desc: "Source code đồ án quản lý dịch vụ chăm sóc người cao tuổi tại nhà PHP PDO: lịch chăm sóc 7 ngày chữ to, lịch thăm chặn trùng điều dưỡng, gói chăm sóc, chỉ số sức khỏe, nhắc thuốc, báo cáo gia đình, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
+desc: "Source code đồ án quản lý dịch vụ chăm sóc người cao tuổi tại nhà PHP PDO: lịch chăm sóc 7 ngày chữ to, lịch thăm chặn trùng điều dưỡng, gói chăm sóc, chỉ số sức khỏe, nhắc thuốc, báo cáo gia đình, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
 imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử"
 keywords: ["chăm sóc người cao tuổi", "lịch thăm tại nhà", "điều dưỡng", "nhắc thuốc", "chỉ số sức khỏe", "đồ án PHP", "PDO", "báo cáo Word", "ERD", "Use Case"]
@@ -105,11 +105,11 @@ documents:
     format: "Word (.docx)"
     pages: 22
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện thật và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
@@ -127,9 +127,9 @@ faq:
   - q: "Có dùng MySQL được không?"
     a: "Có thể cấu hình MySQL qua DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
-    a: "admin / demo123 cho quản trị và viewer / viewer123 cho người xem. Dữ liệu mẫu, không phải hồ sơ sức khỏe thật."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -138,7 +138,7 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083; dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 cho quản trị hoặc viewer / viewer123 cho quyền chỉ xem."
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại", "MySQL là tùy chọn triển khai"]
 ---
@@ -162,7 +162,7 @@ Dịch vụ chăm sóc người cao tuổi tại nhà phải phối hợp lịch
 - Lần chạy đầu tự tạo data/care.db từ database/schema.sql và seed.sql, thiết kế 8 bảng
 - Khi dùng MySQL đặt biến môi trường DB_DSN, DB_USER, DB_PASS và điều chỉnh schema.
 - Lệnh chạy: php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083
-- Tài khoản mẫu: admin / demo123 (quản trị), viewer / viewer123 (chỉ xem)
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -192,10 +192,10 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 3,0 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 22 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
+- **Báo cáo Word .docx 22 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
+- **8 ảnh giao diện** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
 Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.

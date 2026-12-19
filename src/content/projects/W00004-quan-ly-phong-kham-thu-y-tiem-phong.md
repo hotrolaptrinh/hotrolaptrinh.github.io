@@ -109,7 +109,7 @@ documents:
     format: "Word (.docx)"
     pages: 27
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -127,20 +127,20 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md, TEST.md và tests/test_api.js"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy và hướng dẫn kiểm thử"
-  - label: "Video demo thao tác thật"
+  - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 1:18"
-    detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video demo phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL, XAMPP hay thư viện Node nào có chạy được không?"
     a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, chương trình không chạy SQLite trực tiếp."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
-    a: "Quản trị admin / demo123 và bác sĩ bacsi / demo123. Khi triển khai thật phải đổi mật khẩu và băm mật khẩu."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
-  - q: "Có video demo không?"
-    a: "Có video demo thao tác thật 1:18 ở tab Video demo phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện thật, xem trước một phần báo cáo Word và slide."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -149,8 +149,8 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123 cho quản trị hoặc bacsi / demo123 cho bác sĩ; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện thật (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh thật", "v1.1: bổ sung video demo thao tác thật 1:18 và siết tìm kiếm theo cụm đề tài"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
+changelog: ["v1.3: sửa giao diện theo chuẩn 19/12/2026, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -181,7 +181,7 @@ Chủ nuôi không đăng nhập trực tiếp; nhân viên phòng khám gọi n
 - **Thú cưng đầy đủ vòng đời:** thêm, sửa, xóa có kiểm tra hồ sơ, tìm theo tên, chủ nuôi, giống; lọc chó, mèo, khác; validate cân nặng 0 đến 200 kg, năm sinh và loài.
 - **Tiêm phòng gắn tồn kho:** ghi mũi tiêm tự trừ 1 liều, vắc xin hết kho bị chặn, ngày nhắc lại phải sau ngày tiêm.
 - **Nhắc tiêm 30 ngày:** gồm mũi quá hạn đánh dấu đỏ, sắp xếp theo hạn tăng dần, kèm tên thú cưng, chủ nuôi và số điện thoại để gọi nhắc.
-- **Cảnh báo vắc xin sắp hết** từ 10 liều trở xuống; dữ liệu mẫu có loại còn 8 liều và một loại hết kho để demo.
+- **Cảnh báo vắc xin sắp hết** từ 10 liều trở xuống; dữ liệu mẫu có loại còn 8 liều và một loại hết kho để sử dụng.
 - **Thống kê phòng khám** theo loài, loại lịch, trạng thái lịch, nhắc tiêm và giá trị tồn kho mẫu 20.550.000đ.
 
 ## Công nghệ và yêu cầu môi trường
@@ -190,7 +190,7 @@ Chủ nuôi không đăng nhập trực tiếp; nhân viên phòng khám gọi n
 - Dữ liệu chạy thật lưu file JSON `data.json`, tự tạo và nạp dữ liệu mẫu ở lần chạy đầu. File `database/schema.sql` và `database/seed.sql` là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQLite/MySQL khi cần; chương trình không chạy SQLite trực tiếp.
 - Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
 - Lệnh chạy: `node server.js`, sau đó mở `http://127.0.0.1:8002`.
-- Tài khoản mẫu: `admin / demo123` (quản trị), `bacsi / demo123` (bác sĩ).
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -205,7 +205,7 @@ Chương trình dùng 6 bảng dữ liệu:
 | appointments | Lịch hẹn, ngày giờ, loại lịch, bác sĩ, trạng thái |
 | vaccinations | Mũi tiêm, ngày tiêm, ngày nhắc lại |
 
-Dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 loại vắc xin, 14 lịch hẹn, 9 mũi tiêm và 5 nhắc tiêm đến hạn trong 30 ngày. Ngày tháng của dữ liệu mẫu tính theo ngày chạy và tuần hiện tại nên demo ngày nào cũng thấy đủ trạng thái.
+Dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 loại vắc xin, 14 lịch hẹn, 9 mũi tiêm và 5 nhắc tiêm đến hạn trong 30 ngày. Ngày tháng của dữ liệu mẫu tính theo ngày chạy và tuần hiện tại nên mở ngày nào cũng thấy đủ trạng thái.
 
 ## Sơ đồ thiết kế trong gói
 
@@ -228,22 +228,22 @@ Gói zip gồm:
 - `source/REPORT.md` và `source/TEST.md`: tóm tắt thiết kế, kịch bản và kết quả kiểm thử.
 - `source/database/schema.sql` và `source/database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu.
 - `tests/test_api.js`: script kiểm thử tự động.
-- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục demo.
+- **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện có ảnh chú thích, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh và sơ đồ thật của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
-- **7 ảnh giao diện thật** bản PNG và WebP kèm file chú thích và alt.
+- **7 ảnh giao diện** bản PNG và WebP kèm file chú thích và alt.
 
-Có video demo thao tác thật 1:18 ở tab Video demo phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện thật kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện kèm chú thích, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
-Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình JavaScript/Node.js. Quy mô vừa một phòng khám, đủ chức năng để demo và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ trùng lịch và tồn kho, nhắc hẹn, thống kê, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một phòng khám cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
+Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình JavaScript/Node.js. Quy mô vừa một phòng khám, đủ chức năng để trình bày và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ trùng lịch và tồn kho, nhắc hẹn, thống kê, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một phòng khám cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
 - Phục vụ một phòng khám, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
 - Dữ liệu chạy thật lưu file JSON quy mô nhỏ; chưa phải SQLite/MySQL chạy trực tiếp, schema.sql là bản mô tả tương đương.
-- Mật khẩu demo lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
+- Mật khẩu mặc định lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
 - Chưa có hóa đơn/thanh toán, bệnh án chi tiết, đặt lịch trực tuyến cho chủ nuôi, gửi SMS/Zalo tự động, in phiếu tiêm và ứng dụng di động.
 - Chưa có quản lý tài khoản trên giao diện; sửa/xóa chủ nuôi và vắc xin trên giao diện chưa có, thêm loại vắc xin mới hiện qua API.
 - Lịch sử tiêm hiển thị 10 mũi gần nhất; danh sách thú cưng chưa phân trang.

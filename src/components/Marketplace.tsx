@@ -40,7 +40,7 @@ const docsOptions: { value: DocsFilter; label: string; test: (p: Product) => boo
   },
   {
     value: 'video',
-    label: 'Có video demo',
+    label: 'Có video giới thiệu',
     test: (p) => Boolean(p.video),
   },
   {
@@ -312,7 +312,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
       onClick: () => setDocs(docs === 'slides' ? 'all' : 'slides'),
     },
     {
-      label: 'Có video demo',
+      label: 'Có video giới thiệu',
       active: docs === 'video',
       onClick: () => setDocs(docs === 'video' ? 'all' : 'video'),
     },
@@ -345,7 +345,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   : 'Tất cả source code đang bán'}
               </h1>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-indigo-100 sm:text-base">
-                Chỉ mở bán sản phẩm đã chạy kiểm thử thật, có ảnh giao diện thật và liệt kê rõ tài liệu bàn giao.
+                Chỉ mở bán sản phẩm đã kiểm thử, có ảnh giao diện và liệt kê rõ tài liệu bàn giao.
               </p>
             </div>
             <ul className="hidden gap-2.5 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Chuẩn mở bán">
@@ -502,7 +502,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   {variant === 'home' ? 'Code đang mở bán' : 'Danh sách code'}
                 </h2>
                 <p className="mt-1 text-sm text-slate-600">
-                  Sản phẩm chưa đạt chuẩn kiểm thử, ảnh thật hoặc tài liệu chưa được hiển thị.
+                  Sản phẩm chưa đạt chuẩn kiểm thử, ảnh giao diện hoặc tài liệu chưa được hiển thị.
                 </p>
               </div>
               {hasFilter && (
@@ -641,7 +641,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                     {[
                       [
                         'Vì sao gian hàng hiện còn ít sản phẩm?',
-                        'Sản phẩm chỉ được mở khi đã kiểm thử, có ảnh thật và tài liệu bàn giao rõ. Các đề tài còn lại đang hoàn thiện theo cùng chuẩn.',
+                        'Sản phẩm chỉ được mở khi đã kiểm thử, có ảnh giao diện và tài liệu bàn giao rõ. Các đề tài còn lại đang hoàn thiện theo cùng chuẩn.',
                       ],
                       [
                         'Báo cáo Word và slide có khớp code không?',

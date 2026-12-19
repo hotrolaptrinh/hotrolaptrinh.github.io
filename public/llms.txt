@@ -1,6 +1,6 @@
 # Hỗ Trợ Lập Trình
 
-> Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử thật, có ảnh giao diện thật và tài liệu bàn giao ghi rõ từng mục (báo cáo Word, slide, sơ đồ, hướng dẫn cài đặt, dữ liệu mẫu). Đồng thời cung cấp dịch vụ chẩn đoán, sửa lỗi và hoàn thiện dự án vibe code do AI viết.
+> Sàn source code đồ án chỉ hiển thị sản phẩm đã kiểm thử, có ảnh giao diện và tài liệu bàn giao ghi rõ từng mục (báo cáo Word, slide, sơ đồ, hướng dẫn cài đặt, dữ liệu mẫu). Đồng thời cung cấp dịch vụ chẩn đoán, sửa lỗi và hoàn thiện dự án vibe code do AI viết.
 
 ## Trang chính
 

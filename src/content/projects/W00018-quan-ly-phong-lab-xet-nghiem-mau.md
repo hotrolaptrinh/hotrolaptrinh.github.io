@@ -86,7 +86,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["python", "sqlite"]
 published: true
-desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
+desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
 imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử"
 keywords: ["phòng lab", "xét nghiệm mẫu", "workflow mẫu", "kiểm soát chất lượng QC", "kết quả xét nghiệm", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
@@ -105,11 +105,11 @@ documents:
     format: "Word (.docx)"
     pages: 19
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện thật và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
@@ -127,9 +127,9 @@ faq:
   - q: "Có nối máy xét nghiệm hay máy quét mã vạch thật không?"
     a: "Chưa. Mã vạch nhập tay và kết quả nhập trên giao diện; chương trình tập trung vào workflow mẫu, kết quả và QC cho đồ án."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 19 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
-    a: "admin, ktv và bacsi cùng mật khẩu demo123 theo vai trò quản trị, kỹ thuật viên và bác sĩ. Khi triển khai thật phải đổi mật khẩu."
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -138,8 +138,8 @@ setup:
   - title: "Chạy chương trình"
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:8761; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Dùng admin / demo123, ktv / demo123 hoặc bacsi / demo123 tùy vai trò muốn demo."
-changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh thật, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói theo vai trò cần sử dụng."
+changelog: ["v1.1: giao diện biểu tượng SVG không emoji, chụp 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -162,7 +162,7 @@ Phòng lab nhỏ cần theo dõi mẫu đang ở khâu nào, chỉ định nào 
 - SQLite đi kèm Python; lần chạy đầu tự tạo lab.db từ database/schema.sql và seed.sql
 - Giao diện HTML, CSS, JavaScript; biểu tượng SVG, không emoji
 - Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:8761
-- Tài khoản mẫu: admin / demo123 (quản trị), ktv / demo123 (kỹ thuật viên), bacsi / demo123 (chỉ xem và trả kết quả)
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -189,13 +189,13 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 2,9 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 19 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
+- **Báo cáo Word .docx 19 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
+- **8 ảnh giao diện** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
-Trang này có 8 ảnh chụp giao diện thật, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
 ## Phạm vi chức năng và lưu ý triển khai
 

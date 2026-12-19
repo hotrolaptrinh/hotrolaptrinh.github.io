@@ -86,7 +86,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["php", "laravel", "mysql"]
 published: true
-desc: "Source code đồ án quản lý trường mầm non PHP Laravel: thẻ lớp điểm danh 4 trạng thái, trẻ, giáo viên, phụ huynh, thực đơn, học phí tháng, đón trả, thông báo, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh thật."
+desc: "Source code đồ án quản lý trường mầm non PHP Laravel: thẻ lớp điểm danh 4 trạng thái, trẻ, giáo viên, phụ huynh, thực đơn, học phí tháng, đón trả, thông báo, kèm báo cáo Word 22 trang, slide 14 trang, 6 sơ đồ trắng đen và 8 ảnh giao diện."
 imageNote: "Ảnh chụp giao diện thật"
 testStatus: "Đã kiểm thử"
 keywords: ["trường mầm non", "điểm danh mầm non", "thẻ lớp", "học phí mầm non", "thực đơn mầm non", "đồ án Laravel", "PHP", "báo cáo Word", "ERD", "Use Case"]
@@ -105,11 +105,11 @@ documents:
     format: "Word (.docx)"
     pages: 22
     diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo. Nền trắng chữ đen."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành. Nền trắng chữ đen."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện thật và sơ đồ trắng đen của chương trình."
+    detail: "Dùng ảnh giao diện và sơ đồ trắng đen của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 6
@@ -129,16 +129,16 @@ faq:
   - q: "Có dùng MySQL được không?"
     a: "Có thể cấu hình MySQL qua DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện thật và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 22 trang và slide 14 trang nền trắng chữ đen dùng đúng chức năng, 8 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
-    a: "admin, giaovien và phuhuynh cùng mật khẩu demo123 theo vai trò quản trị, giáo viên và phụ huynh. "
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
 setup:
   - title: "Tạo project Laravel"
     description: "Tạo project Laravel 11 trở lên bằng Composer, chép app, routes, resources, database của gói vào và tách class theo hướng dẫn README."
   - title: "Cấu hình dữ liệu"
     description: "Cấu hình cơ sở dữ liệu, chạy php artisan migrate, nạp database/seed.sql, tạo tài khoản mẫu kèm role admin, giaovien, phuhuynh."
   - title: "Chạy chương trình"
-    description: "Chạy php artisan serve, đăng nhập admin / demo123 và mở ngày 19/12/2026 để xem thẻ lớp mẫu."
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
 changelog: ["v1.1: giao diện biểu tượng SVG không emoji, 8 ảnh giao diện, sinh lại báo cáo Word, slide và 6 sơ đồ nền trắng chữ đen"]
 require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên", "SQLite hoặc MySQL khi triển khai"]
 ---
@@ -162,7 +162,7 @@ Trường mầm non cần điểm danh nhanh từng lớp mỗi sáng, theo dõi
 - Gói gồm app, routes, resources, database và composer.json, đặt vào project Laravel mới, tách mỗi class trong Controllers.php và Models.php thành file riêng theo README
 - database/schema.sql và seed.sql gồm 8 bảng, kèm migration thêm cột role cho bảng users
 - Lệnh chạy sau khi cài: php artisan serve, mở ngày mẫu 19/12/2026 để xem đúng thẻ lớp mẫu
-- Tài khoản mẫu: admin, giaovien, phuhuynh cùng mật khẩu demo123 theo vai trò
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
@@ -192,10 +192,10 @@ Gói bàn giao có 6 sơ đồ PNG nền trắng chữ đen kèm nguồn Mermaid
 Gói zip khoảng 3,1 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 22 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục demo.
+- **Báo cáo Word .docx 22 trang** nền trắng chữ đen: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện có ảnh chú thích, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** nền trắng chữ đen dùng ảnh và sơ đồ thật.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện thật** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
+- **8 ảnh giao diện** kèm file chú thích, chụp từ chương trình đang chạy với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md, REPORT.md, TEST.md và file bàn giao.
 
 Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.

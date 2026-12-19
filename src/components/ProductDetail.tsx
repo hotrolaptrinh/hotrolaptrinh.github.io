@@ -82,7 +82,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
           <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-              {/* Cột ảnh: ảnh thật kèm chú thích từng màn hình */}
+              {/* Cột ảnh: ảnh giao diện kèm chú thích từng màn hình */}
               <div id="product-gallery" className="order-2 min-w-0 lg:order-1 scroll-mt-24 p-4 sm:p-6 lg:bg-slate-50/70 lg:p-8">
                 <div className="mb-3 flex flex-wrap gap-2" role="tablist" aria-label="Nhóm ảnh xem trước" onKeyDown={(e) => handleTabListKeyDown(e, (i) => selectGroup(groups[i].key))}>
                   {groups.map(({ key, label, icon: Icon, iconClass }) => {
@@ -104,7 +104,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 {activeGroup === 'video' && product.video ? (
                   <figure>
                     <div className="mb-2 flex items-center justify-between gap-3 text-sm">
-                      <span className="font-bold text-slate-800">Video demo thao tác thật</span>
+                      <span className="font-bold text-slate-800">Video giới thiệu thao tác</span>
                       <span className="font-semibold text-slate-500">{product.video.duration}</span>
                     </div>
                     <div className="overflow-hidden rounded-2xl border border-slate-300 bg-slate-950 shadow-inner">
@@ -226,7 +226,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       }}
                       className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-indigo-200 bg-indigo-50 px-4 py-4 text-lg font-bold text-indigo-800 transition hover:border-indigo-400 hover:bg-indigo-100"
                     >
-                      <PlayCircle size={22} aria-hidden="true" /> Xem video demo
+                      <PlayCircle size={22} aria-hidden="true" /> Xem video giới thiệu
                     </button>
                   ) : product.demo ? (
                     <a
@@ -423,7 +423,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
         ) : (
           <div className="rounded-2xl border border-dashed border-slate-300 bg-white px-6 py-10 text-center">
             <p className="mx-auto max-w-xl leading-7 text-slate-600">
-              Gian hàng đang hoàn thiện thêm sản phẩm theo chuẩn mới (kiểm thử thật, ảnh thật, tài liệu đầy đủ)
+              Gian hàng đang hoàn thiện thêm sản phẩm theo chuẩn mới (kiểm thử, ảnh giao diện, tài liệu đầy đủ)
               và sẽ mở dần tại đây. Chưa thấy đề tài phù hợp, bạn có thể nhắn nhu cầu qua Zalo hoặc xem dịch vụ sửa code.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">

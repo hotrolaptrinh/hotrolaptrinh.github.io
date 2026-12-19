@@ -24,11 +24,11 @@ export const TECH_PAGES: TechPage[] = [
     label: "Python",
     title: "Mua source code đồ án Python đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án Python đang mở bán: đã kiểm thử luồng chính, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Xem yêu cầu phiên bản Python, thư viện và dữ liệu mẫu trước khi mua.",
+      "Source code đồ án Python đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Xem yêu cầu phiên bản Python, thư viện và dữ liệu mẫu trước khi mua.",
     h1: "Source code đồ án Python đã kiểm thử",
     intro: [
       "Code Python ở đây chạy trực tiếp trên máy cá nhân, không cần thuê hosting hay dựng server database riêng: các bản đang bán dùng SQLite, dữ liệu nằm trong một file .db đi kèm gói bàn giao. Bạn cài Python, cài thư viện theo file requirements, mở chương trình và đăng nhập bằng tài khoản mẫu ghi trong hướng dẫn.",
-      "Điểm hay vướng nhất của đồ án Python không phải thuật toán mà là môi trường: sai phiên bản Python, thiếu thư viện, hoặc đường dẫn file dữ liệu bị cứng theo máy của người viết. Vì vậy mỗi trang chi tiết đều ghi trạng thái kiểm thử thật và ảnh chụp giao diện thật để bạn đối chiếu trước khi mua.",
+      "Điểm hay vướng nhất của đồ án Python không phải thuật toán mà là môi trường: sai phiên bản Python, thiếu thư viện, hoặc đường dẫn file dữ liệu bị cứng theo máy của người viết. Vì vậy mỗi trang chi tiết đều ghi trạng thái kiểm thử và ảnh chụp giao diện để bạn đối chiếu trước khi mua.",
     ],
     checks: [
       "Phiên bản Python yêu cầu (ví dụ 3.10 trở lên) và máy của bạn đã cài đúng chưa; lệnh python --version kiểm tra trong vài giây.",
@@ -57,7 +57,7 @@ export const TECH_PAGES: TechPage[] = [
     label: "PHP",
     title: "Mua source code đồ án PHP MySQL đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án PHP MySQL đang mở bán: Đã kiểm thử, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản PHP, cách import database trước khi mua.",
+      "Source code đồ án PHP MySQL đang mở bán: Đã kiểm thử, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản PHP, cách import database trước khi mua.",
     h1: "Source code đồ án PHP MySQL đã kiểm thử",
     intro: [
       "Đồ án PHP thường chạy trên XAMPP hoặc Laragon ở máy cá nhân, dữ liệu nằm trong MySQL/MariaDB và phải import file .sql trước lần chạy đầu. Nghe đơn giản nhưng đây cũng là chỗ sinh viên hay kẹt nhất: import lỗi do khác phiên bản MySQL, cấu hình kết nối còn giữ mật khẩu máy cũ, hoặc thư mục project đặt sai chỗ khiến đường dẫn vỡ.",
@@ -90,7 +90,7 @@ export const TECH_PAGES: TechPage[] = [
     label: "Java",
     title: "Mua source code đồ án Java Spring Boot đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án Java Spring Boot đang mở bán: đã kiểm thử luồng chính, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Kiểm tra JDK, Maven và database yêu cầu trước khi mua.",
+      "Source code đồ án Java Spring Boot đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra JDK, Maven và database yêu cầu trước khi mua.",
     h1: "Source code đồ án Java Spring Boot đã kiểm thử",
     intro: [
       "Đồ án Java Spring Boot chạy bằng JDK và công cụ build Maven hoặc Gradle. Lần build đầu tiên cần mạng để tải thư viện về máy; sau đó chương trình khởi động kèm server nhúng và mở trên localhost, không phải cài thêm Tomcat riêng như các đồ án Java web kiểu cũ.",
@@ -123,11 +123,11 @@ export const TECH_PAGES: TechPage[] = [
     label: "ASP.NET",
     title: "Mua source code đồ án ASP.NET C# đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án C# ASP.NET Core đang mở bán: đã kiểm thử luồng chính, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Kiểm tra .NET SDK và cách lưu dữ liệu trước khi mua.",
+      "Source code đồ án C# ASP.NET Core đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra .NET SDK và cách lưu dữ liệu trước khi mua.",
     h1: "Source code đồ án ASP.NET C# đã kiểm thử",
     intro: [
       "Đồ án ASP.NET Core viết bằng C#, chạy bằng .NET SDK và mở tốt nhất trong Visual Studio hoặc VS Code. Khác với ASP.NET kiểu cũ chỉ chạy trên Windows, ASP.NET Core chạy được cả trên macOS và Linux, nhưng phiên bản SDK vẫn phải khớp với phiên bản project yêu cầu.",
-      "Một điểm cần hỏi rõ khi mua code ASP.NET là dữ liệu lưu ở đâu: SQL Server, SQLite, hay chỉ lưu tạm trong bộ nhớ và mất khi tắt chương trình. Trang chi tiết của từng sản phẩm ghi trạng thái kiểm thử thật và giới hạn của bản code để bạn không mua nhầm kỳ vọng.",
+      "Một điểm cần hỏi rõ khi mua code ASP.NET là dữ liệu lưu ở đâu: SQL Server, SQLite, hay chỉ lưu tạm trong bộ nhớ và mất khi tắt chương trình. Trang chi tiết của từng sản phẩm ghi trạng thái kiểm thử và giới hạn của bản code để bạn không mua nhầm kỳ vọng.",
     ],
     checks: [
       "Phiên bản .NET SDK yêu cầu; kiểm tra bằng lệnh dotnet --list-sdks trên máy của bạn.",
@@ -156,11 +156,11 @@ export const TECH_PAGES: TechPage[] = [
     label: "Node.js",
     title: "Mua source code đồ án Node.js đã kiểm thử kèm báo cáo | Hỗ Trợ Lập Trình",
     description:
-      "Source code đồ án Node.js đang mở bán: đã kiểm thử luồng chính, ảnh giao diện thật, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản Node, lệnh npm và dữ liệu mẫu trước khi mua.",
+      "Source code đồ án Node.js đang mở bán: đã kiểm thử luồng chính, ảnh giao diện, kèm báo cáo Word, slide và sơ đồ. Kiểm tra phiên bản Node, lệnh npm và dữ liệu mẫu trước khi mua.",
     h1: "Source code đồ án Node.js đã kiểm thử",
     intro: [
       "Đồ án Node.js chạy bằng Node và npm: cài thư viện theo package.json, chạy lệnh khởi động ghi trong hướng dẫn, rồi mở localhost trên trình duyệt. Không cần XAMPP hay server riêng, nhưng phiên bản Node lệch nhau vẫn có thể làm lệnh cài thư viện báo lỗi.",
-      "Khi mua code Node.js, hãy hỏi rõ dữ liệu lưu ở đâu: file JSON, SQLite, hay database cài riêng như MySQL/MongoDB. Bản đang mở bán ghi trạng thái kiểm thử thật và ảnh giao diện thật ở trang chi tiết để bạn đối chiếu trước khi quyết định.",
+      "Khi mua code Node.js, hãy hỏi rõ dữ liệu lưu ở đâu: file JSON, SQLite, hay database cài riêng như MySQL/MongoDB. Bản đang mở bán ghi trạng thái kiểm thử và ảnh giao diện ở trang chi tiết để bạn đối chiếu trước khi quyết định.",
     ],
     checks: [
       "Phiên bản Node.js yêu cầu; kiểm tra bằng lệnh node --version trên máy của bạn.",
