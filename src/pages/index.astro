@@ -15,11 +15,35 @@ const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0
 const title = "Mua source code đồ án có báo cáo Word, slide, video demo | Hỗ Trợ Lập Trình";
 const description = `Mua source code đồ án trọn bộ: code đã kiểm thử, database và dữ liệu mẫu, báo cáo Word, slide, sơ đồ, video demo, giá từ ${formatPrice(minPrice)}. Code vibe code AI đang lỗi? Chẩn đoán 25.000đ cho 5 khách đầu tiên.`;
 
-// FAQPage schema khớp đúng 3 câu hỏi/đáp án đang hiển thị ở phần FAQ
+// FAQPage schema khớp đúng các câu hỏi/đáp án đang hiển thị ở phần FAQ
 // trang chủ trong Marketplace.tsx; sửa nội dung hiển thị thì sửa cả ở đây.
 const homeFaq = {
   "@type": "FAQPage",
   mainEntity: [
+    {
+      "@type": "Question",
+      name: "Mua source code đồ án có báo cáo Word và slide ở đâu?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Tại Hỗ Trợ Lập Trình, mỗi source code đang bán đều kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt, ghi rõ số trang và tài liệu ở trang chi tiết.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Source code đồ án tại đây giá bao nhiêu, gồm những gì?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Giá từng sản phẩm ghi rõ trên trang danh sách và trang chi tiết. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, dữ liệu mẫu, báo cáo Word, slide, sơ đồ, ảnh giao diện và hướng dẫn cài đặt.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Có source code theo công nghệ nào?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Có Python, PHP, Laravel, Java Spring Boot, ASP.NET, C# WinForms và Node.js; bạn lọc theo công nghệ, đề tài hoặc mức giá ngay trên trang danh sách.",
+      },
+    },
     {
       "@type": "Question",
       name: "Chưa thấy đề tài phù hợp thì sao?",

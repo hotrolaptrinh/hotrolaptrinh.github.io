@@ -345,7 +345,9 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   : 'Tất cả source code đang bán'}
               </h1>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-indigo-100 sm:text-base">
-                Mỗi sản phẩm kèm ảnh giao diện, video giới thiệu và tài liệu bàn giao chi tiết.
+                Hỗ Trợ Lập Trình bán {products.length} source code đồ án đã kiểm thử
+                {products.length ? `, giá từ ${Math.min(...products.map((p) => p.price)).toLocaleString('vi-VN')}đ` : ''},
+                mỗi sản phẩm kèm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide, sơ đồ, ảnh giao diện và hướng dẫn cài đặt.
               </p>
             </div>
             <ul className="hidden gap-2.5 text-sm font-semibold text-indigo-50 lg:grid" aria-label="Điểm nổi bật">
@@ -639,6 +641,18 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   </div>
                   <div className="space-y-3">
                     {[
+                      [
+                        'Mua source code đồ án có báo cáo Word và slide ở đâu?',
+                        'Tại Hỗ Trợ Lập Trình, mỗi source code đang bán đều kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt, ghi rõ số trang và tài liệu ở trang chi tiết.',
+                      ],
+                      [
+                        'Source code đồ án tại đây giá bao nhiêu, gồm những gì?',
+                        'Giá từng sản phẩm ghi rõ trên trang danh sách và trang chi tiết. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, dữ liệu mẫu, báo cáo Word, slide, sơ đồ, ảnh giao diện và hướng dẫn cài đặt.',
+                      ],
+                      [
+                        'Có source code theo công nghệ nào?',
+                        'Có Python, PHP, Laravel, Java Spring Boot, ASP.NET, C# WinForms và Node.js; bạn lọc theo công nghệ, đề tài hoặc mức giá ngay trên trang danh sách.',
+                      ],
                       [
                         'Chưa thấy đề tài phù hợp thì sao?',
                         'Hãy nhắn nhu cầu qua Zalo để được tư vấn đề tài gần nhất hoặc hướng xử lý phù hợp.',

@@ -5,7 +5,7 @@ import Navbar from "../../components/Navbar.tsx";
 import Footer from "../../components/Footer.tsx";
 import { SITE_URL } from "../../consts";
 import { getPublishedProducts } from "../../lib/catalog";
-import { formatPrice, slimProduct } from "../../lib/products";
+import { documentLabel, formatPrice, slimProduct } from "../../lib/products";
 
 // Chỉ sản phẩm published (đạt chuẩn) mới vào danh sách, tìm kiếm và schema.
 const products = await getPublishedProducts();
@@ -26,6 +26,35 @@ const itemList = {
     url: `${SITE_URL}/products/${product.id}/`,
   })),
 };
+const productsFaq = {
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Source code quản lý theo đề tài và công nghệ giá bao nhiêu?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: `Các source code đang bán có giá từ ${formatPrice(minPrice)}, giá cụ thể của từng đề tài và công nghệ được ghi trong bảng so sánh và trang chi tiết của sản phẩm.`,
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Mua source code đồ án tại Hỗ Trợ Lập Trình gồm những gì?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Gói bàn giao gồm mã nguồn đã kiểm thử, cơ sở dữ liệu, dữ liệu mẫu, báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Có hỗ trợ cài đặt sau khi mua source code không?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Có hướng dẫn cài đặt kèm gói và hỗ trợ qua Zalo khi bạn cài theo hướng dẫn mà chương trình chưa chạy; phạm vi hỗ trợ được xác nhận trước khi thanh toán.",
+      },
+    },
+  ],
+};
 const breadcrumb = {
   "@type": "BreadcrumbList",
   itemListElement: [
@@ -35,11 +64,57 @@ const breadcrumb = {
 };
 ---
 
-<Base title={title} description={description} canonical={`${SITE_URL}/products/`} extraJsonLd={[itemList, breadcrumb]}>
+<Base title={title} description={description} canonical={`${SITE_URL}/products/`} extraJsonLd={[itemList, breadcrumb, productsFaq]}>
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:idle />
         <main>
             <Marketplace client:load products={products.map(slimProduct)} variant="products" />
+            <section class="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:px-8" aria-labelledby="bang-so-sanh">
+                <h2 id="bang-so-sanh" class="text-2xl font-extrabold tracking-tight text-slate-950">
+                    Bảng so sánh source code đồ án đang bán
+                </h2>
+                <p class="mt-2 max-w-3xl leading-7 text-slate-600">
+                    {products.length} source code đã kiểm thử, giá từ {formatPrice(minPrice)}. Mỗi sản phẩm kèm mã nguồn,
+                    cơ sở dữ liệu, dữ liệu mẫu, báo cáo Word, slide, sơ đồ, ảnh giao diện và hướng dẫn cài đặt.
+                </p>
+                <div class="mt-5 overflow-x-auto rounded-2xl border border-slate-200 bg-white shadow-sm">
+                    <table class="min-w-full text-left text-sm">
+                        <thead class="bg-slate-50 text-slate-700">
+                            <tr>
+                                <th scope="col" class="px-4 py-3 font-extrabold">Đề tài</th>
+                                <th scope="col" class="px-4 py-3 font-extrabold">Công nghệ</th>
+                                <th scope="col" class="px-4 py-3 font-extrabold">Giá</th>
+                                <th scope="col" class="px-4 py-3 font-extrabold">Tài liệu kèm theo</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            {products.map((product) => (
+                                <tr class="hover:bg-indigo-50/50">
+                                    <td class="px-4 py-3">
+                                        <a href={`/products/${product.id}/`} class="font-bold text-indigo-700 hover:underline">
+                                            {product.code} - {product.title}
+                                        </a>
+                                    </td>
+                                    <td class="px-4 py-3 text-slate-600">{product.techStack.join(", ")}</td>
+                                    <td class="whitespace-nowrap px-4 py-3 font-bold text-slate-900">{formatPrice(product.price)}</td>
+                                    <td class="px-4 py-3 text-slate-600">{documentLabel(product)}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+                <h2 class="mt-10 text-2xl font-extrabold tracking-tight text-slate-950">
+                    Câu hỏi thường gặp khi mua source code đồ án
+                </h2>
+                <div class="mt-4 space-y-3">
+                    {productsFaq.mainEntity.map((item) => (
+                        <details class="rounded-2xl border border-slate-200 bg-white px-5 py-4 shadow-sm">
+                            <summary class="cursor-pointer font-extrabold text-slate-950">{item.name}</summary>
+                            <p class="mt-2 leading-7 text-slate-600">{item.acceptedAnswer.text}</p>
+                        </details>
+                    ))}
+                </div>
+            </section>
         </main>
         <Footer />
     </div>
