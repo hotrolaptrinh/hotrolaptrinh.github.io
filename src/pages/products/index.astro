@@ -10,10 +10,9 @@ import { documentLabel, formatPrice, slimProduct } from "../../lib/products";
 // Chỉ sản phẩm published (đạt chuẩn) mới vào danh sách, tìm kiếm và schema.
 const products = await getPublishedProducts();
 const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0;
-const techList = [...new Set(products.flatMap((p) => p.techStack))].join(", ");
 
 const title = "Source code đồ án có báo cáo Word, slide, video demo đang bán | Hỗ Trợ Lập Trình";
-const description = `Danh sách source code đồ án trọn bộ đã kiểm thử: kèm database, dữ liệu mẫu, báo cáo Word, slide, sơ đồ và video demo, giá từ ${formatPrice(minPrice)}${techList ? `, công nghệ ${techList}` : ""}. Lọc theo công nghệ, giá và tài liệu kèm theo.`;
+const description = `Danh sách source code đồ án đã kiểm thử kèm database, báo cáo Word, slide, sơ đồ và video demo, giá từ ${formatPrice(minPrice)}. Lọc theo công nghệ, giá và tài liệu.`;
 
 const itemList = {
   "@type": "ItemList",

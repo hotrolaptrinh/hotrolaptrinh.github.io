@@ -1,0 +1,48 @@
+import { SITE_URL } from "../consts";
+import { getPublishedProjects } from "../lib/catalog";
+import { TECH_PAGES } from "../lib/techPages";
+
+// Sitemap urlset trực tiếp để nộp Google Search Console, sinh từ cùng nguồn
+// dữ liệu với trang thật: sản phẩm ẩn và trang chuyển hướng URL cũ không
+// xuất hiện, /thong-ke/ là trang nội bộ noindex nên cũng không có mặt.
+const STATIC_PATHS = [
+  "/",
+  "/bao-cao-do-an-cntt-gom-nhung-gi/",
+  "/cau-hoi-phan-bien-do-an-cntt/",
+  "/chon-de-tai-do-an-lap-trinh/",
+  "/chuan-bi-bao-ve-do-an-lap-trinh/",
+  "/code-do-an-theo-cong-nghe/",
+  "/code-do-an/",
+  "/de-tai-do-an-cntt-de-lam/",
+  "/dich-vu-sua-code/",
+  "/dieu-khoan-su-dung/",
+  "/do-an-cntt/",
+  "/huong-dan-mua-source-code-do-an/",
+  "/products/",
+];
+
+function priorityOf(path: string): string {
+  if (path === "/") return "1.0";
+  if (path === "/products/" || path === "/dich-vu-sua-code/") return "0.9";
+  if (path.startsWith("/products/")) return "0.85";
+  return "0.8";
+}
+
+export async function GET() {
+  const projects = await getPublishedProjects();
+  const paths = [
+    ...STATIC_PATHS,
+    ...projects.map((project) => `/products/${project.slug}/`),
+    ...TECH_PAGES.map((tech) => `/source-code/${tech.slug}/`),
+  ].sort();
+  const urls = paths
+    .map(
+      (path) =>
+        `  <url><loc>${SITE_URL}${path}</loc><changefreq>weekly</changefreq><priority>${priorityOf(path)}</priority></url>`,
+    )
+    .join("\n");
+  const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+  return new Response(body, {
+    headers: { "Content-Type": "application/xml; charset=utf-8" },
+  });
+}

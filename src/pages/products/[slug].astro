@@ -36,6 +36,30 @@ const related = (await getPublishedProducts())
     .map(slimProduct);
 
 const code = product.code;
+// Title ngắn cho kết quả tìm kiếm: đề tài + công nghệ chính + giá, khoảng
+// 55-70 ký tự thay vì title đầy đủ kèm mã và tên thương hiệu dài hơn 100.
+const SEO_TITLES: Record<string, string> = {
+    W00003: "Code đồ án quản lý bãi giữ xe thẻ tháng Python",
+    W00004: "Code đồ án quản lý phòng khám thú y Node.js",
+    W00005: "Code đồ án quản lý xưởng may gia công PHP",
+    W00006: "Code đồ án quản lý trang trại thủy sản Java",
+    W00007: "Code đồ án quản lý cho thuê thiết bị sự kiện ASP.NET",
+    W00008: "Code đồ án quản lý kho lạnh thực phẩm Node.js",
+    W00009: "Code đồ án quản lý vệ sinh công nghiệp Python",
+    W00010: "Code đồ án quản lý trung tâm đào tạo lái xe Laravel",
+    W00012: "Code đồ án quản lý bán vé xe khách WinForms",
+    W00013: "Code đồ án quản lý nông trại rau sạch Python",
+    W00014: "Code đồ án quản lý xưởng in ấn Node.js",
+    W00015: "Code đồ án quản lý chăm sóc người cao tuổi PHP",
+    W00017: "Code đồ án quản lý studio chụp ảnh ASP.NET",
+    W00018: "Code đồ án quản lý phòng lab xét nghiệm Python",
+    W00019: "Code đồ án quản lý vận chuyển hàng hóa Node.js",
+    W00020: "Code đồ án quản lý trường mầm non Laravel",
+    W00022: "Code đồ án quản lý sửa chữa điện lạnh WinForms",
+};
+const seoTitle = SEO_TITLES[code]
+    ? `${SEO_TITLES[code]} kèm báo cáo | ${formatPrice(product.price)}`
+    : product.title;
 const rawDescription = product.desc || "Source code kèm hướng dẫn cài đặt, ghi rõ trạng thái kiểm thử.";
 const normalizedDescription = rawDescription.replace(/\s+/g, " ").trim();
 // Meta description tối đa khoảng 170 ký tự, cắt ở ranh giới từ/dấu phẩy
@@ -117,7 +141,7 @@ const faqJsonLd = product.faq.length
 ---
 
 <Base
-    title={`${product.title} (${code}) giá ${formatPrice(product.price)} | Hỗ Trợ Lập Trình`}
+    title={seoTitle}
     description={seoDescription}
     canonical={canonicalUrl}
     ogImage={isPlaceholderImage ? `${SITE_URL}/img/ui/W00003-1.webp` : product.image}

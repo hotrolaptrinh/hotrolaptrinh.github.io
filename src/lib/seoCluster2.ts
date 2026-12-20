@@ -101,7 +101,7 @@ export const BAO_CAO: SeoArticle = {
   title: "Báo cáo đồ án CNTT gồm những phần nào? Cấu trúc chuẩn và cách viết",
   h1: "Báo cáo đồ án CNTT gồm những phần nào?",
   description:
-    "Cấu trúc báo cáo đồ án CNTT chuẩn: tổng quan, phân tích yêu cầu, thiết kế hệ thống và cơ sở dữ liệu, cài đặt, kiểm thử, kết luận; cách viết để báo cáo khớp với chương trình và slide bảo vệ.",
+    "Cấu trúc báo cáo đồ án CNTT chuẩn: tổng quan, phân tích yêu cầu, thiết kế hệ thống và cơ sở dữ liệu, cài đặt, kiểm thử và kết luận, khớp code và slide.",
   intro:
     "Báo cáo đồ án CNTT thường gồm bìa, mục lục, chương tổng quan, phân tích yêu cầu, thiết kế hệ thống và cơ sở dữ liệu, cài đặt chương trình, kiểm thử và kết luận, kèm sơ đồ Use Case, ERD, Activity, Sequence và ảnh giao diện. Bài này giải thích vai trò từng phần, thứ tự viết hiệu quả và cách đối chiếu báo cáo với code để tránh lệch nội dung khi bảo vệ.",
   sections: [

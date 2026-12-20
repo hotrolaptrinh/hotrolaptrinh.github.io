@@ -29,7 +29,7 @@ export const CODE_DO_AN: SeoArticle = {
   title: "Code đồ án trọn bộ có báo cáo Word, slide và hướng dẫn cài đặt",
   h1: "Code đồ án: chọn source code trọn bộ thế nào cho đúng đề tài?",
   description:
-    "Tổng hợp code đồ án đang bán kèm báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt, phân theo đề tài quản lý và công nghệ Python, PHP, Java, ASP.NET, Node.js, kèm tiêu chí chọn code không trùng đề tài.",
+    "Tổng hợp code đồ án đang bán kèm báo cáo Word, slide, sơ đồ và hướng dẫn cài đặt, phân theo đề tài và công nghệ Python, PHP, Java, ASP.NET, Node.js.",
   intro:
     "Code đồ án tốt không chỉ là mã nguồn chạy được: bạn còn cần báo cáo Word khớp với chương trình, slide để bảo vệ, sơ đồ thiết kế, dữ liệu mẫu và hướng dẫn cài đặt rõ ràng. Trang này tổng hợp các bộ code đồ án trọn bộ đang mở bán tại Hỗ Trợ Lập Trình, cách chọn theo đề tài và công nghệ, và những điểm cần kiểm tra trước khi mua để tránh trùng đề tài với bạn cùng lớp.",
   sections: [
