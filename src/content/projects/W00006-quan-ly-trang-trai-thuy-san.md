@@ -128,7 +128,7 @@ faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần JDK 17 trở lên và Maven, dữ liệu mẫu nạp sẵn trong bộ nhớ. Lần build đầu cần mạng để Maven tải thư viện Spring Boot từ Maven Central. Schema và seed SQL đi kèm để chuyển sang database thật khi cần."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ngưỡng cảnh báo, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ngưỡng cảnh báo, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được ngưỡng cảnh báo và dữ liệu mẫu không?"

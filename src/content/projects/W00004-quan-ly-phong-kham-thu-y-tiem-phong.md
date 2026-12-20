@@ -134,7 +134,7 @@ faq:
   - q: "Máy chưa cài MySQL, XAMPP hay thư viện Node nào có chạy được không?"
     a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, chương trình không chạy SQLite trực tiếp."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
@@ -156,7 +156,7 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 
 # Source code quản lý phòng khám thú y lịch tiêm phòng Node.js kèm báo cáo Word
 
-Phòng khám thú y nhỏ thường quản lý lịch khám bằng sổ hoặc bảng tính rời rạc, nên dễ trùng giờ của cùng một bác sĩ, quên nhắc chủ nuôi đưa thú cưng đi tiêm nhắc và không biết vắc xin còn bao nhiêu liều. Phần mềm này gom ba việc đó vào một giao diện web dễ dùng tại quầy: lịch tuần 7 ngày cho lịch khám, tiêm phòng và tái khám; hồ sơ thú cưng gắn với chủ nuôi; tồn kho vắc xin gắn với lịch sử tiêm và danh sách nhắc tiêm đến hạn trong 30 ngày. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để xem và demo ngay.
+Phòng khám thú y nhỏ thường quản lý lịch khám bằng sổ hoặc bảng tính rời rạc, nên dễ trùng giờ của cùng một bác sĩ, quên nhắc chủ nuôi đưa thú cưng đi tiêm nhắc và không biết vắc xin còn bao nhiêu liều. Phần mềm này gom ba việc đó vào một giao diện web dễ dùng tại quầy: lịch tuần 7 ngày cho lịch khám, tiêm phòng và tái khám; hồ sơ thú cưng gắn với chủ nuôi; tồn kho vắc xin gắn với lịch sử tiêm và danh sách nhắc tiêm đến hạn trong 30 ngày. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để sử dụng ngay.
 
 ## Chức năng theo vai trò
 

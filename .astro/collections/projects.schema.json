@@ -1,0 +1,242 @@
+{
+  "$ref": "#/definitions/projects",
+  "definitions": {
+    "projects": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "date": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "integer",
+              "format": "unix-time"
+            }
+          ]
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "web",
+            "app",
+            "script",
+            "khac"
+          ]
+        },
+        "price": {
+          "type": "number"
+        },
+        "sale": {
+          "type": "number"
+        },
+        "thumbnail": {
+          "type": "string"
+        },
+        "published": {
+          "type": "boolean",
+          "default": false
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "desc": {
+          "type": "string"
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "imageCaptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "gallery": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "src": {
+                "type": "string"
+              },
+              "caption": {
+                "type": "string"
+              },
+              "group": {
+                "type": "string",
+                "enum": [
+                  "ui",
+                  "word",
+                  "slide",
+                  "diagram"
+                ]
+              },
+              "label": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "src",
+              "caption",
+              "group"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "demo": {
+          "type": "string"
+        },
+        "video": {
+          "type": "object",
+          "properties": {
+            "src": {
+              "type": "string"
+            },
+            "poster": {
+              "type": "string"
+            },
+            "duration": {
+              "type": "string"
+            },
+            "durationSeconds": {
+              "type": "number"
+            },
+            "caption": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "src",
+            "poster",
+            "duration",
+            "durationSeconds",
+            "caption"
+          ],
+          "additionalProperties": false
+        },
+        "setup": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "description": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "title",
+              "description"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "changelog": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "require": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "testStatus": {
+          "type": "string"
+        },
+        "imageNote": {
+          "type": "string"
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "format": {
+                "type": "string"
+              },
+              "detail": {
+                "type": "string"
+              },
+              "pages": {
+                "type": "number"
+              },
+              "slides": {
+                "type": "number"
+              },
+              "diagrams": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "label"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "faq": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "q": {
+                "type": "string"
+              },
+              "a": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "q",
+              "a"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "title",
+        "date"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

@@ -134,7 +134,7 @@ faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 28 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, đơn giá, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 28 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, đơn giá, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được đơn giá, tên khu và số ô không?"
@@ -156,7 +156,7 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 
 # Source code quản lý bãi giữ xe thẻ tháng Python SQLite kèm báo cáo Word
 
-Bãi giữ xe nhỏ và vừa thường quản lý thẻ tháng bằng sổ hoặc bảng tính rời rạc, nên nhân viên khó biết ô nào trống, thẻ nào sắp hết hạn, xe nào đang trong bãi và doanh thu tháng là bao nhiêu. Phần mềm này đưa toàn bộ việc đó lên một giao diện web dễ dùng tại quầy trực: sơ đồ lưới ô xe theo khu A xe máy, B ô tô, C xe đạp điện; quản lý thẻ tháng từ đăng ký, sửa thông tin, gia hạn đến hết hạn; ghi lượt xe vào/ra cho cả khách thẻ tháng và khách vãng lai; tự tính phí theo giờ và phí quá hạn; đồng thời báo cáo doanh thu theo tháng và loại phiếu thu. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để xem và demo ngay.
+Bãi giữ xe nhỏ và vừa thường quản lý thẻ tháng bằng sổ hoặc bảng tính rời rạc, nên nhân viên khó biết ô nào trống, thẻ nào sắp hết hạn, xe nào đang trong bãi và doanh thu tháng là bao nhiêu. Phần mềm này đưa toàn bộ việc đó lên một giao diện web dễ dùng tại quầy trực: sơ đồ lưới ô xe theo khu A xe máy, B ô tô, C xe đạp điện; quản lý thẻ tháng từ đăng ký, sửa thông tin, gia hạn đến hết hạn; ghi lượt xe vào/ra cho cả khách thẻ tháng và khách vãng lai; tự tính phí theo giờ và phí quá hạn; đồng thời báo cáo doanh thu theo tháng và loại phiếu thu. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để sử dụng ngay.
 
 ## Chức năng theo vai trò
 
@@ -206,7 +206,7 @@ Chương trình dùng 6 bảng SQLite:
 | entries | Lượt xe vào/ra, giờ vào, giờ ra, phí |
 | payments | Phiếu thu thẻ tháng, gia hạn, lượt vào ra |
 
-Dữ liệu mẫu gồm 36 ô, 10 thẻ tháng, 10 xe đang trong bãi, 1 thẻ hết hạn và doanh thu mẫu 4.550.000đ. Ngày tháng của dữ liệu mẫu tính theo ngày chạy nên mở ngày nào cũng thấy đủ trạng thái.
+Dữ liệu mẫu gồm 36 ô, 10 thẻ tháng, 7 xe đang trong bãi, 2 thẻ hết hạn và doanh thu đã thu 8.910.000đ. Ngày tháng của dữ liệu mẫu tính theo ngày chạy nên mở ngày nào cũng thấy đủ trạng thái.
 
 ## Sơ đồ thiết kế trong gói
 
