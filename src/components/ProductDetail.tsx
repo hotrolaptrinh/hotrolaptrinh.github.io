@@ -4,7 +4,7 @@ import {
   ArrowLeft, BookOpen, CheckCircle2, ChevronDown, Code2, Database, Download, FileText, PackageCheck, ShieldCheck, Workflow,
   ChevronLeft, ChevronRight, FileText as FileTextIcon, Images, Maximize, Monitor, PlayCircle, Presentation, Shapes, View, Wrench, X,
 } from 'lucide-react';
-import Markdown from 'react-markdown';
+import RichMarkdown from './RichMarkdown';
 import ContactModal from './ContactModal';
 import IconBadge from './IconBadge';
 import { ArrowRight } from 'lucide-react';
@@ -92,17 +92,21 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
   return (
     <>
-      <div className="min-h-screen bg-[#f6f8f7] pb-12 pt-24 md:pt-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <nav aria-label="Breadcrumb" className="mb-5 flex flex-wrap items-center gap-2 text-sm text-slate-500">
-            <a href="/" className="hover:text-indigo-700">Trang chủ</a>
-            <span aria-hidden="true">/</span>
-            <a href="/products/" className="inline-flex items-center hover:text-indigo-700">
-              <ArrowLeft size={16} className="mr-1" aria-hidden="true" /> Source code
-            </a>
-            <span aria-hidden="true">/</span>
-            <span aria-current="page" className="font-semibold text-slate-700">{product.code}</span>
-          </nav>
+      <div className="min-h-screen bg-[#f6f8f7] pb-12">
+        <div className="photo-band-code pattern-dots-light">
+          <div className="mx-auto max-w-7xl px-4 pb-6 pt-24 sm:px-6 md:pt-28 lg:px-8">
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-indigo-100">
+              <a href="/" className="hover:text-white">Trang chủ</a>
+              <span aria-hidden="true">/</span>
+              <a href="/products/" className="inline-flex items-center hover:text-white">
+                <ArrowLeft size={16} className="mr-1" aria-hidden="true" /> Source code
+              </a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page" className="font-semibold text-white">{product.code}</span>
+            </nav>
+          </div>
+        </div>
+        <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6 lg:px-8">
 
           <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
             <div className="flex flex-col lg:grid lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
@@ -361,7 +365,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
               <div role="tabpanel" id="info-panel" aria-labelledby={`info-tab-${activeTab}`} className="min-h-[300px] bg-white p-5 sm:p-8">
                 {activeTab === 'desc' && (
                   <div id="desc" className="max-w-4xl">
-                    <Markdown>{product.description}</Markdown>
+                    <RichMarkdown>{product.description}</RichMarkdown>
                   </div>
                 )}
 
@@ -386,7 +390,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                           </span>
                           <h3 className="mb-1 font-bold text-slate-900">{step.title}</h3>
                           <div className="leading-7 text-slate-600">
-                            <Markdown>{step.description}</Markdown>
+                            <RichMarkdown>{step.description}</RichMarkdown>
                           </div>
                         </li>
                       ))}
@@ -398,7 +402,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                   <ul className="max-w-4xl space-y-3">
                     {product.changelog.map((entry) => (
                       <li key={entry} className="rounded-xl bg-slate-50 px-4 py-3 leading-6 text-slate-700">
-                        <Markdown>{entry}</Markdown>
+                        <RichMarkdown>{entry}</RichMarkdown>
                       </li>
                     ))}
                   </ul>

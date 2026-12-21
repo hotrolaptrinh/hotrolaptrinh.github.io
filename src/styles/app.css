@@ -170,3 +170,53 @@ main article h2::before {
   mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent);
 }
 .chip-scroll::-webkit-scrollbar { display: none; }
+
+/* Bảng Markdown (GFM/HTML nhúng): khung cuộn ngang + hàng xen kẽ dễ đọc */
+.md-table-wrap {
+  overflow-x: auto;
+  margin: 1rem 0;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+  -webkit-overflow-scrolling: touch;
+}
+.md-table-wrap:focus-visible { outline: 3px solid rgb(99 102 241 / 0.45); outline-offset: 2px; }
+#desc .md-table-wrap table { margin: 0; min-width: 560px; }
+#desc tbody tr:nth-child(even) { background: #f8fafc; }
+#desc th { font-weight: 800; white-space: nowrap; }
+#desc td, #desc th { vertical-align: top; }
+
+/* Ảnh nền chủ đề (Unsplash, xem docs/photo-credits.md) phủ gradient thương hiệu:
+   indigo đậm phía chữ, nhạt dần phía ảnh để vẫn đọc rõ mà thấy được ảnh. */
+.photo-hero-code,
+.photo-hero-workspace,
+.photo-hero-webdev {
+  background-color: #4338ca;
+  background-size: cover;
+  background-position: center right;
+}
+.photo-hero-code {
+  background-image:
+    linear-gradient(100deg, rgb(49 46 129 / 0.96) 0%, rgb(79 70 229 / 0.92) 45%, rgb(79 70 229 / 0.68) 100%),
+    url("/img/bg/code-screen.webp");
+}
+.photo-hero-workspace {
+  background-image:
+    linear-gradient(100deg, rgb(49 46 129 / 0.96) 0%, rgb(79 70 229 / 0.92) 45%, rgb(79 70 229 / 0.66) 100%),
+    url("/img/bg/workspace.webp");
+}
+.photo-hero-webdev {
+  background-color: #0f172a;
+  background-image:
+    linear-gradient(100deg, rgb(15 23 42 / 0.97) 0%, rgb(30 27 75 / 0.93) 50%, rgb(49 46 129 / 0.72) 100%),
+    url("/img/bg/web-dev.webp");
+}
+/* Dải ảnh mỏng đầu trang chi tiết sản phẩm */
+.photo-band-code {
+  background-color: #4338ca;
+  background-image:
+    linear-gradient(100deg, rgb(49 46 129 / 0.95) 0%, rgb(79 70 229 / 0.88) 55%, rgb(79 70 229 / 0.62) 100%),
+    url("/img/bg/code-screen.webp");
+  background-size: cover;
+  background-position: center right;
+}

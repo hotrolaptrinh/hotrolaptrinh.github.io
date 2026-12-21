@@ -10,7 +10,7 @@ const painPoints: { icon: typeof Bug; tone: IconTone; text: string }[] = [
 ];
 
 const VibeCodeService: React.FC = () => (
-  <section className="pattern-grid-light relative overflow-hidden bg-slate-900 py-12 text-white md:py-14">
+  <section className="photo-hero-webdev pattern-grid-light relative overflow-hidden py-12 text-white md:py-14">
     <div className="mx-auto grid max-w-7xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
       <div>
         <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-400/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-cyan-300">

@@ -326,7 +326,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   return (
     <section aria-label={variant === 'home' ? 'Sàn source code' : 'Danh sách source code'}>
       {/* Masthead thấp: một ô tìm kiếm chính, sản phẩm ngay bên dưới */}
-      <div className="pattern-dots-light relative overflow-hidden bg-[#4f46e5]">
+      <div className="photo-hero-code pattern-dots-light relative overflow-hidden">
         <div aria-hidden="true" className="pointer-events-none absolute -right-24 -top-32 h-80 w-80 rounded-full border-[28px] border-white/10" />
         <div aria-hidden="true" className="pointer-events-none absolute -bottom-40 left-1/3 h-72 w-72 rounded-full bg-cyan-400/15 blur-2xl" />
         <div className="relative mx-auto max-w-7xl px-4 pb-5 pt-20 sm:px-6 sm:pb-6 lg:px-8">
