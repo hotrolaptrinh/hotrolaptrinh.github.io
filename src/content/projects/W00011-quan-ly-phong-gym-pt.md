@@ -84,7 +84,7 @@ features:
 documents:
   - label: "Mã nguồn"
     format: "Source code trong gói zip"
-    detail: "Code đã qua kiểm thử, không có lỗi."
+    detail: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 26
@@ -115,7 +115,7 @@ faq:
   - q: "Tài khoản đăng nhập là gì?"
     a: "Tài khoản theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
-    a: "Code đã qua kiểm thử, không có lỗi."
+    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài JDK 17 và Maven"
     description: "Chuẩn bị JDK 17 trở lên và Maven để tải thư viện Spring Boot."
@@ -152,11 +152,14 @@ Phòng gym nhỏ thường phải theo dõi cùng lúc gói tập, ngày hết h
 
 Thiết kế dữ liệu gồm 3 bảng:
 
-| Bảng | Nội dung |
-|---|---|
-| member | Hội viên, gói tập, huấn luyện viên, ngày bắt đầu, ngày hết hạn, số tiền đã thu, trạng thái |
-| training_session | Buổi PT, hội viên, huấn luyện viên, thời gian bắt đầu, thời gian kết thúc, trạng thái, ghi chú |
-| body_metric | Chỉ số cơ thể theo mốc đo: cân nặng, phần trăm mỡ, khối lượng cơ |
+<table>
+<thead><tr><th>Bảng</th><th>Nội dung</th></tr></thead>
+<tbody>
+<tr><td>member</td><td>Hội viên, gói tập, huấn luyện viên, ngày bắt đầu, ngày hết hạn, số tiền đã thu, trạng thái</td></tr>
+<tr><td>training_session</td><td>Buổi PT, hội viên, huấn luyện viên, thời gian bắt đầu, thời gian kết thúc, trạng thái, ghi chú</td></tr>
+<tr><td>body_metric</td><td>Chỉ số cơ thể theo mốc đo: cân nặng, phần trăm mỡ, khối lượng cơ</td></tr>
+</tbody>
+</table>
 
 ## Sơ đồ thiết kế trong gói
 
@@ -185,7 +188,7 @@ Gói zip khoảng 2,9 MB gồm:
 
 ## Kiểm thử
 
-Code đã qua kiểm thử, không có lỗi.
+Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
 ## Hỗ trợ và bàn giao
 
