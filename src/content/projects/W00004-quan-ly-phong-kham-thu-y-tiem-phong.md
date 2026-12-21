@@ -8,9 +8,9 @@ thumbnail: "/img/w00004-v4/01-lich-tuan.webp"
 video:
   src: "/video/W00004-demo-phong-kham-thu-y.mp4"
   poster: "/video/W00004-poster.webp"
-  duration: "1:18"
-  durationSeconds: 78
-  caption: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày."
+  duration: "6:57"
+  durationSeconds: 417
+  caption: "Đăng nhập, lịch khám và tiêm theo tuần, thêm chủ nuôi và thú cưng, đặt lịch, chặn trùng giờ bác sĩ, nhập kho và ghi mũi tiêm trừ tồn vắc xin, thống kê và phân quyền."
 images:
   - "/img/w00004-v4/01-lich-tuan.webp"
   - "/img/w00004-v4/02-thu-cung-chu-nuoi.webp"
@@ -128,8 +128,8 @@ documents:
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 1:18"
-    detail: "Đăng nhập, lịch khám và tiêm theo tuần, đặt lịch tiêm, chặn trùng giờ bác sĩ, ghi mũi tiêm trừ tồn vắc xin, nhắc tiêm 30 ngày. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
+    format: "MP4 1600x900, 6:57"
+    detail: "Đăng nhập, lịch tuần, thêm chủ nuôi và thú cưng, tìm kiếm và lọc, đặt lịch, chặn trùng giờ bác sĩ, nhập kho, ghi mũi tiêm trừ tồn vắc xin, thống kê và phân quyền. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL, XAMPP hay thư viện Node nào có chạy được không?"
     a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, chương trình không chạy SQLite trực tiếp."
@@ -140,7 +140,7 @@ faq:
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
+    a: "Có video giới thiệu thao tác 6:57 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm thử chưa?"
     a: "Đã kiểm thử."
 setup:
@@ -150,7 +150,7 @@ setup:
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: bổ sung video giới thiệu thao tác 6:57", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -232,7 +232,7 @@ Gói zip gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
 - **7 ảnh giao diện** bản PNG và WebP.
 
-Có video giới thiệu thao tác 1:18 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 6:57 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
