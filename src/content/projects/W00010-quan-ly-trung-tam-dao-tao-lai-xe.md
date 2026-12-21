@@ -4,6 +4,9 @@ date: 2026-12-19
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00010-demo-trung-tam-dao-tao-lai-xe.mp4"
+  poster: "/video/W00010-poster.webp"
 thumbnail: "/img/w00010-v2/02-tong-quan.webp"
 images:
   - "/img/w00010-v2/02-tong-quan.webp"
@@ -139,7 +142,7 @@ setup:
     description: "Cấu hình cơ sở dữ liệu trong file môi trường của Laravel, chạy php artisan migrate rồi nạp database/seed.sql, tạo tài khoản quản trị."
   - title: "Chạy chương trình"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; mở ma trận lịch tuần 14/12/2026 để xem đúng dữ liệu mẫu."
-changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
+changelog: ["v1.2: bổ sung video giới thiệu thao tác", "v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên", "SQLite hoặc MySQL khi triển khai"]
 ---
 
