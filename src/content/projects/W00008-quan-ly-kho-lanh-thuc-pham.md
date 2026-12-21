@@ -7,6 +7,9 @@ sale: 0
 video:
   src: "/video/W00008-demo-kho-lanh-thuc-pham.mp4"
   poster: "/video/W00008-poster.webp"
+  duration: "5:30"
+  durationSeconds: 330
+  caption: "Tổng quan bản đồ nhiệt độ, tồn kho FEFO, nhập xuất hao hụt và báo cáo kho lạnh."
 thumbnail: "/img/w00008-v2/02-tong-quan-ban-do-nhiet-do.webp"
 images:
   - "/img/w00008-v2/02-tong-quan-ban-do-nhiet-do.webp"
