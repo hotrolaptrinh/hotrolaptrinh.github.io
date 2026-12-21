@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00020-demo-truong-mam-non.mp4"
+  poster: "/video/W00020-poster.webp"
+  duration: "5:52"
+  durationSeconds: 352
+  caption: "Quay thao tác thật: đăng nhập văn phòng trường, thẻ lớp và sĩ số, tìm và lọc trẻ theo lớp, đăng ký bé vào lớp còn một chỗ, lớp đủ sĩ số thì chương trình chặn và đổi sang lớp còn chỗ, điểm danh lưu và tổng số cập nhật ngay."
 thumbnail: "/img/w00020-v2/02-the-lop-diem-danh.webp"
 images:
   - "/img/w00020-v2/02-the-lop-diem-danh.webp"
@@ -123,6 +129,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 5:52"
+    detail: "Đăng nhập, thẻ lớp, tìm và lọc trẻ, đăng ký vào lớp còn chỗ, chặn khi lớp đủ sĩ số, đổi lớp và điểm danh. Xem ngay ở tab Video giới thiệu phía trên."
 faq:
   - q: "Gói có sẵn skeleton Laravel đầy đủ không?"
     a: "Chưa. Gói gồm app, routes, resources, database và composer.json; bạn tạo project Laravel mới rồi chép mã nguồn vào và tách class theo README, đúng cách đã kiểm thử."
