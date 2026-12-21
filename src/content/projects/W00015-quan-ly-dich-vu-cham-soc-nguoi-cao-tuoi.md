@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00015-demo-cham-soc-nguoi-cao-tuoi.mp4"
+  poster: "/video/W00015-poster.webp"
+  duration: "10:28"
+  durationSeconds: 628
+  caption: "Video giới thiệu: đăng nhập, lịch chăm sóc 7 ngày, thêm khách hàng và gói chăm sóc, thêm điều dưỡng, lên lịch thăm bị chặn trùng rồi đổi giờ thành công, ghi chỉ số huyết áp, nhắc uống thuốc và báo cáo gia đình."
 thumbnail: "/img/w00015-v2/02-lich-cham-soc-7-ngay.webp"
 images:
   - "/img/w00015-v2/02-lich-cham-soc-7-ngay.webp"
@@ -123,6 +129,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 10:28"
+    detail: "Đăng nhập, lịch chăm sóc 7 ngày, thêm khách hàng và gói chăm sóc, lên lịch thăm chặn trùng, ghi chỉ số sức khỏe, nhắc uống thuốc và báo cáo gia đình. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Có dùng MySQL được không?"
     a: "Có thể cấu hình MySQL qua DB_DSN, DB_USER, DB_PASS và điều chỉnh schema cho phù hợp."
@@ -139,7 +148,7 @@ setup:
     description: "Chạy php -S 127.0.0.1:18083 -t public rồi mở http://127.0.0.1:18083; dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
+changelog: ["v1.2: bổ sung video giới thiệu thao tác", "v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại", "MySQL là tùy chọn triển khai"]
 ---
 
