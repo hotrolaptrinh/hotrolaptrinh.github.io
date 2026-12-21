@@ -62,39 +62,39 @@ gallery:
     caption: "Màn hình đăng nhập điều phối vận chuyển"
     group: "ui"
     label: "Đăng nhập"
-  - src: "/img/w00019-v2/preview-word-p1.webp"
-    caption: "Ảnh xem trước báo cáo Word 19 trang: trang bìa"
+  - src: "/img/w00019-v3/preview-word-content.webp"
+    caption: "Ảnh xem trước báo cáo Word 16 trang: trang nội dung phân tích thiết kế"
     group: "word"
-    label: "Bìa báo cáo"
-  - src: "/img/w00019-v2/preview-word-p2.webp"
-    caption: "Ảnh xem trước báo cáo Word 19 trang: mục lục và mở đầu"
+    label: "Nội dung báo cáo"
+  - src: "/img/w00019-v3/preview-word-appendix.webp"
+    caption: "Ảnh xem trước báo cáo Word 16 trang: trang phụ lục dữ liệu"
     group: "word"
-    label: "Mục lục báo cáo"
-  - src: "/img/w00019-v2/preview-slide-p1.webp"
+    label: "Phụ lục báo cáo"
+  - src: "/img/w00019-v3/preview-slide-cover.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
     label: "Slide bìa"
-  - src: "/img/w00019-v2/preview-slide-p3.webp"
+  - src: "/img/w00019-v3/preview-slide-feature.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: chức năng chính"
     group: "slide"
     label: "Slide chức năng"
-  - src: "/img/w00019-v2/preview-slide-p7.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu"
+  - src: "/img/w00019-v3/preview-slide-data.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế dữ liệu"
     group: "slide"
     label: "Slide cơ sở dữ liệu"
-  - src: "/img/w00019-v2/preview-so-do-use-case.webp"
+  - src: "/img/w00019-v3/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w00019-v2/preview-so-do-erd.webp"
+  - src: "/img/w00019-v3/preview-so-do-erd.webp"
     caption: "Sơ đồ ERD 3 bảng: users, drivers, orders"
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ["nodejs"]
 published: true
-desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 19 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
 keywords: ["vận chuyển nội thành", "điều phối giao hàng", "phân tuyến tài xế", "tính phí giao hàng", "đơn giao hàng", "đồ án Node.js", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Bảng điều phối chia cột theo 5 khu vực kèm dải tài xế và tải đơn hiện tại"
@@ -106,20 +106,20 @@ features:
 documents:
   - label: "Mã nguồn"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử"
+    detail: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 19
-    diagrams: 6
+    pages: 16
+    diagrams: 10
     detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence"
+    format: "PNG và SVG"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
     detail: "8 ảnh giao diện."
@@ -133,11 +133,11 @@ faq:
   - q: "Phí giao hàng tính thế nào?"
     a: "Phí nền theo khu vực cộng 4.000đ mỗi km và 3.000đ mỗi kg vượt 10kg; hàng dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm, làm tròn 1.000đ. Ví dụ đã kiểm thử: Trung tâm 5 km, 20 kg cho phí 70.000đ."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 19 trang và slide 14 trang dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 16 trang và slide 14 trang dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 10 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install vì chương trình không dùng thư viện ngoài."
@@ -182,20 +182,20 @@ Thiết kế dữ liệu gồm 3 bảng:
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn SVG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; tám sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
-![Sơ đồ Use Case Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word](/img/w00019-v2/preview-so-do-use-case.webp)
+![Sơ đồ Use Case Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word](/img/w00019-v3/preview-so-do-use-case.webp)
 
-![Sơ đồ ERD 3 bảng users, drivers, orders](/img/w00019-v2/preview-so-do-erd.webp)
+![Sơ đồ ERD 3 bảng users, drivers, orders](/img/w00019-v3/preview-so-do-erd.webp)
 
 ## Bạn nhận được gì
 
 Gói zip khoảng 3,1 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 19 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Báo cáo Word .docx 16 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
+- **10 sơ đồ PNG kèm nguồn SVG:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
 - **8 ảnh giao diện**, với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md.
 
@@ -208,7 +208,7 @@ Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide v�
 
 ## Kiểm thử
 
-Đã kiểm thử.
+Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
 ## Hỗ trợ và bàn giao
 
