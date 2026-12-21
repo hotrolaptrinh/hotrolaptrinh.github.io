@@ -1,6 +1,4 @@
 # Trang công khai mở cho mọi crawler, gồm crawler tìm kiếm và AI trả lời.
-# Riêng /thong-ke/ là trang nội bộ: chặn crawler AI, còn trang
-# vẫn gắn noindex,nofollow và nằm ngoài sitemap.
 User-agent: *
 Allow: /
 
@@ -16,7 +14,6 @@ User-agent: Bingbot
 User-agent: CCBot
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /thong-ke/
 
 Sitemap: https://hotrolaptrinh.github.io/sitemap.xml
 Sitemap: https://hotrolaptrinh.github.io/sitemap-index.xml
