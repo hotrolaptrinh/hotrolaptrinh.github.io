@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 49000
 sale: 0
+video:
+  src: "/video/W00013-demo-nong-trai-rau-sach.mp4"
+  poster: "/video/W00013-poster.webp"
+  duration: "6:17"
+  durationSeconds: 377
+  caption: "Video giới thiệu: đăng nhập, xem Gantt vụ mùa, thêm vụ rau muống và luống mới, ghi chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc và báo cáo sản lượng."
 thumbnail: "/img/w00013-v2/02-tong-quan-gantt.webp"
 images:
   - "/img/w00013-v2/02-tong-quan-gantt.webp"
@@ -57,11 +63,11 @@ gallery:
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w00013-v2/preview-word-p1.webp"
-    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung 15"
+    caption: "Ảnh xem trước báo cáo Word: trang nội dung phân tích thiết kế"
     group: "word"
     label: "Nội dung báo cáo"
   - src: "/img/w00013-v2/preview-word-p2.webp"
-    caption: "Ảnh xem trước báo cáo Word 20 trang: phụ lục trang 20"
+    caption: "Ảnh xem trước báo cáo Word: trang phụ lục vận hành"
     group: "word"
     label: "Phụ lục báo cáo"
   - src: "/img/w00013-v2/preview-slide-p1.webp"
@@ -69,7 +75,7 @@ gallery:
     group: "slide"
     label: "Slide bìa"
   - src: "/img/w00013-v2/preview-slide-p3.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: ảnh giao diện thật trong slide"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: giao diện chương trình trong slide"
     group: "slide"
     label: "Slide giao diện"
   - src: "/img/w00013-v2/preview-slide-p7.webp"
@@ -86,7 +92,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["python", "sqlite"]
 published: true
-desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ, 10 ảnh giao diện và video giới thiệu 6:17."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["nông trại rau sạch", "Gantt cây trồng", "truy xuất nguồn gốc", "luống trồng", "vụ mùa", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
@@ -103,20 +109,23 @@ documents:
     detail: "Đã kiểm thử"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 20
-    diagrams: 6
+    pages: 22
+    diagrams: 10
     detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence"
+    format: "PNG và SVG"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, triển khai, Use Case, Activity, State, Sequence, Class, ERD và flowchart"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện."
+    detail: "10 ảnh giao diện máy tính và điện thoại."
+  - label: "Video giới thiệu"
+    format: "MP4"
+    detail: "6:17, giới thiệu đăng nhập, vụ mùa, luống trồng, chăm sóc, thu hoạch, truy xuất lô và báo cáo."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng: users, beds, crops, care_tasks, harvests, dữ liệu mẫu."
@@ -127,7 +136,7 @@ faq:
   - q: "Máy chưa cài MySQL có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, SQLite có sẵn trong Python và tự tạo file dữ liệu kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 20 trang và slide 14 trang dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 22 trang và slide 14 trang dùng đúng chức năng, 5 bảng dữ liệu, 10 ảnh giao diện và 10 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
@@ -139,7 +148,7 @@ setup:
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:18081; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
+changelog: ["v1.2: bổ sung video giới thiệu 6:17, báo cáo Word 22 trang, bộ 10 sơ đồ và 10 ảnh giao diện"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -158,7 +167,7 @@ Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi n�
 
 ## Công nghệ và yêu cầu môi trường
 
-- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.12.3
+- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.
 - SQLite đi kèm Python; lần chạy đầu tự tạo data/farm.db từ database/schema.sql và seed.sql
 - Giao diện HTML, CSS, JavaScript
 - Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:18081
@@ -178,7 +187,7 @@ Thiết kế dữ liệu gồm 5 bảng:
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm SVG: ngữ cảnh, kiến trúc, triển khai, Use Case, Activity, State, Sequence, Class, ERD và flowchart. Hai sơ đồ quan trọng nhất xem trước dưới đây; các sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case Source code quản lý nông trại rau sạch Python SQLite kèm báo cáo Word](/img/w00013-v2/preview-so-do-use-case.webp)
 
@@ -186,16 +195,16 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ 
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 2,9 MB gồm:
+Gói bàn giao gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 20 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Báo cáo Word .docx 22 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện**, với dữ liệu mẫu.
+- **10 sơ đồ PNG kèm SVG:** ngữ cảnh, kiến trúc, triển khai, Use Case, Activity, State, Sequence, Class, ERD và flowchart.
+- **10 ảnh giao diện** máy tính và điện thoại, với dữ liệu mẫu.
 - `database/schema.sql` và `database/seed.sql`, README.md.
 
-Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có video giới thiệu 6:17, ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
