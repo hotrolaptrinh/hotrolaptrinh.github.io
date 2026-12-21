@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00018-demo-phong-lab.mp4"
+  poster: "/video/W00018-poster.webp"
+  duration: "5:58"
+  durationSeconds: 358
+  caption: "Quay thao tác thật: đăng nhập, tiếp nhận mẫu, nhập kết quả xét nghiệm, chặn chuyển kiểm soát chất lượng khi chưa đủ kết quả, ghi QC và thống kê."
 thumbnail: "/img/w00018-v2/02-workflow-mau.webp"
 images:
   - "/img/w00018-v2/02-workflow-mau.webp"
