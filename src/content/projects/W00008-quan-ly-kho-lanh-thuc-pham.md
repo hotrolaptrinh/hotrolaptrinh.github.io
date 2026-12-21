@@ -206,7 +206,7 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ 
 Gói zip khoảng 3,0 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 20 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Báo cáo Word .docx 25 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
 - **8 ảnh giao diện**, với dữ liệu mẫu.

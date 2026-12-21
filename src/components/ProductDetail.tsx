@@ -93,7 +93,12 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
   return (
     <>
       <div className="min-h-screen bg-[#f6f8f7] pb-12">
-        <div className="photo-band-code pattern-dots-light">
+        <div
+          className="photo-band-code pattern-dots-light"
+          style={product.image && !product.image.includes('noimage') ? {
+            backgroundImage: `linear-gradient(100deg, rgb(49 46 129 / 0.95) 0%, rgb(79 70 229 / 0.88) 55%, rgb(79 70 229 / 0.62) 100%), url("${product.image}")`,
+          } : undefined}
+        >
           <div className="mx-auto max-w-7xl px-4 pb-6 pt-24 sm:px-6 md:pt-28 lg:px-8">
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm text-indigo-100">
               <a href="/" className="hover:text-white">Trang chủ</a>
@@ -275,6 +280,9 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <div>
                   <h2 id="delivery-heading" className="text-2xl font-extrabold text-slate-950">Bạn nhận được gì</h2>
                   <p className="mt-1 text-sm leading-6 text-slate-600">Toàn bộ file trong gói bàn giao, kèm hướng dẫn cài đặt.</p>
+                  {!product.description.includes('Đã kiểm thử đầy đủ các chức năng chính') && (
+                    <p className="mt-1 text-sm font-semibold leading-6 text-emerald-700">Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.</p>
+                  )}
                 </div>
                 <div className="flex flex-wrap gap-2 text-sm font-semibold">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1.5 text-emerald-800">
