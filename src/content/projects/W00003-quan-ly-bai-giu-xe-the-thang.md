@@ -56,41 +56,41 @@ gallery:
     caption: "Sơ đồ ô xe hiển thị trên điện thoại 390px, không tràn ngang"
     group: "ui"
     label: "Sơ đồ ô xe trên điện thoại"
-  - src: "/img/w00003-v2/preview-word-bia.webp"
-    caption: "Ảnh xem trước báo cáo Word 28 trang: trang bìa đồ án"
+  - src: "/img/w00003-v5/preview-word-01.webp"
+    caption: "Ảnh xem trước báo cáo Word 19 trang: nội dung phân tích chức năng bãi giữ xe"
     group: "word"
-    label: "Bìa báo cáo"
-  - src: "/img/w00003-v2/preview-word-muc-luc.webp"
-    caption: "Ảnh xem trước báo cáo Word 28 trang: mục lục 7 chương và phụ lục"
+    label: "Nội dung báo cáo"
+  - src: "/img/w00003-v5/preview-word-02.webp"
+    caption: "Ảnh xem trước báo cáo Word 19 trang: bảng chức năng và dữ liệu"
     group: "word"
-    label: "Mục lục báo cáo"
-  - src: "/img/w00003-v2/preview-word-erd.webp"
-    caption: "Ảnh xem trước báo cáo Word 28 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
+    label: "Bảng trong báo cáo"
+  - src: "/img/w00003-v5/preview-word-03.webp"
+    caption: "Ảnh xem trước báo cáo Word 19 trang: thiết kế cơ sở dữ liệu và kiểm thử"
     group: "word"
     label: "Trang ERD trong báo cáo"
-  - src: "/img/w00003-v2/preview-slide-bia.webp"
+  - src: "/img/w00003-v5/preview-slide-01.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
     label: "Slide bìa"
-  - src: "/img/w00003-v2/preview-slide-chuc-nang.webp"
+  - src: "/img/w00003-v5/preview-slide-02.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: chức năng theo vai trò quản trị và nhân viên"
     group: "slide"
     label: "Slide chức năng"
-  - src: "/img/w00003-v2/preview-slide-erd.webp"
+  - src: "/img/w00003-v5/preview-slide-03.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 6 bảng"
     group: "slide"
     label: "Slide ERD"
-  - src: "/img/w00003-v2/preview-so-do-use-case.webp"
+  - src: "/img/w00003-v5/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của quản trị và nhân viên trực bãi"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w00003-v2/preview-so-do-erd.webp"
+  - src: "/img/w00003-v5/preview-so-do-erd.webp"
     caption: "Sơ đồ ERD 6 bảng SQLite: users, zones, spots, cards, entries, payments"
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ['python', 'sqlite']
 published: true
-desc: "Source code đồ án quản lý bãi giữ xe thẻ tháng Python SQLite: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn, báo cáo doanh thu, kèm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý bãi giữ xe thẻ tháng Python SQLite: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn, báo cáo doanh thu, kèm báo cáo Word 19 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["bãi giữ xe", "thẻ tháng", "quản lý bãi xe", "ô xe", "biển số", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
@@ -107,17 +107,17 @@ documents:
     detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 28
-    diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
+    pages: 19
+    diagrams: 10
+    detail: "Phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống và Sequence xe vào/ra"
+    format: "PNG và SVG"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG và WebP"
     detail: "7 ảnh giao diện"
@@ -134,7 +134,7 @@ faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 28 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, đơn giá, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 19 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, đơn giá, ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được đơn giá, tên khu và số ô không?"
@@ -150,7 +150,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:8001`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.4: bổ sung video giới thiệu thao tác 6:11", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 28 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: bổ sung video giới thiệu thao tác 6:11", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.2: chụp lại 8 ảnh giao diện trọn khung, thêm xem trước 4 trang báo cáo Word, 4 slide và 2 sơ đồ", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word, slide 14 trang, sơ đồ thiết kế, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -210,7 +210,7 @@ Dữ liệu mẫu gồm 36 ô, 10 thẻ tháng, 7 xe đang trong bãi, 2 thẻ h
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống và Sequence xe vào/ra. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn SVG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; các sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case phần mềm quản lý bãi giữ xe thẻ tháng với quản trị và nhân viên](/img/diagrams/W00003-use-case.png)
 
@@ -222,15 +222,15 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 4,7 MB gồm:
+Gói zip khoảng 20 MB gồm:
 
 - `app.py`: mã nguồn chính, chạy ngay bằng một lệnh.
 - `README.md`: hướng dẫn cài đặt, tài khoản mẫu, đơn giá và giới hạn.
 - `database/schema.sql` và `database/seed.sql`: cấu trúc 6 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
 - `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 28 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
+- **Báo cáo Word .docx 19 trang:** khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity xe vào/ra, Activity thẻ tháng, kiến trúc hệ thống, Sequence xe vào/ra.
+- **10 sơ đồ PNG kèm nguồn SVG:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
 - **7 ảnh giao diện** bản PNG và WebP.
 
 Có video giới thiệu thao tác 6:11 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
