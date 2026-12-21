@@ -7,6 +7,9 @@ sale: 0
 video:
   src: "/video/W00010-demo-trung-tam-dao-tao-lai-xe.mp4"
   poster: "/video/W00010-poster.webp"
+  duration: "6:13"
+  durationSeconds: 373
+  caption: "Video giới thiệu: đăng nhập, thêm học viên, tìm theo hạng bằng, ma trận lịch tuần, xếp lịch bị chặn trùng rồi đổi giờ thành công, điểm thi thử, thu học phí và tổng quan trung tâm."
 thumbnail: "/img/w00010-v2/02-tong-quan.webp"
 images:
   - "/img/w00010-v2/02-tong-quan.webp"
