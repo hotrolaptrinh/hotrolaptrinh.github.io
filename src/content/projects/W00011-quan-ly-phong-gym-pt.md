@@ -70,7 +70,7 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["java", "spring-boot"]
 published: true
-desc: "Source code đồ án quản lý phòng gym Java Spring Boot: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, doanh thu, kèm báo cáo Word 26 trang, slide 11 trang, 10 sơ đồ và 6 ảnh giao diện."
+desc: "Source code đồ án quản lý phòng gym Java Spring Boot: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, doanh thu, kèm báo cáo Word 26 trang, slide 10 trang, 10 sơ đồ và 6 ảnh giao diện."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["phòng gym", "huấn luyện viên PT", "lịch PT", "hội viên", "gói tập", "đồ án Java", "Spring Boot", "báo cáo Word", "slide thuyết trình", "ERD"]
@@ -92,7 +92,7 @@ documents:
     detail: "Phân tích yêu cầu, thiết kế, cơ sở dữ liệu, giao diện, kiểm thử và kết luận."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
-    slides: 11
+    slides: 10
     detail: "Tóm tắt đề tài, chức năng, thiết kế và chống trùng lịch PT."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và SVG"
@@ -111,7 +111,7 @@ faq:
   - q: "Chương trình có chặn trùng lịch PT không?"
     a: "Có. Buổi mới chồng thời gian với buổi chưa hủy của cùng huấn luyện viên sẽ bị chặn; hai buổi sát biên hoặc khác huấn luyện viên vẫn đặt được."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 11 trang dùng đúng chức năng, 3 bảng dữ liệu, 6 ảnh giao diện và 10 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 26 trang và slide 10 trang dùng đúng chức năng, 3 bảng dữ liệu, 6 ảnh giao diện và 10 sơ đồ của chương trình."
   - q: "Tài khoản đăng nhập là gì?"
     a: "Tài khoản theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm thử chưa?"
@@ -170,7 +170,7 @@ Gói zip khoảng 2,9 MB gồm:
 
 - Mã nguồn Java Spring Boot đầy đủ.
 - **Báo cáo Word .docx 26 trang** với bảng chức năng, phân tích, thiết kế, cơ sở dữ liệu, giao diện và kiểm thử.
-- **Slide thuyết trình .pptx 11 slide.**
+- **Slide thuyết trình .pptx 10 slide.**
 - **10 sơ đồ PNG và SVG.**
 - **6 ảnh giao diện.**
 - `database/schema.sql`, `database/seed.sql` và README hướng dẫn cài đặt.
