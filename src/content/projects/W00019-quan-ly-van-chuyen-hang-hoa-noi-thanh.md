@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00019-demo-van-chuyen-noi-thanh.mp4"
+  poster: "/video/W00019-poster.webp"
+  duration: "5:59"
+  durationSeconds: 359
+  caption: "Quay thao tác thật: đăng nhập điều phối, bảng điều phối theo khu vực, tìm và lọc đơn, tạo đơn tính phí tự động, phân tuyến tài xế, chặn phân đơn thứ 4 khi tài xế đang giao đủ 3 đơn, chuyển trạng thái và báo cáo doanh thu."
 thumbnail: "/img/w00019-v2/02-bang-dieu-phoi.webp"
 images:
   - "/img/w00019-v2/02-bang-dieu-phoi.webp"
