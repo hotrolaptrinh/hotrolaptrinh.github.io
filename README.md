@@ -24,6 +24,7 @@ Xem nhanh:
 | [W00008 - Quản lý kho lạnh thực phẩm FEFO Node.js](https://hotrolaptrinh.github.io/products/W00008-quan-ly-kho-lanh-thuc-pham/) | 69.000đ |
 | [W00009 - Quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite](https://hotrolaptrinh.github.io/products/W00009-quan-ly-dich-vu-ve-sinh-cong-nghiep/) | 99.000đ |
 | [W00010 - Quản lý trung tâm đào tạo lái xe Laravel](https://hotrolaptrinh.github.io/products/W00010-quan-ly-trung-tam-dao-tao-lai-xe/) | 69.000đ |
+| [W00011 - Quản lý phòng gym và PT Java Spring Boot](https://hotrolaptrinh.github.io/products/w00011-quan-ly-phong-gym-pt/) | 69.000đ |
 | [W00012 - Quản lý bán vé xe khách WinForms, sơ đồ ghế](https://hotrolaptrinh.github.io/products/W00012-quan-ly-ban-ve-xe-khach/) | 69.000đ |
 | [W00013 - Quản lý nông trại rau sạch Python SQLite](https://hotrolaptrinh.github.io/products/W00013-quan-ly-nong-trai-rau-sach/) | 49.000đ |
 | [W00014 - Quản lý xưởng in ấn, báo giá tự động Node.js](https://hotrolaptrinh.github.io/products/W00014-quan-ly-xuong-in-an/) | 69.000đ |
