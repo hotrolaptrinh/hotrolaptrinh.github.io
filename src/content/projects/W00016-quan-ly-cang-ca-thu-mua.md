@@ -7,8 +7,8 @@ sale: 0
 video:
   src: "/video/W00016-demo-cang-ca.mp4"
   poster: "/video/W00016-poster.webp"
-  duration: "5:30"
-  durationSeconds: 330
+  duration: "6:20"
+  durationSeconds: 380
   caption: "Phiên thu mua tại cảng cá: tàu cập bến, bảng lô cân đấu giá, chốt lô, kho lạnh, thu tiền và báo cáo ngày."
 thumbnail: "/img/w00016-v1/W00016-02.webp"
 images:
@@ -190,7 +190,7 @@ Gói zip khoảng 23,8 MB gồm:
 - **Slide thuyết trình .pptx 18 slide.**
 - **10 sơ đồ PNG và SVG.**
 - **6 ảnh giao diện.**
-- **Video giới thiệu 5 phút 30 giây** quay từ chương trình đang chạy.
+- **Video giới thiệu 6 phút 20 giây** quay từ chương trình đang chạy.
 - `database/schema.sql`, `database/seed.sql` và hướng dẫn cài đặt.
 
 ## Phạm vi chức năng và lưu ý triển khai
