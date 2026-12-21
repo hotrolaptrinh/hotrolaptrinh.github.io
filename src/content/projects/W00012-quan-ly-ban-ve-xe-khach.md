@@ -3,6 +3,12 @@ title: "Source code quản lý bán vé xe khách WinForms sơ đồ ghế kèm 
 date: 2026-12-19
 category: "khac"
 price: 69000
+video:
+  src: "/video/W00012-demo-ban-ve-xe-khach.mp4"
+  poster: "/video/W00012-poster.webp"
+  duration: "6:15"
+  durationSeconds: 375
+  caption: "Video giới thiệu: đăng nhập, sơ đồ ghế, bán vé ghế 7, tìm hành khách không dấu, hủy vé qua hộp xác nhận, bán lại ghế và doanh thu theo chuyến."
 sale: 0
 thumbnail: "/img/w00012-v2/02-preview-web-so-do-ghe.webp"
 images:
@@ -209,3 +215,5 @@ Trang này có 8 ảnh giao diện, xem trước báo cáo Word, slide và sơ �
 - Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
 - Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
 - Nhắn mã **W00012** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+
+Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
