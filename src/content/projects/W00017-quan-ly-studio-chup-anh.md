@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 49000
 sale: 0
+video:
+  src: "/video/W00017-demo-studio-chup-anh.mp4"
+  poster: "/video/W00017-poster.webp"
+  duration: "7:02"
+  durationSeconds: 422
+  caption: "Video giới thiệu: đăng nhập, lưới giờ phòng chụp, tìm lịch không dấu, đặt lịch bị chặn trùng nhiếp ảnh gia rồi đổi người đặt thành công, thêm lịch sản phẩm, doanh thu theo gói và giao diện điện thoại."
 thumbnail: "/img/w00017-v2/02-lich-chup-ngay.webp"
 images:
   - "/img/w00017-v2/02-lich-chup-ngay.webp"
@@ -123,6 +129,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 7:02"
+    detail: "Đăng nhập, lưới giờ phòng chụp, tìm lịch không dấu, đặt lịch chặn trùng nhiếp ảnh gia, thêm lịch mới, doanh thu theo gói và giao diện điện thoại. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Có dùng SQL Server được không?"
     a: "Có thể mở rộng sang SQL Server bằng schema và seed đi kèm trong gói."
@@ -139,7 +148,7 @@ setup:
     description: "Chạy dotnet run trong thư mục project rồi mở địa chỉ chương trình in ra; lưới giờ phòng chụp hiện sẵn 8 lịch mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói ở form đăng nhập hoặc qua API đăng nhập."
-changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
+changelog: ["v1.2: bổ sung video giới thiệu thao tác", "v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "SQL Server là tùy chọn mở rộng"]
 ---
 

@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00014-demo-xuong-in-an.mp4"
+  poster: "/video/W00014-poster.webp"
+  duration: "7:58"
+  durationSeconds: 479
+  caption: "Video giới thiệu: đăng nhập, pipeline sản xuất 6 công đoạn, lọc đơn, báo giá tự động theo khổ giấy, tạo đơn mới, chuyển trạng thái sản xuất trừ kho giấy, nhập giấy, thêm máy in và báo cáo doanh thu."
 thumbnail: "/img/w00014-v2/02-pipeline-san-xuat.webp"
 images:
   - "/img/w00014-v2/02-pipeline-san-xuat.webp"
@@ -123,6 +129,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 7:58"
+    detail: "Đăng nhập, pipeline sản xuất, lọc đơn, báo giá tự động, tạo đơn mới, chuyển trạng thái trừ kho giấy, nhập giấy, thêm máy in và báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Báo giá tự động tính thế nào?"
     a: "Theo khổ giấy A6 đến A0, số lượng, màu in, mặt in và loại giấy, có chiết khấu số lượng lớn. Ví dụ đã kiểm thử: khổ A5 số lượng 2.000 cho đơn giá 1.000đ và tổng 2.000.000đ."
@@ -139,7 +148,7 @@ setup:
     description: "Chạy node server.js rồi mở http://127.0.0.1:18082; dữ liệu mẫu tự nạp ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
+changelog: ["v1.2: bổ sung video giới thiệu thao tác", "v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
