@@ -152,14 +152,9 @@ Phòng gym nhỏ thường phải theo dõi cùng lúc gói tập, ngày hết h
 
 Thiết kế dữ liệu gồm 3 bảng:
 
-<table>
-<thead><tr><th>Bảng</th><th>Nội dung</th></tr></thead>
-<tbody>
-<tr><td>member</td><td>Hội viên, gói tập, huấn luyện viên, ngày bắt đầu, ngày hết hạn, số tiền đã thu, trạng thái</td></tr>
-<tr><td>training_session</td><td>Buổi PT, hội viên, huấn luyện viên, thời gian bắt đầu, thời gian kết thúc, trạng thái, ghi chú</td></tr>
-<tr><td>body_metric</td><td>Chỉ số cơ thể theo mốc đo: cân nặng, phần trăm mỡ, khối lượng cơ</td></tr>
-</tbody>
-</table>
+- **member:** Hội viên, gói tập, huấn luyện viên, ngày bắt đầu, ngày hết hạn, số tiền đã thu, trạng thái.
+- **training_session:** Buổi PT, hội viên, huấn luyện viên, thời gian bắt đầu, thời gian kết thúc, trạng thái, ghi chú.
+- **body_metric:** Chỉ số cơ thể theo mốc đo: cân nặng, phần trăm mỡ, khối lượng cơ.
 
 ## Sơ đồ thiết kế trong gói
 
