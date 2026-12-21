@@ -7,9 +7,9 @@ sale: 0
 video:
   src: "/video/W00011-demo-phong-gym-pt.mp4"
   poster: "/video/W00011-poster.webp"
-  duration: "5:30"
-  durationSeconds: 330
-  caption: "Tổng quan phòng gym, hội viên, lịch PT chống trùng giờ và tiến độ cân nặng."
+  duration: "6:21"
+  durationSeconds: 381
+  caption: "Quay thao tác thật: đăng nhập, thêm hội viên, đặt lịch PT, chặn trùng giờ và xem tiến độ cân nặng."
 thumbnail: "/img/w00011-v2/W00011-02.webp"
 images:
   - "/img/w00011-v2/W00011-02.webp"
