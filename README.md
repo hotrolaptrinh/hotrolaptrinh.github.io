@@ -29,6 +29,7 @@ Xem nhanh:
 | [W00013 - Quản lý nông trại rau sạch Python SQLite](https://hotrolaptrinh.github.io/products/W00013-quan-ly-nong-trai-rau-sach/) | 49.000đ |
 | [W00014 - Quản lý xưởng in ấn, báo giá tự động Node.js](https://hotrolaptrinh.github.io/products/W00014-quan-ly-xuong-in-an/) | 69.000đ |
 | [W00015 - Quản lý dịch vụ chăm sóc người cao tuổi PHP](https://hotrolaptrinh.github.io/products/W00015-quan-ly-dich-vu-cham-soc-nguoi-cao-tuoi/) | 69.000đ |
+| [W00016 - Quản lý cảng cá thu mua và đấu giá lô cá Java Spring Boot](https://hotrolaptrinh.github.io/products/w00016-quan-ly-cang-ca-thu-mua/) | 69.000đ |
 | [W00017 - Quản lý studio chụp ảnh ASP.NET Core](https://hotrolaptrinh.github.io/products/W00017-quan-ly-studio-chup-anh/) | 49.000đ |
 | [W00018 - Quản lý phòng lab xét nghiệm mẫu Python SQLite](https://hotrolaptrinh.github.io/products/W00018-quan-ly-phong-lab-xet-nghiem-mau/) | 69.000đ |
 | [W00019 - Quản lý vận chuyển hàng hóa nội thành Node.js](https://hotrolaptrinh.github.io/products/W00019-quan-ly-van-chuyen-hang-hoa-noi-thanh/) | 69.000đ |
