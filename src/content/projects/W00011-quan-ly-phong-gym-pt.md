@@ -4,6 +4,9 @@ date: 2026-12-21
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/W00011-demo-phong-gym-pt.mp4"
+  poster: "/video/W00011-poster.webp"
 thumbnail: "/img/w00011-v2/W00011-02.webp"
 images:
   - "/img/w00011-v2/W00011-02.webp"
@@ -52,14 +55,22 @@ gallery:
     caption: "Trang nội dung báo cáo Word: phân tích và thiết kế"
     group: "word"
     label: "Phân tích thiết kế"
-  - src: "/img/w00011-v2/preview-slide-1.webp"
+  - src: "/img/w00011-v3/preview-slide-1.webp"
     caption: "Slide giới thiệu đề tài quản lý phòng gym và PT"
     group: "slide"
     label: "Slide giới thiệu"
-  - src: "/img/w00011-v2/preview-slide-5.webp"
-    caption: "Slide chống trùng lịch PT theo khoảng thời gian"
+  - src: "/img/w00011-v3/preview-slide-4.webp"
+    caption: "Slide chức năng quản lý hội viên và lịch PT"
     group: "slide"
-    label: "Slide trùng lịch"
+    label: "Slide chức năng"
+  - src: "/img/w00011-v3/preview-slide-7.webp"
+    caption: "Slide thiết kế hệ thống quản lý phòng gym"
+    group: "slide"
+    label: "Slide thiết kế"
+  - src: "/img/w00011-v3/preview-slide-10.webp"
+    caption: "Slide kết luận đề tài quản lý phòng gym và PT"
+    group: "slide"
+    label: "Slide kết luận"
   - src: "/img/w00011-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case quản lý phòng gym và PT"
     group: "diagram"
@@ -72,7 +83,7 @@ tags: ["java", "spring-boot"]
 published: true
 desc: "Source code đồ án quản lý phòng gym Java Spring Boot: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, doanh thu, kèm báo cáo Word 26 trang, slide 10 trang, 10 sơ đồ và 6 ảnh giao diện."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
 keywords: ["phòng gym", "huấn luyện viên PT", "lịch PT", "hội viên", "gói tập", "đồ án Java", "Spring Boot", "báo cáo Word", "slide thuyết trình", "ERD"]
 features:
   - "Tổng quan hội viên, doanh thu đã thu, gói sắp hết hạn và buổi PT đã đặt"
