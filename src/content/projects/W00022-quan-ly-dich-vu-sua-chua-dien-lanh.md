@@ -4,6 +4,12 @@ date: 2026-12-19
 category: "khac"
 price: 49000
 sale: 0
+video:
+  src: "/video/W00022-demo-sua-chua-dien-lanh.mp4"
+  poster: "/video/W00022-poster.webp"
+  duration: "5:59"
+  durationSeconds: 359
+  caption: "Quay thao tác thật: đăng nhập điều phối viên, tổng quan phiếu và lịch hẹn, tìm phiếu không dấu, tiếp nhận hai yêu cầu sửa chữa mới, chưa lập báo giá thì chương trình chặn chuyển sang Đang sửa, nhập công sửa và gas lạnh cộng đúng 530.000đ, trừ tồn kho, hoàn thành và bàn giao, doanh thu cập nhật ngay."
 thumbnail: "/img/w00022-v2/02-preview-lich-hen-hom-nay.webp"
 images:
   - "/img/w00022-v2/02-preview-lich-hen-hom-nay.webp"
