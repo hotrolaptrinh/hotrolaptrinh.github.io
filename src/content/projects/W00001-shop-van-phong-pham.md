@@ -1,97 +1,184 @@
 ---
-id: 1
-title: "Web thương mại điện tử bán Văn phòng phẩm Laravel PHP"
-date: 2025-11-20
+title: "Source code website bán văn phòng phẩm PHP Laravel kèm báo cáo Word"
+date: 2026-12-21
 category: "web"
-price: 250000
+price: 69000
 sale: 0
-thumbnail: "/img/1/1.png"
-images: [
-    "/img/1/1.png",
-    "/img/1/2.png",
-    "/img/1/3.png",
-    "/img/1/4.png",
-    "/img/1/5.png",
-    "/img/1/6.png",
-    "/img/1/7.png",
-]
-tags: ["php","mysql","laravel"]
-published: false
-desc: "Website thương mại điện tử bán văn phòng phẩm xây dựng bằng Laravel (PHP), MySQL, theo mô hình MVC, kèm hướng dẫn cài đặt và tài liệu tham khảo."
-demo: "https://www.youtube.com/watch?v=rKzDxkKDumw"
-
+video:
+  src: "/video/W00001-demo-van-phong-pham.mp4"
+  poster: "/video/W00001-poster.webp"
+  duration: "6:10"
+  durationSeconds: 370
+  caption: "Lọc danh mục và tìm sản phẩm, xem đánh giá, thêm giỏ, giới hạn số lượng theo tồn kho, đăng ký khách hàng, bình luận, thanh toán tạo đơn, quản trị đơn hàng và duyệt bình luận."
+thumbnail: "/img/w00001-v1/01-trang-chu.webp"
+images:
+  - "/img/w00001-v1/01-trang-chu.webp"
+  - "/img/w00001-v1/02-danh-sach-san-pham.webp"
+  - "/img/w00001-v1/03-chi-tiet-san-pham.webp"
+  - "/img/w00001-v1/04-admin-dashboard.webp"
+  - "/img/w00001-v1/05-mobile.webp"
+imageCaptions:
+  - "Trang chủ cửa hàng văn phòng phẩm"
+  - "Danh sách sản phẩm theo danh mục"
+  - "Chi tiết sản phẩm và đánh giá"
+  - "Bảng điều khiển quản trị"
+  - "Giao diện điện thoại"
+gallery:
+  - src: "/img/w00001-v1/01-trang-chu.webp"
+    caption: "Trang chủ cửa hàng văn phòng phẩm"
+    group: "ui"
+    label: "Trang chủ"
+  - src: "/img/w00001-v1/02-danh-sach-san-pham.webp"
+    caption: "Danh sách sản phẩm theo danh mục"
+    group: "ui"
+    label: "Sản phẩm"
+  - src: "/img/w00001-v1/03-chi-tiet-san-pham.webp"
+    caption: "Chi tiết sản phẩm và đánh giá"
+    group: "ui"
+    label: "Chi tiết"
+  - src: "/img/w00001-v1/04-admin-dashboard.webp"
+    caption: "Bảng điều khiển quản trị"
+    group: "ui"
+    label: "Quản trị"
+  - src: "/img/w00001-v1/05-mobile.webp"
+    caption: "Giao diện điện thoại"
+    group: "ui"
+    label: "Di động"
+  - src: "/img/w00001-v1/preview-word-content.webp"
+    caption: "Ảnh xem trước báo cáo Word 42 trang"
+    group: "word"
+    label: "Word nội dung"
+  - src: "/img/w00001-v1/preview-word-appendix.webp"
+    caption: "Ảnh xem trước phụ lục báo cáo Word 42 trang"
+    group: "word"
+    label: "Word phụ lục"
+  - src: "/img/w00001-v1/preview-slide-cover.webp"
+    caption: "Ảnh xem trước slide thuyết trình 18 trang: slide bìa"
+    group: "slide"
+    label: "Slide bìa"
+  - src: "/img/w00001-v1/preview-slide-feature.webp"
+    caption: "Ảnh xem trước slide thuyết trình 18 trang: chức năng"
+    group: "slide"
+    label: "Slide chức năng"
+  - src: "/img/w00001-v1/preview-slide-data.webp"
+    caption: "Ảnh xem trước slide thuyết trình 18 trang: dữ liệu"
+    group: "slide"
+    label: "Slide dữ liệu"
+  - src: "/img/w00001-v1/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case"
+    group: "diagram"
+    label: "Sơ đồ Use Case"
+  - src: "/img/w00001-v1/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD"
+    group: "diagram"
+    label: "Sơ đồ ERD"
+tags: ["php", "laravel"]
+published: true
+desc: "Source code đồ án website bán văn phòng phẩm PHP Laravel: danh mục, tìm kiếm, giỏ hàng theo tồn kho, đặt hàng, bình luận, đánh giá, báo giá doanh nghiệp và quản trị, kèm báo cáo Word 42 trang, slide 18 trang và 10 sơ đồ."
+imageNote: "Ảnh giao diện"
+testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+keywords: ["website bán văn phòng phẩm", "code Laravel bán hàng", "giỏ hàng tồn kho", "báo giá doanh nghiệp", "đồ án PHP", "báo cáo Word"]
+features:
+  - "Danh mục văn phòng phẩm nhiều cấp, thương hiệu, tìm kiếm và lọc sản phẩm"
+  - "Chi tiết sản phẩm, đánh giá sao và bình luận có kiểm duyệt"
+  - "Giỏ hàng giới hạn số lượng theo tồn kho, tính thành tiền rõ ràng"
+  - "Đăng ký khách hàng, thanh toán và tạo đơn, trừ tồn kho sau khi đặt"
+  - "Bài viết báo giá doanh nghiệp cho khách mua số lượng lớn"
+  - "Quản trị sản phẩm, danh mục, đơn hàng, bình luận và doanh thu"
+documents:
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+  - label: "Báo cáo đồ án"
+    format: "Word (.docx) và PDF"
+    pages: 42
+    diagrams: 10
+    detail: "Phân tích chức năng, thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục."
+  - label: "Slide thuyết trình"
+    format: "PowerPoint (.pptx) và PDF"
+    slides: 18
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
+  - label: "Bộ sơ đồ thiết kế"
+    format: "SVG và PNG"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, triển khai module, Use Case, Activity, State, Sequence, Class, ERD và Flowchart."
+  - label: "Ảnh giao diện"
+    format: "PNG"
+    detail: "11 ảnh giao diện gồm bản di động."
+  - label: "Hướng dẫn cài đặt"
+    format: "HUONG-DAN-CAI-DAT.md"
+    detail: "PHP 8.1 trở lên, Composer, cài đúng composer.lock, migrate và seed dữ liệu."
+faq:
+  - q: "Đặt số lượng vượt tồn kho thì sao?"
+    a: "Giỏ hàng giới hạn số lượng theo tồn kho hiện có và thông báo để khách liên hệ báo giá khi mua số lượng lớn."
+  - q: "Cài đặt thế nào?"
+    a: "Cài PHP 8.1 trở lên và Composer, chạy composer install để cài đúng phiên bản trong composer.lock, cấu hình .env rồi chạy php artisan migrate --seed và php artisan serve."
+  - q: "Tài khoản quản trị là gì?"
+    a: "Tài khoản quản trị ban đầu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
-  - title: "Thiết lập môi trường"
-    description: |
-        Tạo file cấu hình `cp .env.example .env`
-
-        Cập nhật các biến trong **.env**: APP_NAME, APP_URL, DB_DATABASE, DB_USERNAME, DB_PASSWORD
-  - title: "Cài đặt phụ thuộc"
-    description: |
-        ```composer install```
-
-        ```npm install```
-  - title: "Generate key & build assets"
-    description: |
-        ```php artisan key:generate```
-        ```npm run build```
-  - title: "Khởi động ứng dụng"
-    description: |
-        ```php artisan serve```
-
-        Truy cập `http://localhost:8000`
-
-changelog: [ "v1.1: fix lỗi trang bán hàng","v1.0: fix lỗi trang bán hàng"]
-require: ["PHP >= 8.1","MySQL/MariaDB 10.4+ hoặc tương đương","Node.js 18+ và npm", "Composer 2.6+"]
+  - title: "Cài PHP và Composer"
+    description: "Chuẩn bị PHP 8.1 trở lên, Composer và MySQL hoặc SQLite theo hướng dẫn kèm gói."
+  - title: "Cài phụ thuộc đúng lock"
+    description: "Chạy composer install, không chạy composer update, để giữ Laravel 10.49.1 theo composer.lock."
+  - title: "Tạo dữ liệu và chạy"
+    description: "Cấu hình .env, chạy php artisan key:generate, php artisan migrate --seed, php artisan storage:link rồi php artisan serve."
+changelog: ["v1.0: phát hành source kèm báo cáo Word, slide, sơ đồ, ảnh giao diện và video"]
+require: ["PHP 8.1 trở lên", "Composer", "MySQL hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
-# Tổng quan về các công nghệ sử dụng
-- Hệ thống sử dụng Laravel làm nền tảng chính nhờ cấu trúc MVC rõ ràng và route linh hoạt.
-- Middleware, queue, migration và seeder giúp quản trị dữ liệu và quy trình xử lý ổn định.
-- Artisan command hỗ trợ tự động hóa nhiều tác vụ như backup, import và đồng bộ.
-- Blade template cung cấp giao diện thống nhất với component, slot và directive tùy chỉnh.
-- Eloquent ORM ánh xạ dữ liệu tự nhiên và hỗ trợ eager loading, global scope và observer.
-- Các tính năng event broadcasting, notification và job scheduling mở rộng khả năng xử lý realtime.
-- Sanctum hoặc Passport được sử dụng khi cần triển khai API bảo mật.
-- Bootstrap 5.3 kết hợp SCSS tạo giao diện responsive theo grid 12 cột và hệ utilities linh hoạt.
-- jQuery phục vụ thao tác DOM nhanh và tích hợp plugin như DataTables, Select2 và Dropzone.
-- Chart.js hiển thị biểu đồ cho dashboard và CKEditor 5 cung cấp trình soạn thảo nội dung trực quan.
-- MySQL/MariaDB đảm nhiệm cơ sở dữ liệu với InnoDB, index tối ưu và Redis/Memcached làm cache layer.
+# Source code website bán văn phòng phẩm PHP Laravel kèm báo cáo Word
 
+Cửa hàng văn phòng phẩm phục vụ cả khách lẻ và doanh nghiệp mua theo hộp, thùng cần danh mục rõ ràng, giá và tồn kho minh bạch, đặt hàng nhanh và quản trị đơn tập trung. Website này có danh mục nhiều cấp, tìm kiếm, chi tiết sản phẩm kèm đánh giá, giỏ hàng theo tồn kho, đăng ký khách hàng, thanh toán tạo đơn, bài báo giá doanh nghiệp và khu quản trị. Chương trình viết bằng PHP Laravel, giao diện tiếng Việt, xem được trên điện thoại.
 
-# Đối tượng và bối cảnh sử dụng
-- **Khách hàng cuối**: học sinh, sinh viên, nhân viên văn phòng, doanh nghiệp nhỏ cần đặt văn phòng phẩm số lượng lớn. Họ thường truy cập bằng thiết bị di động, mong muốn tìm nhanh sản phẩm, xem đánh giá, chọn phương thức thanh toán phù hợp, theo dõi trạng thái đơn hàng. Khách hàng đề cao tính minh bạch giá, hình ảnh thực tế và chương trình điểm thưởng.
-- **Quản trị viên (Admin)**: chủ cửa hàng hoặc nhân viên IT đảm nhiệm việc cấu hình hệ thống, phân quyền, duyệt nội dung và giám sát hoạt động. Họ cần công cụ cảnh báo khi tồn kho thấp, khi có đơn hàng giá trị cao, hoặc khi hệ thống ghi nhận lỗi bảo mật.
-- **Nhân viên nội dung/marketing**: quản lý bài viết blog, banner, chương trình khuyến mãi, thiết lập popup thu thập email, đẩy thông báo. Họ cần lịch xuất bản, mẫu nội dung, phân quyền chi tiết.
-- **Nhân viên kho – chăm sóc khách hàng**: cập nhật tồn kho, xử lý đơn, giao tiếp với khách, in hóa đơn. Họ cần quy trình rõ ràng, giao diện đơn giản, hạn chế thao tác thừa.
+## Chức năng chính
 
-# Yêu cầu chức năng
+- Danh mục văn phòng phẩm nhiều cấp, thương hiệu, tìm kiếm và lọc sản phẩm
+- Chi tiết sản phẩm, đánh giá sao và bình luận có kiểm duyệt
+- Giỏ hàng giới hạn số lượng theo tồn kho, tính thành tiền rõ ràng
+- Đăng ký khách hàng, thanh toán và tạo đơn, trừ tồn kho sau khi đặt
+- Bài viết báo giá doanh nghiệp cho khách mua số lượng lớn
+- Quản trị sản phẩm, danh mục, đơn hàng, bình luận và doanh thu
 
-1. **Quản lý danh mục và sản phẩm**: hỗ trợ danh mục nhiều cấp, thuộc tính tùy biến (màu sắc, chất liệu, kích thước), giá nhập – giá bán, tồn kho theo biến thể. Cho phép import/export CSV, đồng bộ SKU, tạo slug tự động, thiết lập combo sản phẩm.
-2. **Quản lý truyền thông**: tạo bài viết blog, trang giới thiệu, FAQ, banner slider, khối nội dung tĩnh; có lịch xuất bản, trạng thái nháp, phân quyền duyệt nhiều cấp, hỗ trợ SEO (meta title, schema).
-3. **Giỏ hàng và đặt hàng**: cho phép khách vãng lai thêm sản phẩm, lưu giỏ vào session; khách đăng nhập được đồng bộ giỏ giữa các thiết bị. Quy trình đặt hàng gồm bước nhập thông tin giao hàng, lựa chọn phương thức thanh toán (COD, chuyển khoản QR), áp dụng mã giảm giá, xác nhận email. Hệ thống tạo mã đơn tự động, gửi thông báo cho admin.
-4. **Quản lý bình luận – đánh giá**: người dùng đánh giá sản phẩm với thang điểm 1–5, upload ảnh kèm đánh giá; quản trị viên duyệt trước khi hiển thị, phản hồi bình luận, gắn tag “đã xác thực mua hàng”.
-5. **Quản lý người dùng và phân quyền**: hỗ trợ vai trò admin, editor, warehouse, customer; cho phép tạo vai trò tùy chỉnh với tập quyền chi tiết (policy + gate). Hệ thống ghi nhận lần đăng nhập gần nhất, cho phép khóa tài khoản, reset mật khẩu.
-6. **Dashboard thống kê**: biểu đồ doanh thu theo tháng, bảng top sản phẩm bán chạy, tỷ lệ chuyển đổi, danh sách đơn hàng gần nhất, biểu đồ bài viết phổ biến, bản đồ khách hàng theo tỉnh thành, heatmap truy cập theo khung giờ.
-7. **Tìm kiếm và lọc**: tìm kiếm toàn văn theo tên sản phẩm, mô tả; lọc theo danh mục, khoảng giá, thương hiệu, tag; gợi ý sản phẩm liên quan dựa trên lượt xem và mua chung.
-8. **Quản lý phương tiện**: lưu trữ ảnh theo thư viện media, hỗ trợ resize, sinh thumbnail, gắn tag để tái sử dụng, tích hợp trình chọn ảnh vào CKEditor.
-9. **Cấu hình hệ thống**: cài đặt thông tin cửa hàng, SMTP, SMS, khóa API, tham số hiển thị trên trang chủ, chế độ bảo trì, cấu hình SEO tổng thể, thiết lập ngôn ngữ và tiền tệ.
-10. **Thông báo và nhật ký**: gửi thông báo realtime cho admin khi có đơn mới, bình luận chờ duyệt, tồn kho dưới ngưỡng. Lưu nhật ký thao tác (log) để truy vết.
+## Công nghệ và yêu cầu môi trường
 
-# Yêu cầu phi chức năng
-- **Hiệu năng**: thời gian phản hồi trang chủ < 1.5s, trang danh sách sản phẩm < 2s với 10.000 bản ghi; sử dụng pagination, cache query, lazy load ảnh. Hỗ trợ CDN khi cần.
-- **Bảo mật**: áp dụng HTTPS, mã hóa mật khẩu bằng bcrypt/argon2, CSRF token cho form, rate limit đăng nhập, log audit các hành động quan trọng, backup dữ liệu hàng ngày, cảnh báo khi có nỗ lực đăng nhập thất bại nhiều lần.
-- **Khả năng mở rộng**: kiến trúc module hóa, sử dụng service container, repository, event để dễ mở rộng; hỗ trợ đa ngôn ngữ thông qua localization file và database translation. Codebase tuân thủ SOLID, Clean Architecture ở module phức tạp.
-- **Khả năng quan sát**: log tập trung (Monolog channel), tích hợp dịch vụ giám sát như Sentry/New Relic; sử dụng Laravel Telescope trong môi trường staging để phân tích query, request, job.
-- **Khả năng sử dụng**: giao diện nhất quán, hỗ trợ người dùng khuyết tật thông qua chuẩn WCAG cơ bản, phím tắt, tooltip, hiển thị thông báo rõ ràng. Đảm bảo admin có dark mode, hỗ trợ đa trình duyệt.
-- **Độ tin cậy**: có cơ chế retry cho queue job, transaction trong các thao tác quan trọng, test backup khôi phục định kỳ.
+- PHP Laravel 10.49.1 theo composer.lock, PHP 8.1 trở lên
+- MySQL, MariaDB hoặc SQLite
+- Cài bằng composer install đúng lock, không chạy composer update
+- Tài khoản quản trị ban đầu: xem hướng dẫn cài đặt kèm gói
 
-# HÌNH ẢNH DEMO
+## Cơ sở dữ liệu
 
-![Demo 1](/img/1/1.png)  
-![Demo 2](/img/1/2.png)  
-![Demo 3](/img/1/3.png)  
-![Demo 4](/img/1/4.png)  
-![Demo 5](/img/1/5.png)
-![Demo 6](/img/1/6.png)
-![Demo 7](/img/1/7.png)
+Thiết kế dữ liệu gồm các bảng chính:
+
+| Bảng | Nội dung |
+|---|---|
+| products | Sản phẩm, giá, tồn kho và hình ảnh |
+| product_categories | Danh mục sản phẩm nhiều cấp |
+| brands | Thương hiệu |
+| orders | Đơn hàng và trạng thái xử lý |
+| order_items | Chi tiết sản phẩm trong đơn |
+| product_reviews | Đánh giá sản phẩm |
+| comments | Bình luận và kiểm duyệt |
+| posts | Bài viết và báo giá doanh nghiệp |
+| banners | Banner trang chủ |
+| users | Tài khoản khách hàng và quản trị |
+
+## Sơ đồ thiết kế trong gói
+
+Gói bàn giao có 10 sơ đồ SVG kèm PNG: ngữ cảnh, kiến trúc, triển khai module, Use Case, Activity, State, Sequence, Class, ERD và Flowchart.
+
+![Sơ đồ Use Case website bán văn phòng phẩm](/img/w00001-v1/preview-so-do-use-case.webp)
+
+![Sơ đồ ERD website bán văn phòng phẩm](/img/w00001-v1/preview-so-do-erd.webp)
+
+## Bạn nhận được gì
+
+Gói zip khoảng 39,5 MB gồm:
+
+- Mã nguồn đầy đủ chạy theo hướng dẫn cài đặt kèm gói.
+- **Báo cáo Word .docx 42 trang** kèm bản PDF: chức năng, thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục.
+- **Slide thuyết trình .pptx 18 slide** kèm bản PDF, dùng ảnh giao diện và sơ đồ.
+- **10 sơ đồ SVG kèm PNG:** ngữ cảnh, kiến trúc, triển khai module, Use Case, Activity, State, Sequence, Class, ERD và Flowchart.
+- **11 ảnh giao diện** gồm bản di động, cùng video 6 phút 10 giây.
