@@ -2,7 +2,7 @@
 title: "Source code quản lý bãi giữ xe thẻ tháng Python SQLite kèm báo cáo Word"
 date: 2026-12-19
 category: "web"
-price: 139000
+price: 69000
 sale: 0
 thumbnail: "/img/w00003-v4/01-so-do-o-xe.webp"
 video:

@@ -2,7 +2,7 @@
 title: "Source code quản lý phòng khám thú y lịch tiêm phòng Node.js kèm báo cáo Word"
 date: 2026-12-19
 category: "web"
-price: 139000
+price: 69000
 sale: 0
 thumbnail: "/img/w00004-v4/01-lich-tuan.webp"
 video:
