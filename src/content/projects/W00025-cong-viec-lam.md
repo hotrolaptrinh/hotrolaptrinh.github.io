@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w00025-v2/01-trang-chu-tim-viec.webp"
+video:
+  src: "/video/W00025-demo-cong-viec-lam.mp4"
+  poster: "/video/W00025-poster.webp"
+  duration: "8:39"
+  durationSeconds: 519
+  caption: "Tìm và lọc việc, chi tiết tin, nhà tuyển dụng đăng tin, quản trị duyệt tin và xác minh công ty, ứng viên ứng tuyển kèm CV, đơn trùng bị chặn, nhà tuyển dụng mời phỏng vấn, ứng viên rút đơn, quản trị khóa và mở tài khoản."
 images:
   - "/img/w00025-v2/01-trang-chu-tim-viec.webp"
   - "/img/w00025-v2/02-the-viec-cong-ty-noi-bat.webp"
@@ -120,7 +126,7 @@ setup:
     description: "Tạo cơ sở dữ liệu riêng rồi nạp database.sql và dữ liệu mẫu để có 9 bảng, công ty và tin tuyển dụng."
   - title: "Cấu hình và chạy"
     description: "Sao chép .env.example thành .env, điền thông tin cơ sở dữ liệu, cấp quyền ghi thư mục tải CV và chạy máy chủ tích hợp của PHP."
-changelog: ["v1.1: nâng cấp giao diện trang chủ, thẻ việc, công ty nổi bật, chi tiết việc và bảng điều khiển; 13 ảnh giao diện máy tính và điện thoại mới", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.2: video giới thiệu thao tác 8:39 quay giao diện mới", "v1.1: nâng cấp giao diện trang chủ, thẻ việc, công ty nổi bật, chi tiết việc và bảng điều khiển; 13 ảnh giao diện máy tính và điện thoại mới", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
