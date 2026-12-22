@@ -4,47 +4,61 @@ date: 2026-12-22
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w00025-v1/01-trang-chu-tim-viec.webp"
-video:
-  src: "/video/W00025-demo-cong-viec-lam.mp4"
-  poster: "/video/W00025-poster.webp"
-  duration: "8:45"
-  durationSeconds: 525
-  caption: "Tìm việc, nhà tuyển dụng đăng nhập xem ứng viên và đổi trạng thái hồ sơ, ứng viên ứng tuyển và rút đơn, quản trị duyệt tin, xác minh công ty, khóa và mở tài khoản."
+thumbnail: "/img/w00025-v2/01-trang-chu-tim-viec.webp"
 images:
-  - "/img/w00025-v1/01-trang-chu-tim-viec.webp"
-  - "/img/w00025-v1/02-chi-tiet-tin-ung-tuyen.webp"
-  - "/img/w00025-v1/03-bang-dieu-khien-ung-vien.webp"
-  - "/img/w00025-v1/04-bang-dieu-khien-nha-tuyen-dung.webp"
-  - "/img/w00025-v1/05-quan-tri-duyet-tin.webp"
+  - "/img/w00025-v2/01-trang-chu-tim-viec.webp"
+  - "/img/w00025-v2/02-the-viec-cong-ty-noi-bat.webp"
+  - "/img/w00025-v2/03-chi-tiet-viec-ung-tuyen.webp"
+  - "/img/w00025-v2/04-cong-ty-noi-bat.webp"
+  - "/img/w00025-v2/05-ho-so-cong-ty.webp"
+  - "/img/w00025-v2/08-bang-dieu-khien-ung-vien.webp"
+  - "/img/w00025-v2/09-bang-dieu-khien-nha-tuyen-dung.webp"
+  - "/img/w00025-v2/10-nha-tuyen-dung-xu-ly-ung-vien.webp"
+  - "/img/w00025-v2/11-quan-tri-so-lieu.webp"
+  - "/img/w00025-v2/12-trang-chu-mobile-390.webp"
+  - "/img/w00025-v2/13-chi-tiet-viec-mobile-390.webp"
 imageCaptions:
-  - "Trang chủ tìm việc với bộ lọc địa điểm, ngành nghề và mức lương"
+  - "Trang chủ tìm việc với ảnh thật, thanh tìm kiếm và số liệu tổng quan"
+  - "Thẻ việc làm và công ty nổi bật với lương, địa điểm, kỹ năng, hạn nộp"
   - "Chi tiết tin tuyển dụng và ứng tuyển kèm CV"
+  - "Công ty nổi bật theo ngành nghề"
+  - "Hồ sơ công ty và các vị trí đang tuyển"
   - "Bảng điều khiển ứng viên theo dõi trạng thái đơn"
-  - "Bảng điều khiển nhà tuyển dụng xử lý ứng viên"
-  - "Quản trị duyệt tin tuyển dụng và xác minh công ty"
+  - "Bảng điều khiển nhà tuyển dụng"
+  - "Nhà tuyển dụng xử lý ứng viên"
+  - "Quản trị theo dõi số liệu hệ thống"
+  - "Trang chủ trên điện thoại"
+  - "Chi tiết việc làm trên điện thoại"
 gallery:
-  - src: "/img/w00025-v1/01-trang-chu-tim-viec.webp"
-    caption: "Trang chủ tìm việc với bộ lọc địa điểm, ngành nghề và mức lương"
+  - src: "/img/w00025-v2/01-trang-chu-tim-viec.webp"
+    caption: "Trang chủ tìm việc với ảnh thật, thanh tìm kiếm và số liệu tổng quan"
     group: "ui"
     label: "Tìm việc"
-  - src: "/img/w00025-v1/02-chi-tiet-tin-ung-tuyen.webp"
+  - src: "/img/w00025-v2/03-chi-tiet-viec-ung-tuyen.webp"
     caption: "Chi tiết tin tuyển dụng, thông tin công ty và ứng tuyển kèm CV"
     group: "ui"
     label: "Chi tiết tin"
-  - src: "/img/w00025-v1/04-bang-dieu-khien-nha-tuyen-dung.webp"
+  - src: "/img/w00025-v2/04-cong-ty-noi-bat.webp"
+    caption: "Công ty nổi bật theo ngành nghề, kèm số vị trí đang tuyển"
+    group: "ui"
+    label: "Công ty"
+  - src: "/img/w00025-v2/10-nha-tuyen-dung-xu-ly-ung-vien.webp"
     caption: "Nhà tuyển dụng xem ứng viên, chuyển trạng thái hồ sơ kèm ghi chú"
     group: "ui"
     label: "Nhà tuyển dụng"
-  - src: "/img/w00025-v1/05-quan-tri-duyet-tin.webp"
+  - src: "/img/w00025-v2/11-quan-tri-so-lieu.webp"
     caption: "Quản trị duyệt tin, xác minh công ty và theo dõi số liệu"
     group: "ui"
     label: "Quản trị"
-  - src: "/img/w00025-v1/preview-so-do-use-case.webp"
+  - src: "/img/w00025-v2/12-trang-chu-mobile-390.webp"
+    caption: "Trang chủ tìm việc trên điện thoại"
+    group: "ui"
+    label: "Điện thoại"
+  - src: "/img/w00025-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của ứng viên, nhà tuyển dụng và quản trị viên"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w00025-v1/preview-so-do-erd.webp"
+  - src: "/img/w00025-v2/preview-so-do-erd.webp"
     caption: "Sơ đồ ERD 9 bảng của hệ thống cổng việc làm"
     group: "diagram"
     label: "Sơ đồ ERD"
@@ -81,16 +95,13 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "5 ảnh giao diện"
+    detail: "13 ảnh giao diện máy tính và điện thoại"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database.sql"
     detail: "9 bảng, ngành nghề, địa điểm, công ty và tin tuyển dụng mẫu"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Cài đặt MySQL/MariaDB và chạy thử nhanh"
-  - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 8:45"
-    detail: "Tìm việc, xử lý ứng viên, ứng tuyển, rút đơn và quản trị duyệt tin"
 faq:
   - q: "Chương trình dùng công nghệ gì?"
     a: "PHP thuần với PDO prepared statements, MySQL hoặc MariaDB, AJAX và thư viện giao diện đóng gói sẵn trong mã nguồn."
@@ -109,7 +120,7 @@ setup:
     description: "Tạo cơ sở dữ liệu riêng rồi nạp database.sql và dữ liệu mẫu để có 9 bảng, công ty và tin tuyển dụng."
   - title: "Cấu hình và chạy"
     description: "Sao chép .env.example thành .env, điền thông tin cơ sở dữ liệu, cấp quyền ghi thư mục tải CV và chạy máy chủ tích hợp của PHP."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word 25 trang, slide 14 trang, 10 sơ đồ, 5 ảnh giao diện và video giới thiệu thao tác 8:45"]
+changelog: ["v1.1: nâng cấp giao diện trang chủ, thẻ việc, công ty nổi bật, chi tiết việc và bảng điều khiển; 13 ảnh giao diện mới", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -117,13 +128,13 @@ require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trìn
 
 Website cổng việc làm Vieclam viết bằng PHP thuần, kết nối ứng viên với nhà tuyển dụng trong một vòng tuyển dụng khép kín, phù hợp đồ án tốt nghiệp và bài tập lớn môn lập trình web.
 
-![Trang chủ tìm việc](/img/w00025-v1/01-trang-chu-tim-viec.webp)
+![Trang chủ tìm việc](/img/w00025-v2/01-trang-chu-tim-viec.webp)
 
 *Trang chủ: tìm việc theo từ khóa, địa điểm, ngành nghề, cấp bậc và mức lương.*
 
-![Bảng điều khiển nhà tuyển dụng](/img/w00025-v1/04-bang-dieu-khien-nha-tuyen-dung.webp)
+![Công ty nổi bật](/img/w00025-v2/04-cong-ty-noi-bat.webp)
 
-*Nhà tuyển dụng xem danh sách ứng viên và chuyển trạng thái hồ sơ kèm ghi chú.*
+*Công ty nổi bật theo ngành nghề, kèm số vị trí đang tuyển.*
 
 ## Chức năng nổi bật
 
@@ -142,11 +153,11 @@ Website cổng việc làm Vieclam viết bằng PHP thuần, kết nối ứng 
 | users | Ứng viên, nhà tuyển dụng và quản trị viên |
 | companies | Trang công ty và dấu xác minh |
 | jobs | Tin tuyển dụng và trạng thái duyệt |
-| applications | Đơn ứng tuyển và trạng thái xử lý |
+| job_applications | Đơn ứng tuyển và trạng thái xử lý |
 | candidate_profiles, candidate_cvs | Hồ sơ và CV ứng viên |
 | saved_jobs | Việc đã lưu |
-| categories, locations | Ngành nghề và địa điểm |
+| job_categories, locations | Ngành nghề và địa điểm |
 
-![Sơ đồ ERD cơ sở dữ liệu cổng việc làm](/img/w00025-v1/preview-so-do-erd.webp)
+![Sơ đồ ERD cơ sở dữ liệu cổng việc làm](/img/w00025-v2/preview-so-do-erd.webp)
 
 *Sơ đồ ERD: 9 bảng dữ liệu của hệ thống cổng việc làm.*
