@@ -67,7 +67,7 @@ gallery:
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ['php', 'mysql', 'sqlite']
-published: true
+published: false
 desc: "Source code đồ án web thương mại điện tử bán điện thoại PHP MySQL: lọc hãng và giá, so sánh 2-3 máy, biến thể màu dung lượng, tồn kho IMEI, trả góp, thu cũ đổi mới, mã giảm giá, đặt hàng và quản trị doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
