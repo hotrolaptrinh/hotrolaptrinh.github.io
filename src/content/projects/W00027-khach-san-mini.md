@@ -4,53 +4,55 @@ date: 2026-12-23
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w00027/01-so-do-phong.webp"
+thumbnail: "/img/w00027/02-so-do-phong.webp"
 video:
   src: "/video/W00027-demo-khach-san-mini.mp4"
   poster: "/video/W00027-poster.webp"
-  duration: "7:25"
-  durationSeconds: 445
+  duration: "7:17"
+  durationSeconds: 437
   caption: "Sơ đồ phòng theo tầng, đặt phòng chống trùng ngày, nhận phòng, thêm dịch vụ phát sinh, trả phòng lập hóa đơn, dọn phòng và báo cáo công suất phòng."
 images:
-  - "/img/w00027/01-so-do-phong.webp"
-  - "/img/w00027/02-dat-phong.webp"
-  - "/img/w00027/03-dat-phong-moi.webp"
-  - "/img/w00027/04-chi-tiet-dat-phong.webp"
-  - "/img/w00027/05-hoa-don.webp"
-  - "/img/w00027/06-don-phong.webp"
-  - "/img/w00027/07-bao-cao-cong-suat.webp"
-  - "/img/w00027/08-khach-luu-tru.webp"
-  - "/img/w00027/09-danh-sach-phong.webp"
-  - "/img/w00027/10-dich-vu.webp"
+  - "/img/w00027/02-so-do-phong.webp"
+  - "/img/w00027/04-dat-phong-moi.webp"
+  - "/img/w00027/05-chi-tiet-dat-phong.webp"
+  - "/img/w00027/06-hoa-don.webp"
+  - "/img/w00027/03-dat-phong.webp"
+  - "/img/w00027/07-don-phong.webp"
+  - "/img/w00027/08-bao-cao-cong-suat.webp"
+  - "/img/w00027/09-khach-luu-tru.webp"
+  - "/img/w00027/10-danh-sach-phong.webp"
+  - "/img/w00027/11-dich-vu.webp"
+  - "/img/w00027/01-dang-nhap.webp"
 imageCaptions:
   - "Sơ đồ phòng theo tầng với màu trạng thái và khách đang ở"
-  - "Danh sách đặt phòng theo trạng thái lưu trú"
   - "Tạo đặt phòng mới với kiểm tra trùng khoảng ngày"
   - "Chi tiết lượt lưu trú, dịch vụ phát sinh và tiền cọc"
   - "Hóa đơn trả phòng gồm tiền phòng, dịch vụ và đặt cọc"
+  - "Danh sách đặt phòng theo trạng thái lưu trú"
   - "Danh sách phòng cần dọn cho bộ phận buồng phòng"
   - "Báo cáo công suất phòng và doanh thu"
   - "Khách lưu trú và lịch sử đặt phòng"
   - "Danh sách phòng theo tầng, hạng phòng và giá đêm"
   - "Bảng giá dịch vụ phát sinh của khách sạn"
+  - "Đăng nhập theo vai trò quản trị, lễ tân, buồng phòng"
 gallery:
-  - src: "/img/w00027/01-so-do-phong.webp"
+  - src: "/img/w00027/02-so-do-phong.webp"
     caption: "Sơ đồ phòng theo tầng, màu trạng thái, tên khách đang ở và giá mỗi đêm"
     group: "ui"
     label: "Sơ đồ phòng"
-  - src: "/img/w00027/03-dat-phong-moi.webp"
+  - src: "/img/w00027/04-dat-phong-moi.webp"
     caption: "Đặt phòng mới, hệ thống chặn đặt chồng khoảng ngày cùng phòng"
     group: "ui"
     label: "Đặt phòng"
-  - src: "/img/w00027/04-chi-tiet-dat-phong.webp"
+  - src: "/img/w00027/05-chi-tiet-dat-phong.webp"
     caption: "Chi tiết lượt lưu trú, nhận phòng, thêm dịch vụ và trả phòng"
     group: "ui"
     label: "Lưu trú"
-  - src: "/img/w00027/05-hoa-don.webp"
+  - src: "/img/w00027/06-hoa-don.webp"
     caption: "Hóa đơn thanh toán tiền phòng cộng dịch vụ trừ đặt cọc"
     group: "ui"
     label: "Hóa đơn"
-  - src: "/img/w00027/07-bao-cao-cong-suat.webp"
+  - src: "/img/w00027/08-bao-cao-cong-suat.webp"
     caption: "Báo cáo công suất phòng, hạng phòng và dịch vụ bán chạy"
     group: "ui"
     label: "Báo cáo"
@@ -63,7 +65,7 @@ gallery:
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ['csharp', 'aspnet']
-published: false
+published: true
 desc: "Source code đồ án quản lý khách sạn mini ASP.NET Core C#: sơ đồ phòng theo tầng, đặt phòng chống trùng ngày, nhận trả phòng, dịch vụ phát sinh, hóa đơn, dọn phòng, báo cáo công suất, kèm báo cáo Word 16 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
@@ -80,7 +82,7 @@ features:
 documents:
   - label: "Mã nguồn ASP.NET Core"
     format: "C# .NET 8"
-    detail: "Chạy một lệnh dotnet run, dữ liệu mẫu kèm sẵn trong gói"
+    detail: "Chạy một lệnh dotnet run, dữ liệu khách sạn kèm sẵn trong gói"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 16
@@ -105,7 +107,7 @@ documents:
     detail: "Cài .NET SDK và chạy thử nhanh bằng một lệnh"
 faq:
   - q: "Chương trình dùng công nghệ gì?"
-    a: "ASP.NET Core 8 viết bằng C#, chạy một lệnh dotnet run với dữ liệu mẫu kèm sẵn; gói kèm database.sql 8 bảng khớp mô hình dữ liệu để triển khai sang SQL Server hoặc MySQL khi cần."
+    a: "ASP.NET Core 8 viết bằng C#, chạy một lệnh dotnet run với dữ liệu khách sạn kèm sẵn; gói kèm database.sql 8 bảng khớp mô hình dữ liệu để triển khai sang SQL Server hoặc MySQL khi cần."
   - q: "Đặt trùng ngày có bị chặn không?"
     a: "Có. Hệ thống kiểm tra khoảng ngày nhận và trả của cùng một phòng, đặt chồng ngày bị chặn và thông báo nêu rõ lượt đặt đang trùng."
   - q: "Hóa đơn tính như thế nào?"
@@ -120,8 +122,8 @@ setup:
   - title: "Giải nén mã nguồn"
     description: "Giải nén gói, mở thư mục mã nguồn quản lý khách sạn mini."
   - title: "Chạy chương trình"
-    description: "Chạy một lệnh dotnet run rồi mở địa chỉ chương trình in ra trên trình duyệt, đăng nhập bằng tài khoản trong hướng dẫn cài đặt."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 7:25"]
+    description: "Chạy một lệnh dotnet run rồi mở địa chỉ chương trình in ra trên trình duyệt để sử dụng."
+changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 7:17"]
 require: [".NET SDK 8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -129,11 +131,11 @@ require: [".NET SDK 8 trở lên", "Trình duyệt web hiện đại"]
 
 Phần mềm quản lý khách sạn mini viết bằng ASP.NET Core 8 (C#) với sơ đồ phòng theo tầng 5 trạng thái, đặt phòng chống trùng ngày, nhận trả phòng, dịch vụ phát sinh, hóa đơn thanh toán, dọn phòng và báo cáo công suất phòng. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành khách sạn mini, nhà nghỉ, homestay quy mô vừa.
 
-![Sơ đồ phòng theo tầng](/img/w00027/01-so-do-phong.webp)
+![Sơ đồ phòng theo tầng](/img/w00027/02-so-do-phong.webp)
 
 *Sơ đồ phòng: trạng thái từng phòng theo tầng, khách đang ở và giá mỗi đêm.*
 
-![Đặt phòng mới](/img/w00027/03-dat-phong-moi.webp)
+![Đặt phòng mới](/img/w00027/04-dat-phong-moi.webp)
 
 *Đặt phòng mới với kiểm tra trùng khoảng ngày cùng phòng.*
 
