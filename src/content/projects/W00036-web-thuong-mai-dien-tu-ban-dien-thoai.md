@@ -1,6 +1,7 @@
 ---
 title: "Source code web thương mại điện tử bán điện thoại PHP MySQL"
 date: 2026-12-22
+published: true
 category: "web"
 price: 69000
 sale: 0
