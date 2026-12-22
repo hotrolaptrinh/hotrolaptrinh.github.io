@@ -1,7 +1,6 @@
 ---
 title: "Source code web thương mại điện tử bán điện thoại PHP MySQL"
-date: 2026-12-23
-published: true
+date: 2026-12-22
 category: "web"
 price: 69000
 sale: 0
@@ -123,7 +122,7 @@ setup:
     description: "Giải nén gói, mở thư mục mã nguồn web bán điện thoại."
   - title: "Chạy chương trình"
     description: "Chạy máy chủ PHP tích hợp với SQLite đi kèm theo hướng dẫn; hoặc import database.sql vào MySQL/MariaDB."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:36"]
+changelog: ["v1.0.1: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:36"]
 require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 ---
 
