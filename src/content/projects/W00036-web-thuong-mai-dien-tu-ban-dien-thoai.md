@@ -8,8 +8,8 @@ thumbnail: "/img/w00036/01-trang-chu-cua-hang.webp"
 video:
   src: "/video/W00036-demo-web-ban-dien-thoai.mp4"
   poster: "/video/W00036-poster.webp"
-  duration: "6:34"
-  durationSeconds: 394
+  duration: "6:36"
+  durationSeconds: 396
   caption: "Xem và lọc điện thoại theo hãng, so sánh ba máy, tính trả góp và thu cũ đổi mới, giỏ hàng áp mã giảm giá, đặt hàng, quản trị xác nhận gán IMEI trừ tồn và báo cáo doanh thu."
 images:
   - "/img/w00036/01-trang-chu-cua-hang.webp"
@@ -67,7 +67,6 @@ gallery:
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ['php', 'mysql', 'sqlite']
-published: false
 desc: "Source code đồ án web thương mại điện tử bán điện thoại PHP MySQL: lọc hãng và giá, so sánh 2-3 máy, biến thể màu dung lượng, tồn kho IMEI, trả góp, thu cũ đổi mới, mã giảm giá, đặt hàng và quản trị doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
@@ -123,7 +122,7 @@ setup:
     description: "Giải nén gói, mở thư mục mã nguồn web bán điện thoại."
   - title: "Chạy chương trình"
     description: "Chạy máy chủ PHP tích hợp với SQLite đi kèm theo hướng dẫn; hoặc import database.sql vào MySQL/MariaDB."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:34"]
+changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:36"]
 require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 ---
 
