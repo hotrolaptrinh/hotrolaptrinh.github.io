@@ -1,219 +1,180 @@
 ---
-id: 2
-title: "Web Quản lý cửa hàng bán phụ kiện quà tặng"
-date: 2025-11-25
+title: "Website bán phụ kiện quà tặng Mây Hồng có báo cáo Word, slide và sơ đồ thiết kế | W00002"
+date: 2026-12-22
 category: "web"
-price: 250000
+price: 69000
 sale: 0
-thumbnail: "/img/2/screenshot.png"
-images: [
-    "/img/2/screenshot.png",
-    "/img/2/admin_product-categories.png",
-    "/img/2/admin_products.png",
-    "/img/2/checkout.png",
-    "/img/2/products.png",
-]
-tags: ["php","mysql","laravel"]
-published: false
-desc: "Website thương mại điện tử bán phụ kiện và quà tặng xây dựng bằng Laravel 10 (PHP), MySQL, theo mô hình MVC, kèm hướng dẫn cài đặt và tài liệu tham khảo."
-demo: "https://www.youtube.com/watch?v=gkJFcilkEDw"
-
+thumbnail: "/img/w00002-v1/01-trang-chu.webp"
+video:
+  src: "/video/W00002-demo-shop-qua-tang.mp4"
+  poster: "/video/W00002-poster.webp"
+  duration: "5:59"
+  durationSeconds: 359
+  caption: "Trang chủ, tìm hộp quà sinh nhật, danh mục theo dịp tặng, chi tiết sản phẩm, giỏ hàng, đăng nhập, đặt hàng kèm QR, bài viết và bình luận, quản trị sản phẩm và đơn hàng."
+images:
+  - "/img/w00002-v1/01-trang-chu.webp"
+  - "/img/w00002-v1/02-danh-muc-san-pham.webp"
+  - "/img/w00002-v1/03-chi-tiet-san-pham.webp"
+  - "/img/w00002-v1/04-gio-hang.webp"
+  - "/img/w00002-v1/05-dat-hang.webp"
+  - "/img/w00002-v1/06-quan-tri.webp"
+imageCaptions:
+  - "Trang chủ Mây Hồng Quà Tặng với danh mục theo dịp tặng"
+  - "Danh mục sản phẩm quà tặng, lọc theo dịp và phụ kiện gói quà"
+  - "Chi tiết sản phẩm hộp quà kèm giá và đánh giá"
+  - "Giỏ hàng, tăng số lượng và phụ kiện gói quà"
+  - "Đặt hàng kèm tóm tắt đơn và thanh toán QR"
+  - "Quản trị shop: sản phẩm, đơn hàng, bài viết và bình luận"
+gallery:
+  - src: "/img/w00002-v1/01-trang-chu.webp"
+    caption: "Trang chủ Mây Hồng Quà Tặng với danh mục theo dịp tặng"
+    group: "ui"
+    label: "Trang chủ"
+  - src: "/img/w00002-v1/02-danh-muc-san-pham.webp"
+    caption: "Danh mục sản phẩm quà tặng, lọc theo dịp và phụ kiện gói quà"
+    group: "ui"
+    label: "Danh mục"
+  - src: "/img/w00002-v1/03-chi-tiet-san-pham.webp"
+    caption: "Chi tiết sản phẩm hộp quà kèm giá và đánh giá"
+    group: "ui"
+    label: "Chi tiết sản phẩm"
+  - src: "/img/w00002-v1/05-dat-hang.webp"
+    caption: "Đặt hàng kèm tóm tắt đơn và thanh toán QR"
+    group: "ui"
+    label: "Đặt hàng"
+  - src: "/img/w00002-v1/06-quan-tri.webp"
+    caption: "Quản trị shop: sản phẩm, đơn hàng, bài viết và bình luận"
+    group: "ui"
+    label: "Quản trị"
+  - src: "/img/w00002-v1/preview-word-content.webp"
+    caption: "Ảnh xem trước báo cáo Word 20 trang: nội dung phân tích chức năng"
+    group: "word"
+    label: "Trang nội dung báo cáo"
+  - src: "/img/w00002-v1/preview-word-appendix.webp"
+    caption: "Ảnh xem trước báo cáo Word 20 trang: thiết kế và phụ lục"
+    group: "word"
+    label: "Trang phụ lục báo cáo"
+  - src: "/img/w00002-v1/preview-slide-cover.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
+    group: "slide"
+    label: "Slide bìa"
+  - src: "/img/w00002-v1/preview-slide-feature.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: chức năng chính"
+    group: "slide"
+    label: "Slide chức năng"
+  - src: "/img/w00002-v1/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case của khách hàng và quản trị shop quà tặng"
+    group: "diagram"
+    label: "Sơ đồ Use Case"
+  - src: "/img/w00002-v1/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD cơ sở dữ liệu website bán phụ kiện quà tặng"
+    group: "diagram"
+    label: "Sơ đồ ERD"
+tags: ["php", "laravel", "mysql"]
+published: true
+desc: "Phần mềm website bán phụ kiện quà tặng mây hồng: danh mục theo dịp tặng, giỏ hàng, đặt hàng kèm QR, bài viết và quản trị shop, kèm báo cáo Word 20 trang, slide 14 trang và 10 sơ đồ. Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+imageNote: "Ảnh giao diện"
+testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+keywords: ["website bán phụ kiện quà tặng", "shop quà tặng Laravel", "bán hộp quà sinh nhật", "quà kỷ niệm", "quà cảm ơn", "đồ án website bán quà tặng"]
+features:
+  - "Trang chủ và banner, danh mục quà theo dịp tặng: sinh nhật, kỷ niệm, cảm ơn, tân gia"
+  - "Sản phẩm và thương hiệu, tìm kiếm và lọc theo danh mục, giá khuyến mãi"
+  - "Giỏ hàng, tăng giảm số lượng, thêm phụ kiện gói quà"
+  - "Đăng nhập khách hàng, đặt hàng kèm tóm tắt đơn và thanh toán QR"
+  - "Bài viết gợi ý chọn quà, bình luận chờ duyệt, đánh giá sản phẩm"
+  - "Quản trị shop: sản phẩm, danh mục, thương hiệu, đơn hàng, bài viết, banner, tài khoản"
+documents:
+  - label: "Mã nguồn PHP Laravel"
+    format: "Laravel 10.49.1, PHP 8.1 trở lên"
+    detail: "Kèm composer.lock, cài đúng lock bằng composer install"
+  - label: "Báo cáo đồ án"
+    format: "Word (.docx)"
+    pages: 20
+    diagrams: 10
+    detail: "Chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, giao diện và kiểm thử"
+  - label: "Slide thuyết trình"
+    format: "PowerPoint (.pptx)"
+    slides: 14
+    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+  - label: "Bộ sơ đồ thiết kế"
+    format: "PNG và SVG"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+  - label: "Ảnh giao diện"
+    format: "PNG"
+    detail: "6 ảnh giao diện"
+  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
+    format: "Migration và seeder Laravel"
+    detail: "Danh mục quà theo dịp, 24 sản phẩm, thương hiệu, banner, bài viết, đơn hàng và đánh giá"
+  - label: "Hướng dẫn cài đặt"
+    format: "Markdown"
+    detail: "Cài đặt MySQL/MariaDB hoặc SQLite, tạo dữ liệu mẫu và chạy thử"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1280x720, 5:59"
+    detail: "Tìm sản phẩm, giỏ hàng, đặt hàng, bài viết, quản trị sản phẩm và đơn hàng"
+faq:
+  - q: "Chương trình dùng công nghệ gì?"
+    a: "PHP Laravel 10.49.1, MySQL hoặc MariaDB (hỗ trợ SQLite), giao diện Blade. Gói kèm composer.lock để cài đúng phiên bản."
+  - q: "Khách chưa đăng nhập có đặt hàng được không?"
+    a: "Không. Khách xem và thêm giỏ được, khi đặt hàng hệ thống yêu cầu đăng nhập để lưu đơn theo tài khoản."
+  - q: "Báo cáo và slide có khớp code không?"
+    a: "Có. Báo cáo Word 20 trang, slide 14 trang và 10 sơ đồ dùng đúng chức năng, cơ sở dữ liệu và ảnh giao diện của chương trình."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Tài khoản quản trị mẫu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
+  - q: "Đã kiểm thử chưa?"
+    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
-  - title: "Thiết lập môi trường"
-    description: |
-        Tạo file cấu hình `cp .env.example .env`
-
-        Cập nhật các biến trong **.env**: APP_NAME, APP_URL, DB_DATABASE, DB_USERNAME, DB_PASSWORD
-  - title: "Cài đặt phụ thuộc"
-    description: |
-        ```composer install```
-
-        ```npm install```
-  - title: "Generate key & build assets"
-    description: |
-        ```php artisan key:generate```
-        ```npm run build```
-  - title: "Khởi động ứng dụng"
-    description: |
-        ```php artisan serve```
-
-        Truy cập `http://localhost:8000`
-
-changelog: [ "v1.1: fix lỗi trang bán hàng","v1.0: fix lỗi trang bán hàng"]
-require: ["PHP >= 8.1","MySQL/MariaDB 10.4+ hoặc tương đương","Node.js 18+ và npm", "Composer 2.6+"]
+  - title: "Cài PHP và cơ sở dữ liệu"
+    description: "Dùng PHP 8.1 trở lên, Composer 2, MySQL/MariaDB 10.4 trở lên hoặc SQLite, Node.js 18 trở lên."
+  - title: "Cài phụ thuộc đúng lock"
+    description: "Sao chép .env.example thành .env, điền thông tin cơ sở dữ liệu, chạy composer install để cài đúng composer.lock và npm install."
+  - title: "Tạo dữ liệu và chạy"
+    description: "Chạy php artisan key:generate, npm run build, php artisan migrate --seed, php artisan storage:link rồi php artisan serve."
+changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 6 ảnh giao diện và video giới thiệu thao tác 5:59"]
+require: ["PHP 8.1 trở lên", "MySQL/MariaDB 10.4 trở lên hoặc SQLite", "Composer 2", "Node.js 18 trở lên"]
 ---
 
-# 1. YÊU CẦU CHỨC NĂNG
+# Website bán phụ kiện quà tặng Mây Hồng
 
-## 1.1. Quản lý sản phẩm & danh mục
+Website bán phụ kiện quà tặng Mây Hồng giúp số hóa quy trình vận hành hằng ngày: danh mục theo dịp tặng, giỏ hàng, đặt hàng kèm thanh toán QR, bài viết gợi ý chọn quà và quản trị shop. Hệ thống kiểm soát chặt điều kiện nghiệp vụ — chưa đăng nhập thì chưa đặt hàng được — kèm tìm kiếm, lọc theo danh mục và báo cáo cập nhật ngay sau mỗi thao tác.
 
-Hệ thống hỗ trợ đầy đủ nghiệp vụ về sản phẩm và danh mục:
+## Chức năng chính
 
-Thêm, sửa, xóa sản phẩm.
+- Trang chủ và banner; danh mục quà theo dịp sinh nhật, kỷ niệm, cảm ơn, tân gia và khai trương.
+- Sản phẩm và thương hiệu; tìm kiếm, lọc theo danh mục phụ kiện gói quà, hộp quà, thiệp.
+- Giỏ hàng, tăng giảm số lượng, thêm phụ kiện gói quà như ruy băng, thiệp viết tay.
+- Đăng nhập khách hàng, đặt hàng kèm tóm tắt đơn, mã giao dịch và thanh toán QR.
+- Bài viết gợi ý chọn quà, bình luận chờ duyệt và đánh giá sản phẩm.
+- Quản trị shop: sản phẩm, danh mục, thương hiệu, đơn hàng, bài viết, banner, bình luận và tài khoản.
 
-Quản lý bộ sưu tập hình ảnh, mô tả chi tiết, giá bán, giá giảm, tồn kho.
+## Công nghệ
 
-Quản lý danh mục đa cấp và thương hiệu (brand).
+PHP Laravel 10.49.1, MySQL hoặc MariaDB (hỗ trợ SQLite), giao diện Blade. Gói bàn giao gồm mã nguồn kèm composer.lock, cơ sở dữ liệu và dữ liệu mẫu, báo cáo Word 20 trang, slide thuyết trình 14 trang, bộ 10 sơ đồ thiết kế, 6 ảnh giao diện, hướng dẫn cài đặt và video giới thiệu thao tác 5:59.
 
-Hỗ trợ sản phẩm nổi bật, biến thể, tối ưu SEO (slug, metadata).
+Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
-Hỗ trợ import/export dữ liệu để cập nhật hàng loạt.
+## Cơ sở dữ liệu
 
-1.2. Tìm kiếm & lọc
-Người dùng có thể tìm kiếm theo:
+Chương trình dùng các bảng chính:
 
-Tên sản phẩm
+| Bảng | Nội dung |
+|---|---|
+| users | Tài khoản khách hàng và quản trị |
+| products | Sản phẩm quà tặng, giá, khuyến mãi, tồn kho |
+| product_categories | Danh mục quà theo dịp tặng |
+| brands | Thương hiệu |
+| posts | Bài viết gợi ý chọn quà |
+| post_categories | Danh mục bài viết |
+| comments | Bình luận chờ duyệt |
+| product_reviews | Đánh giá sản phẩm |
+| banners | Banner trang chủ |
+| orders | Đơn hàng và trạng thái xử lý |
+| order_items | Chi tiết sản phẩm trong đơn |
 
-Thương hiệu
+![Sơ đồ Use Case website bán phụ kiện quà tặng](/img/w00002-v1/preview-so-do-use-case.webp)
 
-Danh mục
+*Sơ đồ Use Case: khách hàng và quản trị shop với sản phẩm, giỏ hàng, đặt hàng và bài viết.*
 
-Hỗ trợ bộ lọc nâng cao:
+![Sơ đồ ERD cơ sở dữ liệu website bán phụ kiện quà tặng](/img/w00002-v1/preview-so-do-erd.webp)
 
-Khoảng giá
-
-Mức đánh giá (rating)
-
-Tình trạng tồn kho
-
-1.3. Giỏ hàng & đặt hàng
-Thêm sản phẩm vào giỏ (kể cả khi chưa đăng nhập).
-
-Thay đổi số lượng, xóa sản phẩm, xem tổng tiền.
-
-Nhập thông tin giao hàng để đặt hàng.
-
-Áp dụng mã giảm giá, tính phí vận chuyển, thanh toán bằng mã QR.
-
-1.4. Thanh toán
-Hỗ trợ thanh toán qua QR ngân hàng (QR tĩnh).
-
-Lưu giao dịch vào bảng payments.
-
-Gửi email xác nhận đơn hàng sau khi đặt và thanh toán.
-
-1.5. Giao hàng
-Lưu địa chỉ, ghi chú và phí vận chuyển.
-
-Quản trị viên cập nhật trạng thái đơn:
-pending → processing → shipping → completed
-
-Cấu trúc database đã sẵn sàng để tích hợp API giao vận.
-
-1.6. So sánh sản phẩm
-Tính năng chưa triển khai nhưng có thể bổ sung dễ dàng do cấu trúc dữ liệu đã chuẩn hóa.
-
-1.7. Đánh giá & bình luận sản phẩm
-Người dùng đánh giá (1–5 sao), kèm ảnh.
-
-Admin duyệt, phản hồi, ẩn/hiện bình luận.
-
-Hỗ trợ bình luận đa hình (morph) cho cả sản phẩm và bài viết.
-
-1.8. Hỏi đáp & tương tác nội dung
-Cho phép đặt câu hỏi ngay trên trang sản phẩm.
-
-Hệ thống blog có:
-
-Danh mục bài viết
-
-Lịch đăng bài
-
-Bài viết nổi bật
-
-1.9. Tin tức & truyền thông
-Quản lý bài viết, banner, menu, trang tĩnh.
-
-Soạn thảo nội dung bằng CKEditor.
-
-1.10. Dashboard & báo cáo
-Hiển thị:
-
-Biểu đồ doanh thu
-
-Số lượng đơn hàng
-
-Top sản phẩm bán chạy
-
-Heatmap giờ mua sắm
-
-Thống kê lượt xem bài viết
-
-1.11. Quản trị hệ thống
-Quản lý sản phẩm và tồn kho.
-
-Quản lý đơn hàng, in hóa đơn.
-
-Quản lý danh mục, thương hiệu, banner, bài viết.
-
-Quản lý người dùng: phân quyền, khóa/mở tài khoản.
-
-Quản lý bình luận.
-
-Quản lý phương thức giao hàng.
-
-Tạo, sửa, xóa chương trình khuyến mãi.
-
-Nhận thông báo realtime khi có đơn mới hoặc bình luận cần duyệt.
-
-Theo dõi nhật ký hoạt động (log).
-
-2. YÊU CẦU PHI CHỨC NĂNG
-
-2.1. Tốc độ tải & hiệu năng
-Tối ưu cache, index, phân trang, lazy-load hình ảnh.
-
-Trang chủ đạt tốc độ tải lần đầu khoảng 1.2 giây.
-
-Xử lý tốt dữ liệu lớn với hàng nghìn sản phẩm.
-
-2.2. Thiết kế đáp ứng (Responsive)
-Hoạt động tốt trên mọi thiết bị: desktop, tablet, mobile.
-
-Sử dụng Bootstrap 5 + SCSS + grid 12 cột.
-
-2.3. Trải nghiệm người dùng (UX/UI)
-Bố cục rõ ràng: sidebar lọc, popup newsletter, wishlist, combo sản phẩm.
-
-Giao diện admin hỗ trợ dark mode.
-
-2.4. Bảo mật
-Chống CSRF, XSS, SQL Injection.
-
-Mật khẩu mã hóa bằng bcrypt/argon2.
-
-Ghi log hệ thống và cảnh báo khi có hoạt động bất thường.
-
-Hỗ trợ backup định kỳ.
-
-2.5. Khả năng mở rộng
-Kiến trúc module hóa (MVC, Service Layer, Repository Pattern).
-
-Dễ tích hợp API thanh toán, giao vận, CRM, ứng dụng mobile.
-
-Hỗ trợ chuẩn REST API và webhook trong tương lai.
-
-2.6. Khả năng SEO
-Tối ưu metadata, URL thân thiện, slug tự sinh.
-
-Hỗ trợ schema, sitemap, OpenGraph.
-
-2.7. Khả năng tích hợp
-Hệ thống tương thích với:
-
-GHN, GHTK, Viettel Post
-
-VNPay, MoMo, ZaloPay
-
-Ứng dụng di động (Flutter, PWA)
-
-Facebook Catalog, Google Merchant
-
-### HÌNH ẢNH DEMO
-
-![Demo 1](/img/2/screenshot.png)  
-![Demo 2](/img/2/admin_product-categories.png)  
-![Demo 3](/img/2/admin_products.png)  
-![Demo 4](/img/2/checkout.png)  
-![Demo 5](/img/2/products.png)
----
+*Sơ đồ ERD: các bảng dữ liệu của website bán phụ kiện quà tặng Mây Hồng.*
