@@ -221,4 +221,4 @@ Phù hợp đồ án hoặc bài tập lớn các môn lập trình web ASP.NET,
 - Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
 - Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi giá thuê, thiết bị, gói thuê và dữ liệu mẫu trong code.
 - Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
-- Nhắn mã **W00007** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+- Nhắn mã **W007** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

@@ -220,4 +220,4 @@ Trang này có video giới thiệu 6:17, ảnh giao diện, xem trước báo c
 - Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
 - Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
 - Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
-- Nhắn mã **W00013** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+- Nhắn mã **W013** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

@@ -1,5 +1,5 @@
 ---
-title: "Website bán phụ kiện quà tặng Mây Hồng có báo cáo Word, slide và sơ đồ thiết kế | W00002"
+title: "Website bán phụ kiện quà tặng Mây Hồng có báo cáo Word, slide và sơ đồ thiết kế | W002"
 date: 2026-12-22
 category: "web"
 price: 69000

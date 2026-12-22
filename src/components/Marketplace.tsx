@@ -529,7 +529,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 <span className="mb-4 flex justify-center"><IconBadge icon={SearchX} tone="violet" size={26} className="h-14 w-14 rounded-2xl" /></span>
                 <h3 className="text-lg font-extrabold text-slate-950">Không tìm thấy code phù hợp</h3>
                 <p className="mx-auto mt-2 max-w-md leading-6 text-slate-600">
-                  Thử bỏ bớt bộ lọc, gõ đúng cụm đề tài, mã code hoặc tên công nghệ, ví dụ “xưởng may”, “W00005”, “PHP” hay “Python”.
+                  Thử bỏ bớt bộ lọc, gõ đúng cụm đề tài, mã code hoặc tên công nghệ, ví dụ “xưởng may”, “W005”, “PHP” hay “Python”.
                 </p>
                 <div className="mt-5 flex flex-wrap justify-center gap-3">
                   <button

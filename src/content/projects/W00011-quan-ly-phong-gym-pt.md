@@ -203,4 +203,4 @@ Gói zip khoảng 2,9 MB gồm:
 
 - Bàn giao file zip chứa mã nguồn, báo cáo Word, slide, sơ đồ, ảnh giao diện và dữ liệu mẫu.
 - Hỗ trợ hướng dẫn cài đặt, chạy chương trình và đổi thông tin trên bìa báo cáo.
-- Nhắn mã **W00011** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+- Nhắn mã **W011** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

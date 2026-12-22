@@ -16,7 +16,7 @@ const ContactModal: React.FC<ContactModalProps> = ({ isOpen, onClose, product })
     useDialogFocus(isOpen, dialogRef, onClose);
     if (!isOpen) return null;
 
-    const code = product ? product.id.split('-')[0].toUpperCase() : '';
+    const code = product ? product.code : '';
     const message = product
         ? `Chào bạn, mình muốn hỏi mua source code ${code} - ${product.title}, giá niêm yết ${product.price.toLocaleString('vi-VN')}đ, trạng thái kiểm thử: ${product.testStatus || 'chưa ghi'}. Bạn xác nhận giúp mình tài liệu đi kèm, cách bàn giao và phạm vi hỗ trợ cài đặt nhé.`
         : 'Chào bạn, mình muốn hỏi mua source code.';

@@ -16,25 +16,25 @@ Xem nhanh:
 
 | Mã và đề tài | Giá |
 | --- | ---: |
-| [W00003 - Quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/products/W00003-quan-ly-bai-giu-xe-the-thang/) | 139.000đ |
-| [W00004 - Quản lý phòng khám thú y, lịch tiêm phòng Node.js](https://hotrolaptrinh.github.io/products/W00004-quan-ly-phong-kham-thu-y-tiem-phong/) | 139.000đ |
-| [W00005 - Quản lý xưởng may gia công PHP MySQL](https://hotrolaptrinh.github.io/products/W00005-quan-ly-xuong-may-gia-cong/) | 139.000đ |
-| [W00006 - Quản lý trang trại thủy sản Java Spring Boot](https://hotrolaptrinh.github.io/products/W00006-quan-ly-trang-trai-thuy-san/) | 139.000đ |
-| [W00007 - Quản lý cho thuê thiết bị sự kiện ASP.NET Core](https://hotrolaptrinh.github.io/products/W00007-quan-ly-cho-thue-thiet-bi-su-kien/) | 139.000đ |
-| [W00008 - Quản lý kho lạnh thực phẩm FEFO Node.js](https://hotrolaptrinh.github.io/products/W00008-quan-ly-kho-lanh-thuc-pham/) | 69.000đ |
-| [W00009 - Quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite](https://hotrolaptrinh.github.io/products/W00009-quan-ly-dich-vu-ve-sinh-cong-nghiep/) | 99.000đ |
-| [W00010 - Quản lý trung tâm đào tạo lái xe Laravel](https://hotrolaptrinh.github.io/products/W00010-quan-ly-trung-tam-dao-tao-lai-xe/) | 69.000đ |
-| [W00011 - Quản lý phòng gym và PT Java Spring Boot](https://hotrolaptrinh.github.io/products/w00011-quan-ly-phong-gym-pt/) | 69.000đ |
-| [W00012 - Quản lý bán vé xe khách WinForms, sơ đồ ghế](https://hotrolaptrinh.github.io/products/W00012-quan-ly-ban-ve-xe-khach/) | 69.000đ |
-| [W00013 - Quản lý nông trại rau sạch Python SQLite](https://hotrolaptrinh.github.io/products/W00013-quan-ly-nong-trai-rau-sach/) | 49.000đ |
-| [W00014 - Quản lý xưởng in ấn, báo giá tự động Node.js](https://hotrolaptrinh.github.io/products/W00014-quan-ly-xuong-in-an/) | 69.000đ |
-| [W00015 - Quản lý dịch vụ chăm sóc người cao tuổi PHP](https://hotrolaptrinh.github.io/products/W00015-quan-ly-dich-vu-cham-soc-nguoi-cao-tuoi/) | 69.000đ |
-| [W00016 - Quản lý cảng cá thu mua và đấu giá lô cá Java Spring Boot](https://hotrolaptrinh.github.io/products/w00016-quan-ly-cang-ca-thu-mua/) | 69.000đ |
-| [W00017 - Quản lý studio chụp ảnh ASP.NET Core](https://hotrolaptrinh.github.io/products/W00017-quan-ly-studio-chup-anh/) | 49.000đ |
-| [W00018 - Quản lý phòng lab xét nghiệm mẫu Python SQLite](https://hotrolaptrinh.github.io/products/W00018-quan-ly-phong-lab-xet-nghiem-mau/) | 69.000đ |
-| [W00019 - Quản lý vận chuyển hàng hóa nội thành Node.js](https://hotrolaptrinh.github.io/products/W00019-quan-ly-van-chuyen-hang-hoa-noi-thanh/) | 69.000đ |
-| [W00020 - Quản lý trường mầm non Laravel, điểm danh và học phí](https://hotrolaptrinh.github.io/products/W00020-quan-ly-truong-mam-non/) | 69.000đ |
-| [W00022 - Quản lý dịch vụ sửa chữa điện lạnh WinForms](https://hotrolaptrinh.github.io/products/W00022-quan-ly-dich-vu-sua-chua-dien-lanh/) | 49.000đ |
+| [W003 - Quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/products/w00003-quan-ly-bai-giu-xe-the-thang/) | 139.000đ |
+| [W004 - Quản lý phòng khám thú y, lịch tiêm phòng Node.js](https://hotrolaptrinh.github.io/products/w00004-quan-ly-phong-kham-thu-y-tiem-phong/) | 139.000đ |
+| [W005 - Quản lý xưởng may gia công PHP MySQL](https://hotrolaptrinh.github.io/products/w00005-quan-ly-xuong-may-gia-cong/) | 139.000đ |
+| [W006 - Quản lý trang trại thủy sản Java Spring Boot](https://hotrolaptrinh.github.io/products/w00006-quan-ly-trang-trai-thuy-san/) | 139.000đ |
+| [W007 - Quản lý cho thuê thiết bị sự kiện ASP.NET Core](https://hotrolaptrinh.github.io/products/w00007-quan-ly-cho-thue-thiet-bi-su-kien/) | 139.000đ |
+| [W008 - Quản lý kho lạnh thực phẩm FEFO Node.js](https://hotrolaptrinh.github.io/products/w00008-quan-ly-kho-lanh-thuc-pham/) | 69.000đ |
+| [W009 - Quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite](https://hotrolaptrinh.github.io/products/w00009-quan-ly-dich-vu-ve-sinh-cong-nghiep/) | 99.000đ |
+| [W010 - Quản lý trung tâm đào tạo lái xe Laravel](https://hotrolaptrinh.github.io/products/w00010-quan-ly-trung-tam-dao-tao-lai-xe/) | 69.000đ |
+| [W011 - Quản lý phòng gym và PT Java Spring Boot](https://hotrolaptrinh.github.io/products/w00011-quan-ly-phong-gym-pt/) | 69.000đ |
+| [W012 - Quản lý bán vé xe khách WinForms, sơ đồ ghế](https://hotrolaptrinh.github.io/products/w00012-quan-ly-ban-ve-xe-khach/) | 69.000đ |
+| [W013 - Quản lý nông trại rau sạch Python SQLite](https://hotrolaptrinh.github.io/products/w00013-quan-ly-nong-trai-rau-sach/) | 49.000đ |
+| [W014 - Quản lý xưởng in ấn, báo giá tự động Node.js](https://hotrolaptrinh.github.io/products/w00014-quan-ly-xuong-in-an/) | 69.000đ |
+| [W015 - Quản lý dịch vụ chăm sóc người cao tuổi PHP](https://hotrolaptrinh.github.io/products/w00015-quan-ly-dich-vu-cham-soc-nguoi-cao-tuoi/) | 69.000đ |
+| [W016 - Quản lý cảng cá thu mua và đấu giá lô cá Java Spring Boot](https://hotrolaptrinh.github.io/products/w00016-quan-ly-cang-ca-thu-mua/) | 69.000đ |
+| [W017 - Quản lý studio chụp ảnh ASP.NET Core](https://hotrolaptrinh.github.io/products/w00017-quan-ly-studio-chup-anh/) | 49.000đ |
+| [W018 - Quản lý phòng lab xét nghiệm mẫu Python SQLite](https://hotrolaptrinh.github.io/products/w00018-quan-ly-phong-lab-xet-nghiem-mau/) | 69.000đ |
+| [W019 - Quản lý vận chuyển hàng hóa nội thành Node.js](https://hotrolaptrinh.github.io/products/w00019-quan-ly-van-chuyen-hang-hoa-noi-thanh/) | 69.000đ |
+| [W020 - Quản lý trường mầm non Laravel, điểm danh và học phí](https://hotrolaptrinh.github.io/products/w00020-quan-ly-truong-mam-non/) | 69.000đ |
+| [W022 - Quản lý dịch vụ sửa chữa điện lạnh WinForms](https://hotrolaptrinh.github.io/products/w00022-quan-ly-dich-vu-sua-chua-dien-lanh/) | 49.000đ |
 
 Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 

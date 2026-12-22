@@ -46,6 +46,8 @@ const TECH_ALIASES: Record<string, string> = {
 
 interface SearchFields {
   code: string;
+  /** Mã cũ 5 số (w00026) để khách gõ mã cũ vẫn tìm thấy mã mới W026. */
+  legacyCode: string;
   title: string;
   tech: string;
   topic: string;
@@ -70,14 +72,16 @@ function searchFields(product: Product): SearchFields {
     ].join(" "),
   );
   const code = normalize(product.code);
+  const legacyCode = code.replace(/^([a-z])(\d{3})$/, "$100$2");
   return {
     code,
+    legacyCode,
     title,
     tech,
     topic,
     topicItems,
     body,
-    all: [code, title, tech, topic, body].join(" "),
+    all: [code, legacyCode, title, tech, topic, body].join(" "),
   };
 }
 
@@ -97,7 +101,7 @@ export function searchScore(product: Product, query: string): number {
   if (!tokens.length) return 1;
 
   const fields = searchFields(product);
-  if (phrase === fields.code) return 1000;
+  if (phrase === fields.code || phrase === fields.legacyCode) return 1000;
   if (tokens.length === 1 && fields.code.startsWith(tokens[0])) return 900;
 
   let score = 0;

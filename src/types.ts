@@ -33,7 +33,7 @@ export interface ProductVideo {
 
 export interface Product {
   id: string;
-  /** Mã ngắn hiển thị trên thẻ, ví dụ W00003. */
+  /** Mã ngắn hiển thị trên thẻ, ví dụ W003. */
   code: string;
   title: string;
   price: number;
