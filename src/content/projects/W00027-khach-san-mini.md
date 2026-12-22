@@ -63,7 +63,7 @@ gallery:
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ['csharp', 'aspnet']
-published: true
+published: false
 desc: "Source code đồ án quản lý khách sạn mini ASP.NET Core C#: sơ đồ phòng theo tầng, đặt phòng chống trùng ngày, nhận trả phòng, dịch vụ phát sinh, hóa đơn, dọn phòng, báo cáo công suất, kèm báo cáo Word 16 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
