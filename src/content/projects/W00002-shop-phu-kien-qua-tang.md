@@ -19,7 +19,7 @@ images:
   - "/img/w00002-v1/05-dat-hang.webp"
   - "/img/w00002-v1/06-quan-tri.webp"
 imageCaptions:
-  - "Trang chủ Mây Hồng Quà Tặng với danh mục theo dịp tặng"
+  - "Trang chủ Mây Hồng Quà Tặng với ảnh quà tặng thật, banner lớn và lưới sản phẩm nổi bật"
   - "Danh mục sản phẩm quà tặng, lọc theo dịp và phụ kiện gói quà"
   - "Chi tiết sản phẩm hộp quà kèm giá và đánh giá"
   - "Giỏ hàng, tăng số lượng và phụ kiện gói quà"
@@ -27,7 +27,7 @@ imageCaptions:
   - "Quản trị shop: sản phẩm, đơn hàng, bài viết và bình luận"
 gallery:
   - src: "/img/w00002-v1/01-trang-chu.webp"
-    caption: "Trang chủ Mây Hồng Quà Tặng với danh mục theo dịp tặng"
+    caption: "Trang chủ Mây Hồng Quà Tặng với ảnh quà tặng thật, banner lớn và lưới sản phẩm nổi bật"
     group: "ui"
     label: "Trang chủ"
   - src: "/img/w00002-v1/02-danh-muc-san-pham.webp"
@@ -130,7 +130,7 @@ setup:
     description: "Sao chép .env.example thành .env, điền thông tin cơ sở dữ liệu, chạy composer install để cài đúng composer.lock và npm install."
   - title: "Tạo dữ liệu và chạy"
     description: "Chạy php artisan key:generate, npm run build, php artisan migrate --seed, php artisan storage:link rồi php artisan serve."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 6 ảnh giao diện và video giới thiệu thao tác 5:59"]
+changelog: ["v1.1: nâng cấp ảnh sản phẩm thật, hero lớn và lưới sản phẩm lên sớm", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 6 ảnh giao diện và video giới thiệu thao tác 5:59"]
 require: ["PHP 8.1 trở lên", "MySQL/MariaDB 10.4 trở lên hoặc SQLite", "Composer 2", "Node.js 18 trở lên"]
 ---
 
