@@ -69,7 +69,7 @@ imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["web bán túi xách spring boot", "lookbook phối đồ", "biến thể tồn kho", "mã giảm giá", "đổi trả nhập lại kho", "báo cáo bán chạy"]
 features:
-  - "Bộ sưu tập theo mùa, lookbook phối đồ kiểu tạp chí gắn mẫu túi chủ đạo"
+  - "Ảnh sản phẩm thật cho từng mẫu túi, bộ sưu tập theo mùa, lookbook phối đồ kiểu tạp chí gắn mẫu túi chủ đạo"
   - "Tìm kiếm, lọc theo bộ sưu tập, chất liệu, màu, kích thước và so sánh mẫu túi"
   - "Biến thể màu và kích thước kèm tồn kho riêng, giỏ hàng chặn đặt vượt tồn"
   - "Mã giảm giá phần trăm hoặc số tiền, điều kiện đơn tối thiểu và trần giảm"
@@ -79,7 +79,7 @@ features:
 documents:
   - label: "Mã nguồn Java Spring Boot"
     format: "Java 17, Spring Boot 3.3"
-    detail: "Chạy một bước với H2, dữ liệu cửa hàng kèm sẵn trong gói"
+    detail: "Chạy một bước với H2, dữ liệu cửa hàng và ảnh sản phẩm thật kèm sẵn trong gói"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
@@ -151,7 +151,7 @@ Website thương mại điện tử bán túi xách Maison Túi viết bằng Ja
 |---|---|
 | nguoi_dung | Khách hàng và quản trị viên |
 | bo_suu_tap | Bộ sưu tập theo mùa |
-| san_pham | Mẫu túi, giá, chất liệu, kiểu dáng |
+| san_pham | Mẫu túi, giá, chất liệu, kiểu dáng, ảnh sản phẩm |
 | bien_the | Màu, kích thước, tồn kho, SKU |
 | don_hang | Đơn hàng và trạng thái |
 | chi_tiet_don | Dòng đơn theo biến thể |
