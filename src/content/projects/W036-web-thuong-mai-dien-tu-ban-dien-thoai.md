@@ -25,6 +25,7 @@ images:
   - "/img/w036/12-quan-tri-bien-the-imei.webp"
   - "/img/w036/13-bao-cao-doanh-thu.webp"
   - "/img/w036/09-dang-nhap.webp"
+  - "/img/w036/14-quan-tri-san-pham-anh.webp"
 imageCaptions:
   - "Trang chủ Phone Xanh với thẻ điện thoại, lọc hãng và mức giá"
   - "So sánh ba máy theo bảng thông số, giá và tồn kho"
@@ -38,6 +39,7 @@ imageCaptions:
   - "Quản trị biến thể và nhập kho theo IMEI"
   - "Báo cáo doanh thu và máy bán chạy"
   - "Đăng nhập khách hàng và quản trị viên"
+  - "Quản trị sửa sản phẩm, đường dẫn ảnh và credit ảnh"
 gallery:
   - src: "/img/w036/01-trang-chu-cua-hang.webp"
     caption: "Storefront bán điện thoại với lọc hãng và giá"
@@ -98,7 +100,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "13 ảnh giao diện của chương trình"
+    detail: "14 ảnh giao diện của chương trình"
   - label: "Cơ sở dữ liệu và dữ liệu vận hành ban đầu"
     format: "database.sql"
     detail: "8 bảng người dùng, hãng, sản phẩm, biến thể, IMEI, khuyến mãi và đơn hàng"
@@ -123,7 +125,7 @@ setup:
     description: "Giải nén gói, mở thư mục mã nguồn web bán điện thoại."
   - title: "Chạy chương trình"
     description: "Chạy máy chủ PHP tích hợp với SQLite đi kèm theo hướng dẫn; hoặc import database.sql vào MySQL/MariaDB."
-changelog: ["v1.0.1: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:36"]
+changelog: ["v1.0.2: ảnh sản phẩm thật khớp mẫu và màu trong mã nguồn, cập nhật ảnh giao diện", "v1.0.1: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:36"]
 require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 ---
 
