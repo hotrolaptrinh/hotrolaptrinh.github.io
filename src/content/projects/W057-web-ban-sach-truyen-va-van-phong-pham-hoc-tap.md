@@ -42,7 +42,7 @@ gallery:
     label: "Báo cáo"
   - src: "/img/w057/preview-word.webp"
     caption: "Trang nội dung báo cáo Word với bảng cơ sở dữ liệu 13 bảng"
-    group: "doc"
+    group: "word"
     label: "Báo cáo Word"
   - src: "/img/w057/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case của khách hàng, nhân viên và chủ nhà sách"
