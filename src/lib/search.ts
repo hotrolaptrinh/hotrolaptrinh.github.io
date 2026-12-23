@@ -46,7 +46,7 @@ const TECH_ALIASES: Record<string, string> = {
 
 interface SearchFields {
   code: string;
-  /** Mã cũ 5 số (w00026) để khách gõ mã cũ vẫn tìm thấy mã mới W026. */
+  /** Mã cũ 5 số (w026) để khách gõ mã cũ vẫn tìm thấy mã mới W026. */
   legacyCode: string;
   title: string;
   tech: string;

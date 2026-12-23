@@ -30,7 +30,7 @@ export const DE_TAI_DE_LAM: SeoArticle = {
       id: "nhom-de-tai",
       heading: "Các nhóm đề tài đồ án CNTT dễ làm theo nghiệp vụ",
       image: {
-        src: "/img/w00020-v2/02-the-lop-diem-danh.webp",
+        src: "/img/w020-v2/02-the-lop-diem-danh.webp",
         alt: "Giao diện điểm danh theo lớp của phần mềm quản lý trường mầm non Laravel",
         caption: "Đề tài quản lý trường mầm non: điểm danh học sinh theo lớp, nghiệp vụ quen thuộc và dễ trình bày.",
         width: 1600,
@@ -53,7 +53,7 @@ export const DE_TAI_DE_LAM: SeoArticle = {
       id: "pham-vi",
       heading: "Chốt phạm vi chức năng thế nào để kịp tiến độ?",
       image: {
-        src: "/img/w00013-v2/02-tong-quan-gantt.webp",
+        src: "/img/w013-v2/02-tong-quan-gantt.webp",
         alt: "Biểu đồ Gantt vụ mùa của phần mềm quản lý nông trại rau sạch",
         caption: "Đề tài nông trại rau sạch với biểu đồ Gantt vụ mùa, phạm vi chức năng rõ theo từng giai đoạn.",
         width: 1600,
@@ -109,7 +109,7 @@ export const BAO_CAO: SeoArticle = {
       id: "cau-truc",
       heading: "Cấu trúc báo cáo đồ án CNTT chuẩn gồm các chương nào?",
       image: {
-        src: "/img/w00018-v2/preview-word-p2.webp",
+        src: "/img/w018-v2/preview-word-p2.webp",
         alt: "Trang mục lục báo cáo Word của đồ án quản lý phòng lab xét nghiệm mẫu",
         caption: "Mục lục báo cáo đồ án phòng lab xét nghiệm mẫu theo cấu trúc chương chuẩn.",
         width: 765,
@@ -136,7 +136,7 @@ export const BAO_CAO: SeoArticle = {
       id: "so-do",
       heading: "Sơ đồ nào cần có trong báo cáo đồ án CNTT?",
       image: {
-        src: "/img/w00018-v2/preview-so-do-erd.webp",
+        src: "/img/w018-v2/preview-so-do-erd.webp",
         alt: "Sơ đồ ERD cơ sở dữ liệu phòng lab xét nghiệm mẫu trong báo cáo đồ án",
         caption: "Sơ đồ ERD của đề tài phòng lab, một trong các sơ đồ thiết kế cần có trong báo cáo.",
         width: 1800,
@@ -217,7 +217,7 @@ export const PHAN_BIEN: SeoArticle = {
       id: "co-so-du-lieu",
       heading: "Nhóm câu hỏi về cơ sở dữ liệu và thiết kế",
       image: {
-        src: "/img/w00015-v2/preview-so-do-erd.webp",
+        src: "/img/w015-v2/preview-so-do-erd.webp",
         alt: "Sơ đồ ERD cơ sở dữ liệu chăm sóc người cao tuổi dùng để trả lời câu hỏi phản biện",
         caption: "Sơ đồ ERD đề tài chăm sóc người cao tuổi: nhìn vào đây trả lời được quan hệ giữa các bảng.",
         width: 1800,
@@ -249,7 +249,7 @@ export const PHAN_BIEN: SeoArticle = {
       id: "demo",
       heading: "Chuẩn bị demo để trả lời bằng chương trình thật",
       image: {
-        src: "/img/w00018-v2/02-workflow-mau.webp",
+        src: "/img/w018-v2/02-workflow-mau.webp",
         alt: "Giao diện quy trình xử lý mẫu của phần mềm quản lý phòng lab xét nghiệm",
         caption: "Demo quy trình xử lý mẫu của chương trình phòng lab khi trả lời phản biện.",
         width: 1600,
@@ -297,7 +297,7 @@ export const THEO_CONG_NGHE: SeoArticle = {
       id: "so-sanh",
       heading: "So sánh nhanh các công nghệ làm code đồ án",
       image: {
-        src: "/img/w00005-v4/01-kanban-cong-doan.webp",
+        src: "/img/w005-v4/01-kanban-cong-doan.webp",
         alt: "Giao diện kanban công đoạn của phần mềm quản lý xưởng may viết bằng PHP",
         caption: "Code đồ án PHP: bảng kanban công đoạn của đề tài quản lý xưởng may gia công.",
         width: 1600,
@@ -321,7 +321,7 @@ export const THEO_CONG_NGHE: SeoArticle = {
       id: "tung-cong-nghe",
       heading: "Danh sách code đồ án theo từng công nghệ",
       image: {
-        src: "/img/w00006-v4/01-tong-quan-ao.webp",
+        src: "/img/w006-v4/01-tong-quan-ao.webp",
         alt: "Giao diện tổng quan ao nuôi của phần mềm quản lý trang trại thủy sản Java Spring Boot",
         caption: "Code đồ án Java Spring Boot: tổng quan ao nuôi của đề tài quản lý trang trại thủy sản.",
         width: 1600,

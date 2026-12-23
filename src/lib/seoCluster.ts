@@ -37,7 +37,7 @@ export const CODE_DO_AN: SeoArticle = {
       id: "code-do-an-tron-bo-gom-gi",
       heading: "Code đồ án trọn bộ gồm những gì?",
       image: {
-        src: "/img/w00003-v4/01-so-do-o-xe.webp",
+        src: "/img/w003-v4/01-so-do-o-xe.webp",
         alt: "Giao diện sơ đồ ô xe của phần mềm quản lý bãi giữ xe thẻ tháng viết bằng Python",
         caption: "Giao diện quản lý bãi giữ xe thẻ tháng: sơ đồ ô xe theo khu vực và trạng thái từng ô.",
         width: 1600,
@@ -67,7 +67,7 @@ export const CODE_DO_AN: SeoArticle = {
       id: "chon-theo-cong-nghe",
       heading: "Chọn code đồ án theo công nghệ nào?",
       image: {
-        src: "/img/diagrams/W00003-erd.png",
+        src: "/img/diagrams/W003-erd.png",
         alt: "Sơ đồ ERD cơ sở dữ liệu bãi giữ xe gồm người dùng, khu vực, ô xe, thẻ tháng và thanh toán",
         caption: "Sơ đồ ERD của đề tài bãi giữ xe, phần tài liệu thiết kế thường kèm theo code đồ án.",
         width: 1960,
@@ -157,7 +157,7 @@ export const DO_AN_CNTT: SeoArticle = {
       id: "do-an-cntt-gom-nhung-gi",
       heading: "Một đồ án CNTT hoàn chỉnh gồm những thành phần nào?",
       image: {
-        src: "/img/w00004-v2/preview-word-muc-luc.webp",
+        src: "/img/w004-v2/preview-word-muc-luc.webp",
         alt: "Trang mục lục báo cáo Word của đồ án quản lý phòng khám thú y",
         caption: "Mục lục báo cáo đồ án quản lý phòng khám thú y, từ tổng quan đến kiểm thử.",
         width: 935,
@@ -203,7 +203,7 @@ export const DO_AN_CNTT: SeoArticle = {
       id: "bao-ve",
       heading: "Chuẩn bị bảo vệ đồ án CNTT ra sao?",
       image: {
-        src: "/img/w00004-v2/preview-slide-demo.webp",
+        src: "/img/w004-v2/preview-slide-demo.webp",
         alt: "Slide demo chương trình quản lý phòng khám thú y dùng khi bảo vệ đồ án",
         caption: "Slide demo chương trình trong bộ slide bảo vệ đồ án phòng khám thú y.",
         width: 1467,

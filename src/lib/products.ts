@@ -63,9 +63,8 @@ export function techLabel(tag: string): string {
  * Mã sản phẩm hiển thị theo hệ mã chốt 22/12/2026: 1 chữ cái loại
  * (W web, D desktop, M mobile, F free, G game, A AI, T template)
  * + đúng 3 chữ số, ví dụ W002, W026, W033.
- * Slug/URL cũ dạng w00026-... được giữ nguyên để không gãy link đã gửi
- * và không mất SEO; chỉ mã hiển thị rút về 3 số. Sản phẩm mới đặt tên
- * file W033-... hay W00033-... đều hiển thị W033.
+ * Slug/URL dùng mã mới dạng w026-... theo chốt 23/12/2026; link cũ
+ * dạng 5 số không còn được giữ. Tên file sản phẩm dùng W033-...
  */
 export function displayCode(raw: string): string {
   const match = raw.trim().toUpperCase().match(/^([A-Z])0*(\d+)$/);

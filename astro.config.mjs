@@ -22,9 +22,9 @@ export default defineConfig({
     "/dich-vu-sua-code-ai": "/dich-vu-sua-code/",
     "/huong-dan-mua-source-code": "/huong-dan-mua-source-code-do-an/",
     "/san-pham/w00009-quan-ly-bai-giu-xe-the-thang-python-sqlite":
-      "/products/w00003-quan-ly-bai-giu-xe-the-thang/",
+      "/products/w003-quan-ly-bai-giu-xe-the-thang/",
     "/san-pham/w00001-quan-ly-dich-vu-sua-chua-dien-lanh-winforms":
-      "/products/w00022-quan-ly-dich-vu-sua-chua-dien-lanh/",
+      "/products/w022-quan-ly-dich-vu-sua-chua-dien-lanh/",
   },
   integrations: [
     mdx(),
