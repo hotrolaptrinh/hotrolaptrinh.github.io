@@ -8,8 +8,8 @@ thumbnail: "/img/w007-v4/01-dong-thoi-gian-dat-lich.webp"
 video:
   src: "/video/W007-demo-thiet-bi-su-kien.mp4"
   poster: "/video/W007-poster.webp"
-  duration: "1:24"
-  durationSeconds: 84
+  duration: "6:23"
+  durationSeconds: 383
   caption: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu."
 images:
   - "/img/w007-v4/01-dong-thoi-gian-dat-lich.webp"
@@ -118,7 +118,7 @@ documents:
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 1:24"
+    format: "MP4 1600x900, 6:23"
     detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài SQL Server có chạy được không?"
@@ -130,7 +130,7 @@ faq:
   - q: "Chống trùng lịch hoạt động thế nào?"
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
   - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
+    a: "Có video giới thiệu thao tác 6:23 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng."
 setup:
@@ -140,7 +140,7 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp khi khởi động."
-changelog: ["v1.4: đăng nhập ảnh sân khấu thật chia đôi, đủ 10 sơ đồ, xem trước Word từ trang nội dung", "v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.5: video giới thiệu thao tác thật 6:23, một con trỏ, nhạc Carefree ghi công", "v1.4: đăng nhập ảnh sân khấu thật chia đôi, đủ 10 sơ đồ, xem trước Word từ trang nội dung", "v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 6:23 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
@@ -211,7 +211,7 @@ Gói zip khoảng 6,7 MB gồm:
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
 - **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện** PNG, WebP.
 
-Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 6:23 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
