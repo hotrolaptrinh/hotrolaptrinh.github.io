@@ -62,6 +62,38 @@ gallery:
     caption: "Sơ đồ ERD 9 bảng của hệ thống web bán túi xách"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w037/w037-01-brown-tote-bag.webp"
+    caption: "Túi tote da nâu"
+    group: "photo"
+    label: "Túi tote da nâu"
+  - src: "/img/photos/w037/w037-02-blue-white-striped-beach-bag.webp"
+    caption: "Túi sọc xanh trắng"
+    group: "photo"
+    label: "Túi sọc xanh trắng"
+  - src: "/img/photos/w037/w037-03-purple-woven-floral-bag.webp"
+    caption: "Túi đan tím thêu hoa"
+    group: "photo"
+    label: "Túi đan tím thêu hoa"
+  - src: "/img/photos/w037/w037-04-pink-green-embroidered-shoulder-bag.webp"
+    caption: "Túi đeo vai thêu hồng xanh"
+    group: "photo"
+    label: "Túi đeo vai thêu hồng xanh"
+  - src: "/img/photos/w037/w037-05-black-crochet-drawstring-bag.webp"
+    caption: "Túi rút len đen"
+    group: "photo"
+    label: "Túi rút len đen"
+  - src: "/img/photos/w037/w037-06-black-orange-structured-handbag.webp"
+    caption: "Túi hộp đen cam"
+    group: "photo"
+    label: "Túi hộp đen cam"
+  - src: "/img/photos/w037/w037-07-brown-fringe-boho-bag.webp"
+    caption: "Túi tua rua nâu"
+    group: "photo"
+    label: "Túi tua rua nâu"
+  - src: "/img/photos/w037/w037-08-blue-cloth-shoulder-bag.webp"
+    caption: "Túi vải đeo vai xanh"
+    group: "photo"
+    label: "Túi vải đeo vai xanh"
 tags: ['java', 'spring-boot', 'mysql']
 published: true
 desc: "Source code đồ án web thương mại điện tử bán túi xách Java Spring Boot: bộ sưu tập theo mùa, lookbook phối đồ, tìm lọc so sánh mẫu, biến thể màu và kích thước kèm tồn kho, giỏ hàng chặn đặt vượt tồn, mã giảm giá, đặt hàng và theo dõi đơn, đổi trả duyệt nhập lại kho, quản trị và báo cáo mẫu bán chạy, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -126,6 +158,18 @@ require: ["JDK 17 trở lên và Maven", "Trình duyệt web hiện đại"]
 # Source code web bán túi xách Java Spring Boot, bộ sưu tập, lookbook phối đồ, biến thể tồn kho, mã giảm giá và đổi trả
 
 Website thương mại điện tử bán túi xách Maison Túi viết bằng Java Spring Boot: bộ sưu tập theo mùa, lookbook phối đồ kiểu tạp chí, tìm lọc so sánh mẫu, biến thể màu và kích thước kèm tồn kho, giỏ hàng chặn đặt vượt tồn, mã giảm giá, đặt hàng và theo dõi đơn, đổi trả có duyệt và nhập lại kho, quản trị sản phẩm, đơn hàng, mã giảm và báo cáo mẫu bán chạy. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành shop túi xách quy mô vừa.
+
+![Túi tote da nâu](/img/photos/w037/w037-01-brown-tote-bag.webp)
+
+*Túi tote da nâu.*
+
+![Túi sọc xanh trắng](/img/photos/w037/w037-02-blue-white-striped-beach-bag.webp)
+
+*Túi sọc xanh trắng.*
+
+![Túi đan tím thêu hoa](/img/photos/w037/w037-03-purple-woven-floral-bag.webp)
+
+*Túi đan tím thêu hoa.*
 
 ![Trang chủ cửa hàng Maison Túi](/img/w00037/01-trang-chu.webp)
 

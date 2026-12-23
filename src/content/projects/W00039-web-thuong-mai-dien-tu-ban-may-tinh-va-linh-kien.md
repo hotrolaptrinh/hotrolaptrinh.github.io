@@ -66,6 +66,38 @@ gallery:
     caption: "Sơ đồ ERD 11 bảng của web thương mại điện tử bán máy tính và linh kiện"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w039/laptop.webp"
+    caption: "Laptop trên bàn làm việc"
+    group: "photo"
+    label: "Laptop trên bàn làm việc"
+  - src: "/img/photos/w039/gaming-pc.webp"
+    caption: "Bộ máy tính để bàn"
+    group: "photo"
+    label: "Bộ máy tính để bàn"
+  - src: "/img/photos/w039/motherboard.webp"
+    caption: "Bo mạch chủ"
+    group: "photo"
+    label: "Bo mạch chủ"
+  - src: "/img/photos/w039/graphics-card-gpu.webp"
+    caption: "Card đồ họa"
+    group: "photo"
+    label: "Card đồ họa"
+  - src: "/img/photos/w039/computer-keyboard.webp"
+    caption: "Bàn phím cơ"
+    group: "photo"
+    label: "Bàn phím cơ"
+  - src: "/img/photos/w039/computer-monitor.webp"
+    caption: "Màn hình máy tính"
+    group: "photo"
+    label: "Màn hình máy tính"
+  - src: "/img/photos/w039/ssd-drive.webp"
+    caption: "Ổ cứng SSD"
+    group: "photo"
+    label: "Ổ cứng SSD"
+  - src: "/img/photos/w039/ram-memory.webp"
+    caption: "Thanh RAM"
+    group: "photo"
+    label: "Thanh RAM"
 tags: ['csharp', 'aspnet']
 published: true
 desc: "Source code đồ án web thương mại điện tử bán máy tính và linh kiện ASP.NET Core C#: lọc CPU, RAM, SSD, VGA, so sánh cấu hình, xây PC kiểm tra tương thích socket, RAM và nguồn, giỏ hàng, mã giảm giá, bảo hành, quản trị và báo cáo, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -130,6 +162,18 @@ require: [".NET 8 SDK", "Trình duyệt web hiện đại"]
 # Source code web thương mại điện tử bán máy tính và linh kiện ASP.NET Core C#
 
 Website bán laptop, PC lắp ráp và linh kiện máy tính hoàn chỉnh bằng ASP.NET Core C# (.NET 8): lọc theo CPU, RAM, SSD, card đồ họa; so sánh cấu hình; xây cấu hình PC kiểm tra tương thích socket, chuẩn RAM và công suất nguồn; giỏ hàng, mã giảm giá, đặt hàng, theo dõi đơn, bảo hành trực tuyến và trang quản trị đầy đủ. Giá HTLT: 69.000đ. Phù hợp làm đồ án tốt nghiệp, bài tập lớn môn lập trình web hoặc nền tảng mở shop máy tính, linh kiện trực tuyến.
+
+![Laptop trên bàn làm việc](/img/photos/w039/laptop.webp)
+
+*Laptop trên bàn làm việc.*
+
+![Bộ máy tính để bàn](/img/photos/w039/gaming-pc.webp)
+
+*Bộ máy tính để bàn.*
+
+![Bo mạch chủ](/img/photos/w039/motherboard.webp)
+
+*Bo mạch chủ.*
 
 ![Trang chủ web bán máy tính và linh kiện](/img/w00039/01-trang-chu.webp)
 

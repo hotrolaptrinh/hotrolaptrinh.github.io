@@ -72,6 +72,38 @@ gallery:
     caption: "Sơ đồ ERD 10 bảng của web thương mại điện tử bán giày"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w038/w038-01-white-canvas-sneakers.webp"
+    caption: "Giày vải trắng"
+    group: "photo"
+    label: "Giày vải trắng"
+  - src: "/img/photos/w038/w038-02-red-blue-canvas-sneakers.webp"
+    caption: "Giày vải đỏ xanh"
+    group: "photo"
+    label: "Giày vải đỏ xanh"
+  - src: "/img/photos/w038/w038-03-grey-knit-running-shoes.webp"
+    caption: "Giày chạy vải xám"
+    group: "photo"
+    label: "Giày chạy vải xám"
+  - src: "/img/photos/w038/w038-04-grey-orange-sneakers.webp"
+    caption: "Giày thể thao xám cam"
+    group: "photo"
+    label: "Giày thể thao xám cam"
+  - src: "/img/photos/w038/w038-05-coral-pink-canvas-sneakers.webp"
+    caption: "Giày vải hồng san hô"
+    group: "photo"
+    label: "Giày vải hồng san hô"
+  - src: "/img/photos/w038/w038-06-cream-sneakers-gum-sole.webp"
+    caption: "Giày kem đế nâu"
+    group: "photo"
+    label: "Giày kem đế nâu"
+  - src: "/img/photos/w038/w038-07-blue-grey-running-shoes.webp"
+    caption: "Giày chạy xanh xám"
+    group: "photo"
+    label: "Giày chạy xanh xám"
+  - src: "/img/photos/w038/w038-08-blue-orange-running-shoes.webp"
+    caption: "Giày chạy xanh cam"
+    group: "photo"
+    label: "Giày chạy xanh cam"
 tags: ['php', 'laravel']
 published: true
 desc: "Source code đồ án web thương mại điện tử bán giày Laravel PHP MySQL: ma trận size nhân màu tồn kho, chọn size bắt buộc, bảng quy đổi EU US UK, khuyến mãi bộ sưu tập, giỏ hàng, mã giảm giá, đổi size, quản trị và báo cáo size bán chạy, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -138,6 +170,18 @@ require: ["PHP 8.2 trở lên", "Composer", "MySQL hoặc SQLite", "Trình duy�
 # Source code web thương mại điện tử bán giày Laravel PHP MySQL
 
 Website bán giày chạy bộ, sneaker và giày sân tập hoàn chỉnh bằng Laravel PHP, cơ sở dữ liệu MySQL: ma trận size nhân màu tồn kho, chọn size bắt buộc, bảng quy đổi size EU, US, UK, khuyến mãi theo bộ sưu tập, giỏ hàng, mã giảm giá, đặt hàng, theo dõi đơn, đổi size và trang quản trị đầy đủ. Giá HTLT: 69.000đ. Phù hợp làm đồ án tốt nghiệp, bài tập lớn môn lập trình web hoặc nền tảng mở shop giày trực tuyến.
+
+![Giày vải trắng](/img/photos/w038/w038-01-white-canvas-sneakers.webp)
+
+*Giày vải trắng.*
+
+![Giày vải đỏ xanh](/img/photos/w038/w038-02-red-blue-canvas-sneakers.webp)
+
+*Giày vải đỏ xanh.*
+
+![Giày chạy vải xám](/img/photos/w038/w038-03-grey-knit-running-shoes.webp)
+
+*Giày chạy vải xám.*
 
 ![Trang chủ web bán giày Sải Bước](/img/w00038/01-trang-chu.webp)
 
