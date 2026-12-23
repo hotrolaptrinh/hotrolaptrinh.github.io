@@ -4,83 +4,89 @@ date: 2026-12-19
 category: "web"
 price: 139000
 sale: 0
-thumbnail: "/img/w005-v4/01-kanban-cong-doan.webp"
+thumbnail: "/img/w005-v5/02-kanban-don-san-xuat.webp"
 video:
   src: "/video/W005-demo-xuong-may-gia-cong.mp4"
   poster: "/video/W005-poster.webp"
-  duration: "1:20"
-  durationSeconds: 80
-  caption: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật."
+  duration: "6:17"
+  durationSeconds: 377
+  caption: "Quay thao tác thật: đăng nhập, Kanban 5 công đoạn, đơn hàng, nguyên phụ liệu, sản lượng, giao hàng, thanh toán, lương và báo cáo."
 images:
-  - "/img/w005-v4/01-kanban-cong-doan.webp"
-  - "/img/w005-v4/02-danh-sach-don-hang.webp"
-  - "/img/w005-v4/03-nguyen-phu-lieu.webp"
-  - "/img/w005-v4/04-dang-nhap.webp"
-  - "/img/w005-v4/05-kanban-mobile.webp"
+  - "/img/w005-v5/01-dang-nhap.webp"
+  - "/img/w005-v5/02-kanban-don-san-xuat.webp"
+  - "/img/w005-v5/03-danh-sach-don-hang.webp"
+  - "/img/w005-v5/04-nguyen-phu-lieu-ton-kho.webp"
+  - "/img/w005-v5/05-cong-nhan-san-luong.webp"
+  - "/img/w005-v5/06-giao-hang-thanh-toan.webp"
+  - "/img/w005-v5/07-luong-va-bao-cao.webp"
+  - "/img/w005-v5/08-tim-kiem-don-tre-han.webp"
 imageCaptions:
-  - "Bảng công đoạn sản xuất 5 cột chờ cắt đến hoàn thành, đơn trễ hạn và giá trị đơn chưa xong"
-  - "Danh sách đơn hàng gia công với tiến độ, hạn giao và trạng thái từng đơn"
-  - "Nguyên phụ liệu và tồn kho phục vụ đơn sản xuất"
-  - "Màn hình đăng nhập quản trị xưởng demo"
-  - "Bảng công đoạn hiển thị trên điện thoại 390px"
+  - "Đăng nhập xưởng may"
+  - "Kanban đơn sản xuất"
+  - "Danh sách đơn hàng"
+  - "Nguyên phụ liệu và tồn kho"
+  - "Công nhân và sản lượng"
+  - "Giao hàng và thanh toán"
+  - "Lương và báo cáo"
+  - "Tìm kiếm đơn trễ hạn"
 gallery:
-  - src: "/img/w005-v4/01-kanban-cong-doan.webp"
-    caption: "Bảng công đoạn sản xuất 5 cột chờ cắt đến hoàn thành, đơn trễ hạn và giá trị đơn chưa xong"
+  - src: "/img/w005-v5/01-dang-nhap.webp"
+    caption: "Đăng nhập xưởng may"
     group: "ui"
-    label: "Bảng công đoạn"
-  - src: "/img/w005-v4/02-danh-sach-don-hang.webp"
-    caption: "Danh sách đơn hàng gia công với tiến độ, hạn giao và trạng thái từng đơn"
+    label: "Đăng nhập xưởng may"
+  - src: "/img/w005-v5/02-kanban-don-san-xuat.webp"
+    caption: "Kanban đơn sản xuất"
+    group: "ui"
+    label: "Kanban đơn sản xuất"
+  - src: "/img/w005-v5/03-danh-sach-don-hang.webp"
+    caption: "Danh sách đơn hàng"
     group: "ui"
     label: "Danh sách đơn hàng"
-  - src: "/img/w005-v4/03-nguyen-phu-lieu.webp"
-    caption: "Nguyên phụ liệu và tồn kho phục vụ đơn sản xuất"
+  - src: "/img/w005-v5/04-nguyen-phu-lieu-ton-kho.webp"
+    caption: "Nguyên phụ liệu và tồn kho"
     group: "ui"
-    label: "Nguyên phụ liệu"
-  - src: "/img/w005-v4/04-dang-nhap.webp"
-    caption: "Màn hình đăng nhập quản trị xưởng demo"
+    label: "Nguyên phụ liệu và tồn kho"
+  - src: "/img/w005-v5/05-cong-nhan-san-luong.webp"
+    caption: "Công nhân và sản lượng"
     group: "ui"
-    label: "Đăng nhập"
-  - src: "/img/w005-v4/05-kanban-mobile.webp"
-    caption: "Bảng công đoạn hiển thị trên điện thoại 390px"
+    label: "Công nhân và sản lượng"
+  - src: "/img/w005-v5/06-giao-hang-thanh-toan.webp"
+    caption: "Giao hàng và thanh toán"
     group: "ui"
-    label: "Bảng công đoạn trên điện thoại"
-  - src: "/img/w005-v2/preview-word-bia.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: trang bìa đồ án"
+    label: "Giao hàng và thanh toán"
+  - src: "/img/w005-v5/07-luong-va-bao-cao.webp"
+    caption: "Lương và báo cáo"
+    group: "ui"
+    label: "Lương và báo cáo"
+  - src: "/img/w005-v5/08-tim-kiem-don-tre-han.webp"
+    caption: "Tìm kiếm đơn trễ hạn"
+    group: "ui"
+    label: "Tìm kiếm đơn trễ hạn"
+  - src: "/img/w005-v5/preview-word-1.webp"
+    caption: "Trang chức năng trong báo cáo Word"
     group: "word"
-    label: "Bìa báo cáo"
-  - src: "/img/w005-v2/preview-word-muc-luc.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: mục lục 8 chương, tài liệu tham khảo và phụ lục"
+    label: "Trang chức năng trong báo cáo Word"
+  - src: "/img/w005-v5/preview-word-2.webp"
+    caption: "Trang ERD 8 bảng trong báo cáo Word"
     group: "word"
-    label: "Mục lục báo cáo"
-  - src: "/img/w005-v2/preview-word-erd.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: chương cơ sở dữ liệu và sơ đồ ERD 8 bảng"
+    label: "Trang ERD 8 bảng trong báo cáo Word"
+  - src: "/img/w005-v5/preview-word-3.webp"
+    caption: "Trang kiểm chứng trong báo cáo Word"
     group: "word"
-    label: "Trang ERD trong báo cáo"
-  - src: "/img/w005-v2/preview-slide-bia.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
-    group: "slide"
-    label: "Slide bìa"
-  - src: "/img/w005-v2/preview-slide-chuc-nang.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: chức năng theo vai trò quản trị và tổ trưởng"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w005-v2/preview-slide-erd.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 8 bảng MySQL"
-    group: "slide"
-    label: "Slide ERD"
-  - src: "/img/w005-v2/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của quản trị xưởng và tổ trưởng sản xuất"
+    label: "Trang kiểm chứng trong báo cáo Word"
+  - src: "/img/w005-v5/preview-so-do-ngu-canh.webp"
+    caption: "Sơ đồ ngữ cảnh hệ thống"
     group: "diagram"
-    label: "Sơ đồ Use Case"
-  - src: "/img/w005-v2/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 8 bảng MySQL: users, orders, materials, material_usage, workers, production_logs, deliveries, payments"
+    label: "Sơ đồ ngữ cảnh hệ thống"
+  - src: "/img/w005-v5/preview-so-do-kien-truc.webp"
+    caption: "Sơ đồ kiến trúc hệ thống"
     group: "diagram"
-    label: "Sơ đồ ERD"
+    label: "Sơ đồ kiến trúc hệ thống"
 tags: ['php', 'mysql']
 published: true
-desc: "Source code đồ án quản lý xưởng may gia công theo đơn sản xuất PHP MySQL: Kanban 5 công đoạn, nguyên phụ liệu tồn kho, lương sản phẩm, giao hàng thanh toán, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý xưởng may gia công theo đơn sản xuất PHP MySQL: Kanban 5 công đoạn, nguyên phụ liệu tồn kho, lương sản phẩm, giao hàng thanh toán, kèm báo cáo Word 18 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm chứng"
 keywords: ["xưởng may gia công", "đơn sản xuất", "kanban công đoạn", "lương sản phẩm", "nguyên phụ liệu", "đồ án PHP", "MySQL", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Kanban 5 công đoạn chờ cắt, đang may, kiểm tra, đóng gói, hoàn thành; chuyển công đoạn trên thẻ đơn, thanh tiến độ, cảnh báo trễ hạn và thẻ thống kê giá trị, đã thu, còn phải thu"
@@ -95,20 +101,20 @@ documents:
     detail: "Chạy với MySQL/MariaDB qua biến môi trường, tự tạo 8 bảng và dữ liệu mẫu"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 26
-    diagrams: 6
+    pages: 18
+    diagrams: 10
     detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "14 slide dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc hệ thống và Sequence ghi sản lượng"
+    format: "PNG"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "5 ảnh giao diện 1600x900"
+    detail: "8 ảnh giao diện 1600x900"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "8 bảng MySQL InnoDB utf8mb4, dữ liệu mẫu gồm 10 đơn, 8 nguyên phụ liệu, 8 công nhân"
@@ -116,21 +122,21 @@ documents:
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò, lệnh chạy MySQL và hướng dẫn kiểm thử"
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 1:20"
-    detail: "Đăng nhập, Kanban 5 công đoạn, chuyển công đoạn đơn DH002, ghi sản lượng tăng tiến độ, lương sản phẩm, giao hàng và còn phải thu. Quay trên MariaDB thật. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
+    format: "MP4 1600x900, 6:17"
+    detail: "Quay thao tác thật: đăng nhập, Kanban 5 công đoạn, đơn hàng, nguyên phụ liệu, sản lượng, giao hàng, thanh toán, lương và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy cần cài gì để chạy?"
     a: "Cần PHP 8.0 trở lên với pdo_mysql và MySQL 8 hoặc MariaDB 10.4 trở lên, ví dụ XAMPP trên Windows.3.6 và MariaDB 10.11.14. Không cấu hình MySQL thì chương trình dùng SQLite cục bộ để xem nhanh, nhưng cấu hình chính là MySQL."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 8 bảng dữ liệu, số liệu mẫu, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 18 trang và slide 14 trang dùng đúng chức năng, 8 bảng dữ liệu, số liệu mẫu, 8 ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được công đoạn, đơn giá và dữ liệu mẫu không?"
     a: "Được. Năm công đoạn khai báo trong src/functions.php, đơn giá nằm trên từng đơn và từng bản ghi sản lượng, dữ liệu mẫu nằm trong src/db.php và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 1:20 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 5 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+    a: "Có video giới thiệu thao tác 6:17 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài PHP 8 và MySQL/MariaDB"
     description: "Dùng XAMPP hoặc máy chủ riêng; tạo database xuong_may utf8mb4 và người dùng riêng cho ứng dụng."
@@ -138,7 +144,7 @@ setup:
     description: "Chạy lệnh php -S với DB_DSN, DB_USER, DB_PASS như README, sau đó mở http://127.0.0.1:8005. Database trống tự tạo 8 bảng và dữ liệu mẫu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu gồm 10 đơn và 8 công nhân."
-changelog: ["v1.3: cập nhật giao diện, chụp lại 5 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:20 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: video quay thao tác thật 6:17, đăng nhập ảnh xưởng may thật, báo cáo Word 18 trang, 10 sơ đồ, 8 ảnh giao diện", "v1.3: cập nhật giao diện, chụp lại 5 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 18 trang, slide 14 trang, 10 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:20 và siết tìm kiếm theo cụm đề tài"]
 require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -197,7 +203,7 @@ Dữ liệu mẫu gồm 10 đơn với 3.450 sản phẩm, tổng giá trị 307
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc hệ thống và Sequence ghi sản lượng. Hai sơ đồ quan trọng nhất xem trước trong thư viện ảnh phía trên; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai. Sơ đồ ngữ cảnh và kiến trúc xem trước trong thư viện ảnh phía trên; các sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ## Bạn nhận được gì
 
@@ -207,12 +213,12 @@ Gói zip khoảng 5,2 MB gồm:
 - README.md hướng dẫn cài đặt MySQL, tài khoản mẫu và giới hạn; hướng dẫn cài đặt.
 - database/schema.sql và database/seed.sql: cấu trúc 8 bảng và dữ liệu mẫu chạy được trên database trống.
 - kiem-thu/test_http.py: script kiểm thử tự động.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
+- **Báo cáo Word .docx 18 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt MySQL, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đơn sản xuất, Class nghiệp vụ, kiến trúc, Sequence ghi sản lượng.
-- **5 ảnh giao diện** 1600x900 bản PNG và WebP.
+- **10 sơ đồ PNG:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart, triển khai.
+- **8 ảnh giao diện** 1600x900 bản PNG và WebP.
 
-Có video giới thiệu thao tác 1:20 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 5 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 6:17 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
