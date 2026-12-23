@@ -90,22 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: users, beds, crops, care_tasks, harvests"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w013/w013-1.webp"
-    caption: "Quản lý nông trại rau sạch"
+  - src: "/img/photos/w013/rau-cai-xanh.webp"
+    caption: "Rau cải xanh trong dữ liệu vụ mùa của chương trình"
     group: "photo"
-    label: "Quản lý nông trại rau sạch"
-  - src: "/img/photos/w013/w013-2.webp"
-    caption: "Quản lý nông trại rau sạch"
+    label: "Rau cải xanh"
+  - src: "/img/photos/w013/ca-chua-bi-do.webp"
+    caption: "Cà chua bi đỏ trong dữ liệu vụ mùa của chương trình"
     group: "photo"
-    label: "Quản lý nông trại rau sạch"
-  - src: "/img/photos/w013/w013-3.webp"
-    caption: "Quản lý nông trại rau sạch"
+    label: "Cà chua bi đỏ"
+  - src: "/img/photos/w013/hung-que.webp"
+    caption: "Rau húng quế trong dữ liệu vụ mùa của chương trình"
     group: "photo"
-    label: "Quản lý nông trại rau sạch"
-  - src: "/img/photos/w013/w013-4.webp"
-    caption: "Quản lý nông trại rau sạch"
+    label: "Rau húng quế"
+  - src: "/img/photos/w013/xa-lach-xoan.webp"
+    caption: "Xà lách xoăn trong dữ liệu vụ mùa của chương trình"
     group: "photo"
-    label: "Quản lý nông trại rau sạch"
+    label: "Xà lách xoăn"
 tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ, 10 ảnh giao diện và video giới thiệu 6:17."
@@ -113,6 +113,7 @@ imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm thử"
 keywords: ["nông trại rau sạch", "Gantt cây trồng", "truy xuất nguồn gốc", "luống trồng", "vụ mùa", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
+  - "Ảnh thật của từng cây trồng và lô rau hiển thị ở Gantt, vụ mùa, thu hoạch, truy xuất lô và báo cáo"
   - "Gantt chu kỳ cây trồng cho vụ đang trồng trên tổng quan"
   - "Quản lý luống, vụ mùa gieo trồng, tìm kiếm và lọc theo trạng thái"
   - "Nhật ký chăm sóc tưới, bón phân, sâu bệnh, làm cỏ và đánh dấu hoàn thành"
@@ -164,25 +165,13 @@ setup:
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:18081; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.2: bổ sung video giới thiệu 6:17, báo cáo Word 22 trang, bộ 10 sơ đồ và 10 ảnh giao diện"]
+changelog: ["v1.3: ảnh thật của từng cây trồng trong dữ liệu vụ mùa và lô thu hoạch, chụp lại ảnh giao diện", "v1.2: bổ sung video giới thiệu 6:17, báo cáo Word 22 trang, bộ 10 sơ đồ và 10 ảnh giao diện"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý nông trại rau sạch Python SQLite kèm báo cáo Word
 
 Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi nào thu hoạch, đã tưới bón ra sao và lô rau bán ra truy xuất từ vụ nào. Phần mềm này quản lý 4 luống mẫu, vụ mùa theo chu kỳ với biểu đồ Gantt, việc chăm sóc hằng ngày, thu hoạch sinh mã lô và trang truy xuất nguồn gốc cho từng lô. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, lần chạy đầu tự tạo cơ sở dữ liệu và dữ liệu mẫu.
-
-![Quản lý nông trại rau sạch](/img/photos/w013/w013-1.webp)
-
-*Quản lý nông trại rau sạch.*
-
-![Quản lý nông trại rau sạch](/img/photos/w013/w013-2.webp)
-
-*Quản lý nông trại rau sạch.*
-
-![Quản lý nông trại rau sạch](/img/photos/w013/w013-3.webp)
-
-*Quản lý nông trại rau sạch.*
 
 ## Chức năng chính
 
@@ -230,7 +219,7 @@ Gói bàn giao gồm:
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
 - **10 sơ đồ PNG kèm SVG:** ngữ cảnh, kiến trúc, triển khai, Use Case, Activity, State, Sequence, Class, ERD và flowchart.
 - **10 ảnh giao diện** máy tính và điện thoại, với dữ liệu mẫu.
-- `database/schema.sql` và `database/seed.sql`, README.md.
+- `database/schema.sql`, `database/seed.sql`, ảnh cây trồng tại `assets/crops/` và README.md.
 
 Trang này có video giới thiệu 6:17, ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
