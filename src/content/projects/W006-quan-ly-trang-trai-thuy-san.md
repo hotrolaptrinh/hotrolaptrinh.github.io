@@ -16,7 +16,7 @@ images:
   - "/img/w006-v4/02-bieu-do-va-bang.webp"
   - "/img/w006-v4/03-form-chi-so-nuoc.webp"
   - "/img/w006-v4/04-trang-thai-trong.webp"
-  - "/img/w006-v4/05-dang-nhap.webp"
+  - "/img/w006-v5/05-dang-nhap.webp"
   - "/img/w006-v4/06-tong-quan-mobile.webp"
 imageCaptions:
   - "Tổng quan các ao nuôi với trạng thái và chỉ số chính của trang trại thủy sản"
@@ -42,7 +42,7 @@ gallery:
     caption: "Trạng thái trống khi chưa có dữ liệu, có hướng dẫn thao tác tiếp theo"
     group: "ui"
     label: "Trạng thái trống"
-  - src: "/img/w006-v4/05-dang-nhap.webp"
+  - src: "/img/w006-v5/05-dang-nhap.webp"
     caption: "Màn hình đăng nhập quản trị trang trại"
     group: "ui"
     label: "Đăng nhập"
@@ -50,18 +50,18 @@ gallery:
     caption: "Tổng quan ao nuôi hiển thị trên điện thoại 390px"
     group: "ui"
     label: "Tổng quan trên điện thoại"
-  - src: "/img/w006-v2/preview-word-bia.webp"
-    caption: "Ảnh xem trước báo cáo Word 27 trang: trang bìa đồ án"
+  - src: "/img/w006-v2/preview-word-noi-dung-1.webp"
+    caption: "Ảnh xem trước báo cáo Word 23 trang: trang nội dung phân tích chức năng"
     group: "word"
-    label: "Bìa báo cáo"
-  - src: "/img/w006-v2/preview-word-muc-luc.webp"
-    caption: "Ảnh xem trước báo cáo Word 27 trang: mục lục 6 chương và phụ lục"
+    label: "Trang nội dung báo cáo"
+  - src: "/img/w006-v2/preview-word-noi-dung-2.webp"
+    caption: "Ảnh xem trước báo cáo Word 23 trang: trang nội dung lớp mã nguồn và REST API"
     group: "word"
-    label: "Mục lục báo cáo"
-  - src: "/img/w006-v2/preview-word-erd.webp"
-    caption: "Ảnh xem trước báo cáo Word 27 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
+    label: "Trang thiết kế báo cáo"
+  - src: "/img/w006-v2/preview-word-noi-dung-3.webp"
+    caption: "Ảnh xem trước báo cáo Word 23 trang: trang nội dung giao diện và kiểm chứng"
     group: "word"
-    label: "Trang ERD trong báo cáo"
+    label: "Trang giao diện báo cáo"
   - src: "/img/w006-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -82,12 +82,20 @@ gallery:
     caption: "Sơ đồ ERD 6 bảng: users, ponds, stockings, feedings, water_quality, harvests"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/w006-v2/preview-so-do-ngu-canh.webp"
+    caption: "Sơ đồ ngữ cảnh hệ thống quản lý trang trại thủy sản"
+    group: "diagram"
+    label: "Sơ đồ ngữ cảnh"
+  - src: "/img/w006-v2/preview-so-do-kien-truc.webp"
+    caption: "Sơ đồ kiến trúc hệ thống quản lý trang trại thủy sản"
+    group: "diagram"
+    label: "Sơ đồ kiến trúc"
 tags: ['java', 'spring-boot']
 published: true
-desc: "Source code đồ án quản lý trang trại thủy sản Java Spring Boot: thẻ ao nuôi, thả giống, cho ăn, thu hoạch, biểu đồ chất lượng nước, cảnh báo oxy pH amoniac, báo cáo chi phí doanh thu, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý trang trại thủy sản Java Spring Boot: thẻ ao nuôi, thả giống, cho ăn, thu hoạch, biểu đồ chất lượng nước, cảnh báo oxy pH amoniac, báo cáo chi phí doanh thu, kèm báo cáo Word 23 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
-keywords: ["trang trại thủy sản", "ao nuôi", "chất lượng nước", "oxy hòa tan", "cảnh báo ao nuôi", "đồ án Java", "Spring Boot", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
+testStatus: "Đã kiểm chứng"
+keywords: ["quản lý trang trại thủy sản", "quản lý ao nuôi", "chất lượng nước ao nuôi", "cảnh báo ao nuôi", "đồ án Java Spring Boot", "phần mềm thủy sản"]
 features:
   - "Thẻ ao nuôi trực quan: loài nuôi, diện tích, trạng thái, đã thả, thức ăn, thu hoạch, chi phí, doanh thu, chỉ số nước mới nhất và cảnh báo ngay trên thẻ"
   - "Biểu đồ chất lượng nước oxy hòa tan và pH theo ngày cho từng ao, ghi chỉ số nhiệt độ, pH, oxy, amoniac kèm lịch sử đo"
@@ -101,20 +109,20 @@ documents:
     detail: "Spring Boot 3.3.5, Thymeleaf, kiến trúc controller service repository"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 27
-    diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
+    pages: 23
+    diagrams: 10
+    detail: "Phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, Activity đo nước cảnh báo, Activity vòng đời ao, kiến trúc hệ thống và Sequence đo nước"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "6 ảnh giao diện"
+    detail: "8 ảnh giao diện 1600x900"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng, dữ liệu mẫu gồm 8 ao, chuỗi nước 7 ngày, chi phí và doanh thu mẫu"
@@ -128,15 +136,15 @@ faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần JDK 17 trở lên và Maven, dữ liệu mẫu nạp sẵn trong bộ nhớ. Lần build đầu cần mạng để Maven tải thư viện Spring Boot từ Maven Central. Schema và seed SQL đi kèm để chuyển sang database thật khi cần."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ngưỡng cảnh báo, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 23 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ngưỡng cảnh báo, ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được ngưỡng cảnh báo và dữ liệu mẫu không?"
     a: "Được. Ngưỡng oxy, pH, amoniac, nhiệt độ nằm trong hàm alertsFor của PondService, dữ liệu mẫu 8 ao nằm trong PondRepository và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 1:19 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 6 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+    a: "Có video giới thiệu thao tác 1:19 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài JDK 17 trở lên và Maven"
     description: "Không cần MySQL hay XAMPP để chạy thử. Lần build đầu cần mạng để tải thư viện Spring Boot từ Maven Central."
@@ -144,7 +152,7 @@ setup:
     description: "Chạy `mvn spring-boot:run` tại thư mục chứa pom.xml, sau đó mở `http://127.0.0.1:8004`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu 8 ao nạp sẵn."
-changelog: ["v1.3: cập nhật giao diện, chụp lại 6 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:19 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: đăng nhập ảnh ao nuôi thật chia đôi, đủ 10 sơ đồ, xem trước Word từ trang nội dung, nhãn Đã kiểm chứng", "v1.3: cập nhật giao diện, chụp lại 6 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 23 trang, slide 14 trang, 10 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:19 và siết tìm kiếm theo cụm đề tài"]
 require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiện đại"]
 ---
 
