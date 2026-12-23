@@ -379,7 +379,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 )}
 
                 {activeTab === 'setup' && (
-                  <div className="max-w-4xl">
+                  <div className="w-full max-w-none">
                     <div className="flex gap-3 rounded-xl border border-indigo-200 bg-indigo-50 p-4">
                       <IconBadge icon={Monitor} tone="violet" size={18} className="h-9 w-9 rounded-lg" />
                       <div>
@@ -408,7 +408,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 )}
 
                 {activeTab === 'changelog' && (
-                  <ul className="max-w-4xl space-y-3">
+                  <ul className="w-full max-w-none space-y-3">
                     {product.changelog.map((entry) => (
                       <li key={entry} className="rounded-xl bg-slate-50 px-4 py-3 leading-6 text-slate-700">
                         <RichMarkdown>{entry}</RichMarkdown>
@@ -423,7 +423,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
             {product.faq.length > 0 && (
               <section className="border-t border-slate-100 p-5 sm:p-8" aria-labelledby="faq-heading">
                 <h2 id="faq-heading" className="mb-4 text-2xl font-extrabold text-slate-950">Câu hỏi thường gặp</h2>
-                <div className="max-w-4xl divide-y divide-slate-200 rounded-2xl border border-slate-200">
+                <div className="w-full max-w-none divide-y divide-slate-200 rounded-2xl border border-slate-200">
                   {product.faq.map((item, index) => (
                     <div key={item.q}>
                       <button
