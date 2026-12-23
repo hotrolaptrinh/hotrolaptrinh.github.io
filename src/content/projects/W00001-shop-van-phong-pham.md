@@ -72,6 +72,30 @@ gallery:
     caption: "Sơ đồ ERD"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w001/w001-notebooks.webp"
+    caption: "Sổ tay lò xo"
+    group: "photo"
+    label: "Sổ tay lò xo"
+  - src: "/img/photos/w001/w001-sticky-notes.webp"
+    caption: "Giấy ghi chú nhiều màu"
+    group: "photo"
+    label: "Giấy ghi chú nhiều màu"
+  - src: "/img/photos/w001/w001-colored-pencils.webp"
+    caption: "Bút chì màu"
+    group: "photo"
+    label: "Bút chì màu"
+  - src: "/img/photos/w001/w001-backpack.webp"
+    caption: "Ba lô học sinh đỏ"
+    group: "photo"
+    label: "Ba lô học sinh đỏ"
+  - src: "/img/photos/w001/w001-pens.webp"
+    caption: "Bút nhiều màu tại cửa hàng"
+    group: "photo"
+    label: "Bút nhiều màu tại cửa hàng"
+  - src: "/img/photos/w001/w001-desk-supplies.webp"
+    caption: "Hộp bút vải"
+    group: "photo"
+    label: "Hộp bút vải"
 tags: ["php", "laravel"]
 published: true
 desc: "Source code đồ án website bán văn phòng phẩm PHP Laravel: danh mục, tìm kiếm, giỏ hàng theo tồn kho, đặt hàng, bình luận, đánh giá, báo giá doanh nghiệp và quản trị, kèm báo cáo Word 42 trang, slide 18 trang và 10 sơ đồ."
@@ -131,6 +155,18 @@ require: ["PHP 8.1 trở lên", "Composer", "MySQL hoặc SQLite", "Trình duy�
 # Source code website bán văn phòng phẩm PHP Laravel kèm báo cáo Word
 
 Cửa hàng văn phòng phẩm phục vụ cả khách lẻ và doanh nghiệp mua theo hộp, thùng cần danh mục rõ ràng, giá và tồn kho minh bạch, đặt hàng nhanh và quản trị đơn tập trung. Website này có danh mục nhiều cấp, tìm kiếm, chi tiết sản phẩm kèm đánh giá, giỏ hàng theo tồn kho, đăng ký khách hàng, thanh toán tạo đơn, bài báo giá doanh nghiệp và khu quản trị. Chương trình viết bằng PHP Laravel, giao diện tiếng Việt, xem được trên điện thoại.
+
+![Sổ tay lò xo](/img/photos/w001/w001-notebooks.webp)
+
+*Sổ tay lò xo.*
+
+![Giấy ghi chú nhiều màu](/img/photos/w001/w001-sticky-notes.webp)
+
+*Giấy ghi chú nhiều màu.*
+
+![Bút chì màu](/img/photos/w001/w001-colored-pencils.webp)
+
+*Bút chì màu.*
 
 ## Chức năng chính
 

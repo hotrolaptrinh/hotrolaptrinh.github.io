@@ -26,6 +26,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
   const groupMeta = [
     ...(product.video ? [{ key: 'video', label: 'Video demo', icon: PlayCircle, iconClass: 'text-rose-500' } as const] : []),
     { key: 'ui', label: 'Giao diện phần mềm', icon: Images, iconClass: 'text-violet-500' },
+    { key: 'photo', label: 'Ảnh thực tế', icon: Images, iconClass: 'text-emerald-500' },
     { key: 'word', label: 'Báo cáo Word', icon: FileTextIcon, iconClass: 'text-sky-500' },
     { key: 'slide', label: 'Slide thuyết trình', icon: Presentation, iconClass: 'text-orange-500' },
     { key: 'diagram', label: 'Sơ đồ', icon: Shapes, iconClass: 'text-fuchsia-500' },

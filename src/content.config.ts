@@ -21,7 +21,7 @@ const projects = defineCollection({
     gallery: z.array(z.object({
       src: z.string(),
       caption: z.string(),
-      group: z.enum(["ui", "word", "slide", "diagram"]),
+      group: z.enum(["ui", "word", "slide", "diagram", "photo"]),
       label: z.string().optional(),
     })).optional(),
     demo: z.string().optional(),

@@ -19,7 +19,7 @@ export interface ProductDocument {
 export interface GalleryItem {
   src: string;
   caption: string;
-  group: 'ui' | 'word' | 'slide' | 'diagram';
+  group: 'ui' | 'word' | 'slide' | 'diagram' | 'photo';
   label?: string;
 }
 
