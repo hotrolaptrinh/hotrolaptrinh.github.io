@@ -4,68 +4,70 @@ date: 2026-12-19
 category: "web"
 price: 99000
 sale: 0
-thumbnail: "/img/w009-v4/01-tong-quan.webp"
+thumbnail: "/img/w009-v5/02-tuyen-viec.webp"
 video:
   src: "/video/W009-demo-ve-sinh-cong-nghiep.mp4"
   poster: "/video/W009-poster.webp"
-  duration: "1:24"
-  durationSeconds: 84
+  duration: "6:03"
+  durationSeconds: 364
   caption: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết."
 images:
-  - "/img/w009-v4/01-tong-quan.webp"
-  - "/img/w009-v4/02-ca-lam-checklist.webp"
-  - "/img/w009-v4/03-chi-tiet-ca.webp"
-  - "/img/w009-v4/04-hop-dong.webp"
-  - "/img/w009-v4/05-vat-tu-bao-cao.webp"
-  - "/img/w009-v4/06-dang-nhap.webp"
-  - "/img/w009-v4/07-tong-quan-mobile.webp"
+  - "/img/w009-v5/02-tuyen-viec.webp"
+  - "/img/w009-v5/03-ca-checklist.webp"
+  - "/img/w009-v5/05-hop-dong.webp"
+  - "/img/w009-v5/04-tim-kiem-loc.webp"
+  - "/img/w009-v5/06-nhan-vien.webp"
+  - "/img/w009-v5/07-vat-tu.webp"
+  - "/img/w009-v5/08-bao-cao.webp"
+  - "/img/w009-v5/01-dang-nhap.webp"
 imageCaptions:
-  - "Tổng quan vận hành: 3 hợp đồng đang chạy 55.000.000đ, ca hôm nay, tuyến việc và vật tư sắp hết"
-  - "Bảng ca làm với thanh tiến độ checklist và trạng thái nghiệm thu từng ca"
-  - "Ngăn chi tiết ca: tick checklist từng mục, đủ 100% mới nghiệm thu được"
-  - "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới có nhãn rõ ràng"
-  - "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng"
-  - "Màn hình đăng nhập SạchPro với tài khoản mẫu"
-  - "Tổng quan vận hành hiển thị trên điện thoại 390px, không tràn ngang"
+  - "Tuyến việc theo ca sắp xếp theo giờ, màu theo trạng thái"
+  - "Ca làm và checklist nghiệm thu từng mục"
+  - "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới"
+  - "Tìm kiếm theo khách hàng, địa điểm, nhân viên và lọc trạng thái ca"
+  - "Nhân viên theo vai trò và khu vực phân công"
+  - "Vật tư tồn kho và cảnh báo sắp hết"
+  - "Báo cáo tổng hợp hợp đồng, ca và vật tư"
+  - "Đăng nhập chia đôi với ảnh máy chà sàn, hai ô trống"
 gallery:
-  - src: "/img/w009-v4/01-tong-quan.webp"
+  - src: "/img/w009-v5/02-tuyen-viec.webp"
     caption: "Tổng quan vận hành: 3 hợp đồng đang chạy 55.000.000đ, ca hôm nay, tuyến việc và vật tư sắp hết"
     group: "ui"
     label: "Tổng quan vận hành"
-  - src: "/img/w009-v4/02-ca-lam-checklist.webp"
+  - src: "/img/w009-v5/03-ca-checklist.webp"
     caption: "Bảng ca làm với thanh tiến độ checklist và trạng thái nghiệm thu từng ca"
     group: "ui"
     label: "Ca làm và checklist"
-  - src: "/img/w009-v4/03-chi-tiet-ca.webp"
+  - src: "/img/w009-v5/04-tim-kiem-loc.webp"
     caption: "Ngăn chi tiết ca: tick checklist từng mục, đủ 100% mới nghiệm thu được"
     group: "ui"
     label: "Chi tiết ca"
-  - src: "/img/w009-v4/04-hop-dong.webp"
+  - src: "/img/w009-v5/05-hop-dong.webp"
     caption: "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới có nhãn rõ ràng"
     group: "ui"
     label: "Hợp đồng"
-  - src: "/img/w009-v4/05-vat-tu-bao-cao.webp"
+  - src: "/img/w009-v5/08-bao-cao.webp"
     caption: "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng"
     group: "ui"
     label: "Vật tư và báo cáo"
-  - src: "/img/w009-v4/06-dang-nhap.webp"
-    caption: "Màn hình đăng nhập SạchPro với tài khoản mẫu"
+  - src: "/img/w009-v5/01-dang-nhap.webp"
+    caption: "Đăng nhập chia đôi với ảnh máy chà sàn, hai ô trống"
     group: "ui"
     label: "Đăng nhập"
-  - src: "/img/w009-v4/07-tong-quan-mobile.webp"
-    caption: "Tổng quan vận hành hiển thị trên điện thoại 390px, không tràn ngang"
+  - src: "/img/w009-v5/06-nhan-vien.webp"
+    caption: "Nhân viên theo vai trò và khu vực phân công"
     group: "ui"
-    label: "Tổng quan trên điện thoại"
-  - src: "/img/w009-v2/preview-word-bia.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: trang bìa đồ án"
+    label: "Nhân viên"
+  - src: "/img/w009-v5/preview-word-1.webp"
+    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung phân tích chức năng"
     group: "word"
-    label: "Bìa báo cáo"
-  - src: "/img/w009-v2/preview-word-muc-luc.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: mục lục 7 chương và phụ lục"
+    label: "Trang nội dung báo cáo"
+  - src: "/img/w009-v5/preview-word-2.webp"
+    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung thiết kế hệ thống"
     group: "word"
-    label: "Mục lục báo cáo"
-  - src: "/img/w009-v2/preview-word-erd.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: chương thiết kế cơ sở dữ liệu và sơ đồ ERD"
+    label: "Trang thiết kế báo cáo"
+  - src: "/img/w009-v5/preview-word-3.webp"
+    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung giao diện và kiểm chứng"
     group: "word"
     label: "Trang ERD trong báo cáo"
   - src: "/img/w009-v2/preview-slide-bia.webp"
@@ -88,12 +90,20 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng SQLite: contracts, employees, shifts, checklist_items, supplies"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/w009-v5/preview-so-do-ngu-canh.webp"
+    caption: "Sơ đồ ngữ cảnh hệ thống quản lý dịch vụ vệ sinh công nghiệp"
+    group: "diagram"
+    label: "Sơ đồ ngữ cảnh"
+  - src: "/img/w009-v5/preview-so-do-kien-truc.webp"
+    caption: "Sơ đồ kiến trúc hệ thống quản lý dịch vụ vệ sinh công nghiệp"
+    group: "diagram"
+    label: "Sơ đồ kiến trúc"
 tags: ['python', 'sqlite']
 published: true
-desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
-keywords: ["vệ sinh công nghiệp", "checklist ca làm", "hợp đồng vệ sinh", "tuyến việc nhân viên", "nghiệm thu dịch vụ", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
+testStatus: "Đã kiểm chứng"
+keywords: ["quản lý dịch vụ vệ sinh công nghiệp", "checklist ca làm", "hợp đồng vệ sinh", "tuyến việc nhân viên", "nghiệm thu dịch vụ", "đồ án Python SQLite"]
 features:
   - "Tuyến việc theo ca trực quan: điểm làm việc sắp xếp theo giờ, màu theo trạng thái đã lên lịch, đang làm, đã nghiệm thu, kèm tiến độ checklist"
   - "Checklist từng mục cho mỗi ca; hệ thống chặn nghiệm thu khi chưa đủ mục và báo tiến độ done/total, khóa checklist sau nghiệm thu"
@@ -107,20 +117,20 @@ documents:
     detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 26
-    diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
+    pages: 20
+    diagrams: 10
+    detail: "Phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống và Sequence nghiệm thu"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "7 ảnh giao diện"
+    detail: "8 ảnh giao diện"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng SQLite, dữ liệu mẫu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
@@ -128,21 +138,21 @@ documents:
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 1:24"
+    format: "MP4 1600x900, 6:03"
     detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
     a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 20 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Checklist mỗi ca có sửa được không?"
     a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
   - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+    a: "Có video giới thiệu thao tác 6:03 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Python 3.10 trở lên"
     description: "Không cần cài thư viện ngoài, MySQL hay XAMPP. SQLite đã đi kèm Python."
@@ -150,7 +160,7 @@ setup:
     description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: video quay thao tác thật 6:03, đăng nhập ảnh máy chà sàn hai ô trống, đủ 10 sơ đồ, nhãn Đã kiểm chứng", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -232,7 +242,7 @@ Gói zip khoảng 6,7 MB gồm:
 - **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
 - **7 ảnh giao diện** bản PNG và WebP, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
 
-Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 6:03 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
 
 ## Phù hợp với môn học và loại đồ án nào
 
