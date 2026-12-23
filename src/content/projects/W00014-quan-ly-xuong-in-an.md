@@ -90,6 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: users, customers, printers, materials, print_orders"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w014/w014-1.webp"
+    caption: "Quản lý xưởng in ấn, báo giá tự động"
+    group: "photo"
+    label: "Quản lý xưởng in ấn, báo giá tự động"
+  - src: "/img/photos/w014/w014-2.webp"
+    caption: "Quản lý xưởng in ấn, báo giá tự động"
+    group: "photo"
+    label: "Quản lý xưởng in ấn, báo giá tự động"
+  - src: "/img/photos/w014/w014-3.webp"
+    caption: "Quản lý xưởng in ấn, báo giá tự động"
+    group: "photo"
+    label: "Quản lý xưởng in ấn, báo giá tự động"
+  - src: "/img/photos/w014/w014-4.webp"
+    caption: "Quản lý xưởng in ấn, báo giá tự động"
+    group: "photo"
+    label: "Quản lý xưởng in ấn, báo giá tự động"
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
@@ -155,6 +171,18 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý xưởng in ấn báo giá tự động Node.js kèm báo cáo Word
 
 Xưởng in nhỏ thường nhận đơn qua tin nhắn, báo giá bằng kinh nghiệm và theo dõi tiến độ trên giấy nên dễ trễ hạn, báo giá lệch và hết giấy giữa chừng. Phần mềm này đưa 9 đơn in mẫu lên pipeline 6 công đoạn, báo giá tự động theo khổ giấy, số lượng, màu và mặt in, quản lý máy in cùng kho giấy mực có cảnh báo tồn thấp, đồng thời báo cáo doanh thu và công nợ. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài.
+
+![Quản lý xưởng in ấn, báo giá tự động](/img/photos/w014/w014-1.webp)
+
+*Quản lý xưởng in ấn, báo giá tự động.*
+
+![Quản lý xưởng in ấn, báo giá tự động](/img/photos/w014/w014-2.webp)
+
+*Quản lý xưởng in ấn, báo giá tự động.*
+
+![Quản lý xưởng in ấn, báo giá tự động](/img/photos/w014/w014-3.webp)
+
+*Quản lý xưởng in ấn, báo giá tự động.*
 
 ## Chức năng chính
 

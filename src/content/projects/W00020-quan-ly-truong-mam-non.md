@@ -90,6 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 8 bảng: teachers, classrooms, children, attendances, menu_days, tuition_invoices, pickup_logs, announcements"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w020/w020-1.webp"
+    caption: "Quản lý trường mầm non, điểm danh học phí"
+    group: "photo"
+    label: "Quản lý trường mầm non, điểm danh học phí"
+  - src: "/img/photos/w020/w020-2.webp"
+    caption: "Quản lý trường mầm non, điểm danh học phí"
+    group: "photo"
+    label: "Quản lý trường mầm non, điểm danh học phí"
+  - src: "/img/photos/w020/w020-3.webp"
+    caption: "Quản lý trường mầm non, điểm danh học phí"
+    group: "photo"
+    label: "Quản lý trường mầm non, điểm danh học phí"
+  - src: "/img/photos/w020/w020-4.webp"
+    caption: "Quản lý trường mầm non, điểm danh học phí"
+    group: "photo"
+    label: "Quản lý trường mầm non, điểm danh học phí"
 tags: ["php", "laravel", "mysql"]
 published: true
 desc: "Source code đồ án quản lý trường mầm non PHP Laravel: thẻ lớp điểm danh 4 trạng thái, trẻ, giáo viên, phụ huynh, thực đơn, học phí tháng, đón trả, thông báo, kèm báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -155,6 +171,18 @@ require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên", "SQLite ho
 # Source code quản lý trường mầm non Laravel điểm danh học phí kèm báo cáo Word
 
 Trường mầm non cần điểm danh nhanh từng lớp mỗi sáng, theo dõi học phí và tiền ăn theo ngày có mặt, thực đơn, đón trả và thông báo tới phụ huynh. Phần mềm này đưa 3 lớp với 12 bé mẫu lên thẻ lớp điểm danh một màn hình, điểm danh bốn trạng thái có nhãn chữ rõ ràng, học phí tháng tự động kèm tiền ăn, thực đơn và thông báo. Chương trình viết theo cấu trúc Laravel với controller, model, Blade view và migration, dữ liệu mẫu.
+
+![Quản lý trường mầm non, điểm danh học phí](/img/photos/w020/w020-1.webp)
+
+*Quản lý trường mầm non, điểm danh học phí.*
+
+![Quản lý trường mầm non, điểm danh học phí](/img/photos/w020/w020-2.webp)
+
+*Quản lý trường mầm non, điểm danh học phí.*
+
+![Quản lý trường mầm non, điểm danh học phí](/img/photos/w020/w020-3.webp)
+
+*Quản lý trường mầm non, điểm danh học phí.*
 
 ## Chức năng chính
 

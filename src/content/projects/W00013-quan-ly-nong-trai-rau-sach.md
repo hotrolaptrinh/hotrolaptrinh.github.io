@@ -90,6 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: users, beds, crops, care_tasks, harvests"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w013/w013-1.webp"
+    caption: "Quản lý nông trại rau sạch"
+    group: "photo"
+    label: "Quản lý nông trại rau sạch"
+  - src: "/img/photos/w013/w013-2.webp"
+    caption: "Quản lý nông trại rau sạch"
+    group: "photo"
+    label: "Quản lý nông trại rau sạch"
+  - src: "/img/photos/w013/w013-3.webp"
+    caption: "Quản lý nông trại rau sạch"
+    group: "photo"
+    label: "Quản lý nông trại rau sạch"
+  - src: "/img/photos/w013/w013-4.webp"
+    caption: "Quản lý nông trại rau sạch"
+    group: "photo"
+    label: "Quản lý nông trại rau sạch"
 tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ, 10 ảnh giao diện và video giới thiệu 6:17."
@@ -155,6 +171,18 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 # Source code quản lý nông trại rau sạch Python SQLite kèm báo cáo Word
 
 Nông trại rau sạch cần biết luống nào đang trồng cây gì, khi nào thu hoạch, đã tưới bón ra sao và lô rau bán ra truy xuất từ vụ nào. Phần mềm này quản lý 4 luống mẫu, vụ mùa theo chu kỳ với biểu đồ Gantt, việc chăm sóc hằng ngày, thu hoạch sinh mã lô và trang truy xuất nguồn gốc cho từng lô. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, lần chạy đầu tự tạo cơ sở dữ liệu và dữ liệu mẫu.
+
+![Quản lý nông trại rau sạch](/img/photos/w013/w013-1.webp)
+
+*Quản lý nông trại rau sạch.*
+
+![Quản lý nông trại rau sạch](/img/photos/w013/w013-2.webp)
+
+*Quản lý nông trại rau sạch.*
+
+![Quản lý nông trại rau sạch](/img/photos/w013/w013-3.webp)
+
+*Quản lý nông trại rau sạch.*
 
 ## Chức năng chính
 

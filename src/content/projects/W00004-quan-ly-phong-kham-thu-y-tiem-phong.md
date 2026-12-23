@@ -88,6 +88,22 @@ gallery:
     caption: "Sơ đồ ERD 6 bảng: users, owners, pets, vaccines, appointments, vaccinations"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w004/w004-1.webp"
+    caption: "Quản lý phòng khám thú y, lịch tiêm phòng"
+    group: "photo"
+    label: "Quản lý phòng khám thú y, lịch tiêm phòng"
+  - src: "/img/photos/w004/w004-2.webp"
+    caption: "Quản lý phòng khám thú y, lịch tiêm phòng"
+    group: "photo"
+    label: "Quản lý phòng khám thú y, lịch tiêm phòng"
+  - src: "/img/photos/w004/w004-3.webp"
+    caption: "Quản lý phòng khám thú y, lịch tiêm phòng"
+    group: "photo"
+    label: "Quản lý phòng khám thú y, lịch tiêm phòng"
+  - src: "/img/photos/w004/w004-4.webp"
+    caption: "Quản lý phòng khám thú y, lịch tiêm phòng"
+    group: "photo"
+    label: "Quản lý phòng khám thú y, lịch tiêm phòng"
 tags: ['nodejs', 'javascript']
 published: true
 desc: "Source code đồ án quản lý phòng khám thú y và lịch tiêm phòng Node.js: lịch tuần, đặt lịch chặn trùng giờ bác sĩ, thú cưng, chủ nuôi, tồn kho vắc xin, nhắc tiêm 30 ngày, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
@@ -157,6 +173,18 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý phòng khám thú y lịch tiêm phòng Node.js kèm báo cáo Word
 
 Phòng khám thú y nhỏ thường quản lý lịch khám bằng sổ hoặc bảng tính rời rạc, nên dễ trùng giờ của cùng một bác sĩ, quên nhắc chủ nuôi đưa thú cưng đi tiêm nhắc và không biết vắc xin còn bao nhiêu liều. Phần mềm này gom ba việc đó vào một giao diện web dễ dùng tại quầy: lịch tuần 7 ngày cho lịch khám, tiêm phòng và tái khám; hồ sơ thú cưng gắn với chủ nuôi; tồn kho vắc xin gắn với lịch sử tiêm và danh sách nhắc tiêm đến hạn trong 30 ngày. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để sử dụng ngay.
+
+![Quản lý phòng khám thú y, lịch tiêm phòng](/img/photos/w004/w004-1.webp)
+
+*Quản lý phòng khám thú y, lịch tiêm phòng.*
+
+![Quản lý phòng khám thú y, lịch tiêm phòng](/img/photos/w004/w004-2.webp)
+
+*Quản lý phòng khám thú y, lịch tiêm phòng.*
+
+![Quản lý phòng khám thú y, lịch tiêm phòng](/img/photos/w004/w004-3.webp)
+
+*Quản lý phòng khám thú y, lịch tiêm phòng.*
 
 ## Chức năng theo vai trò
 

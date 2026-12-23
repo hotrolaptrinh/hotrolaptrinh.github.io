@@ -88,6 +88,22 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng SQLite: contracts, employees, shifts, checklist_items, supplies"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w009/w009-1.webp"
+    caption: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+    group: "photo"
+    label: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+  - src: "/img/photos/w009/w009-2.webp"
+    caption: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+    group: "photo"
+    label: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+  - src: "/img/photos/w009/w009-3.webp"
+    caption: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+    group: "photo"
+    label: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+  - src: "/img/photos/w009/w009-4.webp"
+    caption: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
+    group: "photo"
+    label: "Quản lý dịch vụ vệ sinh công nghiệp theo ca"
 tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
@@ -157,6 +173,18 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 # Source code quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite kèm báo cáo Word
 
 Đơn vị vệ sinh công nghiệp phục vụ văn phòng, nhà xưởng, trung tâm thương mại, bệnh viện và trường học theo hợp đồng định kỳ, với công việc lặp lại theo ca và theo tuyến điểm. Quản lý bằng sổ giấy hoặc bảng tính rời rạc dễ dẫn tới phân công trùng giờ, checklist thất lạc hoặc tick đủ sau khi rời hiện trường, không biết ca nào đang làm dở và vật tư hết giữa ca. Phần mềm này đưa toàn bộ việc đó lên một giao diện web: tuyến việc trực quan theo giờ ca, hợp đồng theo khách hàng và địa điểm, lập ca phân công nhân viên kèm checklist riêng, nghiệm thu có điều kiện khi đủ mọi hạng mục, vật tư cảnh báo sắp hết và báo cáo tổng hợp. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để sử dụng ngay.
+
+![Quản lý dịch vụ vệ sinh công nghiệp theo ca](/img/photos/w009/w009-1.webp)
+
+*Quản lý dịch vụ vệ sinh công nghiệp theo ca.*
+
+![Quản lý dịch vụ vệ sinh công nghiệp theo ca](/img/photos/w009/w009-2.webp)
+
+*Quản lý dịch vụ vệ sinh công nghiệp theo ca.*
+
+![Quản lý dịch vụ vệ sinh công nghiệp theo ca](/img/photos/w009/w009-3.webp)
+
+*Quản lý dịch vụ vệ sinh công nghiệp theo ca.*
 
 ## Chức năng theo vai trò
 

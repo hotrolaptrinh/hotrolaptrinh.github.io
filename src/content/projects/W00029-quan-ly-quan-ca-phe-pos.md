@@ -62,6 +62,22 @@ gallery:
     caption: "Sơ đồ ERD 11 bảng của hệ thống quản lý quán cà phê POS"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w029/w029-1.webp"
+    caption: "Quản lý quán cà phê POS theo bàn"
+    group: "photo"
+    label: "Quản lý quán cà phê POS theo bàn"
+  - src: "/img/photos/w029/w029-2.webp"
+    caption: "Quản lý quán cà phê POS theo bàn"
+    group: "photo"
+    label: "Quản lý quán cà phê POS theo bàn"
+  - src: "/img/photos/w029/w029-3.webp"
+    caption: "Quản lý quán cà phê POS theo bàn"
+    group: "photo"
+    label: "Quản lý quán cà phê POS theo bàn"
+  - src: "/img/photos/w029/w029-4.webp"
+    caption: "Quản lý quán cà phê POS theo bàn"
+    group: "photo"
+    label: "Quản lý quán cà phê POS theo bàn"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án quản lý quán cà phê POS PHP MySQL: sơ đồ bàn theo khu vực, gọi món kèm topping, bếp/bar pha chế, tách gộp hóa đơn, ca thu ngân đối soát tiền mặt, tồn nguyên liệu theo định lượng, kèm báo cáo Word 14 trang, slide 14 trang và 10 sơ đồ."
@@ -128,6 +144,18 @@ require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 # Source code quản lý quán cà phê POS theo bàn và ca thu ngân PHP MySQL
 
 Phần mềm POS cho quán cà phê phục vụ tại bàn viết bằng PHP: sơ đồ bàn trống, có khách, chờ thanh toán, gọi món kèm topping, màn hình bếp/bar, tách gộp hóa đơn, mở đóng ca thu ngân đối soát tiền mặt, tồn nguyên liệu trừ theo định lượng, báo cáo món bán chạy và doanh thu theo ca. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành quán cà phê quy mô vừa.
+
+![Quản lý quán cà phê POS theo bàn](/img/photos/w029/w029-1.webp)
+
+*Quản lý quán cà phê POS theo bàn.*
+
+![Quản lý quán cà phê POS theo bàn](/img/photos/w029/w029-2.webp)
+
+*Quản lý quán cà phê POS theo bàn.*
+
+![Quản lý quán cà phê POS theo bàn](/img/photos/w029/w029-3.webp)
+
+*Quản lý quán cà phê POS theo bàn.*
 
 ![Sơ đồ bàn POS theo khu vực](/img/w00029/03-so-do-ban-pos.webp)
 

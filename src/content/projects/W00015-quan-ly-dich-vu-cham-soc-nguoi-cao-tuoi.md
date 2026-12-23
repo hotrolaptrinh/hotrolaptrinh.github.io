@@ -90,6 +90,18 @@ gallery:
     caption: "Sơ đồ ERD 8 bảng: users, clients, care_packages, client_packages, nurses, visits, health_records, medication_reminders"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w015/w015-1.webp"
+    caption: "Quản lý dịch vụ chăm sóc người cao tuổi"
+    group: "photo"
+    label: "Quản lý dịch vụ chăm sóc người cao tuổi"
+  - src: "/img/photos/w015/w015-3.webp"
+    caption: "Quản lý dịch vụ chăm sóc người cao tuổi"
+    group: "photo"
+    label: "Quản lý dịch vụ chăm sóc người cao tuổi"
+  - src: "/img/photos/w015/w015-4.webp"
+    caption: "Quản lý dịch vụ chăm sóc người cao tuổi"
+    group: "photo"
+    label: "Quản lý dịch vụ chăm sóc người cao tuổi"
 tags: ["php", "mysql"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ chăm sóc người cao tuổi tại nhà PHP PDO: lịch chăm sóc 7 ngày chữ to, lịch thăm chặn trùng điều dưỡng, gói chăm sóc, chỉ số sức khỏe, nhắc thuốc, báo cáo gia đình, kèm báo cáo Word 18 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -155,6 +167,18 @@ require: ["PHP 8 trở lên với PDO SQLite", "Trình duyệt web hiện đại
 # Source code quản lý dịch vụ chăm sóc người cao tuổi PHP kèm báo cáo Word
 
 Dịch vụ chăm sóc người cao tuổi tại nhà phải phối hợp lịch thăm của nhiều điều dưỡng cho nhiều khách, theo dõi chỉ số sức khỏe và nhắc thuốc đúng giờ, trong khi người dùng chính thường lớn tuổi nên chữ phải to và rõ. Phần mềm này đưa lịch chăm sóc 7 ngày lên màn hình chính với thẻ lớn, quản lý khách hàng, gói chăm sóc theo tháng, điều dưỡng, lịch thăm chặn trùng khung giờ, chỉ số sức khỏe có cảnh báo huyết áp và nhắc thuốc. Chương trình viết bằng PHP thuần dùng PDO, chạy thử ngay với SQLite tự tạo dữ liệu mẫu.
+
+![Quản lý dịch vụ chăm sóc người cao tuổi](/img/photos/w015/w015-1.webp)
+
+*Quản lý dịch vụ chăm sóc người cao tuổi.*
+
+![Quản lý dịch vụ chăm sóc người cao tuổi](/img/photos/w015/w015-3.webp)
+
+*Quản lý dịch vụ chăm sóc người cao tuổi.*
+
+![Quản lý dịch vụ chăm sóc người cao tuổi](/img/photos/w015/w015-4.webp)
+
+*Quản lý dịch vụ chăm sóc người cao tuổi.*
 
 ## Chức năng chính
 

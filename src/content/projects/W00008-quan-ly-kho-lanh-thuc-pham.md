@@ -102,6 +102,22 @@ gallery:
     caption: "Sơ đồ ERD 4 bảng: zones, lots, transactions, users"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w008/w008-1.webp"
+    caption: "Quản lý kho lạnh thực phẩm FEFO"
+    group: "photo"
+    label: "Quản lý kho lạnh thực phẩm FEFO"
+  - src: "/img/photos/w008/w008-2.webp"
+    caption: "Quản lý kho lạnh thực phẩm FEFO"
+    group: "photo"
+    label: "Quản lý kho lạnh thực phẩm FEFO"
+  - src: "/img/photos/w008/w008-3.webp"
+    caption: "Quản lý kho lạnh thực phẩm FEFO"
+    group: "photo"
+    label: "Quản lý kho lạnh thực phẩm FEFO"
+  - src: "/img/photos/w008/w008-4.webp"
+    caption: "Quản lý kho lạnh thực phẩm FEFO"
+    group: "photo"
+    label: "Quản lý kho lạnh thực phẩm FEFO"
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý kho lạnh thực phẩm Node.js: bản đồ khu nhiệt độ, tồn kho FEFO, cảnh báo hạn dùng, nhập xuất hao hụt, kèm báo cáo Word 25 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -164,6 +180,18 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý kho lạnh thực phẩm FEFO Node.js kèm báo cáo Word
 
 Kho lạnh thực phẩm dễ thất thoát vì lô sắp hết hạn nằm lẫn với lô mới, nhiệt độ từng khu không ai theo dõi tập trung và hao hụt ghi rời rạc. Phần mềm này đưa 4 khu lạnh, 10 lô hàng mẫu và lịch sử giao dịch lên một màn hình vận hành: bản đồ nhiệt độ từng khu có cảnh báo vượt ngưỡng, tồn kho xếp FEFO để xuất lô hết hạn trước, nhập xuất hao hụt có kiểm tra tồn và báo cáo tổng hợp. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài, mở lên là có dữ liệu mẫu để sử dụng.
+
+![Quản lý kho lạnh thực phẩm FEFO](/img/photos/w008/w008-1.webp)
+
+*Quản lý kho lạnh thực phẩm FEFO.*
+
+![Quản lý kho lạnh thực phẩm FEFO](/img/photos/w008/w008-2.webp)
+
+*Quản lý kho lạnh thực phẩm FEFO.*
+
+![Quản lý kho lạnh thực phẩm FEFO](/img/photos/w008/w008-3.webp)
+
+*Quản lý kho lạnh thực phẩm FEFO.*
 
 ## Chức năng chính
 

@@ -90,6 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 3 bảng: users, drivers, orders"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w019/w019-1.webp"
+    caption: "Quản lý vận chuyển hàng hóa nội thành"
+    group: "photo"
+    label: "Quản lý vận chuyển hàng hóa nội thành"
+  - src: "/img/photos/w019/w019-2.webp"
+    caption: "Quản lý vận chuyển hàng hóa nội thành"
+    group: "photo"
+    label: "Quản lý vận chuyển hàng hóa nội thành"
+  - src: "/img/photos/w019/w019-3.webp"
+    caption: "Quản lý vận chuyển hàng hóa nội thành"
+    group: "photo"
+    label: "Quản lý vận chuyển hàng hóa nội thành"
+  - src: "/img/photos/w019/w019-4.webp"
+    caption: "Quản lý vận chuyển hàng hóa nội thành"
+    group: "photo"
+    label: "Quản lý vận chuyển hàng hóa nội thành"
 tags: ["nodejs"]
 published: true
 desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -152,6 +168,18 @@ require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word
 
 Đội giao hàng nội thành nhỏ thường điều phối bằng tin nhắn nên khó biết khu vực nào nhiều đơn, tài xế nào đang quá tải và phí từng đơn tính ra sao. Phần mềm này đưa 15 đơn mẫu lên bảng điều phối 5 khu vực, tính phí theo khoảng cách và khối lượng, phân tuyến có kiểm tra tải trọng xe cùng giới hạn 3 đơn mỗi tài xế, theo dõi workflow giao hàng và báo cáo doanh thu. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài.
+
+![Quản lý vận chuyển hàng hóa nội thành](/img/photos/w019/w019-1.webp)
+
+*Quản lý vận chuyển hàng hóa nội thành.*
+
+![Quản lý vận chuyển hàng hóa nội thành](/img/photos/w019/w019-2.webp)
+
+*Quản lý vận chuyển hàng hóa nội thành.*
+
+![Quản lý vận chuyển hàng hóa nội thành](/img/photos/w019/w019-3.webp)
+
+*Quản lý vận chuyển hàng hóa nội thành.*
 
 ## Chức năng chính
 

@@ -78,6 +78,22 @@ gallery:
     caption: "Sơ đồ ERD 10 bảng của hệ thống thi trắc nghiệm online"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w023/w023-1.webp"
+    caption: "Thi trắc nghiệm online"
+    group: "photo"
+    label: "Thi trắc nghiệm online"
+  - src: "/img/photos/w023/w023-2.webp"
+    caption: "Thi trắc nghiệm online"
+    group: "photo"
+    label: "Thi trắc nghiệm online"
+  - src: "/img/photos/w023/w023-3.webp"
+    caption: "Thi trắc nghiệm online"
+    group: "photo"
+    label: "Thi trắc nghiệm online"
+  - src: "/img/photos/w023/w023-4.webp"
+    caption: "Thi trắc nghiệm online"
+    group: "photo"
+    label: "Thi trắc nghiệm online"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án thi trắc nghiệm online PHP MySQL: giáo viên tạo kỳ thi, bài thi và câu hỏi bốn đáp án; học viên đăng ký, làm bài một lần, chấm tự động thang 10, xem kết quả và bảng điểm, kèm báo cáo Word 16 trang, slide 18 trang và 10 sơ đồ."
@@ -145,6 +161,18 @@ require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trìn
 # Source code thi trắc nghiệm online PHP MySQL kèm báo cáo Word
 
 Hệ thống thi trắc nghiệm trực tuyến viết bằng PHP thuần, phù hợp đồ án tốt nghiệp, bài tập lớn môn lập trình web và triển khai cho lớp học, trung tâm đào tạo. Giáo viên soạn kỳ thi, bài thi và câu hỏi bốn đáp án kèm đáp án đúng. Học viên đăng ký kỳ thi, làm bài trực tuyến và nhận điểm chấm tự động thang 10 ngay sau khi nộp.
+
+![Thi trắc nghiệm online](/img/photos/w023/w023-1.webp)
+
+*Thi trắc nghiệm online.*
+
+![Thi trắc nghiệm online](/img/photos/w023/w023-2.webp)
+
+*Thi trắc nghiệm online.*
+
+![Thi trắc nghiệm online](/img/photos/w023/w023-3.webp)
+
+*Thi trắc nghiệm online.*
 
 ## Chức năng nổi bật
 

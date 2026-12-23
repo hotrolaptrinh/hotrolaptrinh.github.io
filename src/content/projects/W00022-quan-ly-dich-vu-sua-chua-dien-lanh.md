@@ -90,6 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 4 bảng: technicians, parts, repair_tickets, ticket_parts"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w022/w022-1.webp"
+    caption: "Quản lý dịch vụ sửa chữa điện lạnh"
+    group: "photo"
+    label: "Quản lý dịch vụ sửa chữa điện lạnh"
+  - src: "/img/photos/w022/w022-2.webp"
+    caption: "Quản lý dịch vụ sửa chữa điện lạnh"
+    group: "photo"
+    label: "Quản lý dịch vụ sửa chữa điện lạnh"
+  - src: "/img/photos/w022/w022-3.webp"
+    caption: "Quản lý dịch vụ sửa chữa điện lạnh"
+    group: "photo"
+    label: "Quản lý dịch vụ sửa chữa điện lạnh"
+  - src: "/img/photos/w022/w022-4.webp"
+    caption: "Quản lý dịch vụ sửa chữa điện lạnh"
+    group: "photo"
+    label: "Quản lý dịch vụ sửa chữa điện lạnh"
 tags: ["csharp", "winforms"]
 published: true
 desc: "Source code đồ án quản lý dịch vụ sửa chữa điện lạnh C# WinForms .NET 8: phiếu sửa chữa theo trạng thái, lịch hẹn, phân công kỹ thuật viên, báo giá linh kiện trừ tồn kho, bảo hành, kèm báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -152,6 +168,18 @@ require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Chạy thử trong b�
 # Source code quản lý dịch vụ sửa chữa điện lạnh WinForms kèm báo cáo Word
 
 Tiệm sửa chữa điện lạnh nhận phiếu qua điện thoại, hẹn giờ đến nhà khách, phân công kỹ thuật viên và báo giá linh kiện rất dễ rối khi nhiều phiếu cùng lúc, bảo hành còn hạn hay hết cũng khó nhớ. Phần mềm này quản lý 8 phiếu mẫu theo trạng thái và lịch hẹn hôm nay, phân công kỹ thuật viên, báo giá công, đi lại và linh kiện có trừ tồn kho, workflow chặn nhảy cóc và tự kiểm tra bảo hành. Chương trình chính viết bằng C# WinForms trên .NET 8 chạy trên Windows; gói kèm bản web đi kèm sinh từ chính Models và TicketService để xem trước.
+
+![Quản lý dịch vụ sửa chữa điện lạnh](/img/photos/w022/w022-1.webp)
+
+*Quản lý dịch vụ sửa chữa điện lạnh.*
+
+![Quản lý dịch vụ sửa chữa điện lạnh](/img/photos/w022/w022-2.webp)
+
+*Quản lý dịch vụ sửa chữa điện lạnh.*
+
+![Quản lý dịch vụ sửa chữa điện lạnh](/img/photos/w022/w022-3.webp)
+
+*Quản lý dịch vụ sửa chữa điện lạnh.*
 
 ## Chức năng chính
 

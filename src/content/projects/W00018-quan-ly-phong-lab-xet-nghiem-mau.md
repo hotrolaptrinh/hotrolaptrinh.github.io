@@ -90,6 +90,22 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: users, test_catalog, samples, sample_tests, qc_records"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w018/w018-1.webp"
+    caption: "Quản lý phòng lab xét nghiệm mẫu"
+    group: "photo"
+    label: "Quản lý phòng lab xét nghiệm mẫu"
+  - src: "/img/photos/w018/w018-2.webp"
+    caption: "Quản lý phòng lab xét nghiệm mẫu"
+    group: "photo"
+    label: "Quản lý phòng lab xét nghiệm mẫu"
+  - src: "/img/photos/w018/w018-3.webp"
+    caption: "Quản lý phòng lab xét nghiệm mẫu"
+    group: "photo"
+    label: "Quản lý phòng lab xét nghiệm mẫu"
+  - src: "/img/photos/w018/w018-4.webp"
+    caption: "Quản lý phòng lab xét nghiệm mẫu"
+    group: "photo"
+    label: "Quản lý phòng lab xét nghiệm mẫu"
 tags: ["python", "sqlite"]
 published: true
 desc: "Source code đồ án quản lý phòng lab xét nghiệm mẫu Python SQLite: workflow mẫu 6 trạng thái, tiếp nhận chỉ định, nhập kết quả cờ cao thấp, kiểm soát chất lượng QC, kèm báo cáo Word 17 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -152,6 +168,18 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 # Source code quản lý phòng lab xét nghiệm mẫu Python SQLite kèm báo cáo Word
 
 Phòng lab nhỏ cần theo dõi mẫu đang ở khâu nào, chỉ định nào chưa có kết quả và đợt kiểm soát chất lượng có đạt hay không. Phần mềm này quản lý 13 mẫu xét nghiệm phủ đủ 6 trạng thái workflow, tiếp nhận mẫu với nhiều chỉ định, nhập kết quả có cờ cao thấp theo khoảng tham chiếu, QC tự tính độ lệch và thống kê doanh thu. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài, dữ liệu mẫu nạp sẵn.
+
+![Quản lý phòng lab xét nghiệm mẫu](/img/photos/w018/w018-1.webp)
+
+*Quản lý phòng lab xét nghiệm mẫu.*
+
+![Quản lý phòng lab xét nghiệm mẫu](/img/photos/w018/w018-2.webp)
+
+*Quản lý phòng lab xét nghiệm mẫu.*
+
+![Quản lý phòng lab xét nghiệm mẫu](/img/photos/w018/w018-3.webp)
+
+*Quản lý phòng lab xét nghiệm mẫu.*
 
 ## Chức năng chính
 

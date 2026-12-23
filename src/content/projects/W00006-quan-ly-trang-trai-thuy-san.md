@@ -82,6 +82,22 @@ gallery:
     caption: "Sơ đồ ERD 6 bảng: users, ponds, stockings, feedings, water_quality, harvests"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w006/w006-1.webp"
+    caption: "Quản lý trang trại thủy sản"
+    group: "photo"
+    label: "Quản lý trang trại thủy sản"
+  - src: "/img/photos/w006/w006-2.webp"
+    caption: "Quản lý trang trại thủy sản"
+    group: "photo"
+    label: "Quản lý trang trại thủy sản"
+  - src: "/img/photos/w006/w006-3.webp"
+    caption: "Quản lý trang trại thủy sản"
+    group: "photo"
+    label: "Quản lý trang trại thủy sản"
+  - src: "/img/photos/w006/w006-4.webp"
+    caption: "Quản lý trang trại thủy sản"
+    group: "photo"
+    label: "Quản lý trang trại thủy sản"
 tags: ['java', 'spring-boot']
 published: true
 desc: "Source code đồ án quản lý trang trại thủy sản Java Spring Boot: thẻ ao nuôi, thả giống, cho ăn, thu hoạch, biểu đồ chất lượng nước, cảnh báo oxy pH amoniac, báo cáo chi phí doanh thu, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
@@ -151,6 +167,18 @@ require: ["JDK 17 trở lên", "Maven 3.8 trở lên", "Trình duyệt web hiệ
 # Source code quản lý trang trại thủy sản Java Spring Boot kèm báo cáo Word
 
 Trang trại thủy sản quy mô nhỏ và vừa thường ghi chép bằng sổ tay hoặc bảng tính rời rạc, nên người vận hành khó biết ao nào đang nuôi loài gì, đã thả bao nhiêu con, hôm nay cho ăn bao nhiêu ký, chỉ số oxy và pH của từng ao đang ở mức nào, ao nào sắp gặp rủi ro vì amoniac tăng cao và vụ này đã tốn bao nhiêu chi phí. Phần mềm này đưa toàn bộ việc đó lên giao diện thẻ ao trực quan: mỗi ao một thẻ hiển thị loài nuôi, diện tích, trạng thái, số lượng đã thả, thức ăn, thu hoạch, chi phí, doanh thu và chỉ số nước mới nhất kèm cảnh báo. Biểu đồ chất lượng nước vẽ đường oxy hòa tan và pH theo ngày giúp nhìn xu hướng, hệ thống tự cảnh báo khi chỉ số vượt ngưỡng an toàn. Chương trình viết bằng Java Spring Boot kiến trúc MVC rõ ràng, dữ liệu mẫu 8 ao nạp sẵn để sử dụng ngay.
+
+![Quản lý trang trại thủy sản](/img/photos/w006/w006-1.webp)
+
+*Quản lý trang trại thủy sản.*
+
+![Quản lý trang trại thủy sản](/img/photos/w006/w006-2.webp)
+
+*Quản lý trang trại thủy sản.*
+
+![Quản lý trang trại thủy sản](/img/photos/w006/w006-3.webp)
+
+*Quản lý trang trại thủy sản.*
 
 ## Chức năng theo vai trò
 

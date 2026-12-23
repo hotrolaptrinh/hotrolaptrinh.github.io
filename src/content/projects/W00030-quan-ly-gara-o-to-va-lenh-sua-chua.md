@@ -64,6 +64,22 @@ gallery:
     caption: "Sơ đồ ERD 12 bảng của hệ thống quản lý gara ô tô"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w030/w030-1.webp"
+    caption: "Quản lý gara ô tô và lệnh sửa chữa"
+    group: "photo"
+    label: "Quản lý gara ô tô và lệnh sửa chữa"
+  - src: "/img/photos/w030/w030-2.webp"
+    caption: "Quản lý gara ô tô và lệnh sửa chữa"
+    group: "photo"
+    label: "Quản lý gara ô tô và lệnh sửa chữa"
+  - src: "/img/photos/w030/w030-3.webp"
+    caption: "Quản lý gara ô tô và lệnh sửa chữa"
+    group: "photo"
+    label: "Quản lý gara ô tô và lệnh sửa chữa"
+  - src: "/img/photos/w030/w030-4.webp"
+    caption: "Quản lý gara ô tô và lệnh sửa chữa"
+    group: "photo"
+    label: "Quản lý gara ô tô và lệnh sửa chữa"
 tags: ['php', 'mysql', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý gara ô tô PHP MVC thuần, SQLite chạy thật kèm schema MySQL: tiếp nhận xe, báo giá, kanban lệnh sửa chữa, kho phụ tùng chặn xuất vượt tồn, hóa đơn thuế 8%, nhắc bảo dưỡng, kèm báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ."
@@ -129,6 +145,18 @@ require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 # Source code quản lý gara ô tô và lệnh sửa chữa PHP MVC
 
 Phần mềm quản lý gara ô tô trọn luồng bằng PHP MVC thuần: hồ sơ khách và xe, tiếp nhận xe, báo giá tiền công và phụ tùng, lệnh sửa chữa theo bảng kanban năm trạng thái, phân công kỹ thuật viên, kho phụ tùng chặn xuất vượt tồn, bàn giao kèm hóa đơn thuế 8% và nhắc bảo dưỡng theo số km/ngày hẹn. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành gara quy mô vừa.
+
+![Quản lý gara ô tô và lệnh sửa chữa](/img/photos/w030/w030-1.webp)
+
+*Quản lý gara ô tô và lệnh sửa chữa.*
+
+![Quản lý gara ô tô và lệnh sửa chữa](/img/photos/w030/w030-2.webp)
+
+*Quản lý gara ô tô và lệnh sửa chữa.*
+
+![Quản lý gara ô tô và lệnh sửa chữa](/img/photos/w030/w030-3.webp)
+
+*Quản lý gara ô tô và lệnh sửa chữa.*
 
 ![Tổng quan xưởng và bảng kanban lệnh sửa chữa](/img/w00030/02-tong-quan-kanban.webp)
 

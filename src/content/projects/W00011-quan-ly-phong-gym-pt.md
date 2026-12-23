@@ -82,6 +82,22 @@ gallery:
     caption: "Sơ đồ ERD hội viên, buổi PT và chỉ số cơ thể"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w011/w011-1.webp"
+    caption: "Quản lý phòng gym và PT"
+    group: "photo"
+    label: "Quản lý phòng gym và PT"
+  - src: "/img/photos/w011/w011-2.webp"
+    caption: "Quản lý phòng gym và PT"
+    group: "photo"
+    label: "Quản lý phòng gym và PT"
+  - src: "/img/photos/w011/w011-3.webp"
+    caption: "Quản lý phòng gym và PT"
+    group: "photo"
+    label: "Quản lý phòng gym và PT"
+  - src: "/img/photos/w011/w011-4.webp"
+    caption: "Quản lý phòng gym và PT"
+    group: "photo"
+    label: "Quản lý phòng gym và PT"
 tags: ["java", "spring-boot"]
 published: true
 desc: "Source code đồ án quản lý phòng gym Java Spring Boot: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, doanh thu, kèm báo cáo Word 26 trang, slide 10 trang, 10 sơ đồ và 6 ảnh giao diện."
@@ -144,6 +160,18 @@ require: ["JDK 17 trở lên", "Maven", "Trình duyệt web hiện đại"]
 # Source code quản lý phòng gym và PT Java Spring Boot kèm báo cáo Word
 
 Phòng gym nhỏ thường phải theo dõi cùng lúc gói tập, ngày hết hạn, lịch huấn luyện viên và chỉ số cơ thể của hội viên. Phần mềm này đưa các thông tin đó lên một màn hình vận hành: tổng quan doanh thu và gói sắp hết hạn, danh sách hội viên, lịch PT theo khung giờ, tiến độ cân nặng, mỡ và cơ. Lịch PT được kiểm tra theo khoảng thời gian để tránh hai buổi của cùng huấn luyện viên chồng lên nhau.
+
+![Quản lý phòng gym và PT](/img/photos/w011/w011-1.webp)
+
+*Quản lý phòng gym và PT.*
+
+![Quản lý phòng gym và PT](/img/photos/w011/w011-2.webp)
+
+*Quản lý phòng gym và PT.*
+
+![Quản lý phòng gym và PT](/img/photos/w011/w011-3.webp)
+
+*Quản lý phòng gym và PT.*
 
 ## Chức năng chính
 

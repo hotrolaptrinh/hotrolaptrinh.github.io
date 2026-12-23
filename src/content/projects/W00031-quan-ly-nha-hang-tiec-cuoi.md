@@ -58,6 +58,22 @@ gallery:
     caption: "Sơ đồ ERD của hệ thống quản lý nhà hàng tiệc cưới"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w031/w031-1.webp"
+    caption: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+    group: "photo"
+    label: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+  - src: "/img/photos/w031/w031-2.webp"
+    caption: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+    group: "photo"
+    label: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+  - src: "/img/photos/w031/w031-3.webp"
+    caption: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+    group: "photo"
+    label: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+  - src: "/img/photos/w031/w031-4.webp"
+    caption: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
+    group: "photo"
+    label: "Quản lý nhà hàng tiệc cưới, sảnh tiệc"
 tags: ['asp.net-core', 'csharp', 'dotnet']
 published: true
 desc: "Source code đồ án quản lý nhà hàng tiệc cưới ASP.NET Core C#: bốn sảnh tiệc, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca, báo giá tự động và đặt cọc 30%, tra cứu phiếu, hợp đồng quyết toán, quản trị và báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -122,6 +138,18 @@ require: [".NET SDK 8 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý nhà hàng tiệc cưới ASP.NET Core C#, sảnh tiệc, thực đơn theo bàn, đặt tiệc chống trùng ca và đặt cọc
 
 Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.NET Core C#: bốn sảnh tiệc theo phong cách và sức chứa, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca, báo giá tự động và đặt cọc 30%, tra cứu phiếu, hợp đồng quyết toán, quản trị và báo cáo doanh thu. Phù hợp làm đồ án, bài tập lớn môn lập trình web ASP.NET Core C# hoặc nền tảng phát triển tiếp cho nhà hàng tiệc cưới quy mô nhỏ.
+
+![Quản lý nhà hàng tiệc cưới, sảnh tiệc](/img/photos/w031/w031-1.webp)
+
+*Quản lý nhà hàng tiệc cưới, sảnh tiệc.*
+
+![Quản lý nhà hàng tiệc cưới, sảnh tiệc](/img/photos/w031/w031-2.webp)
+
+*Quản lý nhà hàng tiệc cưới, sảnh tiệc.*
+
+![Quản lý nhà hàng tiệc cưới, sảnh tiệc](/img/photos/w031/w031-3.webp)
+
+*Quản lý nhà hàng tiệc cưới, sảnh tiệc.*
 
 ![Trang chủ nhà hàng tiệc cưới Ngọc Lan](/img/w00031/01-trang-chu-sanh-tiec.webp)
 

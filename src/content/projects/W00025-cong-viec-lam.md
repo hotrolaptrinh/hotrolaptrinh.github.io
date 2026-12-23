@@ -68,6 +68,22 @@ gallery:
     caption: "Sơ đồ ERD 9 bảng của hệ thống cổng việc làm"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/photos/w025/w025-1.webp"
+    caption: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+    group: "photo"
+    label: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+  - src: "/img/photos/w025/w025-2.webp"
+    caption: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+    group: "photo"
+    label: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+  - src: "/img/photos/w025/w025-3.webp"
+    caption: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+    group: "photo"
+    label: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+  - src: "/img/photos/w025/w025-4.webp"
+    caption: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
+    group: "photo"
+    label: "Cổng việc làm, tuyển dụng, ứng tuyển CV"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án cổng việc làm PHP MySQL: tìm việc nhiều tiêu chí, đăng tin tuyển dụng chờ duyệt, ứng tuyển kèm CV, xử lý hồ sơ ứng viên, quản trị duyệt tin và xác minh công ty, kèm báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ."
@@ -133,6 +149,18 @@ require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trìn
 # Source code cổng việc làm PHP MySQL tìm việc, đăng tin tuyển dụng, ứng tuyển kèm CV
 
 Website cổng việc làm Vieclam viết bằng PHP thuần, kết nối ứng viên với nhà tuyển dụng trong một vòng tuyển dụng khép kín, phù hợp đồ án tốt nghiệp và bài tập lớn môn lập trình web.
+
+![Cổng việc làm, tuyển dụng, ứng tuyển CV](/img/photos/w025/w025-1.webp)
+
+*Cổng việc làm, tuyển dụng, ứng tuyển CV.*
+
+![Cổng việc làm, tuyển dụng, ứng tuyển CV](/img/photos/w025/w025-2.webp)
+
+*Cổng việc làm, tuyển dụng, ứng tuyển CV.*
+
+![Cổng việc làm, tuyển dụng, ứng tuyển CV](/img/photos/w025/w025-3.webp)
+
+*Cổng việc làm, tuyển dụng, ứng tuyển CV.*
 
 ![Trang chủ tìm việc](/img/w00025-v2/01-trang-chu-tim-viec.webp)
 
