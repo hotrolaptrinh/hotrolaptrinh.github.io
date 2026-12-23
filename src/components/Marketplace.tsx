@@ -71,7 +71,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
   const [price, setPrice] = useState<PriceFilter>('all');
   const [test, setTest] = useState<TestFilter>('all');
   const [docs, setDocs] = useState<DocsFilter>('all');
-  const [sort, setSort] = useState<SortMode>('trust');
+  const [sort, setSort] = useState<SortMode>('newest');
   const [drawerOpen, setDrawerOpen] = useState(false);
   const hydrated = useRef(false);
   const gridRef = useRef<HTMLDivElement>(null);
@@ -94,7 +94,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
       const d = params.get('docs');
       setDocs(docsOptions.some((o) => o.value === d) ? (d as DocsFilter) : 'all');
       const s = params.get('sort');
-      setSort(['trust', 'price-asc', 'price-desc', 'newest', 'title'].includes(s || '') ? (s as SortMode) : 'trust');
+      setSort(['trust', 'price-asc', 'price-desc', 'newest', 'title'].includes(s || '') ? (s as SortMode) : 'newest');
       hydrated.current = true;
     };
     readUrl();
@@ -112,7 +112,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
     if (price !== 'all') params.set('price', price);
     if (test !== 'all') params.set('test', test);
     if (docs !== 'all') params.set('docs', docs);
-    if (sort !== 'trust') params.set('sort', sort);
+    if (sort !== 'newest') params.set('sort', sort);
     const search = params.toString();
     const next = search ? `${window.location.pathname}?${search}` : window.location.pathname;
     if (next !== `${window.location.pathname}${window.location.search}`) {
@@ -159,7 +159,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
     setPrice('all');
     setTest('all');
     setDocs('all');
-    setSort('trust');
+    setSort('newest');
   };
 
   const countFor = (fn: (p: Product) => boolean) => products.filter(fn).length;

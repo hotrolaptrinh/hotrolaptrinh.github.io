@@ -150,7 +150,7 @@ const ProductCard: React.FC<ProductCardProps> = ({ product, featured = false, fe
           <TestStatusBadge status={product.testStatus} />
         </div>
 
-        <h3 className="line-clamp-3 text-[15px] font-bold leading-[1.4rem] text-slate-950 transition group-hover:text-indigo-700">
+        <h3 className="line-clamp-3 min-h-[4.2rem] text-[15px] font-bold leading-[1.4rem] text-slate-950 transition group-hover:text-indigo-700">
           <a href={`/products/${product.id}/`} className="after:absolute after:inset-0">{product.title}</a>
         </h3>
         <p className="mt-1.5 flex items-center gap-1.5 text-xs font-medium text-slate-600">

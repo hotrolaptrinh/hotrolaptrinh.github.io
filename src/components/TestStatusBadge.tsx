@@ -2,10 +2,7 @@ import React from 'react';
 import { CheckCircle2, AlertTriangle, HelpCircle } from 'lucide-react';
 
 export function testStatusKind(status?: string): 'smoke' | 'untested' | 'unknown' {
-  if (
-    status === 'Đã kiểm thử'
-  )
-    return 'smoke';
+  if (status?.startsWith('Đã kiểm thử')) return 'smoke';
   if (status?.includes('đang sửa') || status?.includes('GUI cần test') || status?.startsWith('Chưa kiểm thử')) return 'untested';
   return 'unknown';
 }
@@ -20,9 +17,9 @@ const TestStatusBadge: React.FC<{ status?: string; className?: string }> = ({ st
   const kind = testStatusKind(status);
   const Icon = kind === 'smoke' ? CheckCircle2 : kind === 'untested' ? AlertTriangle : HelpCircle;
   return (
-    <span className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-bold ${styles[kind]} ${className}`}>
-      <Icon size={14} aria-hidden="true" />
-      {status || 'Chưa ghi trạng thái kiểm thử'}
+    <span className={`inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border px-2.5 py-1 text-xs font-bold leading-none ${styles[kind]} ${className}`}>
+      <Icon size={14} className="shrink-0" aria-hidden="true" />
+      {kind === 'smoke' ? 'Đã kiểm chứng' : status || 'Chưa ghi trạng thái kiểm thử'}
     </span>
   );
 };
