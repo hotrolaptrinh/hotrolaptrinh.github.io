@@ -38,18 +38,18 @@ gallery:
     caption: "Dòng thời gian đặt lịch hiển thị trên điện thoại 390px"
     group: "ui"
     label: "Dòng thời gian trên điện thoại"
-  - src: "/img/w007-v2/preview-word-bia.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: trang bìa đồ án"
+  - src: "/img/w007-v2/preview-word-noi-dung-1.webp"
+    caption: "Ảnh xem trước báo cáo Word: trang nội dung phân tích chức năng"
     group: "word"
-    label: "Bìa báo cáo"
-  - src: "/img/w007-v2/preview-word-muc-luc.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: mục lục 7 chương và phụ lục"
+    label: "Trang nội dung báo cáo"
+  - src: "/img/w007-v2/preview-word-noi-dung-2.webp"
+    caption: "Ảnh xem trước báo cáo Word: trang nội dung thiết kế và sơ đồ"
     group: "word"
-    label: "Mục lục báo cáo"
-  - src: "/img/w007-v2/preview-word-erd.webp"
-    caption: "Ảnh xem trước báo cáo Word 26 trang: chương cơ sở dữ liệu và sơ đồ ERD 6 bảng"
+    label: "Trang thiết kế báo cáo"
+  - src: "/img/w007-v2/preview-word-noi-dung-3.webp"
+    caption: "Ảnh xem trước báo cáo Word: trang nội dung giao diện và kiểm chứng"
     group: "word"
-    label: "Trang ERD trong báo cáo"
+    label: "Trang giao diện báo cáo"
   - src: "/img/w007-v2/preview-slide-bia.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
@@ -70,11 +70,19 @@ gallery:
     caption: "Sơ đồ ERD 6 bảng: users, equipment, rental_packages, package_items, bookings, booking_items"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/w007-v2/preview-so-do-ngu-canh.webp"
+    caption: "Sơ đồ ngữ cảnh hệ thống quản lý cho thuê thiết bị sự kiện"
+    group: "diagram"
+    label: "Sơ đồ ngữ cảnh"
+  - src: "/img/w007-v2/preview-so-do-kien-truc.webp"
+    caption: "Sơ đồ kiến trúc hệ thống quản lý cho thuê thiết bị sự kiện"
+    group: "diagram"
+    label: "Sơ đồ kiến trúc"
 tags: ['csharp', 'aspnet']
 published: true
-desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm chứng"
 keywords: ["cho thuê thiết bị sự kiện", "đặt lịch chống trùng", "âm thanh ánh sáng", "màn hình LED", "tiền cọc thuê thiết bị", "đồ án ASP.NET Core", "C# MVC", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Dòng thời gian đặt lịch với thống kê đơn chờ giao, đang giao, cọc đang giữ và doanh thu; tìm kiếm theo khách, sự kiện, số điện thoại, lọc theo trạng thái"
@@ -90,7 +98,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 26
-    diagrams: 6
+    diagrams: 10
     detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
@@ -98,11 +106,11 @@ documents:
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, Activity đặt thuê, Activity vòng đời đơn, kiến trúc hệ thống và Sequence đặt trả"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG và WebP"
-    detail: "4 ảnh giao diện 1600x900"
+    detail: "8 ảnh giao diện 1600x900"
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "6 bảng SQL Server để chuyển đổi; chương trình lưu trong bộ nhớ với 12 thiết bị, 3 gói thuê, 10 đơn mẫu"
@@ -116,15 +124,15 @@ faq:
   - q: "Máy chưa cài SQL Server có chạy được không?"
     a: "Được. Chương trình chỉ cần .NET SDK 8, dữ liệu mẫu nạp sẵn trong bộ nhớ khi chạy dotnet run. Lưu ý dữ liệu mất khi khởi động lại; gói kèm schema.sql 6 bảng và hướng dẫn chuyển sang SQL Server bằng Entity Framework Core khi vận hành thật."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Chống trùng lịch hoạt động thế nào?"
     a: "Hệ thống cộng số lượng của các đơn đã đặt và đang giao có khoảng thời gian giao nhau với khoảng khách cần. Nếu vượt số lượng kho hoặc thiết bị đang bảo trì, hỏng, đơn bị chặn kèm thông báo số lượng còn lại."
   - q: "Có video giới thiệu không?"
     a: "Có video giới thiệu thao tác 1:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài .NET SDK 8"
     description: "Không cần SQL Server hay thư viện NuGet ngoài để chạy thử."
@@ -132,7 +140,7 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp khi khởi động."
-changelog: ["v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: đăng nhập ảnh sân khấu thật chia đôi, đủ 10 sơ đồ, xem trước Word từ trang nội dung", "v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
 ---
 
