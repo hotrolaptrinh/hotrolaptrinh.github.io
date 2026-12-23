@@ -64,22 +64,6 @@ gallery:
     caption: "Sơ đồ ERD 8 bảng của hệ thống quản lý khách sạn mini"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w027/w027-1.webp"
-    caption: "Quản lý khách sạn mini, sơ đồ phòng"
-    group: "photo"
-    label: "Quản lý khách sạn mini, sơ đồ phòng"
-  - src: "/img/photos/w027/w027-2.webp"
-    caption: "Quản lý khách sạn mini, sơ đồ phòng"
-    group: "photo"
-    label: "Quản lý khách sạn mini, sơ đồ phòng"
-  - src: "/img/photos/w027/w027-3.webp"
-    caption: "Quản lý khách sạn mini, sơ đồ phòng"
-    group: "photo"
-    label: "Quản lý khách sạn mini, sơ đồ phòng"
-  - src: "/img/photos/w027/w027-4.webp"
-    caption: "Quản lý khách sạn mini, sơ đồ phòng"
-    group: "photo"
-    label: "Quản lý khách sạn mini, sơ đồ phòng"
 tags: ['csharp', 'aspnet']
 published: true
 desc: "Source code đồ án quản lý khách sạn mini ASP.NET Core C#: sơ đồ phòng theo tầng, đặt phòng chống trùng ngày, nhận trả phòng, dịch vụ phát sinh, hóa đơn, dọn phòng, báo cáo công suất, kèm báo cáo Word 16 trang, slide 14 trang và 10 sơ đồ."
@@ -146,18 +130,6 @@ require: [".NET SDK 8 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý khách sạn mini ASP.NET Core C# sơ đồ phòng, đặt phòng chống trùng ngày
 
 Phần mềm quản lý khách sạn mini viết bằng ASP.NET Core 8 (C#) với sơ đồ phòng theo tầng 5 trạng thái, đặt phòng chống trùng ngày, nhận trả phòng, dịch vụ phát sinh, hóa đơn thanh toán, dọn phòng và báo cáo công suất phòng. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành khách sạn mini, nhà nghỉ, homestay quy mô vừa.
-
-![Quản lý khách sạn mini, sơ đồ phòng](/img/photos/w027/w027-1.webp)
-
-*Quản lý khách sạn mini, sơ đồ phòng.*
-
-![Quản lý khách sạn mini, sơ đồ phòng](/img/photos/w027/w027-2.webp)
-
-*Quản lý khách sạn mini, sơ đồ phòng.*
-
-![Quản lý khách sạn mini, sơ đồ phòng](/img/photos/w027/w027-3.webp)
-
-*Quản lý khách sạn mini, sơ đồ phòng.*
 
 ![Sơ đồ phòng theo tầng](/img/w027/02-so-do-phong.webp)
 

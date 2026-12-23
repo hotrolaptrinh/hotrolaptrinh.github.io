@@ -67,38 +67,6 @@ gallery:
     caption: "Sơ đồ ERD 8 bảng của web bán điện thoại"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w036/smartphone-front.webp"
-    caption: "Điện thoại mặt trước"
-    group: "photo"
-    label: "Điện thoại mặt trước"
-  - src: "/img/photos/w036/smartphone-back-camera.webp"
-    caption: "Mặt lưng và camera điện thoại"
-    group: "photo"
-    label: "Mặt lưng và camera điện thoại"
-  - src: "/img/photos/w036/phone-in-hand.webp"
-    caption: "Điện thoại trên tay"
-    group: "photo"
-    label: "Điện thoại trên tay"
-  - src: "/img/photos/w036/smartphone-on-desk.webp"
-    caption: "Điện thoại trên bàn làm việc"
-    group: "photo"
-    label: "Điện thoại trên bàn làm việc"
-  - src: "/img/photos/w036/wireless-earbuds.webp"
-    caption: "Tai nghe không dây"
-    group: "photo"
-    label: "Tai nghe không dây"
-  - src: "/img/photos/w036/smartphone-charging.webp"
-    caption: "Sạc điện thoại"
-    group: "photo"
-    label: "Sạc điện thoại"
-  - src: "/img/photos/w036/smartphone-camera-lens.webp"
-    caption: "Cụm camera sau"
-    group: "photo"
-    label: "Cụm camera sau"
-  - src: "/img/photos/w036/smartphone-screen-apps.webp"
-    caption: "Màn hình ứng dụng"
-    group: "photo"
-    label: "Màn hình ứng dụng"
 tags: ['php', 'mysql', 'sqlite']
 desc: "Source code đồ án web thương mại điện tử bán điện thoại PHP MySQL: lọc hãng và giá, so sánh 2-3 máy, biến thể màu dung lượng, tồn kho IMEI, trả góp, thu cũ đổi mới, mã giảm giá, đặt hàng và quản trị doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
@@ -162,18 +130,6 @@ require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 # Source code web thương mại điện tử bán điện thoại PHP MySQL
 
 Website bán điện thoại Phone Xanh trọn luồng bằng PHP thuần: storefront thẻ sản phẩm, lọc theo hãng và giá, so sánh 2-3 máy theo bảng thông số, biến thể màu/dung lượng, tồn kho theo từng IMEI, tính trả góp, thu cũ đổi mới, mã giảm giá, đặt hàng, theo dõi đơn và khu quản trị sản phẩm, đơn hàng, khuyến mãi, báo cáo doanh thu. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành cửa hàng điện thoại quy mô vừa.
-
-![Điện thoại mặt trước](/img/photos/w036/smartphone-front.webp)
-
-*Điện thoại mặt trước.*
-
-![Mặt lưng và camera điện thoại](/img/photos/w036/smartphone-back-camera.webp)
-
-*Mặt lưng và camera điện thoại.*
-
-![Điện thoại trên tay](/img/photos/w036/phone-in-hand.webp)
-
-*Điện thoại trên tay.*
 
 ![Trang chủ web bán điện thoại Phone Xanh](/img/w036/01-trang-chu-cua-hang.webp)
 

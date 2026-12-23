@@ -58,22 +58,6 @@ gallery:
     caption: "Sơ đồ ERD 11 bảng của hệ thống đặt vé xem phim"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w024/w024-1.webp"
-    caption: "Đặt vé xem phim, sơ đồ ghế"
-    group: "photo"
-    label: "Đặt vé xem phim, sơ đồ ghế"
-  - src: "/img/photos/w024/w024-2.webp"
-    caption: "Đặt vé xem phim, sơ đồ ghế"
-    group: "photo"
-    label: "Đặt vé xem phim, sơ đồ ghế"
-  - src: "/img/photos/w024/w024-3.webp"
-    caption: "Đặt vé xem phim, sơ đồ ghế"
-    group: "photo"
-    label: "Đặt vé xem phim, sơ đồ ghế"
-  - src: "/img/photos/w024/w024-4.webp"
-    caption: "Đặt vé xem phim, sơ đồ ghế"
-    group: "photo"
-    label: "Đặt vé xem phim, sơ đồ ghế"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án đặt vé xem phim PHP MySQL: chọn phim, ngày, rạp, suất chiếu và ghế trên sơ đồ 6x10, mã giảm giá, chống đặt trùng ghế, Vé của tôi, kèm báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ."
@@ -141,18 +125,6 @@ require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên", "Trìn
 # Source code đặt vé xem phim PHP MySQL có sơ đồ ghế kèm báo cáo Word
 
 Website đặt vé xem phim Ánh Sao Cinema viết bằng PHP thuần, phù hợp đồ án tốt nghiệp và bài tập lớn môn lập trình web. Khách chọn phim, ngày, rạp, suất chiếu rồi chọn ghế ngay trên sơ đồ phòng chiếu.
-
-![Đặt vé xem phim, sơ đồ ghế](/img/photos/w024/w024-1.webp)
-
-*Đặt vé xem phim, sơ đồ ghế.*
-
-![Đặt vé xem phim, sơ đồ ghế](/img/photos/w024/w024-2.webp)
-
-*Đặt vé xem phim, sơ đồ ghế.*
-
-![Đặt vé xem phim, sơ đồ ghế](/img/photos/w024/w024-3.webp)
-
-*Đặt vé xem phim, sơ đồ ghế.*
 
 ![Trang chủ Ánh Sao Cinema](/img/w024-v1/01-trang-chu.webp)
 

@@ -60,22 +60,6 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng của hệ thống quản lý tiệm cầm đồ"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w028/w028-1.webp"
-    caption: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-    group: "photo"
-    label: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-  - src: "/img/photos/w028/w028-2.webp"
-    caption: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-    group: "photo"
-    label: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-  - src: "/img/photos/w028/w028-3.webp"
-    caption: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-    group: "photo"
-    label: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-  - src: "/img/photos/w028/w028-4.webp"
-    caption: "Quản lý tiệm cầm đồ và tài sản thanh lý"
-    group: "photo"
-    label: "Quản lý tiệm cầm đồ và tài sản thanh lý"
 tags: ['java', 'spring-boot', 'mysql']
 published: true
 desc: "Source code đồ án quản lý tiệm cầm đồ Java Spring Boot: khách hàng, tài sản định giá, hợp đồng cầm lãi theo kỳ 30 ngày, gia hạn, chuộc đồ, quá hạn, thanh lý chặn chuộc hợp đồng đã đóng, báo cáo dư nợ, kèm báo cáo Word 16 trang, slide 14 trang và 10 sơ đồ."
@@ -142,18 +126,6 @@ require: ["Java 17 trở lên và Maven", "Trình duyệt web hiện đại"]
 # Source code quản lý tiệm cầm đồ và tài sản thanh lý Java Spring Boot
 
 Phần mềm quản lý tiệm cầm đồ trọn luồng bằng Java Spring Boot, giao diện tiếng Việt tông hổ phách và nâu kiểu sổ cầm đồ: khách hàng, tài sản cầm, định giá tại quầy, hợp đồng cầm, tính lãi theo kỳ 30 ngày, gia hạn, chuộc đồ, theo dõi quá hạn, thanh lý tài sản và báo cáo dư nợ cho chủ tiệm. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành tiệm cầm đồ quy mô vừa.
-
-![Quản lý tiệm cầm đồ và tài sản thanh lý](/img/photos/w028/w028-1.webp)
-
-*Quản lý tiệm cầm đồ và tài sản thanh lý.*
-
-![Quản lý tiệm cầm đồ và tài sản thanh lý](/img/photos/w028/w028-2.webp)
-
-*Quản lý tiệm cầm đồ và tài sản thanh lý.*
-
-![Quản lý tiệm cầm đồ và tài sản thanh lý](/img/photos/w028/w028-3.webp)
-
-*Quản lý tiệm cầm đồ và tài sản thanh lý.*
 
 ![Tổng quan tiệm cầm đồ](/img/w028/02-tong-quan.webp)
 

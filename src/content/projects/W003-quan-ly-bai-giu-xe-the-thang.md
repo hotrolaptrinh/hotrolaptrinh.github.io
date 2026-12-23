@@ -88,22 +88,6 @@ gallery:
     caption: "Sơ đồ ERD 6 bảng SQLite: users, zones, spots, cards, entries, payments"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w003/w003-1.webp"
-    caption: "Quản lý bãi giữ xe thẻ tháng"
-    group: "photo"
-    label: "Quản lý bãi giữ xe thẻ tháng"
-  - src: "/img/photos/w003/w003-2.webp"
-    caption: "Quản lý bãi giữ xe thẻ tháng"
-    group: "photo"
-    label: "Quản lý bãi giữ xe thẻ tháng"
-  - src: "/img/photos/w003/w003-3.webp"
-    caption: "Quản lý bãi giữ xe thẻ tháng"
-    group: "photo"
-    label: "Quản lý bãi giữ xe thẻ tháng"
-  - src: "/img/photos/w003/w003-4.webp"
-    caption: "Quản lý bãi giữ xe thẻ tháng"
-    group: "photo"
-    label: "Quản lý bãi giữ xe thẻ tháng"
 tags: ['python', 'sqlite']
 published: true
 desc: "Source code đồ án quản lý bãi giữ xe thẻ tháng Python SQLite: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn, báo cáo doanh thu, kèm báo cáo Word 19 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
@@ -173,18 +157,6 @@ require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt we
 # Source code quản lý bãi giữ xe thẻ tháng Python SQLite kèm báo cáo Word
 
 Bãi giữ xe nhỏ và vừa thường quản lý thẻ tháng bằng sổ hoặc bảng tính rời rạc, nên nhân viên khó biết ô nào trống, thẻ nào sắp hết hạn, xe nào đang trong bãi và doanh thu tháng là bao nhiêu. Phần mềm này đưa toàn bộ việc đó lên một giao diện web dễ dùng tại quầy trực: sơ đồ lưới ô xe theo khu A xe máy, B ô tô, C xe đạp điện; quản lý thẻ tháng từ đăng ký, sửa thông tin, gia hạn đến hết hạn; ghi lượt xe vào/ra cho cả khách thẻ tháng và khách vãng lai; tự tính phí theo giờ và phí quá hạn; đồng thời báo cáo doanh thu theo tháng và loại phiếu thu. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để sử dụng ngay.
-
-![Quản lý bãi giữ xe thẻ tháng](/img/photos/w003/w003-1.webp)
-
-*Quản lý bãi giữ xe thẻ tháng.*
-
-![Quản lý bãi giữ xe thẻ tháng](/img/photos/w003/w003-2.webp)
-
-*Quản lý bãi giữ xe thẻ tháng.*
-
-![Quản lý bãi giữ xe thẻ tháng](/img/photos/w003/w003-3.webp)
-
-*Quản lý bãi giữ xe thẻ tháng.*
 
 ## Chức năng theo vai trò
 

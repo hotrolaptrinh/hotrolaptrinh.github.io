@@ -90,22 +90,6 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: courses, students, teachers, vehicles, schedules"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w010/w010-1.webp"
-    caption: "Quản lý trung tâm đào tạo lái xe"
-    group: "photo"
-    label: "Quản lý trung tâm đào tạo lái xe"
-  - src: "/img/photos/w010/w010-2.webp"
-    caption: "Quản lý trung tâm đào tạo lái xe"
-    group: "photo"
-    label: "Quản lý trung tâm đào tạo lái xe"
-  - src: "/img/photos/w010/w010-3.webp"
-    caption: "Quản lý trung tâm đào tạo lái xe"
-    group: "photo"
-    label: "Quản lý trung tâm đào tạo lái xe"
-  - src: "/img/photos/w010/w010-4.webp"
-    caption: "Quản lý trung tâm đào tạo lái xe"
-    group: "photo"
-    label: "Quản lý trung tâm đào tạo lái xe"
 tags: ["php", "laravel", "mysql"]
 published: true
 desc: "Source code đồ án quản lý trung tâm đào tạo lái xe PHP Laravel: học viên theo hạng bằng, ma trận lịch học tuần, chặn trùng xe và giáo viên, thi thử, học phí thu từng phần, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
@@ -168,18 +152,6 @@ require: ["PHP 8.2 trở lên và Composer", "Laravel 11 trở lên", "SQLite ho
 # Source code quản lý trung tâm đào tạo lái xe Laravel kèm báo cáo Word
 
 Trung tâm đào tạo lái xe phải xếp lịch thực hành cho nhiều học viên với số xe tập và giáo viên có hạn, rất dễ trùng xe hoặc trùng giáo viên trong cùng khung giờ, học phí thu nhiều đợt cũng khó theo dõi. Phần mềm này quản lý 8 học viên mẫu theo hạng bằng, 4 khóa, 3 giáo viên, 4 xe tập và 10 buổi học trong tuần mẫu trên ma trận lịch 7 ngày, tự chặn xếp trùng xe và giáo viên, ghi điểm thi thử và thu học phí từng phần. Chương trình viết theo cấu trúc Laravel với controller, model Eloquent, Blade view và migration.
-
-![Quản lý trung tâm đào tạo lái xe](/img/photos/w010/w010-1.webp)
-
-*Quản lý trung tâm đào tạo lái xe.*
-
-![Quản lý trung tâm đào tạo lái xe](/img/photos/w010/w010-2.webp)
-
-*Quản lý trung tâm đào tạo lái xe.*
-
-![Quản lý trung tâm đào tạo lái xe](/img/photos/w010/w010-3.webp)
-
-*Quản lý trung tâm đào tạo lái xe.*
 
 ## Chức năng chính
 

@@ -62,22 +62,6 @@ gallery:
     caption: "Sơ đồ ERD 7 bảng của hệ thống quản lý nhà thuốc GPP"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w026/w026-1.webp"
-    caption: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-    group: "photo"
-    label: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-  - src: "/img/photos/w026/w026-2.webp"
-    caption: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-    group: "photo"
-    label: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-  - src: "/img/photos/w026/w026-3.webp"
-    caption: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-    group: "photo"
-    label: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-  - src: "/img/photos/w026/w026-4.webp"
-    caption: "Quản lý nhà thuốc GPP theo lô hạn dùng"
-    group: "photo"
-    label: "Quản lý nhà thuốc GPP theo lô hạn dùng"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án quản lý nhà thuốc GPP PHP MVC: danh mục thuốc, lô nhập và hạn dùng, POS bán lẻ trừ tồn FEFO, chặn bán thuốc hết hạn và bán vượt tồn, cảnh báo GPP, hóa đơn truy vết lô, báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -142,18 +126,6 @@ require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
 # Source code quản lý nhà thuốc GPP theo lô và hạn dùng PHP MVC, POS FEFO chặn bán thuốc hết hạn
 
 Phần mềm quản lý nhà thuốc GPP viết bằng PHP MVC: danh mục thuốc, lô nhập và hạn dùng, bán lẻ POS trừ tồn theo FEFO, chặn bán thuốc hết hạn và bán vượt tồn khả dụng, cảnh báo lô sắp hết hạn và tồn thấp, hóa đơn truy vết lô xuất, báo cáo doanh thu và phân quyền quản trị viên, dược sĩ, thu ngân. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành nhà thuốc, quầy thuốc quy mô vừa.
-
-![Quản lý nhà thuốc GPP theo lô hạn dùng](/img/photos/w026/w026-1.webp)
-
-*Quản lý nhà thuốc GPP theo lô hạn dùng.*
-
-![Quản lý nhà thuốc GPP theo lô hạn dùng](/img/photos/w026/w026-2.webp)
-
-*Quản lý nhà thuốc GPP theo lô hạn dùng.*
-
-![Quản lý nhà thuốc GPP theo lô hạn dùng](/img/photos/w026/w026-3.webp)
-
-*Quản lý nhà thuốc GPP theo lô hạn dùng.*
 
 ![Bán hàng POS nhà thuốc](/img/w026/03-ban-hang-pos.webp)
 

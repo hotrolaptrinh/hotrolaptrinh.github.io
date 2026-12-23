@@ -90,22 +90,6 @@ gallery:
     caption: "Sơ đồ ERD 3 bảng: routes, trips, tickets"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w012/w012-1.webp"
-    caption: "Quản lý bán vé xe khách, sơ đồ ghế"
-    group: "photo"
-    label: "Quản lý bán vé xe khách, sơ đồ ghế"
-  - src: "/img/photos/w012/w012-2.webp"
-    caption: "Quản lý bán vé xe khách, sơ đồ ghế"
-    group: "photo"
-    label: "Quản lý bán vé xe khách, sơ đồ ghế"
-  - src: "/img/photos/w012/w012-3.webp"
-    caption: "Quản lý bán vé xe khách, sơ đồ ghế"
-    group: "photo"
-    label: "Quản lý bán vé xe khách, sơ đồ ghế"
-  - src: "/img/photos/w012/w012-4.webp"
-    caption: "Quản lý bán vé xe khách, sơ đồ ghế"
-    group: "photo"
-    label: "Quản lý bán vé xe khách, sơ đồ ghế"
 tags: ["csharp", "winforms"]
 published: true
 desc: "Source code đồ án quản lý bán vé xe khách C# WinForms .NET 8: sơ đồ ghế 40 chỗ khóa ghế đã bán, bán vé chống trùng ghế, hủy vé, tìm hành khách, doanh thu theo chuyến, kèm báo cáo Word 20 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
@@ -168,18 +152,6 @@ require: ["Windows và .NET 8 SDK hoặc Visual Studio", "Chạy thử trong b�
 # Source code quản lý bán vé xe khách WinForms sơ đồ ghế kèm báo cáo Word
 
 Quầy vé xe khách bán vé theo sơ đồ ghế rất dễ bán trùng một ghế cho hai hành khách nếu chỉ ghi sổ tay, nhất là khi nhiều chuyến khởi hành gần nhau. Phần mềm này hiển thị sơ đồ 40 ghế của từng chuyến, khóa ghế đã bán, bán vé chống trùng, hủy vé trả ghế trống, tìm hành khách và tính doanh thu theo chuyến. Chương trình chính viết bằng C# WinForms trên .NET 8 chạy trên Windows; gói kèm bản web đi kèm dùng dữ liệu từ Models và TicketService để xem trước trên mọi hệ điều hành.
-
-![Quản lý bán vé xe khách, sơ đồ ghế](/img/photos/w012/w012-1.webp)
-
-*Quản lý bán vé xe khách, sơ đồ ghế.*
-
-![Quản lý bán vé xe khách, sơ đồ ghế](/img/photos/w012/w012-2.webp)
-
-*Quản lý bán vé xe khách, sơ đồ ghế.*
-
-![Quản lý bán vé xe khách, sơ đồ ghế](/img/photos/w012/w012-3.webp)
-
-*Quản lý bán vé xe khách, sơ đồ ghế.*
 
 ## Chức năng chính
 

@@ -58,22 +58,6 @@ gallery:
     caption: "Sơ đồ ERD của hệ thống quản lý shop thú cưng và lịch grooming"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w032/w032-1.webp"
-    caption: "Quản lý shop thú cưng và lịch grooming"
-    group: "photo"
-    label: "Quản lý shop thú cưng và lịch grooming"
-  - src: "/img/photos/w032/w032-2.webp"
-    caption: "Quản lý shop thú cưng và lịch grooming"
-    group: "photo"
-    label: "Quản lý shop thú cưng và lịch grooming"
-  - src: "/img/photos/w032/w032-3.webp"
-    caption: "Quản lý shop thú cưng và lịch grooming"
-    group: "photo"
-    label: "Quản lý shop thú cưng và lịch grooming"
-  - src: "/img/photos/w032/w032-4.webp"
-    caption: "Quản lý shop thú cưng và lịch grooming"
-    group: "photo"
-    label: "Quản lý shop thú cưng và lịch grooming"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án quản lý shop thú cưng và lịch grooming PHP MySQL: bán hàng POS trừ tồn kho, hồ sơ thú cưng và chủ nuôi, đặt lịch grooming chống trùng nhân viên, nhắc tiêm phòng tẩy giun, gói dịch vụ, phân quyền và báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -138,18 +122,6 @@ require: ["PHP 8.1 trở lên", "Trình duyệt web hiện đại"]
 # Source code quản lý shop thú cưng và lịch grooming PHP MySQL, bán hàng POS, hồ sơ thú cưng và nhắc tiêm phòng
 
 PawCare là phần mềm quản lý shop thú cưng và lịch grooming viết bằng PHP với giao diện web 8 tab chức năng: bán hàng POS trừ tồn kho tự động, hồ sơ thú cưng và chủ nuôi, đặt lịch grooming chống trùng nhân viên, nhắc tiêm phòng và tẩy giun đến hạn, gói dịch vụ, phân quyền và báo cáo doanh thu. Giá HTLT: 69.000đ. Phù hợp làm đồ án, bài tập lớn môn lập trình web PHP MySQL hoặc nền tảng phát triển tiếp cho shop thú cưng, spa grooming quy mô nhỏ.
-
-![Quản lý shop thú cưng và lịch grooming](/img/photos/w032/w032-1.webp)
-
-*Quản lý shop thú cưng và lịch grooming.*
-
-![Quản lý shop thú cưng và lịch grooming](/img/photos/w032/w032-2.webp)
-
-*Quản lý shop thú cưng và lịch grooming.*
-
-![Quản lý shop thú cưng và lịch grooming](/img/photos/w032/w032-3.webp)
-
-*Quản lý shop thú cưng và lịch grooming.*
 
 ![Trang chủ tổng quan PawCare](/img/w032/01-trang-chu-tong-quan.webp)
 

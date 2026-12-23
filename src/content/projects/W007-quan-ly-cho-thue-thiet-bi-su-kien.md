@@ -70,22 +70,6 @@ gallery:
     caption: "Sơ đồ ERD 6 bảng: users, equipment, rental_packages, package_items, bookings, booking_items"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w007/w007-1.webp"
-    caption: "Quản lý cho thuê thiết bị sự kiện"
-    group: "photo"
-    label: "Quản lý cho thuê thiết bị sự kiện"
-  - src: "/img/photos/w007/w007-2.webp"
-    caption: "Quản lý cho thuê thiết bị sự kiện"
-    group: "photo"
-    label: "Quản lý cho thuê thiết bị sự kiện"
-  - src: "/img/photos/w007/w007-3.webp"
-    caption: "Quản lý cho thuê thiết bị sự kiện"
-    group: "photo"
-    label: "Quản lý cho thuê thiết bị sự kiện"
-  - src: "/img/photos/w007/w007-4.webp"
-    caption: "Quản lý cho thuê thiết bị sự kiện"
-    group: "photo"
-    label: "Quản lý cho thuê thiết bị sự kiện"
 tags: ['csharp', 'aspnet']
 published: true
 desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
@@ -155,18 +139,6 @@ require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu ch�
 # Source code quản lý cho thuê thiết bị sự kiện ASP.NET Core kèm báo cáo Word
 
 Đơn vị cho thuê âm thanh, ánh sáng, màn hình LED, bàn ghế và sân khấu thường quản lý lịch bằng sổ tay và bảng tính rời rạc, nên cùng một bộ loa có thể bị hứa cho hai khách trong một buổi tối, thiết bị đang bảo trì vẫn bị nhận đặt, tiền cọc và phí hư hỏng ghi chép thiếu nhất quán. Phần mềm này đưa toàn bộ việc đó lên dòng thời gian đặt lịch tại quầy: mỗi đơn là một sự kiện có khách, thời gian nhận trả, thiết bị kèm số lượng, tiền thuê, tiền cọc và trạng thái giao trả. Hệ thống tự cộng số lượng đã giữ của các đơn giao nhau về thời gian để chống đặt trùng và báo rõ còn bao nhiêu chiếc khả dụng. Chương trình viết bằng C# ASP.NET Core MVC trên .NET 8, chạy ngay bằng một lệnh, dữ liệu mẫu nạp sẵn để sử dụng.
-
-![Quản lý cho thuê thiết bị sự kiện](/img/photos/w007/w007-1.webp)
-
-*Quản lý cho thuê thiết bị sự kiện.*
-
-![Quản lý cho thuê thiết bị sự kiện](/img/photos/w007/w007-2.webp)
-
-*Quản lý cho thuê thiết bị sự kiện.*
-
-![Quản lý cho thuê thiết bị sự kiện](/img/photos/w007/w007-3.webp)
-
-*Quản lý cho thuê thiết bị sự kiện.*
 
 ## Chức năng theo vai trò
 

@@ -70,30 +70,6 @@ gallery:
     caption: "Sơ đồ ERD cơ sở dữ liệu website bán phụ kiện quà tặng"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w002/w002-teddy-bear.webp"
-    caption: "Gấu bông trắng nơ đỏ"
-    group: "photo"
-    label: "Gấu bông trắng nơ đỏ"
-  - src: "/img/photos/w002/w002-flowers.webp"
-    caption: "Bó hoa tươi"
-    group: "photo"
-    label: "Bó hoa tươi"
-  - src: "/img/photos/w002/w002-scented-candle.webp"
-    caption: "Nến thơm trong ly thủy tinh"
-    group: "photo"
-    label: "Nến thơm trong ly thủy tinh"
-  - src: "/img/photos/w002/w002-greeting-card.webp"
-    caption: "Thiệp sinh nhật handmade"
-    group: "photo"
-    label: "Thiệp sinh nhật handmade"
-  - src: "/img/photos/w002/w002-mug.webp"
-    caption: "Ly thủy tinh trà nóng"
-    group: "photo"
-    label: "Ly thủy tinh trà nóng"
-  - src: "/img/photos/w002/w002-gift-box.webp"
-    caption: "Túi giấy đựng quà đỏ"
-    group: "photo"
-    label: "Túi giấy đựng quà đỏ"
 tags: ["php", "laravel", "mysql"]
 published: true
 desc: "Phần mềm website bán phụ kiện quà tặng mây hồng: danh mục theo dịp tặng, giỏ hàng, đặt hàng kèm QR, bài viết và quản trị shop, kèm báo cáo Word 20 trang, slide 14 trang và 10 sơ đồ. Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
@@ -161,18 +137,6 @@ require: ["PHP 8.1 trở lên", "MySQL/MariaDB 10.4 trở lên hoặc SQLite", "
 # Website bán phụ kiện quà tặng Mây Hồng
 
 Website bán phụ kiện quà tặng Mây Hồng giúp số hóa quy trình vận hành hằng ngày: danh mục theo dịp tặng, giỏ hàng, đặt hàng kèm thanh toán QR, bài viết gợi ý chọn quà và quản trị shop. Hệ thống kiểm soát chặt điều kiện nghiệp vụ — chưa đăng nhập thì chưa đặt hàng được — kèm tìm kiếm, lọc theo danh mục và báo cáo cập nhật ngay sau mỗi thao tác.
-
-![Gấu bông trắng nơ đỏ](/img/photos/w002/w002-teddy-bear.webp)
-
-*Gấu bông trắng nơ đỏ.*
-
-![Bó hoa tươi](/img/photos/w002/w002-flowers.webp)
-
-*Bó hoa tươi.*
-
-![Nến thơm trong ly thủy tinh](/img/photos/w002/w002-scented-candle.webp)
-
-*Nến thơm trong ly thủy tinh.*
 
 ## Chức năng chính
 

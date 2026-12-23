@@ -76,22 +76,6 @@ gallery:
     caption: "Sơ đồ ERD 8 bảng MySQL: users, orders, materials, material_usage, workers, production_logs, deliveries, payments"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w005/w005-1.webp"
-    caption: "Quản lý xưởng may gia công"
-    group: "photo"
-    label: "Quản lý xưởng may gia công"
-  - src: "/img/photos/w005/w005-2.webp"
-    caption: "Quản lý xưởng may gia công"
-    group: "photo"
-    label: "Quản lý xưởng may gia công"
-  - src: "/img/photos/w005/w005-3.webp"
-    caption: "Quản lý xưởng may gia công"
-    group: "photo"
-    label: "Quản lý xưởng may gia công"
-  - src: "/img/photos/w005/w005-4.webp"
-    caption: "Quản lý xưởng may gia công"
-    group: "photo"
-    label: "Quản lý xưởng may gia công"
 tags: ['php', 'mysql']
 published: true
 desc: "Source code đồ án quản lý xưởng may gia công theo đơn sản xuất PHP MySQL: Kanban 5 công đoạn, nguyên phụ liệu tồn kho, lương sản phẩm, giao hàng thanh toán, kèm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
@@ -161,18 +145,6 @@ require: ["PHP 8.0 trở lên với pdo_mysql", "MySQL 8 hoặc MariaDB 10.4 tr�
 # Source code quản lý xưởng may gia công PHP MySQL kèm báo cáo Word
 
 Xưởng may gia công nhỏ thường theo dõi đơn bằng sổ hoặc bảng tính rời rạc, nên chủ xưởng và tổ trưởng khó biết đơn đang ở công đoạn nào, đơn nào sắp trễ hạn, vải và phụ liệu còn đủ không, lương sản phẩm trong tháng là bao nhiêu và khách còn nợ bao nhiêu. Phần mềm này đưa toàn bộ việc đó lên một giao diện web lấy mã đơn làm trục trung tâm: bảng Kanban 5 công đoạn chờ cắt, đang may, kiểm tra, đóng gói, hoàn thành; quản lý nguyên phụ liệu và tồn kho có cảnh báo sắp hết; ghi sản lượng gắn với lương sản phẩm theo công nhân và theo tổ; giao hàng và thanh toán từng đợt với báo cáo còn phải thu. Chương trình viết bằng PHP 8 thuần và MySQL/MariaDB, tự tạo 8 bảng và dữ liệu mẫu khi database trống.
-
-![Quản lý xưởng may gia công](/img/photos/w005/w005-1.webp)
-
-*Quản lý xưởng may gia công.*
-
-![Quản lý xưởng may gia công](/img/photos/w005/w005-2.webp)
-
-*Quản lý xưởng may gia công.*
-
-![Quản lý xưởng may gia công](/img/photos/w005/w005-3.webp)
-
-*Quản lý xưởng may gia công.*
 
 ## Chức năng theo vai trò
 

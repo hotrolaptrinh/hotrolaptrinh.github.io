@@ -90,22 +90,6 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: photo_packages, photographers, studio_rooms, bookings, photo_selections"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w017/w017-1.webp"
-    caption: "Quản lý studio chụp ảnh"
-    group: "photo"
-    label: "Quản lý studio chụp ảnh"
-  - src: "/img/photos/w017/w017-2.webp"
-    caption: "Quản lý studio chụp ảnh"
-    group: "photo"
-    label: "Quản lý studio chụp ảnh"
-  - src: "/img/photos/w017/w017-3.webp"
-    caption: "Quản lý studio chụp ảnh"
-    group: "photo"
-    label: "Quản lý studio chụp ảnh"
-  - src: "/img/photos/w017/w017-4.webp"
-    caption: "Quản lý studio chụp ảnh"
-    group: "photo"
-    label: "Quản lý studio chụp ảnh"
 tags: ["csharp", "aspnet"]
 published: true
 desc: "Source code đồ án quản lý studio chụp ảnh C# ASP.NET Core: lưới giờ nhân phòng chụp, đặt lịch chặn trùng nhiếp ảnh gia và phòng, tiền cọc, chọn ảnh hậu kỳ, doanh thu theo gói, kèm báo cáo Word 17 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
@@ -171,18 +155,6 @@ require: [".NET SDK 8", "Trình duyệt web hiện đại", "SQL Server là tùy
 # Source code quản lý studio chụp ảnh ASP.NET Core kèm báo cáo Word
 
 Studio chụp ảnh nhỏ dễ bị trùng lịch khi cùng một nhiếp ảnh gia hoặc cùng một phòng được đặt hai buổi chồng giờ, tiền cọc và số ảnh hậu kỳ trong gói cũng khó theo dõi bằng sổ tay. Phần mềm này hiển thị lưới giờ nhân phòng chụp cho 8 lịch mẫu, đặt lịch mới tự chặn trùng nhiếp ảnh gia và phòng, theo dõi cọc, số còn lại, chọn ảnh hậu kỳ theo gói và báo cáo doanh thu. Chương trình viết bằng C# ASP.NET Core kèm REST API, dữ liệu mẫu trong bộ nhớ.
-
-![Quản lý studio chụp ảnh](/img/photos/w017/w017-1.webp)
-
-*Quản lý studio chụp ảnh.*
-
-![Quản lý studio chụp ảnh](/img/photos/w017/w017-2.webp)
-
-*Quản lý studio chụp ảnh.*
-
-![Quản lý studio chụp ảnh](/img/photos/w017/w017-3.webp)
-
-*Quản lý studio chụp ảnh.*
 
 ## Chức năng chính
 

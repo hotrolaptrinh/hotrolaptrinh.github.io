@@ -70,22 +70,6 @@ gallery:
     caption: "Sơ đồ ERD 5 bảng: materials, workers, custom_orders, bom_lines, warranty_tickets"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w021/w021-1.webp"
-    caption: "Quản lý xưởng gỗ nội thất"
-    group: "photo"
-    label: "Quản lý xưởng gỗ nội thất"
-  - src: "/img/photos/w021/w021-2.webp"
-    caption: "Quản lý xưởng gỗ nội thất"
-    group: "photo"
-    label: "Quản lý xưởng gỗ nội thất"
-  - src: "/img/photos/w021/w021-3.webp"
-    caption: "Quản lý xưởng gỗ nội thất"
-    group: "photo"
-    label: "Quản lý xưởng gỗ nội thất"
-  - src: "/img/photos/w021/w021-4.webp"
-    caption: "Quản lý xưởng gỗ nội thất"
-    group: "photo"
-    label: "Quản lý xưởng gỗ nội thất"
 tags: ["java", "spring-boot"]
 published: true
 desc: "Source code đồ án quản lý xưởng gỗ nội thất Java Spring Boot: đơn tùy chỉnh theo kích thước, định mức vật liệu gồm hao hụt, báo giá, phân thợ, kiểm tồn kho khi sản xuất, bảo hành, kèm báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ."
@@ -148,18 +132,6 @@ require: ["JDK 17 trở lên", "Maven", "Trình duyệt web hiện đại"]
 # Source code quản lý xưởng gỗ nội thất Java Spring Boot kèm báo cáo Word
 
 Xưởng gỗ nhỏ nhận đơn theo kích thước riêng thường báo giá bằng bảng tính rời, khó biết một tủ bếp cần bao nhiêu gỗ, phụ kiện và sơn, thợ nào đang phụ trách, kho còn đủ vật liệu để bắt đầu sản xuất hay không. Phần mềm này lập đơn tùy chỉnh theo rộng, cao, sâu và số lượng, tự tính định mức vật liệu gồm hao hụt, ra báo giá, phân thợ, kiểm tồn kho trước khi sản xuất và theo dõi bảo hành sau giao lắp. Chương trình viết bằng Java Spring Boot, giao diện tiếng Việt, xem được trên điện thoại.
-
-![Quản lý xưởng gỗ nội thất](/img/photos/w021/w021-1.webp)
-
-*Quản lý xưởng gỗ nội thất.*
-
-![Quản lý xưởng gỗ nội thất](/img/photos/w021/w021-2.webp)
-
-*Quản lý xưởng gỗ nội thất.*
-
-![Quản lý xưởng gỗ nội thất](/img/photos/w021/w021-3.webp)
-
-*Quản lý xưởng gỗ nội thất.*
 
 ## Chức năng chính
 

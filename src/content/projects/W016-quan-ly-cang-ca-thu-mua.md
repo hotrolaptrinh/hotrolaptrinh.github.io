@@ -82,22 +82,6 @@ gallery:
     caption: "Sơ đồ ERD tàu, lô cá, lượt trả giá, thanh toán và kho lạnh"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/photos/w016/w016-1.webp"
-    caption: "Quản lý cảng cá thu mua, đấu giá lô cá"
-    group: "photo"
-    label: "Quản lý cảng cá thu mua, đấu giá lô cá"
-  - src: "/img/photos/w016/w016-2.webp"
-    caption: "Quản lý cảng cá thu mua, đấu giá lô cá"
-    group: "photo"
-    label: "Quản lý cảng cá thu mua, đấu giá lô cá"
-  - src: "/img/photos/w016/w016-3.webp"
-    caption: "Quản lý cảng cá thu mua, đấu giá lô cá"
-    group: "photo"
-    label: "Quản lý cảng cá thu mua, đấu giá lô cá"
-  - src: "/img/photos/w016/w016-4.webp"
-    caption: "Quản lý cảng cá thu mua, đấu giá lô cá"
-    group: "photo"
-    label: "Quản lý cảng cá thu mua, đấu giá lô cá"
 tags: ["java", "spring-boot"]
 published: true
 desc: "Source code đồ án quản lý cảng cá Java Spring Boot: tàu và ngư dân, lô cá từ phiếu cân, đấu giá theo giá đ/kg, chốt lô, thu tiền, kho lạnh, báo cáo ngày, kèm báo cáo Word 49 trang, slide 18 trang, 10 sơ đồ và 6 ảnh giao diện."
@@ -160,18 +144,6 @@ require: ["JDK 17 trở lên", "Maven 3.9 trở lên", "Trình duyệt web hiệ
 # Source code quản lý cảng cá thu mua và đấu giá lô cá Java Spring Boot kèm báo cáo Word
 
 Phiên thu mua sáng tại cảng cá diễn ra nhanh: tàu cập bến, cá được cân thành từng lô, thương lái trả giá theo đ/kg rồi chốt lô, thu tiền và đưa cá vào kho lạnh. Phần mềm này đưa cả phiên lên một bảng điều hành: lô nào đang đấu, giá hiện tại bao nhiêu, ai đang dẫn đầu, lô đã chốt còn nợ bao nhiêu và tồn kho lạnh theo phòng.
-
-![Quản lý cảng cá thu mua, đấu giá lô cá](/img/photos/w016/w016-1.webp)
-
-*Quản lý cảng cá thu mua, đấu giá lô cá.*
-
-![Quản lý cảng cá thu mua, đấu giá lô cá](/img/photos/w016/w016-2.webp)
-
-*Quản lý cảng cá thu mua, đấu giá lô cá.*
-
-![Quản lý cảng cá thu mua, đấu giá lô cá](/img/photos/w016/w016-3.webp)
-
-*Quản lý cảng cá thu mua, đấu giá lô cá.*
 
 ## Chức năng chính
 
