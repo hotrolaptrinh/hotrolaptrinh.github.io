@@ -155,7 +155,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         Trình duyệt của bạn chưa hỗ trợ phát video. Hãy xem ảnh giao diện và tài liệu xem trước bên cạnh.
                       </video>
                     </div>
-                    <figcaption className="mt-3 text-sm leading-6 text-slate-600">
+                    <figcaption className="mt-3 text-center text-sm leading-6 text-slate-600">
                       {product.video.caption}
                     </figcaption>
                   </figure>
@@ -183,7 +183,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                       <Maximize size={15} aria-hidden="true" /> Phóng to
                     </button>
                   </div>
-                  <figcaption className="mt-3 text-sm leading-6 text-slate-600">
+                  <figcaption className="mt-3 text-center text-sm leading-6 text-slate-600">
                     {current?.caption}
                   </figcaption>
                 </figure>
@@ -373,7 +373,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
 
               <div role="tabpanel" id="info-panel" aria-labelledby={`info-tab-${activeTab}`} className="min-h-[300px] bg-white p-5 sm:p-8">
                 {activeTab === 'desc' && (
-                  <div id="desc" className="max-w-4xl">
+                  <div id="desc" className="w-full max-w-none">
                     <RichMarkdown>{product.description}</RichMarkdown>
                   </div>
                 )}

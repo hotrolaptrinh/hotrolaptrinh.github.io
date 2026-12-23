@@ -48,8 +48,10 @@ select:focus-visible {
 .scrollbar-hide::-webkit-scrollbar { display: none; }
 .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
 
-/* Nội dung mô tả sản phẩm */
+/* Nội dung mô tả sản phẩm: chiếm hết chiều ngang của khung cha */
 #desc {
+  width: 100%;
+  max-width: none;
   color: #334155;
   font-size: 1rem;
   line-height: 1.8;
@@ -61,6 +63,15 @@ select:focus-visible {
   height: auto;
   border-radius: 1rem;
   border: 1px solid var(--line);
+}
+/* Ảnh trong mô tả canh giữa; chú thích ngay dưới ảnh (đoạn in nghiêng
+   sau ảnh, hoặc figcaption) cũng canh giữa và sát ảnh hơn. */
+#desc figure { margin: 1.2rem 0; text-align: center; }
+#desc figcaption { margin-top: 0.5rem; text-align: center; }
+#desc p:has(> img:only-child) { margin-bottom: 0.5rem; text-align: center; }
+#desc p:has(> img:only-child) + p:has(> em:only-child) {
+  margin-top: 0;
+  text-align: center;
 }
 #desc h1, #desc h2, #desc h3 {
   color: var(--ink);
