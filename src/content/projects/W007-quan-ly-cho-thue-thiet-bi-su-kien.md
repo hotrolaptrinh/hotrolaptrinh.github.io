@@ -19,7 +19,7 @@ images:
 imageCaptions:
   - "Dòng thời gian đặt lịch thiết bị sự kiện, chống trùng lịch theo khoảng thời gian thuê"
   - "Danh sách thiết bị và gói thuê kèm giá thuê, tiền cọc và tồn kho"
-  - "Màn hình đăng nhập với tài khoản mẫu quản trị và nhân viên"
+  - "Màn hình đăng nhập điều phối thiết bị sự kiện với ảnh sân khấu thật"
   - "Dòng thời gian đặt lịch hiển thị trên điện thoại 390px"
 gallery:
   - src: "/img/w007-v4/01-dong-thoi-gian-dat-lich.webp"
@@ -31,7 +31,7 @@ gallery:
     group: "ui"
     label: "Thiết bị và gói thuê"
   - src: "/img/w007-v4/03-dang-nhap.webp"
-    caption: "Màn hình đăng nhập với tài khoản mẫu quản trị và nhân viên"
+    caption: "Màn hình đăng nhập điều phối thiết bị sự kiện với ảnh sân khấu thật"
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w007-v4/04-dong-thoi-gian-mobile.webp"
