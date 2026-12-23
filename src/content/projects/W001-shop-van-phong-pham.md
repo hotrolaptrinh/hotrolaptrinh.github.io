@@ -17,12 +17,14 @@ images:
   - "/img/w001-v1/03-chi-tiet-san-pham.webp"
   - "/img/w001-v1/04-admin-dashboard.webp"
   - "/img/w001-v1/05-mobile.webp"
+  - "/img/w001-v1/06-san-pham-mobile.webp"
 imageCaptions:
   - "Trang chủ cửa hàng văn phòng phẩm"
   - "Danh sách sản phẩm theo danh mục"
   - "Chi tiết sản phẩm và đánh giá"
   - "Bảng điều khiển quản trị"
   - "Giao diện điện thoại"
+  - "Sản phẩm trên điện thoại"
 gallery:
   - src: "/img/w001-v1/01-trang-chu.webp"
     caption: "Trang chủ cửa hàng văn phòng phẩm"
@@ -44,6 +46,10 @@ gallery:
     caption: "Giao diện điện thoại"
     group: "ui"
     label: "Di động"
+  - src: "/img/w001-v1/06-san-pham-mobile.webp"
+    caption: "Sản phẩm trên điện thoại"
+    group: "ui"
+    label: "Sản phẩm di động"
   - src: "/img/w001-v1/preview-word-content.webp"
     caption: "Ảnh xem trước báo cáo Word 42 trang"
     group: "word"
@@ -124,7 +130,7 @@ setup:
     description: "Chạy composer install, không chạy composer update, để giữ Laravel 10.49.1 theo composer.lock."
   - title: "Tạo dữ liệu và chạy"
     description: "Cấu hình .env, chạy php artisan key:generate, php artisan migrate --seed, php artisan storage:link rồi php artisan serve."
-changelog: ["v1.0: phát hành source kèm báo cáo Word, slide, sơ đồ, ảnh giao diện và video"]
+changelog: ["v1.0.1: ảnh sản phẩm thật khớp tên và màu trong mã nguồn, chụp lại giao diện trang chủ, danh sách, chi tiết và di động", "v1.0: phát hành source kèm báo cáo Word, slide, sơ đồ, ảnh giao diện và video"]
 require: ["PHP 8.1 trở lên", "Composer", "MySQL hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
