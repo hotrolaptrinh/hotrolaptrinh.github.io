@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w046/03-muc-luc-sach.webp"
+video:
+  src: "/video/W046-demo-thu-vien-truong-hoc.mp4"
+  poster: "/video/W046-poster.webp"
+  duration: "6:24"
+  durationSeconds: 384
+  caption: "Thủ thư đăng nhập, tổng quan quá hạn, mục lục sách, cho mượn tại quầy chặn bạn đọc quá hạn, đặt trước, phí phạt, báo cáo thư viện và học sinh tra cứu mục lục."
 images:
   - "/img/w046/01-dang-nhap.webp"
   - "/img/w046/02-tong-quan.webp"
@@ -86,6 +92,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy bằng dotnet run, cơ sở dữ liệu SQLite tự tạo dữ liệu ban đầu ở lần chạy đầu"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:24"
+    detail: "Thủ thư đăng nhập, tổng quan quá hạn, mục lục sách, cho mượn tại quầy chặn bạn đọc quá hạn, đặt trước, phí phạt, báo cáo thư viện và học sinh tra cứu mục lục. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Hệ thống chặn cho mượn sai quy định ra sao?"
     a: "Bản đang mượn, bản đang giữ cho người đặt trước, bạn đọc vượt giới hạn số cuốn, đang quá hạn hoặc còn phí chưa nộp đều bị chặn khi cho mượn tại quầy."
@@ -93,6 +102,8 @@ faq:
     a: "Phí quá hạn 2.000đ mỗi ngày trả chậm. Mất sách bồi thường bằng giá bìa, trả hỏng sách bồi thường 50% giá bìa."
   - q: "Đặt trước và gia hạn hoạt động ra sao?"
     a: "Đặt trước khi hết bản sẵn sàng, sách về quầy được giữ 3 ngày cho người đặt đầu hàng chờ. Gia hạn bị chặn khi sách đã quá hạn hoặc đang có bạn đọc đặt trước."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -102,7 +113,7 @@ setup:
     description: "Giải nén gói và mở thư mục mã nguồn thư viện trường học."
   - title: "Chạy chương trình"
     description: "Chạy dotnet run theo hướng dẫn kèm gói; lần đầu chương trình tự tạo cơ sở dữ liệu SQLite và dữ liệu ban đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:24", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại"]
 ---
 
