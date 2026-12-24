@@ -15,9 +15,9 @@ images:
   - "/img/w055/07-admin-dashboard.webp"
   - "/img/w055/08-admin-dat-thue.webp"
 imageCaptions:
-  - "Trang chủ An Cư Residence với loại căn hộ nổi bật và tiện ích tòa nhà"
-  - "Danh sách căn hộ lọc theo loại, khoảng giá, số khách và tiện ích"
-  - "Chi tiết căn hộ với diện tích, sức chứa, tiện ích và lịch trống theo ngày"
+  - "Trang chủ An Cư Residence với thanh tìm kiếm lớn địa điểm, ngày nhận phòng, ngày trả phòng, khách và phòng"
+  - "Danh sách căn hộ còn trống theo ngày, cột lọc bên trái, thanh sắp xếp và thẻ ngang giá mỗi đêm"
+  - "Chi tiết căn hộ với thư viện ảnh, tiện ích và khối đặt phòng dính khi cuộn"
   - "Đặt thuê chọn ngày nhận phòng, ngày trả phòng, số khách và tiền cọc"
   - "Đăng nhập split ảnh căn hộ thật, hai ô trống"
   - "Đặt thuê của tôi: trạng thái, tiền cọc và phần còn phải trả"
@@ -25,7 +25,7 @@ imageCaptions:
   - "Quản trị đặt thuê, hóa đơn và yêu cầu bảo trì"
 gallery:
   - src: "/img/w055/01-trang-chu.webp"
-    caption: "Trang chủ căn hộ dịch vụ An Cư Residence với ảnh căn hộ thật"
+    caption: "Trang chủ căn hộ dịch vụ An Cư Residence với thanh tìm kiếm đặt phòng nổi bật"
     group: "ui"
     label: "Trang chủ"
   - src: "/img/w055/04-dat-thue.webp"
@@ -55,9 +55,9 @@ imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["quản lý căn hộ dịch vụ", "cho thuê căn hộ ngắn ngày", "đặt thuê căn hộ PHP", "chống trùng lịch thuê", "hóa đơn điện nước căn hộ", "website căn hộ dịch vụ"]
 features:
-  - "Trang chủ giới thiệu thương hiệu An Cư Residence, 4 loại căn hộ studio, 1 phòng ngủ, 2 phòng ngủ và penthouse, căn hộ nổi bật cùng tiện ích tòa nhà"
-  - "Danh sách 12 căn hộ có tìm kiếm, lọc theo loại căn hộ, khoảng giá, số khách và tiện ích, sắp xếp theo giá"
-  - "Chi tiết căn hộ hiển thị ảnh, diện tích, số khách tối đa, tiện ích, lịch trống theo ngày, đánh giá sao và nhận xét"
+  - "Trang chủ kiểu trang đặt phòng: thanh tìm kiếm lớn gồm địa điểm/khu vực, ngày nhận phòng, ngày trả phòng, số khách/phòng, chip loại lưu trú studio, 1 phòng ngủ, 2 phòng ngủ, penthouse và thẻ căn hộ ngang ảnh lớn kèm điểm đánh giá, tiện ích, giá mỗi đêm"
+  - "Danh sách căn hộ có cột lọc bên trái theo giá, loại căn hộ và tiện ích, thanh sắp xếp phía trên và chỉ hiển thị căn hộ còn trống trong khoảng ngày đã chọn"
+  - "Chi tiết căn hộ có thư viện ảnh, tiện ích, loại phòng và giá cùng khối đặt phòng dính khi cuộn, tính sẵn tổng tiền thuê và đặt cọc tối thiểu 30% theo ngày"
   - "Đặt thuê ngắn ngày chọn ngày nhận phòng, ngày trả phòng và số khách; số khách vượt sức chứa, ngày trả phòng trước ngày nhận phòng đều bị chặn"
   - "Kiểm lịch thuê chống trùng: đặt thuê trùng ngày với kỳ đã xác nhận hoặc đang ở của cùng căn hộ bị chặn, căn hộ đang bảo trì trong khoảng ngày chọn cũng bị chặn"
   - "Đặt cọc tối thiểu 30% tổng tiền thuê, cọc thấp hơn bị từ chối; lịch sử cọc và thanh toán hiển thị rõ trong mục Đặt thuê của tôi"
@@ -106,7 +106,7 @@ setup:
     description: "Chạy chương trình bằng cấu hình mặc định kèm mã nguồn theo README để tạo dữ liệu khởi tạo, hoặc nhập database/schema.sql và database/seed.sql vào MySQL rồi sửa thông tin kết nối trong tệp cấu hình."
   - title: "Đăng nhập và đổi mật khẩu"
     description: "Đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu trước khi dùng thật."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: giao diện mặt khách kiểu trang đặt phòng với thanh tìm kiếm lớn, lọc trái, thẻ ngang và chi tiết đặt phòng dính", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.3", "Trình duyệt web hiện đại"]
 ---
 
@@ -116,15 +116,15 @@ An Cư Residence là chương trình quản lý căn hộ dịch vụ cho thuê 
 
 ![Trang chủ An Cư Residence](/img/w055/01-trang-chu.webp)
 
-*Trang chủ: loại căn hộ nổi bật và tiện ích tòa nhà.*
+*Trang chủ: thanh tìm kiếm lớn địa điểm, ngày nhận phòng, ngày trả phòng, khách/phòng và thẻ căn hộ ngang.*
 
 ![Danh sách căn hộ dịch vụ](/img/w055/02-danh-sach-can-ho.webp)
 
-*Danh sách căn hộ: lọc theo loại, khoảng giá, số khách và tiện ích.*
+*Danh sách căn hộ: cột lọc bên trái, thanh sắp xếp, chỉ hiện căn hộ còn trống trong khoảng ngày đã chọn.*
 
 ![Chi tiết căn hộ dịch vụ](/img/w055/03-chi-tiet-can-ho.webp)
 
-*Chi tiết căn hộ: diện tích, sức chứa, tiện ích và lịch trống theo ngày.*
+*Chi tiết căn hộ: thư viện ảnh, tiện ích và khối đặt phòng dính khi cuộn.*
 
 ## Chức năng nổi bật
 
