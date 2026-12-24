@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w047/05-dich-vu-bang-gia.webp"
+video:
+  src: "/video/W047-demo-quan-ly-tiem-giat-ui.mp4"
+  poster: "/video/W047-poster.webp"
+  duration: "6:02"
+  durationSeconds: 363
+  caption: "Đăng nhập, tìm và lọc đơn quá hẹn, tạo đơn thêm món theo kg và theo món, chặn thu vượt, thu cọc, chuyển trạng thái, chặn xếp mẻ vượt công suất máy, xếp mẻ hợp lệ, lịch giao nhận, khách thân thiết, bảng giá và báo cáo."
 images:
   - "/img/w047/01-dang-nhap.webp"
   - "/img/w047/02-tong-quan.webp"
@@ -83,6 +89,9 @@ documents:
   - label: "Cơ sở dữ liệu"
     format: "database.sql"
     detail: "11 bảng người dùng, khách hàng, dịch vụ, máy giặt, đơn giặt, chi tiết đơn, mẻ máy, chi tiết mẻ, lịch giao nhận, thanh toán và lịch sử điểm"
+  - label: "Video giới thiệu"
+    format: "MP4"
+    detail: "Quay trực tiếp trên chương trình: tạo đơn, thêm món, thu cọc, xếp mẻ máy và lịch giao nhận. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Build bằng Maven, chạy file jar, hoặc nạp database.sql vào MySQL"
@@ -93,6 +102,8 @@ faq:
     a: "Cùng một đơn không xếp hai lịch giao trùng nhau và mỗi khung giờ có giới hạn điểm giao, vượt giới hạn sẽ bị chặn kèm thông báo."
   - q: "Khách thân thiết tích điểm và giảm giá thế nào?"
     a: "Đơn đã giao được cộng điểm cho khách, hạng thân thiết quyết định mức giảm giá trên đơn và phí giao tính theo khoảng cách."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:02 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -102,7 +113,7 @@ setup:
     description: "Giải nén mã nguồn rồi chạy mvn -DskipTests package trong thư mục source."
   - title: "Chạy chương trình"
     description: "Chạy file jar trong thư mục target rồi mở địa chỉ máy chủ cục bộ được thông báo, dữ liệu ban đầu tự nạp lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:02", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
 require: ["JDK 17 trở lên", "Maven 3.9 trở lên", "MySQL hoặc bản chạy kèm", "Trình duyệt web hiện đại"]
 ---
 
