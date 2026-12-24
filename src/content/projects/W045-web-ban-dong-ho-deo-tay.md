@@ -1,16 +1,16 @@
 ---
 title: "Code web bán đồng hồ đeo tay PHP MySQL, lọc bộ máy, tồn theo serial, bảo hành điện tử"
-date: 2026-12-23
+date: 2026-12-24
 category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w045/01-trang-chu.webp"
 video:
-  src: "/video/W045-demo-dong-ho-deo-tay.mp4"
+  src: "/video/W045-demo-web-ban-dong-ho-deo-tay.mp4"
   poster: "/video/W045-poster.webp"
   duration: "7:18"
   durationSeconds: 438
-  caption: "Cửa hàng đồng hồ, lọc và so sánh mẫu, giỏ hàng mã khuyến mãi đặt hàng gán serial, bảo hành theo serial, đăng nhập khách đánh giá, quản trị tồn kho serial đơn hàng và báo cáo doanh thu."
+  caption: "Tìm và lọc đồng hồ theo bộ máy, thương hiệu và chống nước, xem chi tiết Orient Mako, giỏ hàng chặn vượt tồn, mã khuyến mãi hết hạn bị từ chối rồi áp mã đúng, đặt hàng gán serial từng chiếc, theo dõi đơn, bảo hành điện tử chống đăng ký trùng, đăng nhập khách và quản trị thêm mẫu, biến thể, serial mới."
 images:
   - "/img/w045/01-trang-chu.webp"
   - "/img/w045/02-loc-may-co.webp"
@@ -89,12 +89,12 @@ documents:
   - label: "Cơ sở dữ liệu"
     format: "database.sql"
     detail: "11 bảng người dùng, thương hiệu, danh mục, sản phẩm, biến thể, serial, đơn hàng, chi tiết đơn, khuyến mãi, bảo hành và đánh giá"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 7:18"
+    detail: "Quay trực tiếp trên chương trình: lọc đồng hồ, giỏ hàng chặn vượt tồn, mã khuyến mãi, đặt hàng gán serial, bảo hành điện tử và quản trị sản phẩm. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy nhanh bằng PHP tích hợp với SQLite, hoặc nạp database.sql vào MySQL 8"
-  - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 7:18"
-    detail: "Cửa hàng đồng hồ, lọc và so sánh mẫu, giỏ hàng mã khuyến mãi đặt hàng gán serial, bảo hành theo serial, đăng nhập khách đánh giá, quản trị tồn kho serial đơn hàng và báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Giỏ hàng chống đặt vượt tồn ra sao?"
     a: "Số lượng thêm vào giỏ và lúc đặt hàng đều đối chiếu tồn của từng biến thể màu dây; vượt tồn bị chặn kèm thông báo số chiếc còn lại."
