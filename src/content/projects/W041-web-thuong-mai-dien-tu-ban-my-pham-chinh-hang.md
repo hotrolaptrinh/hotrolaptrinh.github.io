@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w041/01-trang-chu-cua-hang.webp"
+video:
+  src: "/video/W041-demo-my-pham-chinh-hang.mp4"
+  poster: "/video/W041-poster.webp"
+  duration: "6:25"
+  durationSeconds: 385
+  caption: "Trang chủ cửa hàng, lọc theo loại da và thành phần, chi tiết biến thể tồn kho hạn sử dụng, giỏ hàng mã giảm giá đặt hàng, theo dõi đơn, đăng nhập và quản trị đơn hàng, báo cáo doanh thu."
 images:
   - "/img/w041/01-trang-chu-cua-hang.webp"
   - "/img/w041/02-loc-chong-nang.webp"
@@ -86,6 +92,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy nhanh bằng PHP tích hợp với SQLite, hoặc nạp database.sql vào MySQL 8"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:25"
+    detail: "Trang chủ cửa hàng, lọc theo loại da và thành phần, chi tiết biến thể tồn kho hạn sử dụng, giỏ hàng mã giảm giá đặt hàng, theo dõi đơn, đăng nhập và quản trị đơn hàng, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Biến thể quá hạn sử dụng xử lý thế nào?"
     a: "Tồn bán được chỉ tính khi hạn sử dụng còn hiệu lực. Biến thể quá hạn hiển thị ngừng bán và không thêm được vào giỏ dù còn tồn."
@@ -93,6 +102,8 @@ faq:
     a: "Giỏ chặn số lượng vượt tồn bán được. Mã khuyến mãi được kiểm tra ngày bắt đầu, ngày hết hạn, lượt sử dụng, đơn tối thiểu và mức giảm tối đa; mã không đạt bị từ chối kèm lý do."
   - q: "Kho bị trừ lúc nào?"
     a: "Đơn chờ chưa trừ kho. Quản trị xác nhận đơn mới kiểm tra và trừ tồn; hủy đơn đã xác nhận hoàn kho và giảm số đã bán."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:25 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -102,7 +113,7 @@ setup:
     description: "Nạp database.sql vào MySQL, sao chép .env.example thành .env và cấu hình kết nối cơ sở dữ liệu."
   - title: "Chạy chương trình"
     description: "Đặt mã nguồn vào Apache hoặc Nginx, hoặc chạy máy chủ PHP tích hợp rồi mở trang cửa hàng."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:25", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.1 trở lên", "MySQL 8 hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 

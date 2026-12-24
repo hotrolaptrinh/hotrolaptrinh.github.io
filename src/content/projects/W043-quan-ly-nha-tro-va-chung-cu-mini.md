@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w043/04-phong.webp"
+video:
+  src: "/video/W043-demo-nha-tro-chung-cu-mini.mp4"
+  poster: "/video/W043-poster.webp"
+  duration: "8:54"
+  durationSeconds: 534
+  caption: "Đăng nhập, lọc phòng theo trạng thái, tạo hợp đồng thuê, ghi chỉ số điện nước và tính hóa đơn, báo sự cố, thống kê doanh thu phòng trọ."
 images:
   - "/img/w043/01-dang-nhap.webp"
   - "/img/w043/02-tong-quan.webp"
@@ -89,6 +95,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Build Maven, chạy một bước bằng H2, hoặc nạp database.sql vào MySQL 8 cùng schema"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 8:54"
+    detail: "Đăng nhập, lọc phòng theo trạng thái, tạo hợp đồng thuê, ghi chỉ số điện nước và tính hóa đơn, báo sự cố, thống kê doanh thu phòng trọ. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Hệ thống chống trùng hợp đồng thuê phòng ra sao?"
     a: "Khi lập hợp đồng, hệ thống kiểm tra phòng đang có hợp đồng hiệu lực chồng thời gian; trùng phòng đang thuê bị chặn kèm thông báo, phòng trống lập được và chuyển trạng thái đang thuê."
@@ -96,6 +105,8 @@ faq:
     a: "Chỉ số điện hằng tháng được chia vào 6 bậc giá lũy tiến trong bảng giá, cộng tiền nước theo mét khối, tiền phòng, phí dịch vụ và gửi xe thành hóa đơn tháng."
   - q: "Thu tiền có bị thu vượt công nợ không?"
     a: "Thu từng phần hoặc thu đủ đều gắn theo hóa đơn, tổng thu không vượt số còn nợ; thu vượt bị chặn, hóa đơn quá hạn hiển thị số ngày trễ."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 8:54 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -105,7 +116,7 @@ setup:
     description: "Chạy mvn -DskipTests package trong thư mục mã nguồn, dữ liệu tự tạo lần đầu khi khởi động."
   - title: "Chạy chương trình"
     description: "Chạy java -jar target/quan-ly-nha-tro-chung-cu-mini-1.0.0.jar rồi mở http://127.0.0.1:18443 trên trình duyệt."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 8:54", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
 require: ["Java 17 trở lên", "Maven", "MySQL 8 hoặc H2 kèm sẵn", "Trình duyệt web hiện đại"]
 ---
 
