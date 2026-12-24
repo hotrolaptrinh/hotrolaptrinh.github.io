@@ -123,3 +123,4 @@ Phần mềm quản lý kho hàng dành cho cửa hàng, đại lý và kho phâ
 ![Sơ đồ ERD](/img/d002/preview-erd.webp)
 
 *Sơ đồ ERD: mười bảng dữ liệu của phần mềm quản lý kho hàng.*
+
