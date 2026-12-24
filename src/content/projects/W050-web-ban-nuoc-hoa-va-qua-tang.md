@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w050/01-trang-chu.webp"
+video:
+  src: "/video/W050-demo-nuoc-hoa-qua-tang.mp4"
+  poster: "/video/W050-poster.webp"
+  duration: "6:55"
+  durationSeconds: 415
+  caption: "Trang chủ, tìm lọc sắp xếp danh mục, chi tiết nốt hương, giỏ hàng gói quà thiệp, chặn đặt vượt tồn, mã giảm giá, đăng nhập khách đặt hàng, quản trị sản phẩm đơn hàng và báo cáo doanh thu."
 images:
   - "/img/w050/01-trang-chu.webp"
   - "/img/w050/02-danh-muc.webp"
@@ -87,6 +93,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Composer install, cấu hình .env, migrate --seed và chạy php artisan serve"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1280x720, 6:55"
+    detail: "Trang chủ, tìm lọc sắp xếp danh mục, chi tiết nốt hương, giỏ hàng gói quà thiệp, chặn đặt vượt tồn, mã giảm giá, đăng nhập khách đặt hàng, quản trị sản phẩm đơn hàng và báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Giỏ hàng có chống đặt vượt tồn kho không?"
     a: "Số lượng trong giỏ không vượt tồn kho hiện có. Khi đặt hàng, hệ thống trừ tồn trong giao dịch cơ sở dữ liệu và chặn đơn vượt tồn."
@@ -94,6 +103,8 @@ faq:
     a: "Hệ thống kiểm tra thời hạn, giá trị đơn tối thiểu và số lượt sử dụng còn lại; mã hết hạn, hết lượt hoặc chưa đạt điều kiện đều bị từ chối kèm thông báo rõ ràng."
   - q: "Khách có mua kèm quà và thiệp không?"
     a: "Trong giỏ hàng khách chọn hộp quà, túi quà, thiệp viết tay hoặc combo, nhập nội dung thiệp và lưu cùng đơn hàng."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:55 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -103,7 +114,7 @@ setup:
     description: "Sao chép .env.example thành .env, điền thông tin MySQL, chạy php artisan key:generate rồi php artisan migrate --seed."
   - title: "Chạy chương trình"
     description: "Chạy php artisan serve để dùng thử; khi triển khai thật, trỏ thư mục gốc của máy chủ web vào thư mục public."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:55", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.2 trở lên", "Composer", "MySQL 8 hoặc MariaDB", "Trình duyệt web hiện đại"]
 ---
 
