@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w056/00-bia.webp"
+video:
+  src: "/video/W056-demo-xuong-co-khi.mp4"
+  poster: "/video/W056-poster.webp"
+  duration: "6:49"
+  durationSeconds: 409
+  caption: "Đăng nhập, tổng quan xưởng, đơn gia công theo bản vẽ, chi tiết công đoạn phân máy và thợ, kiểm tra QC, kho vật liệu, máy móc, công nợ khách hàng và báo cáo sản xuất doanh thu."
 images:
   - "/img/w056/01-dang-nhap.webp"
   - "/img/w056/02-tong-quan.webp"
