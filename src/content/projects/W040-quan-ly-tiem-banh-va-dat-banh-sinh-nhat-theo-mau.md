@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w040/03-mau-banh.webp"
+video:
+  src: "/video/W040-demo-tiem-banh-dat-banh-sinh-nhat.mp4"
+  poster: "/video/W040-poster.webp"
+  duration: "6:18"
+  durationSeconds: 378
+  caption: "Đăng nhập chủ tiệm, tổng quan, danh mục mẫu bánh lọc vị, thêm mẫu mới, đặt bánh thử cọc thấp bị chặn rồi tạo đơn hợp lệ, tìm đơn theo số điện thoại, xác nhận đơn trừ nguyên liệu, bếp sản xuất, bán tại quầy chặn vượt tồn, báo cáo doanh thu và tiền cọc."
 images:
   - "/img/w040/01-dang-nhap.webp"
   - "/img/w040/02-tong-quan.webp"
@@ -86,6 +92,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Cài bằng Composer, migrate và seed, hoặc nạp database.sql vào MySQL"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:18"
+    detail: "Đăng nhập chủ tiệm, tổng quan, danh mục mẫu bánh lọc vị, thêm mẫu mới, đặt bánh thử cọc thấp bị chặn rồi tạo đơn hợp lệ, tìm đơn theo số điện thoại, xác nhận đơn trừ nguyên liệu, bếp sản xuất, bán tại quầy chặn vượt tồn, báo cáo doanh thu và tiền cọc. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Đặt bánh theo mẫu tính giá và cọc như thế nào?"
     a: "Giá gốc là size 16cm, các size 20, 24 và 28cm nhân hệ số rồi làm tròn nghìn đồng. Tiền cọc tối thiểu 30% tổng tiền và không được vượt tổng tiền; cọc thấp hơn bị chặn kèm thông báo."
@@ -93,6 +102,8 @@ faq:
     a: "Cùng số điện thoại, cùng mẫu và cùng giờ giao được coi là đơn trùng. Mỗi mẫu có thời gian đặt trước riêng, đặt quá gấp bị chặn. Bếp nhận tối đa 6 bánh cho mỗi khung giờ giao, khung đã kín sẽ không nhận thêm."
   - q: "Nguyên liệu trừ và hoàn khi nào?"
     a: "Khi xác nhận đơn, nguyên liệu trừ theo định lượng của mẫu nhân hệ số size. Hủy đơn đã xác nhận hoàn lại nguyên liệu và xóa việc bếp tương ứng."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:18 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -102,7 +113,7 @@ setup:
     description: "Giải nén mã nguồn rồi chạy composer install, sao chép .env.example thành .env và cấu hình cơ sở dữ liệu."
   - title: "Tạo dữ liệu và chạy"
     description: "Chạy php artisan migrate --seed rồi php artisan serve và mở địa chỉ máy chủ cục bộ được thông báo."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel MySQL, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:18", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel MySQL, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.3 trở lên", "Composer", "MySQL hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
