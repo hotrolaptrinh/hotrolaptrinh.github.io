@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w042/01-trang-chu.webp"
+video:
+  src: "/video/W042-demo-san-bong-mini.mp4"
+  poster: "/video/W042-poster.webp"
+  duration: "6:13"
+  durationSeconds: 373
+  caption: "Quay thao tác thật: trang chủ, lọc và tìm sân, lịch theo ngày, đặt sân kèm dịch vụ, thử đặt trùng bị chặn, tra cứu, đăng nhập quản trị, nhận cọc và báo cáo."
 images:
   - "/img/w042/01-trang-chu.webp"
   - "/img/w042/02-danh-sach-san.webp"
@@ -86,6 +92,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy bằng .NET 8, cơ sở dữ liệu tự tạo bảng và dữ liệu ban đầu ở lần chạy đầu"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:13"
+    detail: "Trang chủ, lọc sân, lịch theo ngày, đặt sân kèm dịch vụ, chặn trùng khung, tra cứu, đăng nhập quản trị, nhận cọc và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Hệ thống chống đặt trùng khung giờ ra sao?"
     a: "Khi đặt sân, hệ thống kiểm tra giao nhau của khoảng giờ với mọi lượt đặt còn hiệu lực của cùng một sân. Đặt lệch giờ vẫn bị chặn, khung kề nhau đặt được và lượt đã hủy mở lại khung cho đội khác."
@@ -93,6 +102,8 @@ faq:
     a: "Cọc giữ sân bằng 30% tổng tiền sân và dịch vụ kèm. Hủy trước 24 giờ hoàn đủ cọc, trước 6 đến 24 giờ hoàn 50%, sát giờ dưới 6 giờ không hoàn cọc. Đổi lịch cần báo trước ít nhất 6 giờ và khung mới còn trống."
   - q: "Dịch vụ kèm có kiểm tra tồn kho không?"
     a: "Có. Thuê bóng, áo bib, nước uống, giày và trọng tài đều có tồn kho; đặt vượt tồn bị chặn và khi hủy sân số lượng được trả lại kho."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:13 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -102,7 +113,7 @@ setup:
     description: "Giải nén gói và mở thư mục mã nguồn sân bóng mini."
   - title: "Chạy chương trình"
     description: "Chạy ứng dụng ASP.NET Core theo hướng dẫn kèm gói; lần đầu chương trình tự tạo cơ sở dữ liệu và dữ liệu ban đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 24 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: video quay thao tác thật 6:13, gói hoàn thiện kèm video trong gói bàn giao", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 24 trang, slide 14 trang và 10 sơ đồ"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại"]
 ---
 
