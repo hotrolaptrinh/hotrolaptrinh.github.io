@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w048/03-gong-kinh.webp"
+video:
+  src: "/video/W048-demo-quan-ly-cua-hang-kinh-mat.mp4"
+  poster: "/video/W048-poster.webp"
+  duration: "6:15"
+  durationSeconds: 375
+  caption: "Đăng nhập, tổng quan, lọc gọng và tròng, tìm khách, hồ sơ toa đo, chặn toa thiếu trục, lưu toa mới, đặt lịch đo, chặn trùng lịch kỹ thuật viên, tìm đơn, chặn cọc dưới mức, lên đơn trừ tồn, bảo hành và báo cáo."
 images:
   - "/img/w048/01-dang-nhap.webp"
   - "/img/w048/02-tong-quan.webp"
@@ -102,7 +108,7 @@ setup:
     description: "Chạy composer install, sao chép .env.example thành .env, tạo khóa ứng dụng rồi chạy migrate và seed."
   - title: "Chạy chương trình"
     description: "Chạy máy chủ Laravel tích hợp hoặc đặt mã nguồn sau Apache, Nginx rồi mở trang đăng nhập."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel MySQL, báo cáo Word 16 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:15", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel MySQL, báo cáo Word 16 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.2 trở lên", "Composer", "MySQL 8 hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
