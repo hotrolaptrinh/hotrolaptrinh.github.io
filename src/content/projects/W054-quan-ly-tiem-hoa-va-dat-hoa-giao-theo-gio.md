@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w054/01-trang-chu.webp"
+video:
+  src: "/video/W054-demo-tiem-hoa-dat-hoa-giao-theo-gio.mp4"
+  poster: "/video/W054-poster.webp"
+  duration: "8:28"
+  durationSeconds: 508
+  caption: "Trang chủ và dịp tặng, danh mục mẫu hoa lọc màu và tìm kiếm, chi tiết mẫu hoa với tồn theo ngày giao, đăng nhập, đặt hoa giao theo khung giờ với cọc tối thiểu 30%, đơn của tôi, quản trị xác nhận đơn, gán thợ cắm hoa, ghi thanh toán còn lại, tồn hoa theo ngày và báo cáo doanh thu."
 images:
   - "/img/w054/01-trang-chu.webp"
   - "/img/w054/02-danh-muc-mau-hoa.webp"
@@ -108,7 +114,7 @@ setup:
     description: "Sao chép .env.example thành .env, chạy php artisan key:generate và php artisan migrate --seed theo cấu hình kèm theo, hoặc nhập schema.sql và seed.sql vào MySQL rồi sửa thông tin kết nối."
   - title: "Chạy chương trình và đăng nhập"
     description: "Chạy php artisan serve, đăng nhập bằng thông tin khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 21 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video demo thao tác thật 8:28", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 21 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.3 trở lên", "Composer", "MySQL 8 hoặc SQLite chạy ngay", "Trình duyệt web hiện đại"]
 ---
 
