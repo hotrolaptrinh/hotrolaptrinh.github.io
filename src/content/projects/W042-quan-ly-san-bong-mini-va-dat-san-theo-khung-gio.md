@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w042/01-trang-chu.webp"
+video:
+  src: "/video/W042-demo-san-bong-mini.mp4"
+  poster: "/video/W042-poster.webp"
+  duration: "6:13"
+  durationSeconds: 373
+  caption: "Trang chủ sân bóng, danh sách sân và lịch sân theo khung giờ, đặt sân chống trùng, cọc giữ sân, dịch vụ kèm, tra cứu lượt đặt, đăng nhập và quản trị, báo cáo doanh thu."
 images:
   - "/img/w042/01-trang-chu.webp"
   - "/img/w042/02-danh-sach-san.webp"
@@ -86,6 +92,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy bằng .NET 8, cơ sở dữ liệu tự tạo bảng và dữ liệu ban đầu ở lần chạy đầu"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:13"
+    detail: "Trang chủ sân bóng, danh sách sân và lịch sân theo khung giờ, đặt sân chống trùng, cọc giữ sân, dịch vụ kèm, tra cứu lượt đặt, đăng nhập và quản trị, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Hệ thống chống đặt trùng khung giờ ra sao?"
     a: "Khi đặt sân, hệ thống kiểm tra giao nhau của khoảng giờ với mọi lượt đặt còn hiệu lực của cùng một sân. Đặt lệch giờ vẫn bị chặn, khung kề nhau đặt được và lượt đã hủy mở lại khung cho đội khác."
@@ -95,6 +104,8 @@ faq:
     a: "Có. Thuê bóng, áo bib, nước uống, giày và trọng tài đều có tồn kho; đặt vượt tồn bị chặn và khi hủy sân số lượng được trả lại kho."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 6:13 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
 setup:
   - title: "Cài .NET 8"
     description: "Dùng .NET SDK 8 trên Windows, macOS hoặc Linux."
@@ -102,7 +113,7 @@ setup:
     description: "Giải nén gói và mở thư mục mã nguồn sân bóng mini."
   - title: "Chạy chương trình"
     description: "Chạy ứng dụng ASP.NET Core theo hướng dẫn kèm gói; lần đầu chương trình tự tạo cơ sở dữ liệu và dữ liệu ban đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 24 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:13", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 24 trang, slide 14 trang và 10 sơ đồ"]
 require: [".NET SDK 8", "Trình duyệt web hiện đại"]
 ---
 

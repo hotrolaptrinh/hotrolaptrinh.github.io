@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w044/02-tong-quan.webp"
+video:
+  src: "/video/W044-demo-tiem-sua-xe-may.mp4"
+  poster: "/video/W044-poster.webp"
+  duration: "9:25"
+  durationSeconds: 565
+  caption: "Tổng quan tiệm sửa xe, tiếp nhận xe theo biển số, phiếu sửa phân thợ và bàn nâng, báo giá chờ khách duyệt, kho phụ tùng, thu cọc và thanh toán POS, nhắc bảo dưỡng, báo cáo doanh thu."
 images:
   - "/img/w044/01-dang-nhap.webp"
   - "/img/w044/02-tong-quan.webp"
@@ -87,6 +93,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy nhanh bằng SQLite cùng schema, hoặc nạp database.sql vào MySQL 8"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 9:25"
+    detail: "Tổng quan tiệm sửa xe, tiếp nhận xe theo biển số, phiếu sửa phân thợ và bàn nâng, báo giá chờ khách duyệt, kho phụ tùng, thu cọc và thanh toán POS, nhắc bảo dưỡng, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Hệ thống chặn trùng lịch thợ và bàn nâng ra sao?"
     a: "Khi tạo phiếu, hệ thống so khung giờ với các phiếu đang mở của cùng thợ và cùng bàn nâng. Phiếu chồng giờ bị chặn kèm thông tin phiếu đang chiếm lịch; lịch kề nhau vẫn nhận được."
@@ -96,6 +105,8 @@ faq:
     a: "Hạn bảo hành tính theo từng hạng mục từ ngày giao xe, hạng mục quá hạn bị từ chối. Nhắc bảo dưỡng theo mốc km và ngày, cảnh báo sắp đến hạn và quá hạn."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 9:25 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
 setup:
   - title: "Cài PHP và Composer"
     description: "Dùng PHP 8.2 trở lên và Composer; triển khai thật dùng MySQL 8, học tập chạy nhanh bằng SQLite cùng schema kèm sẵn."
@@ -103,7 +114,7 @@ setup:
     description: "Chạy composer install, sao chép .env.example thành .env, tạo khóa ứng dụng và cấu hình cơ sở dữ liệu theo hướng dẫn kèm gói."
   - title: "Nạp dữ liệu và chạy"
     description: "Chạy migration kèm seeder hoặc nạp database.sql vào MySQL, rồi khởi động máy chủ Laravel và mở trang đăng nhập."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 9:25", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.2 trở lên", "Composer", "MySQL 8 hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
