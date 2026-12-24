@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w057/02-trang-chu.webp"
+video:
+  src: "/video/W057-demo-ban-sach-truyen.mp4"
+  poster: "/video/W057-poster.webp"
+  duration: "8:32"
+  durationSeconds: 512
+  caption: "Trang chủ nhà sách, tìm và xem chi tiết sách, đăng nhập khách, đánh giá, thêm giỏ và combo, đặt hàng với mã giảm giá, chặn đặt vượt tồn, quản trị đơn hàng, thêm sản phẩm và báo cáo bán sách."
 images:
   - "/img/w057/02-trang-chu.webp"
   - "/img/w057/03-san-pham.webp"
@@ -89,6 +95,9 @@ documents:
   - label: "Cơ sở dữ liệu"
     format: "MySQL"
     detail: "13 bảng users, categories, authors, products, combos, combo_items, coupons, cart_items, orders, order_items, reviews, stock_movements và payments"
+  - label: "Video giới thiệu"
+    format: "MP4 1600x900, 8:32"
+    detail: "Tìm sách, chi tiết và đánh giá, giỏ hàng, combo, đặt hàng với mã giảm giá, quản trị và báo cáo bán sách. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy bằng Maven, cơ sở dữ liệu và dữ liệu khởi đầu tự tạo ở lần chạy đầu"
@@ -108,7 +117,7 @@ setup:
     description: "Chạy mvn -DskipTests package rồi java -jar tệp jar trong thư mục target. Lần chạy đầu cơ sở dữ liệu và dữ liệu khởi đầu của nhà sách tự được tạo, kèm database.sql bản MySQL cùng cấu trúc 13 bảng."
   - title: "Đăng nhập và đổi mật khẩu"
     description: "Đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word 21 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video giới thiệu 8:32 và đồng bộ sơ đồ Class, ERD 13 bảng", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word 21 trang, slide 14 trang và 10 sơ đồ"]
 require: ["JDK 17 trở lên", "Maven 3.9 trở lên", "MySQL hoặc bản chạy ngay kèm theo", "Trình duyệt web hiện đại"]
 ---
 
