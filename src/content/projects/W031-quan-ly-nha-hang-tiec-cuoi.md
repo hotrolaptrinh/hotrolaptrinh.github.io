@@ -62,7 +62,7 @@ tags: ['asp.net-core', 'csharp', 'dotnet']
 published: true
 desc: "Source code đồ án quản lý nhà hàng tiệc cưới ASP.NET Core C#: bốn sảnh tiệc, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca, báo giá tự động và đặt cọc 30%, tra cứu phiếu, hợp đồng quyết toán, quản trị và báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm chứng"
 keywords: ["quản lý nhà hàng tiệc cưới asp.net core", "quản lý sảnh tiệc cưới", "đặt tiệc cưới trực tuyến", "đặt cọc tiệc cưới", "báo cáo doanh thu nhà hàng", "đồ án asp.net core c#"]
 features:
   - "Bốn sảnh tiệc theo phong cách, sức chứa và phí thuê theo ca, lọc theo từ khóa và sức chứa tối thiểu"
@@ -106,8 +106,8 @@ faq:
     a: "Đặt cọc yêu cầu bằng 30% tổng báo giá gồm phí sảnh, giá thực đơn theo số khách và dịch vụ đi kèm. Khi tiệc hoàn thành, hệ thống quyết toán đủ 100% báo giá."
   - q: "Báo cáo và slide có khớp code không?"
     a: "Báo cáo Word, slide 14 trang và 10 sơ đồ dùng đúng chức năng sảnh tiệc, thực đơn, đặt tiệc, đặt cọc và báo cáo doanh thu của chương trình."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài .NET SDK"
     description: "Dùng .NET SDK 8 trở lên."
@@ -138,7 +138,7 @@ Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.N
 - Quản trị phiếu theo trạng thái, hợp đồng và quyết toán từng phiếu, xuất CSV.
 - Báo cáo doanh thu theo sảnh, trạng thái và tháng tổ chức.
 
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
 ## Cơ sở dữ liệu
 
