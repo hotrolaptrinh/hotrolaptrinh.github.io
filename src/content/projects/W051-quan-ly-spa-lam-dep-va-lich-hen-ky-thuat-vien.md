@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w051/01-trang-chu.webp"
+video:
+  src: "/video/W051-demo-quan-ly-spa-lam-dep.mp4"
+  poster: "/video/W051-poster.webp"
+  duration: "7:47"
+  durationSeconds: 467
+  caption: "Trang chủ, tìm và lọc dịch vụ, chi tiết dịch vụ, gói liệu trình, mỹ phẩm, đăng nhập khách, lịch của tôi, đặt trùng kỹ thuật viên bị chặn, đặt bằng gói trừ buổi, hủy hoàn buổi, đăng nhập quản trị, tổng quan, quản lý lịch hẹn, thêm và sửa dịch vụ, thêm kỹ thuật viên và khách hàng, thu tiền gói, nhập xuất kho mỹ phẩm và báo cáo."
 images:
   - "/img/w051/01-trang-chu.webp"
   - "/img/w051/02-dich-vu.webp"
