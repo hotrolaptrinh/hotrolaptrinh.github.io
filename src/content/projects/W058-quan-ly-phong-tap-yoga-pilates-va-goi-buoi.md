@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w058/02-tong-quan.webp"
+video:
+  src: "/video/W058-demo-yoga-pilates-goi-buoi.mp4"
+  poster: "/video/W058-poster.webp"
+  duration: "6:25"
+  durationSeconds: 385
+  caption: "Đăng nhập, tổng quan buổi học hôm nay, lịch lớp chống trùng phòng và huấn luyện viên, học viên, đặt chỗ trừ lượt gói buổi, hủy hoàn lượt, bán gói và thanh toán, nhắc lịch, điểm danh và báo cáo doanh thu."
 images:
   - "/img/w058/02-tong-quan.webp"
   - "/img/w058/03-lich-lop.webp"
@@ -108,7 +114,7 @@ setup:
     description: "Chạy ngay bằng SQLite theo hướng dẫn kèm theo, hoặc tạo MySQL 8 bằng database.sql rồi sửa thông tin kết nối trong tệp .env."
   - title: "Chạy chương trình và đăng nhập"
     description: "Chạy php artisan migrate:fresh --seed và php artisan serve, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video demo thao tác thật 6:25", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.2 trở lên", "Composer 2", "MySQL 8 hoặc SQLite chạy ngay", "Trình duyệt web hiện đại"]
 ---
 
