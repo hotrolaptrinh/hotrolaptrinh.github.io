@@ -153,3 +153,13 @@ Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.N
 ![Sơ đồ ERD cơ sở dữ liệu quản lý nhà hàng tiệc cưới](/img/w031/preview-so-do-erd.webp)
 
 *Sơ đồ ERD: các bảng dữ liệu của hệ thống quản lý nhà hàng tiệc cưới.*
+
+## Báo cáo và slide kèm gói
+
+![Trang giao diện chương trình trong báo cáo Word](/img/w031/preview-bao-cao-trang-13.webp)
+
+*Báo cáo Word trang 13 trên 23: giao diện chương trình với hero và bốn thẻ sảnh hiện ảnh sảnh tiệc cưới thật.*
+
+![Bốn sảnh tiệc mẫu trong slide thuyết trình](/img/w031/preview-slide-bon-sanh.webp)
+
+*Slide thuyết trình trang 5 trên 14: bốn sảnh tiệc mẫu kèm sức chứa và phí thuê theo ca.*
