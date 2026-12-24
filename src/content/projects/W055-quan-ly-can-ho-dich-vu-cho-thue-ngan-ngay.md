@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w055/01-trang-chu.webp"
+video:
+  src: "/video/W055-demo-can-ho-dich-vu.mp4"
+  poster: "/video/W055-poster.webp"
+  duration: "9:41"
+  durationSeconds: 581
+  caption: "Trang chủ tìm căn hộ theo địa điểm, ngày nhận trả phòng và khách, lọc sắp xếp, chi tiết thư viện ảnh và lịch trống, đăng nhập đặt thuê chống trùng lịch, cọc tối thiểu 30%, dịch vụ kèm, yêu cầu bảo trì, đánh giá và quản trị đặt thuê, hóa đơn, báo cáo doanh thu."
 images:
   - "/img/w055/01-trang-chu.webp"
   - "/img/w055/02-danh-sach-can-ho.webp"
