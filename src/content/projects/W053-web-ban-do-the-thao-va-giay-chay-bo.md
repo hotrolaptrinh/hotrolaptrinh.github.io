@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w053/01-trang-chu.webp"
+video:
+  src: "/video/W053-demo-do-the-thao-giay-chay-bo.mp4"
+  poster: "/video/W053-poster.webp"
+  duration: "8:29"
+  durationSeconds: 509
+  caption: "Trang chủ, tìm lọc sắp xếp sản phẩm, chi tiết chọn màu size, giỏ vượt tồn bị chặn, mã khuyến mãi hết hạn và hết lượt bị từ chối, đăng nhập khách đặt hàng đổi size hủy đơn hoàn tồn, quản trị sản phẩm khuyến mãi đơn hàng và báo cáo doanh thu."
 images:
   - "/img/w053/01-trang-chu.webp"
   - "/img/w053/02-danh-muc-san-pham.webp"
