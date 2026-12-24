@@ -1,10 +1,16 @@
 ---
 title: "Code quản lý đại lý gas và giao bình tận nhà PHP MySQL, tồn bình đầy vỏ rỗng, nợ vỏ và công nợ"
-date: 2026-12-23
+date: 2026-12-24
 category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w049/08-dat-giao-cong-khai.webp"
+video:
+  src: "/video/W049-demo-quan-ly-dai-ly-gas.mp4"
+  poster: "/video/W049-poster.webp"
+  duration: "6:23"
+  durationSeconds: 383
+  caption: "Bảng giá và lọc bình 45kg, chặn đặt vượt tồn, đặt giao công khai, đăng nhập, tổng quan, phân tuyến, giao bình, ghi nợ vỏ, thêm khách, kho bình, điều chỉnh tồn, loại bình và giá, thu tiền công nợ, nhắc đổi bình và báo cáo doanh thu."
 images:
   - "/img/w049/01-dang-nhap.webp"
   - "/img/w049/02-tong-quan.webp"
@@ -102,7 +108,7 @@ setup:
     description: "Nạp database.sql vào MySQL, sao chép .env.example thành .env và cấu hình kết nối cơ sở dữ liệu."
   - title: "Chạy chương trình"
     description: "Đặt mã nguồn vào Apache hoặc Nginx, hoặc chạy máy chủ PHP tích hợp rồi mở trang đặt giao bình."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video demo thao tác thật 6:23", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.1 trở lên", "MySQL 8 hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
