@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w059/02-tong-quan.webp"
+video:
+  src: "/video/W059-demo-cong-ty-du-lich-dat-tour-doan.mp4"
+  poster: "/video/W059-poster.webp"
+  duration: "6:54"
+  durationSeconds: 414
+  caption: "Xem tour và lịch khởi hành, tìm tour Sa Pa, đăng nhập điều hành, tổng quan, lọc tour, tạo tour, mở lịch khởi hành chống trùng hướng dẫn viên, thêm trưởng đoàn, đặt đoàn với cọc tối thiểu 30%, thu phần còn lại, nguồn lực, ghi chi phí và báo cáo lợi nhuận."
 images:
   - "/img/w059/02-tong-quan.webp"
   - "/img/w059/03-tour.webp"
@@ -108,7 +114,7 @@ setup:
     description: "Chạy ngay bằng SQLite theo hướng dẫn kèm theo, hoặc tạo MySQL 8 bằng database.sql rồi sửa thông tin kết nối trong tệp cấu hình."
   - title: "Chạy chương trình và đăng nhập"
     description: "Chạy máy chủ PHP tích hợp, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video demo thao tác thật 6:54", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.2 trở lên", "MySQL 8 hoặc SQLite chạy ngay", "Trình duyệt web hiện đại"]
 ---
 
