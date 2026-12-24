@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w045/01-trang-chu.webp"
+video:
+  src: "/video/W045-demo-dong-ho-deo-tay.mp4"
+  poster: "/video/W045-poster.webp"
+  duration: "7:18"
+  durationSeconds: 438
+  caption: "Cửa hàng đồng hồ, lọc và so sánh mẫu, giỏ hàng mã khuyến mãi đặt hàng gán serial, bảo hành theo serial, đăng nhập khách đánh giá, quản trị tồn kho serial đơn hàng và báo cáo doanh thu."
 images:
   - "/img/w045/01-trang-chu.webp"
   - "/img/w045/02-loc-may-co.webp"
@@ -86,6 +92,9 @@ documents:
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy nhanh bằng PHP tích hợp với SQLite, hoặc nạp database.sql vào MySQL 8"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 7:18"
+    detail: "Cửa hàng đồng hồ, lọc và so sánh mẫu, giỏ hàng mã khuyến mãi đặt hàng gán serial, bảo hành theo serial, đăng nhập khách đánh giá, quản trị tồn kho serial đơn hàng và báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Giỏ hàng chống đặt vượt tồn ra sao?"
     a: "Số lượng thêm vào giỏ và lúc đặt hàng đều đối chiếu tồn của từng biến thể màu dây; vượt tồn bị chặn kèm thông báo số chiếc còn lại."
@@ -93,6 +102,8 @@ faq:
     a: "Không. Hệ thống kiểm tra ngày bắt đầu, ngày kết thúc, lượt dùng, đơn tối thiểu và mức giảm tối đa; mã hết hạn bị từ chối đúng lý do."
   - q: "Bảo hành theo serial hoạt động thế nào?"
     a: "Mỗi chiếc đồng hồ có số serial riêng khi đặt hàng. Khách đăng ký bảo hành theo serial, đăng ký trùng bị chặn, tra cứu được ngày hết hạn và gửi yêu cầu sửa."
+  - q: "Có video giới thiệu không?"
+    a: "Có video giới thiệu thao tác 7:18 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
@@ -102,7 +113,7 @@ setup:
     description: "Nạp database.sql vào MySQL, sao chép .env.example thành .env và cấu hình kết nối cơ sở dữ liệu."
   - title: "Chạy chương trình"
     description: "Đặt mã nguồn vào Apache hoặc Nginx, hoặc chạy máy chủ PHP tích hợp rồi mở trang cửa hàng."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 7:18", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: ["PHP 8.1 trở lên", "MySQL 8 hoặc SQLite", "Trình duyệt web hiện đại"]
 ---
 
