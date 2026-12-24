@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w052/01-trang-chu.webp"
+video:
+  src: "/video/W052-demo-trung-tam-ngoai-ngu.mp4"
+  poster: "/video/W052-poster.webp"
+  duration: "6:57"
+  durationSeconds: 417
+  caption: "Trang chủ, lọc khóa học tiếng Nhật, chi tiết IELTS, danh sách lớp còn chỗ, đăng nhập học viên, đăng ký lớp và chặn trùng lớp hoặc lớp đủ sĩ số, kiểm tra đầu vào, giáo viên điểm danh, quản trị thêm khóa học, xếp lịch chặn trùng phòng và giáo viên, thu học phí theo đợt và báo cáo doanh thu."
 images:
   - "/img/w052/01-trang-chu.webp"
   - "/img/w052/02-khoa-hoc.webp"
@@ -107,7 +113,7 @@ setup:
     description: "Tạo cơ sở dữ liệu, chạy database/schema.sql rồi database/seed.sql, thay lớp Services/DataStore.cs bằng lớp truy cập các bảng tương ứng theo README đi kèm mã nguồn."
   - title: "Đăng nhập và đổi mật khẩu"
     description: "Đăng nhập bằng tài khoản mẫu trong tệp README đi kèm mã nguồn và đổi mật khẩu trước khi dùng thật."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video quay thao tác thật 6:57", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word, slide 14 trang và 10 sơ đồ"]
 require: [".NET 8 SDK", "SQL Server khi triển khai chính thức", "Trình duyệt web hiện đại"]
 ---
 
