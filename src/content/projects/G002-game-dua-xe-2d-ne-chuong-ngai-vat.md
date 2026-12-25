@@ -1,6 +1,6 @@
 ---
 title: "Code game đua xe 2D né chướng ngại vật HTML5 Canvas JavaScript, nhặt xu nhiên liệu và điểm cao"
-date: 2026-12-24
+date: 2026-12-25
 category: "web"
 price: 69000
 sale: 0
@@ -48,9 +48,27 @@ gallery:
     caption: "Sơ đồ Use Case của người chơi đua xe"
     group: "diagram"
     label: "Sơ đồ Use Case"
+  - src: "/img/g002/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word 28 trang"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/g002/preview-slide.webp"
+    caption: "Slide thuyết trình 14 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/g002/preview-diagram.webp"
+    caption: "Bộ sơ đồ thiết kế 10 sơ đồ kèm file nguồn"
+    group: "diagram"
+    label: "Bộ sơ đồ"
+video:
+  src: "/video/G002-demo-game-dua-xe-2d.mp4"
+  poster: "/video/G002-poster.webp"
+  duration: "5:20"
+  durationSeconds: 320
+  caption: "Xem chọn ba đường đua và năm màu xe, xuất phát, chuyển làn né xe cùng chiều và rào chắn, nhặt xu và nhiên liệu, tạm dừng, đua lại, đổi đường đua và kiểm tra điểm cao còn nguyên sau khi tải lại trang của game Làn Đua Tốc Độ."
 tags: ['html5','canvas','javascript','game']
 published: true
-desc: "Source code game đua xe 2D Làn Đua Tốc Độ HTML5 Canvas và JavaScript thuần chạy ngay trên trình duyệt: ba đường đua ảnh thật, năm màu xe, đường ba làn cuộn, né xe cùng chiều và rào chắn, nhặt xu cộng điểm và nhiên liệu để đi xa, tốc độ tăng theo điểm, chơi bằng phím hoặc cảm ứng, tạm dừng chơi lại, điểm cao lưu trên máy, kèm báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code game đua xe 2D Làn Đua Tốc Độ HTML5 Canvas và JavaScript thuần chạy ngay trên trình duyệt: ba đường đua ảnh thật, năm màu xe, đường ba làn cuộn, né xe cùng chiều và rào chắn, nhặt xu cộng điểm và nhiên liệu để đi xa, tốc độ tăng theo điểm, chơi bằng phím hoặc cảm ứng, tạm dừng chơi lại, điểm cao lưu trên máy, kèm báo cáo Word 28 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật hơn 5 phút."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["game đua xe 2D", "game né chướng ngại vật", "mã nguồn game Canvas", "game HTML5 JavaScript", "game đua xe trình duyệt", "đồ án game 2D"]
@@ -67,7 +85,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo 17 trang gồm chức năng, luật chơi, dữ liệu, thiết kế và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
+    detail: "Báo cáo 28 trang gồm chức năng, luật chơi, dữ liệu, thiết kế và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -76,9 +94,12 @@ documents:
     format: "PNG"
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, dữ liệu lưu cục bộ, flowchart triển khai và vòng lặp game"
+  - label: "Video demo"
+    format: "MP4"
+    detail: "Video thao tác thật 5 phút 20 giây kèm kịch bản và phụ đề, giới thiệu chọn đường đua, đua né chướng ngại vật, nhặt xu nhiên liệu và điểm cao"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh màn chơi thật và bìa sản phẩm giá 69.000đ"
+    detail: "8 ảnh màn chơi thật và bìa sản phẩm"
 faq:
   - q: "Game chạy thế nào?"
     a: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt là chơi, không cần cài đặt thêm, không cần tài khoản và không cần máy chủ."
@@ -93,13 +114,13 @@ setup:
     description: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt, hoặc chạy máy chủ tĩnh trong thư mục source rồi mở địa chỉ local."
   - title: "Bắt đầu đua"
     description: "Chọn đường đua và màu xe, bấm Bắt đầu đua, chuyển làn né xe và rào chắn, nhặt xu và nhiên liệu để phá điểm cao."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn HTML5 Canvas JavaScript, báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói gồm mã nguồn HTML5 Canvas JavaScript, báo cáo Word 28 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật hơn 5 phút", "v1.0: bản xem trước gồm mã nguồn, báo cáo Word, slide và 10 sơ đồ"]
 require: ["Trình duyệt web hiện đại"]
 ---
 
 # Code game đua xe 2D né chướng ngại vật Làn Đua Tốc Độ
 
-Làn Đua Tốc Độ G002 là game đua xe 2D chạy ngay trên trình duyệt bằng HTML5 Canvas và JavaScript thuần. Người chơi chọn một trong ba đường đua có ảnh thật và màu xe yêu thích, rồi điều khiển xe chạy trên đường ba làn đang cuộn, né xe cùng chiều và rào chắn, nhặt xu cộng điểm và can nhiên liệu để đi xa hơn. Tốc độ tăng dần theo điểm nên càng về sau càng gay cấn, va chạm hoặc hết xăng là kết thúc lượt đua, điểm cao nhất được lưu trên máy để phá kỷ lục của chính mình. Giá HTLT: 69.000đ.
+Làn Đua Tốc Độ G002 là game đua xe 2D chạy ngay trên trình duyệt bằng HTML5 Canvas và JavaScript thuần. Người chơi chọn một trong ba đường đua có ảnh thật và màu xe yêu thích, rồi điều khiển xe chạy trên đường ba làn đang cuộn, né xe cùng chiều và rào chắn, nhặt xu cộng điểm và can nhiên liệu để đi xa hơn. Tốc độ tăng dần theo điểm nên càng về sau càng gay cấn, va chạm hoặc hết xăng là kết thúc lượt đua, điểm cao nhất được lưu trên máy để phá kỷ lục của chính mình. Giá HTLT: 69.000đ. Gói kèm video demo thao tác thật hơn 5 phút, báo cáo Word 28 trang, slide 14 trang và bộ 10 sơ đồ thiết kế.
 
 ![Chọn đường đua và màu xe](/img/g002/01.webp)
 
