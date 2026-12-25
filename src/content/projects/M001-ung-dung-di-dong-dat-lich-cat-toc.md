@@ -1,6 +1,6 @@
 ---
 title: "Code ứng dụng di động đặt lịch cắt tóc, chống trùng lịch thợ và nhắc hẹn"
-date: 2026-12-24
+date: 2026-12-25
 category: "app"
 price: 69000
 sale: 0
@@ -48,9 +48,27 @@ gallery:
     caption: "Sơ đồ Use Case của khách hàng và thợ cắt tóc"
     group: "diagram"
     label: "Sơ đồ Use Case"
+  - src: "/img/m001/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word 32 trang"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/m001/preview-slide.webp"
+    caption: "Slide thuyết trình 13 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/m001/preview-diagram.webp"
+    caption: "Bộ sơ đồ thiết kế 10 sơ đồ kèm file nguồn"
+    group: "diagram"
+    label: "Bộ sơ đồ"
+video:
+  src: "/video/M001-demo-lich-toc-dep.mp4"
+  poster: "/video/M001-poster.webp"
+  duration: "5:33"
+  durationSeconds: 333
+  caption: "Xem đăng nhập khách, trang chủ và đội ngũ thợ, bảng dịch vụ, đặt lịch với khung giờ trùng bị khóa, lịch của tôi, trang thợ theo ngày, lịch sử và đánh giá, hủy lịch mở lại khung giờ của ứng dụng Lịch Tóc Đẹp."
 tags: ['mobile','javascript','dat-lich']
 published: true
-desc: "Source code ứng dụng di động đặt lịch cắt tóc Lịch Tóc Đẹp mobile-first chạy trong trình duyệt khung điện thoại: bốn thợ và bốn dịch vụ kèm ảnh thật, chọn ngày và khung giờ chống trùng lịch thợ theo thời lượng dịch vụ, đặt và hủy lịch, lịch sử cắt, đánh giá thợ, nhắc hẹn trong ứng dụng, trang thợ xem lịch đúng ghế mình, dữ liệu lưu bền trên thiết bị, kèm báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code ứng dụng di động đặt lịch cắt tóc Lịch Tóc Đẹp mobile-first chạy trong trình duyệt khung điện thoại: bốn thợ và bốn dịch vụ kèm ảnh thật, chọn ngày và khung giờ chống trùng lịch thợ theo thời lượng dịch vụ, đặt và hủy lịch, lịch sử cắt, đánh giá thợ, nhắc hẹn trong ứng dụng, trang thợ xem lịch đúng ghế mình, dữ liệu lưu bền trên thiết bị, kèm báo cáo Word 32 trang, slide 13 trang, 10 sơ đồ và video demo thao tác thật hơn 5 phút."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["ứng dụng đặt lịch cắt tóc", "phần mềm barbershop", "đặt lịch thợ cắt tóc", "quản lý lịch hẹn tiệm tóc", "nhắc lịch cắt tóc", "đánh giá thợ cắt tóc"]
@@ -67,15 +85,18 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo 19 trang gồm chức năng, dữ liệu, quy tắc nghiệp vụ, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
+    detail: "Báo cáo 32 trang gồm chức năng, dữ liệu, quy tắc nghiệp vụ, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
-    slides: 14
+    slides: 13
     detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG"
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart triển khai và luồng chống trùng lịch"
+  - label: "Video demo"
+    format: "MP4"
+    detail: "Video thao tác thật 5 phút 33 giây kèm kịch bản và phụ đề, giới thiệu đặt lịch chống trùng, trang thợ, lịch sử đánh giá và hủy lịch"
   - label: "Ảnh giao diện"
     format: "PNG"
     detail: "8 ảnh giao diện thật khung điện thoại và bìa sản phẩm giá 69.000đ"
@@ -93,13 +114,13 @@ setup:
     description: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt, hoặc chạy máy chủ tĩnh trong thư mục source rồi mở địa chỉ local."
   - title: "Đăng nhập và đặt lịch"
     description: "Đăng nhập bằng tài khoản ghi trong README của mã nguồn, chọn thợ, dịch vụ, ngày và khung giờ còn trống rồi xác nhận đặt lịch."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn mobile-first, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói gồm mã nguồn mobile-first, báo cáo Word 32 trang, slide 13 trang, 10 sơ đồ và video demo thao tác thật hơn 5 phút", "v1.0: bản xem trước gồm mã nguồn, báo cáo Word, slide và 10 sơ đồ"]
 require: ["Trình duyệt web hiện đại"]
 ---
 
 # Code ứng dụng di động đặt lịch cắt tóc Lịch Tóc Đẹp
 
-Lịch Tóc Đẹp M001 là ứng dụng di động đặt lịch cắt tóc dành cho tiệm tóc nam và barbershop. Khách xem đội ngũ thợ và bảng dịch vụ kèm ảnh thật, chọn ngày và khung giờ còn trống của đúng thợ mình muốn rồi xác nhận đặt lịch ngay trên điện thoại. Khung giờ trùng lịch của thợ tự khóa theo thời lượng từng dịch vụ, đặt kế sát lịch cũ vẫn hợp lệ nên tiệm không lo hai khách cùng một ghế. Giá HTLT: 69.000đ.
+Lịch Tóc Đẹp M001 là ứng dụng di động đặt lịch cắt tóc dành cho tiệm tóc nam và barbershop. Khách xem đội ngũ thợ và bảng dịch vụ kèm ảnh thật, chọn ngày và khung giờ còn trống của đúng thợ mình muốn rồi xác nhận đặt lịch ngay trên điện thoại. Khung giờ trùng lịch của thợ tự khóa theo thời lượng từng dịch vụ, đặt kế sát lịch cũ vẫn hợp lệ nên tiệm không lo hai khách cùng một ghế. Giá HTLT: 69.000đ. Gói kèm video demo thao tác thật hơn 5 phút, báo cáo Word 32 trang, slide 13 trang và bộ 10 sơ đồ thiết kế.
 
 ![Trang chủ và đội ngũ thợ](/img/m001/02.webp)
 
