@@ -78,9 +78,25 @@ gallery:
     caption: "Sơ đồ kiến trúc hệ thống quản lý cho thuê thiết bị sự kiện"
     group: "diagram"
     label: "Sơ đồ kiến trúc"
+  - src: "/img/w007-v2/preview-so-do-activity.webp"
+    caption: "Sơ đồ Activity đặt thuê và xử lý đơn với ba làn người dùng, hệ thống web và tầng nghiệp vụ"
+    group: "diagram"
+    label: "Sơ đồ Activity"
+  - src: "/img/w007-v2/preview-so-do-state.webp"
+    caption: "Sơ đồ State vòng đời đơn đặt thuê và trạng thái thiết bị"
+    group: "diagram"
+    label: "Sơ đồ State"
+  - src: "/img/w007-v2/preview-so-do-sequence.webp"
+    caption: "Sơ đồ Sequence đặt thuê chống trùng lịch với nhánh alt khi không đủ số lượng"
+    group: "diagram"
+    label: "Sơ đồ Sequence"
+  - src: "/img/w007-v2/preview-so-do-class.webp"
+    caption: "Sơ đồ Class các lớp và phương thức chính của hệ thống cho thuê thiết bị sự kiện"
+    group: "diagram"
+    label: "Sơ đồ Class"
 tags: ['csharp', 'aspnet']
 published: true
-desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý cho thuê thiết bị sự kiện C# ASP.NET Core: dòng thời gian đặt lịch chống trùng, thuê lẻ và theo gói, tiền cọc, giao trả, hoàn cọc, báo cáo doanh thu, kèm báo cáo Word 23 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["cho thuê thiết bị sự kiện", "đặt lịch chống trùng", "âm thanh ánh sáng", "màn hình LED", "tiền cọc thuê thiết bị", "đồ án ASP.NET Core", "C# MVC", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
@@ -97,7 +113,7 @@ documents:
     detail: "Chạy bằng dotnet run, không cần NuGet ngoài SDK"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 26
+    pages: 23
     diagrams: 10
     detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành"
   - label: "Slide thuyết trình"
@@ -105,7 +121,7 @@ documents:
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và Mermaid"
+    format: "PNG và nguồn vẽ Python"
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
@@ -119,12 +135,12 @@ documents:
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
   - label: "Video giới thiệu thao tác"
     format: "MP4 1600x900, 7:57"
-    detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "Đăng nhập, dòng thời gian đặt lịch, tạo đơn thuê gói tiệc nhỏ kèm tiền cọc, giao đồ, thu tiền thuê, trả đồ hoàn cọc, báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên; gói bàn giao kèm kịch bản quay, không kèm file video"
 faq:
   - q: "Máy chưa cài SQL Server có chạy được không?"
     a: "Được. Chương trình chỉ cần .NET SDK 8, dữ liệu mẫu nạp sẵn trong bộ nhớ khi chạy dotnet run. Lưu ý dữ liệu mất khi khởi động lại; gói kèm schema.sql 6 bảng và hướng dẫn chuyển sang SQL Server bằng Entity Framework Core khi vận hành thật."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 23 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, giá thuê, 8 ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Chống trùng lịch hoạt động thế nào?"
@@ -140,8 +156,8 @@ setup:
     description: "Chạy `dotnet run` trong thư mục mã nguồn, sau đó mở địa chỉ máy chủ in ra trong terminal, thường là `http://localhost:5000`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp khi khởi động."
-changelog: ["v1.6: video giới thiệu thao tác thật 7:57 đủ 13 cảnh, gồm đặt vừa số còn trống và hủy đơn giải phóng lịch, một con trỏ, nhạc Carefree ghi công", "v1.5: video giới thiệu thao tác thật 7:57, một con trỏ, nhạc Carefree ghi công", "v1.4: đăng nhập ảnh sân khấu thật chia đôi, đủ 10 sơ đồ, xem trước Word từ trang nội dung", "v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 26 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 7:57 và siết tìm kiếm theo cụm đề tài"]
-require: [".NET SDK 8", "Trình duyệt web hiện đại", "Python 3 nếu chạy script kiểm thử"]
+changelog: ["v1.7: chuẩn hóa đủ 10 sơ đồ trắng đen kèm nguồn vẽ Python, đồng bộ báo cáo Word 23 trang và sửa số liệu gói bàn giao", "v1.6: video giới thiệu thao tác thật 7:57 đủ 13 cảnh, gồm đặt vừa số còn trống và hủy đơn giải phóng lịch, một con trỏ, nhạc Carefree ghi công", "v1.5: video giới thiệu thao tác thật 7:57, một con trỏ, nhạc Carefree ghi công", "v1.4: đăng nhập ảnh sân khấu thật chia đôi, đủ 10 sơ đồ, xem trước Word từ trang nội dung", "v1.3: cập nhật giao diện, chụp lại 4 ảnh giao diện (gồm bản điện thoại)", "v1.1: hoàn thiện gói đồ án gồm báo cáo Word 23 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện, xem trước Word, slide, sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 7:57 và siết tìm kiếm theo cụm đề tài"]
+require: [".NET SDK 8", "Trình duyệt web hiện đại"]
 ---
 
 # Source code quản lý cho thuê thiết bị sự kiện ASP.NET Core kèm báo cáo Word
@@ -198,20 +214,20 @@ Dữ liệu mẫu gồm 12 loại thiết bị với 102 đơn vị, 3 gói thu�
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity đặt thuê, Activity vòng đời đơn, kiến trúc hệ thống và Sequence đặt trả. Hai sơ đồ quan trọng nhất xem trước trong thư viện ảnh phía trên; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG trắng đen kèm nguồn vẽ Python: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart chống trùng lịch và triển khai. Sáu sơ đồ chuẩn cùng sơ đồ ngữ cảnh, kiến trúc xem trước trong thư viện ảnh phía trên; toàn bộ sơ đồ nằm trong gói và trong báo cáo Word.
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 6,7 MB gồm:
+Gói zip khoảng 8,0 MB gồm:
 
 - Mã nguồn ASP.NET Core MVC đầy đủ: `Program.cs`, `Controllers/`, `Models/`, `Services/`, `Views/`, `database/`.
 - `README.md`: hướng dẫn cài đặt và chạy chương trình.
-- `kiem-thu/test_app.py` và `run-tests.sh`: script kiểm thử tự động tự build, chạy và đếm kịch bản.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, giới hạn, phụ lục vận hành và API.
+- Kết quả kiểm chứng và ghi chú chạy thật trong thư mục `kiem-thu/`; gói không kèm script kiểm thử.
+- **Báo cáo Word .docx 23 trang:** bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, giới hạn, phụ lục vận hành và API.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid** và **4 ảnh giao diện** PNG, WebP.
+- **10 sơ đồ PNG kèm nguồn vẽ Python** và **8 ảnh giao diện** PNG 1600x900.
 
-Có video giới thiệu thao tác 7:57 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 4 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
+Có video giới thiệu thao tác 7:57 ở tab Video giới thiệu phía trên; gói bàn giao kèm kịch bản quay, không kèm file video. Trang này còn có ảnh giao diện, xem trước một phần báo cáo Word, slide và sơ đồ. Ảnh đăng nhập trong gói để hai ô trống, không hiện tài khoản mẫu.
 
 ## Phù hợp với môn học và loại đồ án nào
 
