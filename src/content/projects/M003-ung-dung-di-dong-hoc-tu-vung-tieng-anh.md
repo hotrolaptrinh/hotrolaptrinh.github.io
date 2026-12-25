@@ -1,6 +1,6 @@
 ---
 title: "Code ứng dụng di động học từ vựng tiếng Anh, thẻ lật và ôn từ sai"
-date: 2026-12-24
+date: 2026-12-25
 category: "app"
 price: 69000
 sale: 0
@@ -48,6 +48,24 @@ gallery:
     caption: "Sơ đồ Use Case của người học từ vựng"
     group: "diagram"
     label: "Sơ đồ Use Case"
+  - src: "/img/m003/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word 27 trang"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/m003/preview-slide.webp"
+    caption: "Slide thuyết trình 14 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/m003/preview-diagram.webp"
+    caption: "Bộ sơ đồ thiết kế 10 sơ đồ kèm file nguồn"
+    group: "diagram"
+    label: "Bộ sơ đồ"
+video:
+  src: "/video/M003-demo-hoc-tu-vung-tieng-anh.mp4"
+  poster: "/video/M003-poster.webp"
+  duration: "5:03"
+  durationSeconds: 303
+  caption: "Xem đăng nhập, trang chủ bốn chủ đề, tìm kiếm không dấu, thẻ lật học từ, nghe phát âm, trắc nghiệm cộng điểm XP, ôn từ sai và tiến độ chuỗi ngày học của ứng dụng Từ Vựng Mỗi Ngày."
 tags: ['mobile','javascript','hoc-tu-vung']
 published: true
 desc: "Source code ứng dụng di động học từ vựng tiếng Anh Từ Vựng Mỗi Ngày mobile-first chạy trong trình duyệt khung điện thoại: bốn chủ đề 32 từ kèm ảnh thật, phiên âm IPA, nghĩa và ví dụ song ngữ, thẻ lật đánh dấu nhớ hoặc chưa nhớ, nghe phát âm bằng giọng máy của trình duyệt, trắc nghiệm bốn lựa chọn cộng điểm XP, hàng ôn từ sai, tiến độ và chuỗi ngày học, tìm kiếm không dấu, dữ liệu lưu bền trên thiết bị, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
@@ -67,6 +85,7 @@ documents:
     detail: "Logic nghiệp vụ tách riêng dùng chung cho giao diện và kiểm thử, dữ liệu học lưu bền trên thiết bị, kèm lược đồ dữ liệu tương đương"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 27
     diagrams: 10
     detail: "Báo cáo gồm chức năng, dữ liệu, quy tắc nghiệp vụ, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
   - label: "Slide thuyết trình"
@@ -79,7 +98,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart triển khai và vòng lặp ôn từ sai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật khung điện thoại và bìa sản phẩm giá 69.000đ"
+    detail: "8 ảnh giao diện thật khung điện thoại và bìa sản phẩm"
 faq:
   - q: "Ứng dụng chạy thế nào?"
     a: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt, hoặc chạy máy chủ tĩnh rồi mở địa chỉ local. Không cần cài đặt thư viện."
@@ -94,7 +113,7 @@ setup:
     description: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt, hoặc chạy máy chủ tĩnh trong thư mục source rồi mở địa chỉ local."
   - title: "Đăng nhập và học từ"
     description: "Đăng nhập bằng tài khoản ghi trong README của mã nguồn, chọn chủ đề, học thẻ lật, làm trắc nghiệm và ôn lại các từ sai."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn mobile-first, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: bổ sung video demo thao tác thật 5 phút 3 giây kèm thuyết minh tiếng Việt và phụ đề", "v1.0: hoàn thiện gói gồm mã nguồn mobile-first, báo cáo Word 27 trang, slide 14 trang và 10 sơ đồ"]
 require: ["Trình duyệt web hiện đại"]
 ---
 
