@@ -5,6 +5,12 @@ category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/a001/02.webp"
+video:
+  src: "/video/A001-demo-chatbot-tu-van-ban-hang-cho-shop.mp4"
+  poster: "/video/A001-poster.webp"
+  duration: "5:07"
+  durationSeconds: 307
+  caption: "Xem khách hỏi giá, tồn kho từng size, phí giao hàng và gợi ý theo ngân sách, trợ lý trả lời kèm thẻ sản phẩm có ảnh thật, rồi chuyển hội thoại cho nhân viên tiếp quản trong trang quản trị."
 images:
   - "/img/a001/01.webp"
   - "/img/a001/02.webp"
@@ -48,9 +54,21 @@ gallery:
     caption: "Sơ đồ Use Case của khách hàng, nhân viên và quản trị shop"
     group: "diagram"
     label: "Sơ đồ Use Case"
+  - src: "/img/a001/preview-class.webp"
+    caption: "Sơ đồ Class các thành phần xử lý hội thoại, sản phẩm và kịch bản"
+    group: "diagram"
+    label: "Sơ đồ Class"
+  - src: "/img/a001/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word chatbot tư vấn bán hàng cho shop"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/a001/preview-slide.webp"
+    caption: "Slide thuyết trình chatbot tư vấn bán hàng cho shop"
+    group: "slide"
+    label: "Slide thuyết trình"
 tags: ['php','sqlite','chatbot','ban-hang']
 published: true
-desc: "Source code chatbot tư vấn bán hàng cho shop thời trang và phụ kiện bằng PHP thuần: khung chat cạnh lưới sản phẩm ảnh thật, trả lời giá, tồn kho từng size, phí giao hàng theo dữ liệu thật trong cơ sở dữ liệu, gợi ý sản phẩm theo ngân sách, nhớ ngữ cảnh câu hỏi nối tiếp, chuyển hội thoại cho nhân viên tiếp quản, quản trị kịch bản, sản phẩm và cài đặt, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code chatbot tư vấn bán hàng cho shop thời trang và phụ kiện bằng PHP thuần: khung chat cạnh lưới sản phẩm ảnh thật, trả lời giá, tồn kho từng size, phí giao hàng theo dữ liệu thật trong cơ sở dữ liệu, gợi ý sản phẩm theo ngân sách, nhớ ngữ cảnh câu hỏi nối tiếp, chuyển hội thoại cho nhân viên tiếp quản, quản trị kịch bản, sản phẩm và cài đặt, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["chatbot tư vấn bán hàng cho shop", "mã nguồn web chat bán hàng PHP", "chatbot trả lời giá và tồn kho", "phần mềm tư vấn size cho shop thời trang", "khung chat chuyển nhân viên tư vấn", "quản trị kịch bản câu hỏi thường gặp"]
@@ -67,7 +85,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo đầy đủ gồm chức năng, dữ liệu, quy tắc trả lời, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích, kèm bản xem trước PDF"
+    detail: "Báo cáo 26 trang gồm chức năng, dữ liệu, quy tắc trả lời, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích, kèm bản xem trước PDF"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -78,7 +96,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart triển khai và luồng trả lời chính"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm"
+    detail: "8 ảnh giao diện thật, bìa sản phẩm, ảnh xem trước Word và slide"
 faq:
   - q: "Chatbot có cần dịch vụ AI trả phí không?"
     a: "Không. Logic nhận diện tiếng Việt có dấu và không dấu nằm hoàn toàn trong source, trả lời dựa trên dữ liệu sản phẩm, tồn kho và kịch bản của shop, không phụ thuộc dịch vụ bên ngoài."
@@ -93,13 +111,13 @@ setup:
     description: "Chạy máy chủ PHP tích hợp trong thư mục mã nguồn theo README, cơ sở dữ liệu SQLite tự tạo ở lần chạy đầu."
   - title: "Đăng nhập quản trị"
     description: "Đăng nhập bằng tài khoản ghi trong README của mã nguồn để sửa kịch bản, giá bán, tồn kho và cài đặt giao hàng."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn PHP, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói gồm mã nguồn PHP, báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật", "v1.0: bản xem trước đầu tiên"]
 require: ["PHP 8.3"]
 ---
 
 # Code chatbot tư vấn bán hàng cho shop
 
-Chatbot tư vấn bán hàng cho shop là mã nguồn web chat cho shop thời trang và phụ kiện, chạy ngay trên website của shop. Khách mở khung chat, hỏi giá, hỏi size còn hàng, hỏi phí giao hàng hoặc bấm nút chọn nhanh, trợ lý trả lời tức thì dựa trên dữ liệu sản phẩm và tồn kho thật trong cơ sở dữ liệu, kèm thẻ sản phẩm có ảnh, giá và tình trạng từng size. Khi khách muốn gặp người thật, hội thoại được chuyển cho nhân viên tiếp quản ngay trong trang quản trị. Giá HTLT: 69.000đ.
+Chatbot tư vấn bán hàng cho shop là mã nguồn web chat cho shop thời trang và phụ kiện, chạy ngay trên website của shop. Khách mở khung chat, hỏi giá, hỏi size còn hàng, hỏi phí giao hàng hoặc bấm nút chọn nhanh, trợ lý trả lời tức thì dựa trên dữ liệu sản phẩm và tồn kho thật trong cơ sở dữ liệu, kèm thẻ sản phẩm có ảnh, giá và tình trạng từng size. Khi khách muốn gặp người thật, hội thoại được chuyển cho nhân viên tiếp quản ngay trong trang quản trị.
 
 ![Hỏi giá kèm thẻ sản phẩm](/img/a001/02.webp)
 
