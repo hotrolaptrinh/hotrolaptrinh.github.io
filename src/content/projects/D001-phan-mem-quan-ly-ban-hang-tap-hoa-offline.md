@@ -1,6 +1,6 @@
 ---
 title: "Code phần mềm quản lý bán hàng tạp hóa offline C# WinForms SQL Server, POS quét mã vạch và khách nợ"
-date: 2026-12-24
+date: 2026-12-25
 category: "app"
 price: 69000
 sale: 0
@@ -48,9 +48,21 @@ gallery:
     caption: "Sơ đồ Use Case của chủ tiệm và thu ngân"
     group: "diagram"
     label: "Sơ đồ Use Case"
+  - src: "/img/d001/preview-class.webp"
+    caption: "Sơ đồ Class các lớp dữ liệu và dịch vụ của phần mềm bán hàng tạp hóa"
+    group: "diagram"
+    label: "Sơ đồ Class"
+  - src: "/img/d001/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word bán hàng tạp hóa"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/d001/preview-slide.webp"
+    caption: "Slide thuyết trình bán hàng tạp hóa"
+    group: "slide"
+    label: "Slide thuyết trình"
 tags: ['csharp','winforms','sql-server']
 published: true
-desc: "Source code đồ án phần mềm quản lý bán hàng tạp hóa offline C# WinForms và SQL Server: màn hình POS lưới hàng có ảnh thật, quét mã vạch, khuyến mãi, tính tiền thối, chặn bán vượt tồn, cảnh báo sắp hết, nhập hàng nhà cung cấp, hóa đơn in, khách nợ theo hạn mức, báo cáo doanh thu, phân quyền chủ tiệm và thu ngân, kèm báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án phần mềm quản lý bán hàng tạp hóa offline C# WinForms và SQL Server: màn hình POS lưới hàng có ảnh thật, quét mã vạch, khuyến mãi, tính tiền thối, chặn bán vượt tồn, cảnh báo sắp hết, nhập hàng nhà cung cấp, hóa đơn in, khách nợ theo hạn mức, báo cáo doanh thu, phân quyền chủ tiệm và thu ngân, kèm báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["phần mềm quản lý bán hàng tạp hóa", "phần mềm POS tạp hóa offline", "code C# WinForms quản lý bán hàng", "phần mềm bán hàng quét mã vạch", "quản lý tồn kho cửa hàng tạp hóa", "phần mềm khách nợ tạp hóa"]
@@ -67,7 +79,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo 17 trang gồm chức năng, quy tắc nghiệp vụ, thiết kế, cơ sở dữ liệu và kiểm chứng"
+    detail: "Báo cáo 25 trang gồm chức năng, quy tắc nghiệp vụ, thiết kế, cơ sở dữ liệu và kiểm chứng"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -78,7 +90,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD và flowchart"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh cửa sổ ứng dụng và bìa sản phẩm giá 69.000đ"
+    detail: "8 ảnh cửa sổ ứng dụng, bìa sản phẩm, ảnh xem trước Word và slide"
   - label: "Cơ sở dữ liệu"
     format: "SQL Server"
     detail: "Mười bảng hàng hóa, nhóm hàng, nhà cung cấp, khách hàng, hóa đơn, phiếu nhập, thanh toán nợ và người dùng"
@@ -96,7 +108,7 @@ setup:
     description: "Sửa chuỗi kết nối trong tệp cấu hình của chương trình cho đúng máy chủ SQL Server."
   - title: "Chạy chương trình và đăng nhập"
     description: "Mở chương trình, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn C# WinForms, báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói đồ án gồm mã nguồn C# WinForms, báo cáo Word 25 trang, slide 14 trang, bộ sơ đồ và video demo", "v1.0: bản xem trước đầu tiên"]
 require: ["Windows", ".NET 8", "SQL Server"]
 ---
 

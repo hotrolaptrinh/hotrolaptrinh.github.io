@@ -1,6 +1,6 @@
 ---
 title: "Code phần mềm chấm công và tính lương nhân viên C# WinForms SQL Server, lịch tháng và phiếu lương"
-date: 2026-12-24
+date: 2026-12-25
 category: "app"
 price: 69000
 sale: 0
@@ -83,7 +83,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD và flowchart"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh cửa sổ ứng dụng, bìa sản phẩm giá 69.000đ, ảnh xem trước Word và slide"
+    detail: "8 ảnh cửa sổ ứng dụng, bìa sản phẩm, ảnh xem trước Word và slide"
   - label: "Cơ sở dữ liệu"
     format: "SQL Server"
     detail: "Bảy bảng phòng ban, nhân viên, ca làm, chấm công, đơn nghỉ phép, bảng lương và người dùng"
@@ -101,7 +101,7 @@ setup:
     description: "Sửa chuỗi kết nối trong mã nguồn cho đúng máy chủ SQL Server theo hướng dẫn cài đặt kèm theo."
   - title: "Chạy chương trình và đăng nhập"
     description: "Mở chương trình, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn C# WinForms, báo cáo Word 27 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói đồ án gồm mã nguồn C# WinForms, báo cáo Word 27 trang, slide 14 trang, bộ sơ đồ và video demo", "v1.0: bản xem trước đầu tiên"]
 require: ["Windows", ".NET 8", "SQL Server"]
 ---
 

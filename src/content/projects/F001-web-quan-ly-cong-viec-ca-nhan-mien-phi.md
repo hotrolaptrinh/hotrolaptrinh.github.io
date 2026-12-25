@@ -1,6 +1,6 @@
 ---
 title: "Code web quản lý công việc cá nhân miễn phí PHP MySQL, bảng việc kéo thả và nhắc việc quá hạn"
-date: 2026-12-24
+date: 2026-12-25
 category: "web"
 price: 0
 sale: 0
@@ -48,9 +48,17 @@ gallery:
     caption: "Sơ đồ Class tách riêng các mô-đun của chương trình"
     group: "diagram"
     label: "Sơ đồ Class"
+  - src: "/img/f001/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word quản lý công việc cá nhân"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/f001/preview-slide.webp"
+    caption: "Slide thuyết trình quản lý công việc cá nhân"
+    group: "slide"
+    label: "Slide thuyết trình"
 tags: ['php','mysql','mien-phi']
 published: true
-desc: "Source code web quản lý công việc cá nhân miễn phí 0đ bằng PHP và MySQL: bảng việc ba cột kéo thả lưu trên máy chủ, hạn chót kèm cảnh báo quá hạn và sắp đến hạn, nhãn màu, ghi chú, mức ưu tiên, tìm kiếm và lọc, thống kê tuần, đăng nhập riêng tách dữ liệu từng tài khoản, kèm báo cáo Word 12 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code web quản lý công việc cá nhân miễn phí 0đ bằng PHP và MySQL: bảng việc ba cột kéo thả lưu trên máy chủ, hạn chót kèm cảnh báo quá hạn và sắp đến hạn, nhãn màu, ghi chú, mức ưu tiên, tìm kiếm và lọc, thống kê tuần, đăng nhập riêng tách dữ liệu từng tài khoản, kèm báo cáo Word 31 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["quản lý công việc cá nhân miễn phí", "web quản lý công việc php mysql", "bảng việc kéo thả", "nhắc việc quá hạn", "phần mềm quản lý việc 0đ", "thống kê công việc theo tuần"]
@@ -68,7 +76,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo 12 trang gồm chức năng, thiết kế, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Báo cáo 31 trang gồm chức năng, thiết kế, cơ sở dữ liệu, cài đặt và kiểm chứng"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -97,7 +105,7 @@ setup:
     description: "Chạy máy chủ PHP tích hợp, lần đầu chương trình tự tạo cơ sở dữ liệu và dữ liệu ban đầu, hoặc nối MySQL 8 theo hướng dẫn kèm theo."
   - title: "Đăng nhập"
     description: "Đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn PHP, báo cáo Word 12 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói gồm mã nguồn PHP, báo cáo Word 31 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật", "v1.0: bản xem trước đầu tiên"]
 require: ["PHP 8.3", "MySQL 8 hoặc SQLite chạy ngay", "Trình duyệt web hiện đại"]
 ---
 
