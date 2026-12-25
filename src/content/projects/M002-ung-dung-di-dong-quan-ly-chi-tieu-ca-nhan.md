@@ -5,6 +5,12 @@ category: "app"
 price: 69000
 sale: 0
 thumbnail: "/img/m002/01.webp"
+video:
+  src: "/video/M002-demo-ung-dung-quan-ly-chi-tieu-ca-nhan.mp4"
+  poster: "/video/M002-poster.webp"
+  duration: "5:10"
+  durationSeconds: 310
+  caption: "Xem ghi thu chi và chuyển ví, ngân sách tháng cảnh báo vượt hạn mức, biểu đồ chi tiêu, giao dịch định kỳ và mục tiêu tiết kiệm kèm ảnh thật trên ứng dụng khung điện thoại."
 images:
   - "/img/m002/01.webp"
   - "/img/m002/02.webp"
@@ -48,9 +54,21 @@ gallery:
     caption: "Sơ đồ Use Case quản lý thu chi, ngân sách và mục tiêu"
     group: "diagram"
     label: "Sơ đồ Use Case"
+  - src: "/img/m002/preview-class.webp"
+    caption: "Sơ đồ Class các thành phần giao diện, logic tính toán và dữ liệu khởi tạo"
+    group: "diagram"
+    label: "Sơ đồ Class"
+  - src: "/img/m002/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word ứng dụng quản lý chi tiêu cá nhân"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/m002/preview-slide.webp"
+    caption: "Slide thuyết trình ứng dụng quản lý chi tiêu cá nhân"
+    group: "slide"
+    label: "Slide thuyết trình"
 tags: ['mobile','javascript','chi-tieu']
 published: true
-desc: "Source code ứng dụng di động quản lý chi tiêu cá nhân dạng PWA mobile-first chạy trong trình duyệt khung điện thoại: tổng quan số dư ba ví tiền mặt, ngân hàng và ví điện tử, ghi thu chi và chuyển ví theo danh mục biểu tượng màu, ngân sách tháng cảnh báo vượt hạn mức, biểu đồ chi tiêu, giao dịch định kỳ tự ghi khi đến hạn, mục tiêu tiết kiệm kèm ảnh thật, tìm kiếm không dấu, dữ liệu lưu bền trên máy, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code ứng dụng di động quản lý chi tiêu cá nhân dạng PWA mobile-first chạy trong trình duyệt khung điện thoại: tổng quan số dư ba ví tiền mặt, ngân hàng và ví điện tử, ghi thu chi và chuyển ví theo danh mục biểu tượng màu, ngân sách tháng cảnh báo vượt hạn mức, biểu đồ chi tiêu, giao dịch định kỳ tự ghi khi đến hạn, mục tiêu tiết kiệm kèm ảnh thật, tìm kiếm không dấu, dữ liệu lưu bền trên máy, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["ứng dụng quản lý chi tiêu", "sổ thu chi cá nhân", "quản lý ngân sách tháng", "mục tiêu tiết kiệm", "PWA quản lý tiền", "code ứng dụng di động"]
@@ -67,7 +85,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo đầy đủ gồm chức năng, dữ liệu, quy tắc nghiệp vụ, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích, kèm bản xem trước PDF"
+    detail: "Báo cáo 26 trang gồm chức năng, dữ liệu, quy tắc nghiệp vụ, cài đặt và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích, kèm bản xem trước PDF"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -78,7 +96,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, dữ liệu lưu trên máy, triển khai và luồng chính"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật khung điện thoại và bìa sản phẩm"
+    detail: "8 ảnh giao diện thật khung điện thoại, bìa sản phẩm, ảnh xem trước Word và slide"
 faq:
   - q: "Ứng dụng chạy thế nào?"
     a: "Chạy máy chủ tĩnh trong thư mục mã nguồn rồi mở địa chỉ local bằng trình duyệt, hoặc mở trực tiếp tệp index.html. Không cần cài đặt thư viện và không cần đăng nhập."
@@ -93,13 +111,13 @@ setup:
     description: "Chạy máy chủ tĩnh trong thư mục mã nguồn theo README rồi mở địa chỉ local bằng trình duyệt khổ điện thoại."
   - title: "Ghi thu chi"
     description: "Xem tổng quan số dư các ví, bấm nút thêm để ghi khoản thu, khoản chi hoặc chuyển tiền giữa các ví."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn PWA, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói gồm mã nguồn PWA, báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và video demo thao tác thật", "v1.0: bản xem trước đầu tiên"]
 require: ["Trình duyệt web hiện đại"]
 ---
 
 # Code ứng dụng di động quản lý chi tiêu cá nhân
 
-Ứng dụng quản lý chi tiêu cá nhân là sổ thu chi dạng PWA chạy thật trên điện thoại và máy tính. Người dùng ghi thu chi theo danh mục biểu tượng màu, quản lý ví tiền mặt, ngân hàng và ví điện tử, đặt ngân sách tháng có cảnh báo vượt hạn mức, xem biểu đồ chi tiêu, giao dịch định kỳ tự ghi khi đến hạn và mục tiêu tiết kiệm có tiến độ kèm ảnh thật. Dữ liệu lưu bền trên máy, không cần đăng nhập. Giá HTLT: 69.000đ.
+Ứng dụng quản lý chi tiêu cá nhân là sổ thu chi dạng PWA chạy thật trên điện thoại và máy tính. Người dùng ghi thu chi theo danh mục biểu tượng màu, quản lý ví tiền mặt, ngân hàng và ví điện tử, đặt ngân sách tháng có cảnh báo vượt hạn mức, xem biểu đồ chi tiêu, giao dịch định kỳ tự ghi khi đến hạn và mục tiêu tiết kiệm có tiến độ kèm ảnh thật. Dữ liệu lưu bền trên máy, không cần đăng nhập.
 
 ![Tổng quan số dư và cảnh báo ngân sách](/img/m002/01.webp)
 
