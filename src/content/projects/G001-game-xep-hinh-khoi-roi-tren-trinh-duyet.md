@@ -1,6 +1,6 @@
 ---
 title: "Code game xếp hình khối rơi trên trình duyệt HTML5 Canvas JavaScript, giữ khối, combo và bảng điểm cao"
-date: 2026-12-24
+date: 2026-12-25
 category: "web"
 price: 69000
 sale: 0
@@ -48,9 +48,17 @@ gallery:
     caption: "Sơ đồ Class tách riêng các mô-đun của game"
     group: "diagram"
     label: "Sơ đồ Class"
+  - src: "/img/g001/preview-word.webp"
+    caption: "Trang nội dung báo cáo Word game xếp hình khối rơi"
+    group: "word"
+    label: "Báo cáo Word"
+  - src: "/img/g001/preview-slide.webp"
+    caption: "Slide thuyết trình game xếp hình khối rơi"
+    group: "slide"
+    label: "Slide thuyết trình"
 tags: ['html5-canvas','javascript','game']
 published: true
-desc: "Source code game xếp hình khối rơi trên trình duyệt bằng HTML5 Canvas và JavaScript thuần: bảy loại khối màu phát theo túi bảy khối, xoay có đẩy tường, bóng khối, thả nhanh, giữ khối, hàng đợi bốn khối tiếp theo, combo và cấp độ tăng tốc độ rơi, bảng điểm cao lưu trên máy, chơi bằng bàn phím và nút cảm ứng, kèm báo cáo Word 23 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code game xếp hình khối rơi trên trình duyệt bằng HTML5 Canvas và JavaScript thuần: bảy loại khối màu phát theo túi bảy khối, xoay có đẩy tường, bóng khối, thả nhanh, giữ khối, hàng đợi bốn khối tiếp theo, combo và cấp độ tăng tốc độ rơi, bảng điểm cao lưu trên máy, chơi bằng bàn phím và nút cảm ứng, kèm báo cáo Word 29 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["game xếp hình khối rơi", "mã nguồn game HTML5 Canvas", "game JavaScript trên trình duyệt", "game arcade xếp hình", "code game giữ khối combo", "bảng điểm cao localStorage"]
@@ -68,7 +76,7 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo 23 trang nhúng đủ 10 sơ đồ có chú thích, kèm bản xem trước PDF"
+    detail: "Báo cáo 29 trang nhúng đủ 10 sơ đồ có chú thích, kèm bản xem trước PDF"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -79,7 +87,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, dữ liệu trạng thái và flowchart"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh màn chơi thật và bìa sản phẩm G001 giá 69.000đ"
+    detail: "8 ảnh màn chơi thật, bìa sản phẩm, ảnh xem trước Word và slide"
 faq:
   - q: "Game có cần cài đặt thêm gì không?"
     a: "Không. Mở file index.html bằng trình duyệt là chơi, hoặc chạy máy chủ tĩnh theo hướng dẫn kèm theo."
@@ -94,7 +102,7 @@ setup:
     description: "Mở 01-source/index.html bằng trình duyệt, hoặc chạy máy chủ tĩnh python3 -m http.server 8000 trong thư mục source."
   - title: "Bắt đầu chơi"
     description: "Nhập tên, bấm Bắt đầu chơi, điều khiển bằng bàn phím hoặc nút cảm ứng trên điện thoại."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn HTML5 Canvas JavaScript, báo cáo Word 23 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.1: hoàn thiện gói gồm mã nguồn HTML5 Canvas JavaScript, báo cáo Word 29 trang, slide 14 trang, 10 sơ đồ trắng đen và video demo", "v1.0: bản xem trước đầu tiên"]
 require: ["Trình duyệt web hiện đại", "Node.js nếu muốn chạy kịch bản kiểm chứng lõi game"]
 ---
 
