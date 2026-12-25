@@ -1,0 +1,227 @@
+1
+00:00:00,000 --> 00:00:01,112
+Xin chào các bạn.
+
+2
+00:00:01,112 --> 00:00:07,257
+Đây là ẢnhGọn Pro, công cụ nén, đổi kích thước và đóng dấu ảnh hàng loạt dành cho shop online.
+
+3
+00:00:07,257 --> 00:00:15,169
+Toàn bộ lõi xử lý ảnh viết bằng Go và chạy ngay trên máy của shop, nên ảnh sản phẩm không phải gửi lên dịch vụ bên ngoài.
+
+4
+00:00:15,169 --> 00:00:21,119
+Màn hình đăng nhập chia đôi, một bên là ảnh sản phẩm thật, một bên là biểu mẫu hai ô trống.
+
+5
+00:00:21,119 --> 00:00:25,434
+Tôi bấm đăng nhập khi chưa nhập để bạn thấy thông báo lỗi rõ ràng.
+
+6
+00:00:25,434 --> 00:00:31,776
+Sau đó tôi nhập tài khoản quản trị, ô mật khẩu chỉ hiện dấu chấm, rồi đăng nhập vào chương trình.
+
+7
+00:00:32,176 --> 00:00:39,936
+Sau khi đăng nhập, trang tổng quan cho thấy số đợt xử lý, tổng số ảnh, dung lượng trước và sau khi nén cùng phần trăm tiết kiệm.
+
+8
+00:00:39,936 --> 00:00:43,998
+Biểu đồ bên dưới so sánh dung lượng tiết kiệm của từng đợt gần đây.
+
+9
+00:00:43,998 --> 00:00:48,909
+Phần đợt xử lý gần nhất ghi rõ tên đợt, chuẩn kích thước và hiệu quả của mỗi đợt.
+
+10
+00:00:48,909 --> 00:00:56,608
+Nhờ vậy chủ shop nhìn nhanh được ảnh đã nhẹ đi bao nhiêu sau mỗi lần chuẩn hóa, thay vì phải mở từng file để kiểm tra thủ công.
+
+11
+00:00:57,008 --> 00:00:58,872
+Bây giờ tôi sang mục ảnh mẫu.
+
+12
+00:00:58,872 --> 00:01:06,521
+Chương trình kèm sẵn mười một ảnh sản phẩm thật, có ghi nguồn trong mã nguồn để bạn thử ngay mà không cần chuẩn bị ảnh.
+
+13
+00:01:06,521 --> 00:01:10,827
+Tôi chọn vài ảnh trong lưới này, ảnh được chọn sẽ có viền đánh dấu.
+
+14
+00:01:10,827 --> 00:01:13,462
+Sau đó tôi bấm đưa ảnh đã chọn vào xử lý.
+
+15
+00:01:13,462 --> 00:01:21,368
+Ngoài ảnh mẫu, bạn cũng có thể kéo thả ảnh từ máy vào, hoặc bấm chọn nhiều ảnh cùng lúc, tối đa hai mươi ảnh trong một đợt.
+
+16
+00:01:21,768 --> 00:01:26,602
+Ở trang xử lý ảnh, hàng đợi hiển thị ảnh thu nhỏ, tên file và dung lượng gốc.
+
+17
+00:01:26,602 --> 00:01:29,175
+Tôi đặt tên đợt là ảnh sản phẩm tuần này.
+
+18
+00:01:29,175 --> 00:01:37,901
+Kích thước đích tôi chọn một nghìn không trăm tám mươi nhân một nghìn không trăm tám mươi, chuẩn vuông phổ biến của sàn thương mại điện tử.
+
+19
+00:01:37,901 --> 00:01:41,604
+Cách vừa khung lấp đầy sẽ cắt giữa ảnh, không làm méo hình.
+
+20
+00:01:41,604 --> 00:01:50,832
+Tôi giữ chất lượng JPG ở mức tám mươi hai, đặt mẫu đổi tên theo số thứ tự có đệm số không, nhập chữ đóng dấu tên shop và chọn vị trí góc dưới phải.
+
+21
+00:01:51,232 --> 00:01:52,824
+Tôi bấm xử lý hàng loạt.
+
+22
+00:01:52,824 --> 00:01:59,393
+Lõi Go đọc từng ảnh, đưa về đúng khung đích, đóng dấu tên shop rồi nén lại theo chất lượng đã chọn.
+
+23
+00:01:59,393 --> 00:02:07,820
+Kết quả hiện ngay bên dưới: mỗi ảnh có hình trước và sau, kích thước mới, dung lượng gốc, dung lượng sau nén và phần trăm giảm.
+
+24
+00:02:07,820 --> 00:02:12,465
+Tên file đã đổi theo mẫu thống nhất, rất tiện khi đăng nhiều sản phẩm.
+
+25
+00:02:12,465 --> 00:02:19,432
+Tôi cuộn xuống xem thêm các ảnh còn lại, rồi bấm tải ZIP để nhận toàn bộ kết quả trong một file duy nhất.
+
+26
+00:02:19,832 --> 00:02:27,443
+Để thấy chương trình linh hoạt hơn, tôi xử lý thêm một đợt với chuẩn bìa bài đăng một nghìn hai trăm nhân sáu trăm hai mươi tám.
+
+27
+00:02:27,443 --> 00:02:33,627
+Lần này tôi chọn cách vừa khung giữ trọn ảnh trên nền trắng, đổi vị trí đóng dấu và chỉnh độ rõ của dấu.
+
+28
+00:02:33,627 --> 00:02:40,167
+Bạn cũng có thể xuất PNG khi cần nét hơn, hoặc nhập kích thước tùy chỉnh theo yêu cầu riêng của từng kênh bán.
+
+29
+00:02:40,167 --> 00:02:46,232
+Sau khi bấm xử lý, kết quả đợt mới hiện ra với đúng khung bìa ngang và dấu tên shop ở vị trí vừa chọn.
+
+30
+00:02:46,632 --> 00:02:49,884
+Mục lịch sử lưu lại mọi đợt đã xử lý trên máy này.
+
+31
+00:02:49,884 --> 00:02:55,804
+Mỗi dòng ghi thời gian, tên đợt, chuẩn kích thước, số ảnh, dung lượng trước và sau khi nén.
+
+32
+00:02:55,804 --> 00:03:02,439
+Khi cần đối chiếu lại một đợt cũ, chủ shop không phải tìm trong thư mục tải xuống mà xem ngay tại đây.
+
+33
+00:03:02,439 --> 00:03:09,984
+Nếu một file trong đợt bị lỗi, chương trình báo riêng file đó kèm lý do, các ảnh còn lại vẫn xử lý tiếp bình thường.
+
+34
+00:03:10,384 --> 00:03:17,291
+Ở mục cài đặt, tôi đổi tên shop, chuẩn kích thước mặc định, chất lượng JPG, mẫu đổi tên và chữ đóng dấu.
+
+35
+00:03:17,291 --> 00:03:25,926
+Sau khi bấm lưu, các đợt xử lý tiếp theo sẽ tự áp dụng những lựa chọn này, giúp shop giữ hình ảnh đồng nhất giữa các lần đăng bán.
+
+36
+00:03:25,926 --> 00:03:28,914
+Cài đặt và lịch sử đều lưu trên máy của shop.
+
+37
+00:03:28,914 --> 00:03:35,224
+Khi muốn gắn cơ sở dữ liệu thật, mã nguồn đã kèm lược đồ ba bảng cho đợt xử lý, ảnh và cài đặt.
+
+38
+00:03:35,624 --> 00:03:39,758
+Nhìn lại quy trình chuẩn hóa một đợt ảnh, thứ tự thao tác rất rõ ràng.
+
+39
+00:03:39,758 --> 00:03:46,962
+Trước hết, chủ shop gom tối đa hai mươi ảnh của cùng một nhóm sản phẩm vào một đợt và đặt tên đợt theo tuần hoặc kênh bán.
+
+40
+00:03:46,962 --> 00:03:55,701
+Tiếp theo là chọn chuẩn kích thước đích ngay từ đầu, vì ảnh vuông cho sàn thương mại điện tử và ảnh bìa ngang cho bài đăng là hai nhu cầu khác nhau.
+
+41
+00:03:55,701 --> 00:04:01,016
+Kiểm tra hàng đợi gồm ảnh thu nhỏ, tên file và dung lượng gốc rồi mới bấm xử lý hàng loạt.
+
+42
+00:04:01,416 --> 00:04:07,542
+Về chất lượng, mức JPG tám mươi hai là điểm cân bằng thường dùng giữa độ nét và dung lượng file.
+
+43
+00:04:07,542 --> 00:04:13,795
+Khi cần ảnh nét hơn, bạn có thể xuất PNG, còn ảnh đăng hàng loạt thì JPG nhẹ hơn sẽ tải nhanh hơn.
+
+44
+00:04:13,795 --> 00:04:20,559
+Mẫu đổi tên theo số thứ tự có đệm số không giúp các file xếp đúng thứ tự khi đăng nhiều sản phẩm cùng lúc.
+
+45
+00:04:20,559 --> 00:04:28,344
+Chữ đóng dấu tên shop, vị trí góc và độ rõ của dấu nên giữ thống nhất trong cả đợt để bộ ảnh trông đồng bộ, chuyên nghiệp.
+
+46
+00:04:28,744 --> 00:04:39,585
+Sau khi xử lý xong, mỗi ảnh đều có hình trước và sau kèm kích thước mới, dung lượng gốc, dung lượng sau nén và phần trăm giảm, nên chủ shop biết ngay ảnh nào đã đạt yêu cầu.
+
+47
+00:04:39,585 --> 00:04:46,290
+Khi mọi ảnh đã đúng khung và đúng dấu, chỉ cần bấm tải ZIP để nhận toàn bộ kết quả trong một file duy nhất.
+
+48
+00:04:46,290 --> 00:04:51,742
+Mục lịch sử lưu thời gian, tên đợt, số ảnh và dung lượng trước sau để đối chiếu về sau.
+
+49
+00:04:51,742 --> 00:04:58,384
+Nếu một file bị lỗi, chương trình báo riêng file đó kèm lý do, các ảnh còn lại vẫn xử lý tiếp bình thường.
+
+50
+00:04:58,784 --> 00:05:07,668
+Để các đợt sau nhanh hơn, mục cài đặt cho phép lưu sẵn tên shop, chuẩn kích thước mặc định, chất lượng JPG, mẫu đổi tên và chữ đóng dấu.
+
+51
+00:05:07,668 --> 00:05:12,240
+Mỗi đợt mới tự áp dụng các lựa chọn này, giúp hình ảnh luôn đồng nhất.
+
+52
+00:05:12,240 --> 00:05:19,164
+Toàn bộ quá trình xử lý diễn ra ngay trên máy của shop, ảnh sản phẩm không phải gửi lên dịch vụ bên ngoài.
+
+53
+00:05:19,164 --> 00:05:26,480
+Bạn chỉ cần lưu ý hai giới hạn đã nêu: ảnh HEIC và WebP chưa được hỗ trợ, còn chữ đóng dấu dùng ký tự không dấu.
+
+54
+00:05:26,880 --> 00:05:37,334
+Về kỹ thuật, ẢnhGọn Pro chỉ dùng thư viện chuẩn của Go, gồm máy chủ web local, bộ giải mã ảnh và nén ZIP, nên đóng gói thành một file chạy duy nhất.
+
+55
+00:05:37,334 --> 00:05:46,375
+Giới hạn cần biết là ảnh HEIC và WebP chưa được hỗ trợ, chương trình sẽ báo lỗi rõ từng file; chữ đóng dấu dùng ký tự không dấu.
+
+56
+00:05:46,375 --> 00:05:50,189
+Cảm ơn các bạn đã theo dõi phần giới thiệu ẢnhGọn Pro.
+
+57
+00:05:50,189 --> 00:05:52,944
+Nhạc nền Carefree, giấy phép CC BY 4.0.

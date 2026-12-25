@@ -86,6 +86,13 @@ faq:
     a: "JPG, PNG và GIF. Ảnh HEIC và WebP chưa hỗ trợ, chương trình báo lỗi rõ từng file không đọc được."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+video:
+  src: "/video/a003-demo.mp4"
+  poster: "/img/a003/01.webp"
+  duration: "5:55"
+  durationSeconds: 355
+  caption: "Video demo ẢnhGọn Pro: nén, đổi kích thước và đóng dấu ảnh hàng loạt. Phụ đề rời kèm trong gói."
+
 setup:
   - title: "Giải nén gói"
     description: "Giải nén gói sản phẩm vào một thư mục trên máy."
