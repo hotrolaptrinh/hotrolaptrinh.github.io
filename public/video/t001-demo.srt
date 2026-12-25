@@ -1,0 +1,211 @@
+1
+00:00:00,000 --> 00:00:01,127
+Xin chào các bạn.
+
+2
+00:00:01,127 --> 00:00:10,806
+Đây là Template trang quản trị bán hàng, bộ giao diện quản trị hoàn chỉnh viết bằng HTML, CSS và JavaScript nguyên bản, không dùng thư viện ngoài.
+
+3
+00:00:10,806 --> 00:00:13,723
+Màn hình đăng nhập để trống hai ô nhập liệu.
+
+4
+00:00:13,723 --> 00:00:19,359
+Tôi bấm đăng nhập khi chưa nhập để bạn thấy thông báo lỗi hiện rõ ngay dưới biểu mẫu.
+
+5
+00:00:19,359 --> 00:00:26,784
+Sau đó tôi nhập tài khoản quản trị, ô mật khẩu chỉ hiện dấu chấm, rồi đăng nhập vào trang quản trị của cửa hàng.
+
+6
+00:00:27,184 --> 00:00:35,815
+Sau khi đăng nhập, trang tổng quan hiển thị bốn thẻ chỉ số được tính trực tiếp từ dữ liệu của cửa hàng, gồm doanh thu, số đơn hàng, khách hàng và sản phẩm.
+
+7
+00:00:35,815 --> 00:00:41,384
+Bên dưới là biểu đồ cột doanh thu bảy ngày gần nhất và biểu đồ tròn tỷ trọng theo danh mục sản phẩm.
+
+8
+00:00:41,384 --> 00:00:51,184
+Phần đơn hàng gần nhất giúp chủ shop nắm nhanh các đơn mới, còn danh sách sản phẩm bán chạy và cảnh báo sắp hết kho giúp bạn biết mặt hàng nào cần nhập thêm trước khi hết hàng.
+
+9
+00:00:51,584 --> 00:00:56,808
+Sang trang sản phẩm, mỗi mặt hàng có ảnh thật, giá bán, tồn kho và lượt bán rõ ràng.
+
+10
+00:00:56,808 --> 00:01:03,339
+Tôi gõ từ khóa không dấu vào ô tìm kiếm, danh sách lọc ngay theo tên sản phẩm mà không cần tải lại trang.
+
+11
+00:01:03,339 --> 00:01:09,932
+Tôi lọc tiếp theo danh mục, rồi sắp xếp theo giá, lượt bán hoặc tồn kho để xem nhanh nhóm hàng quan trọng.
+
+12
+00:01:09,932 --> 00:01:15,032
+Cách tìm không dấu này rất tiện khi nhân viên gõ nhanh trên máy tính của cửa hàng.
+
+13
+00:01:15,432 --> 00:01:21,629
+Tôi bấm nút thêm sản phẩm và điền tên, danh mục, giá bán cùng số lượng tồn kho ban đầu trong hộp thoại.
+
+14
+00:01:21,629 --> 00:01:24,998
+Sản phẩm mới xuất hiện ngay trong danh sách sau khi lưu.
+
+15
+00:01:24,998 --> 00:01:30,533
+Với sản phẩm đang bán, tôi bấm nút tăng hoặc giảm để chỉnh tồn kho trực tiếp trên từng dòng.
+
+16
+00:01:30,533 --> 00:01:37,752
+Mọi thay đổi hiển thị tức thì, giúp nhân viên đối chiếu kho thực tế với số liệu trên trang quản trị trong lúc kiểm hàng.
+
+17
+00:01:38,152 --> 00:01:45,497
+Ở trang đơn hàng, tôi tìm theo mã đơn hoặc tên khách hàng, rồi lọc theo trạng thái như chờ xác nhận, đang giao hay đã giao.
+
+18
+00:01:45,497 --> 00:01:51,231
+Tôi mở chi tiết một đơn để xem danh sách mặt hàng, số lượng, thành tiền và thông tin người nhận.
+
+19
+00:01:51,231 --> 00:01:55,411
+Sau đó tôi cập nhật trạng thái giao hàng ngay trong ngăn kéo chi tiết.
+
+20
+00:01:55,411 --> 00:02:01,144
+Nhãn trạng thái đổi màu theo từng giai đoạn nên cả đội nhìn vào là biết đơn nào cần xử lý trước.
+
+21
+00:02:01,544 --> 00:02:08,089
+Trang khách hàng tự tính tổng chi tiêu, số đơn đã mua và hạng thành viên cho từng khách dựa trên lịch sử đơn hàng.
+
+22
+00:02:08,089 --> 00:02:12,280
+Tôi tìm theo tên hoặc số điện thoại để mở nhanh hồ sơ của một khách quen.
+
+23
+00:02:12,280 --> 00:02:20,720
+Nhờ hạng thành viên hiển thị rõ, cửa hàng dễ chăm sóc nhóm khách mua nhiều, gửi ưu đãi đúng người và nhận ra khách mới ngay trong lần mua đầu tiên.
+
+24
+00:02:21,120 --> 00:02:25,381
+Trang báo cáo cho xem doanh thu theo bảy ngày hoặc bốn tuần gần nhất.
+
+25
+00:02:25,381 --> 00:02:32,050
+Bảng hiệu quả theo danh mục trình bày số lượng bán, doanh thu, lợi nhuận gộp và tỷ trọng của từng nhóm hàng.
+
+26
+00:02:32,050 --> 00:02:37,731
+Khi cần đối chiếu với kế toán, tôi bấm xuất CSV và trình duyệt tải file báo cáo về máy ngay.
+
+27
+00:02:37,731 --> 00:02:43,536
+File này mở được bằng phần mềm bảng tính thông dụng để lọc, cộng tổng hoặc lưu trữ theo tháng.
+
+28
+00:02:43,936 --> 00:02:50,784
+Ở trang cài đặt, cửa hàng sửa tên shop, thông tin liên hệ và bật tắt thông báo cùng lựa chọn thu tiền khi giao hàng.
+
+29
+00:02:50,784 --> 00:02:58,695
+Điểm tiện nhất là đổi màu chủ đạo: tôi chọn một màu trong bảng màu có sẵn và toàn bộ nút bấm, menu cùng biểu đồ đổi theo ngay lập tức.
+
+30
+00:02:58,695 --> 00:03:04,480
+Lựa chọn được lưu trên trình duyệt, lần mở sau giao diện vẫn giữ màu thương hiệu của cửa hàng bạn.
+
+31
+00:03:04,880 --> 00:03:10,003
+Template đọc dữ liệu từ một đối tượng duy nhất, nên gắn dữ liệu thật có ba cách.
+
+32
+00:03:10,003 --> 00:03:14,037
+Cách đơn giản nhất là sửa trực tiếp dữ liệu mẫu trong mã nguồn.
+
+33
+00:03:14,037 --> 00:03:19,096
+Cách thứ hai là gọi API của cửa hàng và trả về đúng cấu trúc JSON đã hướng dẫn.
+
+34
+00:03:19,096 --> 00:03:26,268
+Cách đầy đủ nhất dùng lược đồ cơ sở dữ liệu kèm sẵn với các bảng sản phẩm, khách hàng, đơn hàng và chi tiết đơn.
+
+35
+00:03:26,268 --> 00:03:32,672
+Tài liệu hướng dẫn ghi rõ từng trường dữ liệu để lập trình viên nối hệ thống thật vào giao diện này.
+
+36
+00:03:33,072 --> 00:03:37,789
+Nhìn lại quy trình vận hành một ngày của cửa hàng, thứ tự thao tác rất rõ ràng.
+
+37
+00:03:37,789 --> 00:03:45,850
+Buổi sáng, chủ shop đăng nhập và xem bốn thẻ chỉ số ở trang tổng quan để biết doanh thu, số đơn, khách hàng và sản phẩm đang ở mức nào.
+
+38
+00:03:45,850 --> 00:03:53,075
+Biểu đồ doanh thu bảy ngày cho thấy ngày bán tốt nhất trong tuần, còn cảnh báo sắp hết kho chỉ ra mặt hàng cần nhập thêm.
+
+39
+00:03:53,075 --> 00:04:00,360
+Từ cảnh báo đó, tôi chuyển sang trang sản phẩm, lọc đúng danh mục và tăng tồn kho ngay trên từng dòng sau khi hàng về kho.
+
+40
+00:04:00,760 --> 00:04:05,222
+Với đơn hàng, cách xử lý theo trạng thái giúp cả đội không bỏ sót đơn mới.
+
+41
+00:04:05,222 --> 00:04:12,519
+Tôi lọc nhóm chờ xác nhận trước, mở chi tiết từng đơn để kiểm tra mặt hàng, số lượng, thành tiền và thông tin người nhận.
+
+42
+00:04:12,519 --> 00:04:19,876
+Khi hàng đã đóng gói xong, tôi cập nhật trạng thái sang đang giao ngay trong ngăn kéo chi tiết, nhãn màu thay đổi tức thì.
+
+43
+00:04:19,876 --> 00:04:29,464
+Nếu khách gọi hỏi, chỉ cần tìm theo mã đơn hoặc số điện thoại là mở được hồ sơ khách, xem tổng chi tiêu, số đơn đã mua và hạng thành viên để trả lời chính xác.
+
+44
+00:04:29,864 --> 00:04:34,546
+Cuối ngày hoặc cuối tuần, trang báo cáo là nơi đối chiếu số liệu của cửa hàng.
+
+45
+00:04:34,546 --> 00:04:40,309
+Tôi chuyển qua lại giữa doanh thu bảy ngày và bốn tuần để nhìn xu hướng bán hàng theo thời gian.
+
+46
+00:04:40,309 --> 00:04:48,352
+Bảng hiệu quả theo danh mục cho biết nhóm hàng nào bán nhiều, doanh thu cao và lợi nhuận gộp tốt, từ đó quyết định nhập thêm nhóm nào.
+
+47
+00:04:48,352 --> 00:04:57,176
+Khi kế toán cần số liệu, tôi bấm xuất CSV, file tải về máy và mở bằng phần mềm bảng tính thông dụng để lọc, cộng tổng hoặc lưu trữ theo từng tháng.
+
+48
+00:04:57,576 --> 00:05:06,688
+Để giao diện mang đúng thương hiệu riêng, trang cài đặt cho phép sửa tên shop, thông tin liên hệ, bật tắt thông báo và lựa chọn thu tiền khi giao hàng.
+
+49
+00:05:06,688 --> 00:05:15,498
+Tôi chọn một màu chủ đạo trong bảng màu có sẵn, toàn bộ nút bấm, menu và biểu đồ đổi theo ngay, lựa chọn được lưu trên trình duyệt cho lần mở sau.
+
+50
+00:05:15,498 --> 00:05:27,144
+Khi gắn dữ liệu thật, lập trình viên chỉ cần nối API trả về đúng cấu trúc JSON đã hướng dẫn, hoặc dùng lược đồ cơ sở dữ liệu kèm sẵn với các bảng sản phẩm, khách hàng, đơn hàng và chi tiết đơn.
+
+51
+00:05:27,544 --> 00:05:35,594
+Cuối cùng, tôi thu hẹp cửa sổ về kích thước điện thoại để bạn thấy giao diện tự co giãn, menu thu gọn và các thẻ chỉ số xếp dọc dễ đọc.
+
+52
+00:05:35,594 --> 00:05:44,181
+Template trang quản trị bán hàng phù hợp cho shop muốn có ngay một trang quản trị đẹp, rõ ràng và dễ tùy biến màu sắc, dữ liệu cùng thương hiệu.
+
+53
+00:05:44,181 --> 00:05:46,984
+Cảm ơn các bạn đã theo dõi phần giới thiệu này.

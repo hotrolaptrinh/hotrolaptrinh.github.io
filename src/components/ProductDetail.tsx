@@ -281,13 +281,13 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <div>
                   <h2 id="delivery-heading" className="text-2xl font-extrabold text-slate-950">Bạn nhận được gì</h2>
                   <p className="mt-1 text-sm leading-6 text-slate-600">Toàn bộ file trong gói bàn giao, kèm hướng dẫn cài đặt.</p>
-                  {!product.description.includes('Đã kiểm thử đầy đủ các chức năng chính') && (
-                    <p className="mt-1 text-sm font-semibold leading-6 text-emerald-700">Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.</p>
+                  {!product.description.includes('Đã kiểm thử đầy đủ các chức năng chính') && !product.description.includes('Đã kiểm chứng đầy đủ các chức năng chính') && (
+                    <p className="mt-1 text-sm font-semibold leading-6 text-emerald-700">Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.</p>
                   )}
                 </div>
                 <div className="flex flex-wrap gap-2 text-sm font-semibold">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1.5 text-emerald-800">
-                    <ShieldCheck size={16} aria-hidden="true" /> Đã kiểm thử
+                    <ShieldCheck size={16} aria-hidden="true" /> Đã kiểm chứng
                   </span>
                   {product.require[0] && (
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-violet-100 px-3 py-1.5 text-violet-800">

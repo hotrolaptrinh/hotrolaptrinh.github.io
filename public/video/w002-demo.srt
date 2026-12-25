@@ -1,0 +1,140 @@
+1
+00:00:00,000 --> 00:00:09,504
+Xin chào, đây là Website shop phụ kiện quà tặng Mây Hồng, nơi khách chọn quà theo dịp, xem hình ảnh thật của từng sản phẩm và đặt hàng trực tuyến trong vài bước đơn giản.
+
+2
+00:00:10,104 --> 00:00:20,448
+Trang chủ mở đầu bằng thông điệp món quà nhỏ, tấm lòng lớn, kèm các nhóm dịp tặng như quà sinh nhật, quà kỷ niệm, quà cảm ơn và tân gia để khách đi thẳng tới nhu cầu của mình.
+
+3
+00:00:21,048 --> 00:00:30,144
+Ngay bên dưới là các sản phẩm nổi bật với ảnh thật rõ nét, tên sản phẩm, thương hiệu và tình trạng giảm giá, giúp khách so sánh nhanh trước khi mở trang chi tiết.
+
+4
+00:00:30,744 --> 00:00:39,768
+Khách cũng có thể gõ từ khóa vào ô tìm kiếm trên đầu trang, ví dụ tìm hộp quà, hệ thống sẽ lọc ra các sản phẩm khớp tên để rút ngắn thời gian lựa chọn.
+
+5
+00:00:40,368 --> 00:00:49,704
+Kết quả tìm kiếm hiển thị các hộp quà khớp từ khóa với ảnh thật và nút thêm vào giỏ ngay trên thẻ sản phẩm, khách chọn nhanh món phù hợp mà không cần duyệt toàn bộ danh mục.
+
+6
+00:00:50,304 --> 00:00:59,400
+Trang danh sách sản phẩm trình bày bộ lọc ở cột trái gồm ô tìm kiếm, danh mục và thương hiệu, còn lưới sản phẩm ở bên phải hiển thị ảnh thật của từng món quà.
+
+7
+00:01:00,000 --> 00:01:08,664
+Khi bấm vào một danh mục, danh sách được lọc lại ngay theo nhóm quà tương ứng, khách dễ dàng duyệt riêng quà sinh nhật, quà cảm ơn hay phụ kiện kèm theo.
+
+8
+00:01:09,264 --> 00:01:18,384
+Cây danh mục ở cột trái chia nhỏ theo từng dịp tặng, khách bấm vào nhóm con để xem riêng các món quà phù hợp, kết hợp ô tìm kiếm để thu hẹp lựa chọn nhanh hơn.
+
+9
+00:01:18,984 --> 00:01:29,136
+Mở trang chi tiết đèn ngủ mây hồng, khách xem được ảnh lớn, thương hiệu, đánh giá sao, tình trạng còn hàng, chính sách giao hàng và đổi trả ngay cạnh nút thêm vào giỏ.
+
+10
+00:01:29,736 --> 00:01:38,928
+Ảnh chính khổ lớn hiển thị rõ chất liệu và màu sắc thật của sản phẩm, phía dưới là ảnh thu nhỏ trong thư viện ảnh, khách xem kỹ từng chi tiết trước khi quyết định mua.
+
+11
+00:01:39,528 --> 00:01:47,544
+Cuộn xuống cuối trang chi tiết, khách đọc được mô tả đầy đủ cùng các đánh giá sao và bình luận của những người đã mua trước để yên tâm hơn khi quyết định.
+
+12
+00:01:48,144 --> 00:01:56,064
+Khách chọn số lượng mong muốn rồi bấm thêm giỏ hàng, sản phẩm được đưa vào giỏ và trang giỏ hàng hiển thị ngay để kiểm tra lại trước khi thanh toán.
+
+13
+00:01:56,664 --> 00:02:06,696
+Trong giỏ hàng, mỗi dòng sản phẩm có ảnh thu nhỏ, đơn giá, ô số lượng và thành tiền, kèm khung tóm tắt đơn hàng cùng mã giảm giá nếu shop có chương trình khuyến mãi.
+
+14
+00:02:07,296 --> 00:02:15,120
+Khách có thể tăng giảm số lượng trực tiếp trong giỏ, tổng tiền được tính lại theo số lượng mới, hoặc xóa một dòng nếu đổi ý trước khi đặt hàng.
+
+15
+00:02:15,720 --> 00:02:23,952
+Nếu muốn chọn thêm món khác, khách bấm tiếp tục mua sắm để quay lại danh sách, giỏ hàng vẫn giữ nguyên các sản phẩm đã chọn trong lúc duyệt thêm.
+
+16
+00:02:24,552 --> 00:02:34,320
+Để thanh toán, khách đăng ký tài khoản bằng họ tên, email và mật khẩu, thao tác diễn ra ngay trên trang đăng ký với các ô nhập rõ ràng, dễ điền trên máy tính.
+
+17
+00:02:34,920 --> 00:02:44,088
+Trang thanh toán thu thập họ tên người nhận, số điện thoại, địa chỉ giao hàng và ghi chú, đồng thời hiển thị tóm tắt đơn cùng hướng dẫn thanh toán qua mã QR.
+
+18
+00:02:44,688 --> 00:02:52,992
+Sau khi điền đủ thông tin và bấm gửi đơn hàng, hệ thống ghi nhận đơn mới để shop xử lý, khách không cần gọi điện xác nhận lại những thông tin đã nhập.
+
+19
+00:02:53,592 --> 00:03:01,608
+Trang xác nhận cho khách biết đơn đã được ghi nhận thành công, đồng thời shop nhìn thấy đơn mới trong khu vực quản trị để chuẩn bị gói quà và giao hàng.
+
+20
+00:03:02,208 --> 00:03:11,448
+Bên cạnh bán hàng, website có mục tin tức với các bài viết gợi ý chọn quà, mỗi bài có ảnh bìa, tiêu đề và đoạn giới thiệu ngắn để khách đọc thêm trước khi mua.
+
+21
+00:03:12,048 --> 00:03:20,760
+Trang chi tiết bài viết trình bày nội dung đầy đủ cùng các bài liên quan, giúp shop chia sẻ kinh nghiệm gói quà, viết thiệp và chọn quà theo từng dịp trong năm.
+
+22
+00:03:21,360 --> 00:03:30,168
+Ở cuối trang, phần chân trang tập hợp thông tin liên hệ, chính sách giao hàng, đổi trả và bảo mật, giúp khách tra cứu nhanh các quy định của shop khi cần.
+
+23
+00:03:30,768 --> 00:03:39,384
+Chuyển sang phía quản trị, quản trị viên đăng nhập bằng tài khoản được cấp, mật khẩu luôn hiển thị dạng chấm che kín trong lúc gõ để bảo vệ thông tin đăng nhập.
+
+24
+00:03:39,984 --> 00:03:48,864
+Trang tổng quan quản trị cho thấy nhanh số sản phẩm, đơn hàng, bài viết và người dùng, kèm biểu đồ doanh thu để chủ shop nắm tình hình kinh doanh mỗi ngày.
+
+25
+00:03:49,464 --> 00:03:59,160
+Mục sản phẩm liệt kê toàn bộ mặt hàng với ảnh thật, danh mục, thương hiệu, giá bán, tồn kho và trạng thái nổi bật, có ô tìm kiếm để lọc nhanh theo tên.
+
+26
+00:03:59,760 --> 00:04:09,960
+Khi mở form sửa sản phẩm, quản trị viên cập nhật được tên, mô tả, giá, tồn kho, danh mục, thương hiệu và ảnh chính cùng các ảnh phụ của sản phẩm.
+
+27
+00:04:10,560 --> 00:04:20,328
+Nút thêm sản phẩm mở form tạo mới với đầy đủ trường thông tin, quản trị viên nhập tên, giá, tồn kho và tải ảnh thật lên để sản phẩm xuất hiện ngay trên gian hàng.
+
+28
+00:04:20,928 --> 00:04:29,688
+Mục đơn hàng tập trung các đơn khách vừa đặt với mã đơn, khách hàng, tổng tiền và trạng thái xử lý, giúp shop theo dõi đơn mới mà không sót đơn nào.
+
+29
+00:04:30,288 --> 00:04:38,928
+Trang chi tiết đơn hàng hiển thị thông tin người nhận, địa chỉ giao, từng sản phẩm trong đơn và cho phép cập nhật trạng thái từ chờ xử lý sang đang giao.
+
+30
+00:04:39,528 --> 00:04:47,784
+Khi đơn đã sẵn sàng, quản trị viên đổi trạng thái sang đang giao và lưu lại, khách hàng cùng shop đều theo dõi được tiến trình xử lý của từng đơn.
+
+31
+00:04:48,384 --> 00:04:56,664
+Các mục danh mục sản phẩm, thương hiệu và banner giúp shop tổ chức lại gian hàng theo mùa vụ, thay ảnh quảng cáo trang chủ mà không cần sửa mã nguồn.
+
+32
+00:04:57,264 --> 00:05:06,000
+Mục bình luận và thư viện media hỗ trợ shop kiểm duyệt phản hồi của khách, quản lý hình ảnh đã tải lên và giữ nội dung hiển thị luôn gọn gàng, phù hợp.
+
+33
+00:05:06,600 --> 00:05:15,840
+Mục bài viết trong quản trị cho phép shop soạn bài gợi ý chọn quà, gắn danh mục và ảnh bìa, nội dung sau khi lưu sẽ hiển thị ở mục tin tức ngoài trang bán.
+
+34
+00:05:16,440 --> 00:05:24,768
+Mục tài khoản liệt kê người dùng đã đăng ký cùng vai trò của từng người, quản trị viên kiểm soát được ai là khách hàng, ai có quyền vào khu vực quản trị.
+
+35
+00:05:25,368 --> 00:05:35,640
+Từ trang chủ, tìm kiếm, giỏ hàng, thanh toán tới quản trị sản phẩm và đơn hàng, Website shop phụ kiện quà tặng Mây Hồng vận hành trọn vẹn một quy trình bán quà trực tuyến.
+

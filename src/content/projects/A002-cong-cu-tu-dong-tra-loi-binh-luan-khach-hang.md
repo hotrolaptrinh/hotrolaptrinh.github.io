@@ -50,7 +50,7 @@ gallery:
     label: "Sơ đồ Use Case"
 tags: ['html','css','javascript','ban-hang']
 published: true
-desc: "Source code công cụ tự động trả lời bình luận khách hàng Trả Lời Nhanh chạy ngay trên trình duyệt: hộp thư bình luận kèm ảnh sản phẩm thật, nhận diện ý hỏi giá, giao hàng, đổi trả theo từ khóa, mẫu trả lời sửa được tự điền tên khách, sản phẩm và giá, trả lời hàng loạt có xem trước, gắn nhãn trạng thái, thống kê bình luận, kèm báo cáo Word 14 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code công cụ tự động trả lời bình luận khách hàng Trả Lời Nhanh chạy ngay trên trình duyệt: hộp thư bình luận kèm ảnh sản phẩm thật, nhận diện ý hỏi giá, giao hàng, đổi trả theo từ khóa, mẫu trả lời sửa được tự điền tên khách, sản phẩm và giá, trả lời hàng loạt có xem trước, gắn nhãn trạng thái, thống kê bình luận, kèm báo cáo Word 26 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["công cụ trả lời bình luận", "tự động trả lời khách hàng", "hộp thư bình luận shop", "mẫu trả lời bình luận", "kịch bản trả lời bán hàng", "quản lý bình luận Facebook TikTok Shopee"]
@@ -66,8 +66,9 @@ documents:
     detail: "Logic nhận diện tách riêng dùng chung cho trình duyệt và kiểm thử, dữ liệu và mẫu trả lời lưu cục bộ trên máy của shop"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 26
     diagrams: 10
-    detail: "Báo cáo 14 trang gồm chức năng, kịch bản nhận diện, dữ liệu, thiết kế và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
+    detail: "Báo cáo 26 trang gồm chức năng, kịch bản nhận diện, dữ liệu, thiết kế và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -100,7 +101,7 @@ setup:
     description: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt, hoặc chạy máy chủ tĩnh trong thư mục source rồi mở địa chỉ local."
   - title: "Xử lý bình luận"
     description: "Xem hộp thư, đọc gợi ý trả lời theo ý khách hỏi, sửa mẫu nếu cần, trả lời từng bình luận hoặc hàng loạt sau khi xem trước."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn HTML CSS JavaScript, báo cáo Word 14 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.0: hoàn thiện gói gồm mã nguồn HTML CSS JavaScript, báo cáo Word 26 trang, slide 14 trang và 10 sơ đồ"]
 require: ["Trình duyệt web hiện đại"]
 ---
 

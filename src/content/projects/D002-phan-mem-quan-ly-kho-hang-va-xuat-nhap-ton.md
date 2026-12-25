@@ -1,7 +1,7 @@
 ---
 title: "Code phần mềm quản lý kho hàng và xuất nhập tồn C# WinForms SQL Server, chặn xuất vượt tồn"
 date: 2026-12-24
-category: "app"
+category: "khac"
 price: 69000
 sale: 0
 thumbnail: "/img/d002/02.webp"
@@ -50,7 +50,7 @@ gallery:
     label: "Sơ đồ Use Case"
 tags: ['csharp','winforms','sql-server']
 published: true
-desc: "Source code đồ án phần mềm quản lý kho hàng và xuất nhập tồn C# WinForms và SQL Server: hàng hóa kèm ảnh thật, phiếu nhập và phiếu xuất, tồn theo kho và vị trí kệ, kiểm kê chênh lệch, cảnh báo tồn thấp và sắp hết hạn, chặn xuất vượt tồn, báo cáo nhập xuất tồn, phân quyền quản trị, thủ kho và kế toán, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án phần mềm quản lý kho hàng và xuất nhập tồn C# WinForms và SQL Server: hàng hóa kèm ảnh thật, phiếu nhập và phiếu xuất, tồn theo kho và vị trí kệ, kiểm kê chênh lệch, cảnh báo tồn thấp và sắp hết hạn, chặn xuất vượt tồn, báo cáo nhập xuất tồn, phân quyền quản trị, thủ kho và kế toán, kèm báo cáo Word 34 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["phần mềm quản lý kho hàng", "quản lý xuất nhập tồn", "code C# WinForms SQL Server quản lý kho", "chặn xuất vượt tồn", "kiểm kê kho hàng", "báo cáo nhập xuất tồn"]
@@ -66,8 +66,9 @@ documents:
     detail: "Mã nguồn .NET 8 kèm script tạo cơ sở dữ liệu và dữ liệu ban đầu, lõi logic tách riêng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 34
     diagrams: 10
-    detail: "Báo cáo gồm chức năng, quy tắc nghiệp vụ, thiết kế, cơ sở dữ liệu và kiểm chứng"
+    detail: "Báo cáo 34 trang gồm chức năng, quy tắc nghiệp vụ, thiết kế, cơ sở dữ liệu và kiểm chứng"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -103,7 +104,7 @@ setup:
     description: "Sửa chuỗi kết nối trong tệp cấu hình của chương trình cho đúng máy chủ SQL Server."
   - title: "Chạy chương trình và đăng nhập"
     description: "Mở chương trình, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn C# WinForms, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn C# WinForms, báo cáo Word 34 trang, slide 14 trang và 10 sơ đồ"]
 require: ["Windows", ".NET 8", "SQL Server"]
 ---
 

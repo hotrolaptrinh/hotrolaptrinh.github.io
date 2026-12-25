@@ -50,7 +50,7 @@ gallery:
     label: "Sơ đồ Use Case"
 tags: ['go','ban-hang','xu-ly-anh']
 published: true
-desc: "Source code công cụ nén, đổi kích thước và đóng dấu ảnh hàng loạt ẢnhGọn Pro lõi Go chỉ dùng thư viện chuẩn: chuẩn kích thước sẵn cho sàn thương mại điện tử và mạng xã hội, nén JPG theo chất lượng chọn, đóng dấu chữ tên shop bốn vị trí, đổi tên hàng loạt theo mẫu, xem trước trước và sau, tải kết quả dạng ZIP, lịch sử đợt xử lý, kèm 11 ảnh mẫu thật, báo cáo Word 14 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code công cụ nén, đổi kích thước và đóng dấu ảnh hàng loạt ẢnhGọn Pro lõi Go chỉ dùng thư viện chuẩn: chuẩn kích thước sẵn cho sàn thương mại điện tử và mạng xã hội, nén JPG theo chất lượng chọn, đóng dấu chữ tên shop bốn vị trí, đổi tên hàng loạt theo mẫu, xem trước trước và sau, tải kết quả dạng ZIP, lịch sử đợt xử lý, kèm 11 ảnh mẫu thật, báo cáo Word 31 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["nén ảnh hàng loạt", "đổi kích thước ảnh sản phẩm", "đóng dấu ảnh shop online", "chuẩn hóa ảnh sàn thương mại điện tử", "công cụ xử lý ảnh Go", "đổi tên ảnh hàng loạt"]
@@ -66,8 +66,9 @@ documents:
     detail: "Lõi Go chỉ dùng thư viện chuẩn, một file chạy duy nhất, mở trình duyệt là dùng, kèm lược đồ cơ sở dữ liệu và 11 ảnh mẫu thật"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 31
     diagrams: 10
-    detail: "Báo cáo 14 trang gồm chức năng, thiết kế, dữ liệu và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
+    detail: "Báo cáo 31 trang gồm chức năng, thiết kế, dữ liệu và kiểm chứng, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -100,7 +101,7 @@ setup:
     description: "Trong thư mục source chạy go run . rồi mở http://localhost:8080 trên trình duyệt."
   - title: "Xử lý ảnh"
     description: "Đăng nhập, tải nhiều ảnh, chọn chuẩn kích thước, chất lượng nén và dấu tên shop, xem trước trước và sau rồi tải ZIP kết quả."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn Go, báo cáo Word 14 trang, slide 14 trang và 10 sơ đồ"]
+changelog: ["v1.0: hoàn thiện gói gồm mã nguồn Go, báo cáo Word 31 trang, slide 14 trang và 10 sơ đồ"]
 require: ["Go 1.23 trở lên", "Trình duyệt web hiện đại"]
 ---
 

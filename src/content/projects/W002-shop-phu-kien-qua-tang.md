@@ -4,20 +4,20 @@ date: 2026-12-22
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w002-v1/01-trang-chu.webp"
+thumbnail: "/img/w002/01-trang-chu.webp"
 video:
-  src: "/video/W002-demo-shop-qua-tang.mp4"
-  poster: "/video/W002-poster.webp"
-  duration: "5:59"
-  durationSeconds: 359
+  src: "/video/w002-demo.mp4"
+  poster: "/img/w002/01-trang-chu.webp"
+  duration: "5:42"
+  durationSeconds: 342
   caption: "Trang chủ, tìm hộp quà sinh nhật, danh mục theo dịp tặng, chi tiết sản phẩm, giỏ hàng, đăng nhập, đặt hàng kèm QR, bài viết và bình luận, quản trị sản phẩm và đơn hàng."
 images:
-  - "/img/w002-v1/01-trang-chu.webp"
-  - "/img/w002-v1/02-danh-muc-san-pham.webp"
-  - "/img/w002-v1/03-chi-tiet-san-pham.webp"
-  - "/img/w002-v1/04-gio-hang.webp"
-  - "/img/w002-v1/05-dat-hang.webp"
-  - "/img/w002-v1/06-quan-tri.webp"
+  - "/img/w002/01-trang-chu.webp"
+  - "/img/w002/02-danh-muc-san-pham.webp"
+  - "/img/w002/03-chi-tiet-san-pham.webp"
+  - "/img/w002/04-gio-hang.webp"
+  - "/img/w002/05-dat-hang.webp"
+  - "/img/w002/06-quan-tri.webp"
 imageCaptions:
   - "Trang chủ Mây Hồng Quà Tặng với ảnh quà tặng thật, banner lớn và lưới sản phẩm nổi bật"
   - "Danh mục sản phẩm quà tặng, lọc theo dịp và phụ kiện gói quà"
@@ -26,23 +26,27 @@ imageCaptions:
   - "Đặt hàng kèm tóm tắt đơn và thanh toán QR"
   - "Quản trị shop: sản phẩm, đơn hàng, bài viết và bình luận"
 gallery:
-  - src: "/img/w002-v1/01-trang-chu.webp"
+  - src: "/img/w002/01-trang-chu.webp"
     caption: "Trang chủ Mây Hồng Quà Tặng với ảnh quà tặng thật, banner lớn và lưới sản phẩm nổi bật"
     group: "ui"
     label: "Trang chủ"
-  - src: "/img/w002-v1/02-danh-muc-san-pham.webp"
+  - src: "/img/w002/02-danh-muc-san-pham.webp"
     caption: "Danh mục sản phẩm quà tặng, lọc theo dịp và phụ kiện gói quà"
     group: "ui"
     label: "Danh mục"
-  - src: "/img/w002-v1/03-chi-tiet-san-pham.webp"
+  - src: "/img/w002/03-chi-tiet-san-pham.webp"
     caption: "Chi tiết sản phẩm hộp quà kèm giá và đánh giá"
     group: "ui"
     label: "Chi tiết sản phẩm"
-  - src: "/img/w002-v1/05-dat-hang.webp"
+  - src: "/img/w002/04-gio-hang.webp"
+    caption: "Giỏ hàng, tăng số lượng và phụ kiện gói quà"
+    group: "ui"
+    label: "Giỏ hàng"
+  - src: "/img/w002/05-dat-hang.webp"
     caption: "Đặt hàng kèm tóm tắt đơn và thanh toán QR"
     group: "ui"
     label: "Đặt hàng"
-  - src: "/img/w002-v1/06-quan-tri.webp"
+  - src: "/img/w002/06-quan-tri.webp"
     caption: "Quản trị shop: sản phẩm, đơn hàng, bài viết và bình luận"
     group: "ui"
     label: "Quản trị"
@@ -72,9 +76,9 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["php", "laravel", "mysql"]
 published: true
-desc: "Phần mềm website bán phụ kiện quà tặng mây hồng: danh mục theo dịp tặng, giỏ hàng, đặt hàng kèm QR, bài viết và quản trị shop, kèm báo cáo Word 20 trang, slide 14 trang và 10 sơ đồ. Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+desc: "Phần mềm website bán phụ kiện quà tặng mây hồng: danh mục theo dịp tặng, giỏ hàng, đặt hàng kèm QR, bài viết và quản trị shop, kèm báo cáo Word 20 trang, slide 14 trang và 10 sơ đồ. Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+testStatus: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định"
 keywords: ["website bán phụ kiện quà tặng", "shop quà tặng Laravel", "bán hộp quà sinh nhật", "quà kỷ niệm", "quà cảm ơn", "đồ án website bán quà tặng"]
 features:
   - "Trang chủ và banner, danh mục quà theo dịp tặng: sinh nhật, kỷ niệm, cảm ơn, tân gia"
@@ -91,7 +95,7 @@ documents:
     format: "Word (.docx)"
     pages: 20
     diagrams: 10
-    detail: "Chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, giao diện và kiểm thử"
+    detail: "Chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, giao diện và kiểm chứng"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -110,7 +114,7 @@ documents:
     format: "Markdown"
     detail: "Cài đặt MySQL/MariaDB hoặc SQLite, tạo dữ liệu mẫu và chạy thử"
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1280x720, 5:59"
+    format: "MP4, 5:42"
     detail: "Tìm sản phẩm, giỏ hàng, đặt hàng, bài viết, quản trị sản phẩm và đơn hàng"
 faq:
   - q: "Chương trình dùng công nghệ gì?"
@@ -121,8 +125,8 @@ faq:
     a: "Có. Báo cáo Word 20 trang, slide 14 trang và 10 sơ đồ dùng đúng chức năng, cơ sở dữ liệu và ảnh giao diện của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản quản trị mẫu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài PHP và cơ sở dữ liệu"
     description: "Dùng PHP 8.1 trở lên, Composer 2, MySQL/MariaDB 10.4 trở lên hoặc SQLite, Node.js 18 trở lên."
@@ -130,7 +134,7 @@ setup:
     description: "Sao chép .env.example thành .env, điền thông tin cơ sở dữ liệu, chạy composer install để cài đúng composer.lock và npm install."
   - title: "Tạo dữ liệu và chạy"
     description: "Chạy php artisan key:generate, npm run build, php artisan migrate --seed, php artisan storage:link rồi php artisan serve."
-changelog: ["v1.1: nâng cấp ảnh sản phẩm thật, hero lớn và lưới sản phẩm lên sớm", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 6 ảnh giao diện và video giới thiệu thao tác 5:59"]
+changelog: ["v1.2: đồng bộ gallery 6 ảnh giao diện mới và video demo 5:42 kèm phụ đề rời", "v1.1: nâng cấp ảnh sản phẩm thật, hero lớn và lưới sản phẩm lên sớm", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 6 ảnh giao diện và video giới thiệu thao tác 5:42"]
 require: ["PHP 8.1 trở lên", "MySQL/MariaDB 10.4 trở lên hoặc SQLite", "Composer 2", "Node.js 18 trở lên"]
 ---
 
@@ -149,9 +153,9 @@ Website bán phụ kiện quà tặng Mây Hồng giúp số hóa quy trình v�
 
 ## Công nghệ
 
-PHP Laravel 10.49.1, MySQL hoặc MariaDB (hỗ trợ SQLite), giao diện Blade. Gói bàn giao gồm mã nguồn kèm composer.lock, cơ sở dữ liệu và dữ liệu mẫu, báo cáo Word 20 trang, slide thuyết trình 14 trang, bộ 10 sơ đồ thiết kế, 6 ảnh giao diện, hướng dẫn cài đặt và video giới thiệu thao tác 5:59.
+PHP Laravel 10.49.1, MySQL hoặc MariaDB (hỗ trợ SQLite), giao diện Blade. Gói bàn giao gồm mã nguồn kèm composer.lock, cơ sở dữ liệu và dữ liệu mẫu, báo cáo Word 20 trang, slide thuyết trình 14 trang, bộ 10 sơ đồ thiết kế, 6 ảnh giao diện, hướng dẫn cài đặt và video giới thiệu thao tác 5:42.
 
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
 ## Cơ sở dữ liệu
 

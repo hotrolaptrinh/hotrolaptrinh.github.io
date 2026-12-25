@@ -50,7 +50,7 @@ gallery:
     label: "Sơ đồ Use Case"
 tags: ['html','css','javascript','ban-hang','template']
 published: true
-desc: "Template trang quản trị bán hàng bằng HTML, CSS và JavaScript nguyên bản: đăng nhập, tổng quan biểu đồ doanh thu, sản phẩm có ảnh thật, đơn hàng, khách hàng theo hạng thành viên, báo cáo xuất CSV và cài đặt đổi màu chủ đạo một chỗ, responsive trên máy tính và điện thoại, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Template trang quản trị bán hàng bằng HTML, CSS và JavaScript nguyên bản: đăng nhập, tổng quan biểu đồ doanh thu, sản phẩm có ảnh thật, đơn hàng, khách hàng theo hạng thành viên, báo cáo xuất CSV và cài đặt đổi màu chủ đạo một chỗ, responsive trên máy tính và điện thoại, kèm báo cáo Word 28 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["template quản trị bán hàng", "giao diện admin bán hàng", "trang quản trị cửa hàng", "mã nguồn HTML CSS JavaScript", "dashboard bán hàng", "template admin responsive"]
@@ -67,7 +67,8 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo đầy đủ bảng khớp mã nguồn, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
+    pages: 28
+    detail: "Báo cáo 28 trang đầy đủ bảng khớp mã nguồn, nhúng ảnh giao diện và đủ 10 sơ đồ có chú thích"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -93,7 +94,13 @@ setup:
     description: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt, hoặc chạy máy chủ tĩnh trong thư mục source."
   - title: "Đổi màu và gắn dữ liệu"
     description: "Đổi màu chủ đạo trong trang cài đặt, gắn dữ liệu thật theo hướng dẫn trong README."
-changelog: ["v1.0: hoàn thiện gói gồm mã nguồn HTML CSS JavaScript, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+video:
+  src: "/video/t001-demo.mp4"
+  poster: "/img/t001/02.webp"
+  duration: "5:49"
+  durationSeconds: 349
+  caption: "Video demo Template trang quản trị bán hàng: đăng nhập, tổng quan, sản phẩm, đơn hàng, khách hàng, báo cáo và cài đặt. Phụ đề rời kèm trong gói."
+changelog: ["v1.0: hoàn thiện gói gồm mã nguồn HTML CSS JavaScript, báo cáo Word 28 trang, slide 14 trang, 10 sơ đồ và video demo 5:49"]
 require: ["Trình duyệt web hiện đại"]
 ---
 
