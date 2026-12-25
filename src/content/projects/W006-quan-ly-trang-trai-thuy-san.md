@@ -2,7 +2,7 @@
 title: "Source code quản lý trang trại thủy sản Java Spring Boot kèm báo cáo Word"
 date: 2026-12-19
 category: "web"
-price: 139000
+price: 69000
 sale: 0
 thumbnail: "/img/w006-v6/02-the-ao-tong-quan.webp"
 video:

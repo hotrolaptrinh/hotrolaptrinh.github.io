@@ -2,7 +2,7 @@
 title: "Source code quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite kèm báo cáo Word"
 date: 2026-12-19
 category: "web"
-price: 99000
+price: 69000
 sale: 0
 thumbnail: "/img/w009-v5/02-tuyen-viec.webp"
 video:

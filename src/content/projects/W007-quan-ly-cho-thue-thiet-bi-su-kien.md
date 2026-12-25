@@ -2,7 +2,7 @@
 title: "Source code quản lý cho thuê thiết bị sự kiện ASP.NET Core kèm báo cáo Word"
 date: 2026-12-19
 category: "web"
-price: 139000
+price: 69000
 sale: 0
 thumbnail: "/img/w007-v4/01-dong-thoi-gian-dat-lich.webp"
 video:

@@ -1,6 +1,6 @@
 # Hỗ Trợ Lập Trình - Code đồ án và đồ án CNTT có báo cáo, slide
 
-**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Mỗi sản phẩm là một chương trình quản lý theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **49.000đ đến 139.000đ** tùy sản phẩm.
+**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Mỗi sản phẩm là một chương trình quản lý theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **49.000đ đến 69.000đ** tùy sản phẩm.
 
 Xem nhanh:
 
@@ -16,13 +16,13 @@ Xem nhanh:
 
 | Mã và đề tài | Giá |
 | --- | ---: |
-| [W003 - Quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/products/w003-quan-ly-bai-giu-xe-the-thang/) | 139.000đ |
-| [W004 - Quản lý phòng khám thú y, lịch tiêm phòng Node.js](https://hotrolaptrinh.github.io/products/w004-quan-ly-phong-kham-thu-y-tiem-phong/) | 139.000đ |
-| [W005 - Quản lý xưởng may gia công PHP MySQL](https://hotrolaptrinh.github.io/products/w005-quan-ly-xuong-may-gia-cong/) | 139.000đ |
-| [W006 - Quản lý trang trại thủy sản Java Spring Boot](https://hotrolaptrinh.github.io/products/w006-quan-ly-trang-trai-thuy-san/) | 139.000đ |
-| [W007 - Quản lý cho thuê thiết bị sự kiện ASP.NET Core](https://hotrolaptrinh.github.io/products/w007-quan-ly-cho-thue-thiet-bi-su-kien/) | 139.000đ |
+| [W003 - Quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/products/w003-quan-ly-bai-giu-xe-the-thang/) | 69.000đ |
+| [W004 - Quản lý phòng khám thú y, lịch tiêm phòng Node.js](https://hotrolaptrinh.github.io/products/w004-quan-ly-phong-kham-thu-y-tiem-phong/) | 69.000đ |
+| [W005 - Quản lý xưởng may gia công PHP MySQL](https://hotrolaptrinh.github.io/products/w005-quan-ly-xuong-may-gia-cong/) | 69.000đ |
+| [W006 - Quản lý trang trại thủy sản Java Spring Boot](https://hotrolaptrinh.github.io/products/w006-quan-ly-trang-trai-thuy-san/) | 69.000đ |
+| [W007 - Quản lý cho thuê thiết bị sự kiện ASP.NET Core](https://hotrolaptrinh.github.io/products/w007-quan-ly-cho-thue-thiet-bi-su-kien/) | 69.000đ |
 | [W008 - Quản lý kho lạnh thực phẩm FEFO Node.js](https://hotrolaptrinh.github.io/products/w008-quan-ly-kho-lanh-thuc-pham/) | 69.000đ |
-| [W009 - Quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite](https://hotrolaptrinh.github.io/products/w009-quan-ly-dich-vu-ve-sinh-cong-nghiep/) | 99.000đ |
+| [W009 - Quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite](https://hotrolaptrinh.github.io/products/w009-quan-ly-dich-vu-ve-sinh-cong-nghiep/) | 69.000đ |
 | [W010 - Quản lý trung tâm đào tạo lái xe Laravel](https://hotrolaptrinh.github.io/products/w010-quan-ly-trung-tam-dao-tao-lai-xe/) | 69.000đ |
 | [W011 - Quản lý phòng gym và PT Java Spring Boot](https://hotrolaptrinh.github.io/products/w011-quan-ly-phong-gym-pt/) | 69.000đ |
 | [W012 - Quản lý bán vé xe khách WinForms, sơ đồ ghế](https://hotrolaptrinh.github.io/products/w012-quan-ly-ban-ve-xe-khach/) | 69.000đ |
@@ -74,7 +74,7 @@ Tại [hotrolaptrinh.github.io/code-do-an/](https://hotrolaptrinh.github.io/code
 
 ### Code đồ án CNTT giá bao nhiêu?
 
-Giá hiện tại từ 49.000đ đến 139.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
+Giá hiện tại từ 49.000đ đến 69.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
 
 ### Gói code đồ án gồm những gì?
 

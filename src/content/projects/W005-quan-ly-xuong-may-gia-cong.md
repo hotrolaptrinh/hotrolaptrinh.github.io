@@ -2,7 +2,7 @@
 title: "Source code quản lý xưởng may gia công PHP MySQL kèm báo cáo Word"
 date: 2026-12-19
 category: "web"
-price: 139000
+price: 69000
 sale: 0
 thumbnail: "/img/w005-v5/02-kanban-don-san-xuat.webp"
 video:
