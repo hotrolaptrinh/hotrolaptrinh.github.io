@@ -13,6 +13,7 @@ const STATIC_PATHS = [
   "/chuan-bi-bao-ve-do-an-lap-trinh/",
   "/code-do-an-theo-cong-nghe/",
   "/code-do-an/",
+  "/cach-chay-source-code-do-an-winforms/",
   "/de-tai-do-an-cntt-de-lam/",
   "/dich-vu-sua-code/",
   "/dieu-khoan-su-dung/",

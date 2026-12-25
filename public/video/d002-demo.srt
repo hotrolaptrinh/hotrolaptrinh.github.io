@@ -1,0 +1,223 @@
+1
+00:00:00,000 --> 00:00:01,082
+Xin chào các bạn.
+
+2
+00:00:01,082 --> 00:00:11,009
+Đây là phần mềm quản lý kho hàng và xuất nhập tồn KhoViet, dành cho cửa hàng, đại lý và kho phân phối cần kiểm soát tồn kho theo từng kho và từng vị trí kệ.
+
+3
+00:00:11,009 --> 00:00:15,337
+Màn hình đăng nhập chỉ có hai ô trống, không hiển thị sẵn tài khoản.
+
+4
+00:00:15,337 --> 00:00:21,127
+Người dùng nhập tài khoản được cấp, hệ thống kiểm tra vai trò rồi mở đúng phạm vi làm việc.
+
+5
+00:00:21,127 --> 00:00:26,982
+Quản trị duyệt phiếu và cân bằng kiểm kê, thủ kho lập phiếu và kiểm kê, kế toán xem báo cáo.
+
+6
+00:00:26,982 --> 00:00:35,064
+Sau khi đăng nhập, màn hình tổng quan cho thấy số mặt hàng, tổng tồn, giá trị tồn theo giá nhập và các cảnh báo cần xử lý ngay.
+
+7
+00:00:35,464 --> 00:00:44,224
+Ở mục Hàng hóa, mỗi mặt hàng có mã, tên, nhóm hàng, đơn vị tính, giá nhập, giá xuất, mức tồn tối thiểu, hạn sử dụng và ảnh sản phẩm thật.
+
+8
+00:00:44,224 --> 00:00:50,555
+Tôi gõ từ khóa gạo vào ô tìm kiếm, danh sách lọc ngay tới mặt hàng tương ứng kèm tổng tồn hiện tại.
+
+9
+00:00:50,555 --> 00:01:02,320
+Nhờ mức tồn tối thiểu và hạn sử dụng khai báo sẵn cho từng mặt hàng, hệ thống có căn cứ để cảnh báo tồn thấp và hàng sắp hết hạn ở các bước sau, thay vì chờ thủ kho phát hiện thủ công.
+
+10
+00:01:02,720 --> 00:01:04,269
+Tiếp theo là phiếu nhập.
+
+11
+00:01:04,269 --> 00:01:10,850
+Tôi lập phiếu nhập mì ăn liền từ nhà cung cấp vào kho Hà Nội, vị trí kệ B-02, số lượng tám mươi thùng.
+
+12
+00:01:10,850 --> 00:01:15,044
+Trước khi duyệt, tồn mì ăn liền tại kệ này là bốn mươi hai thùng.
+
+13
+00:01:15,044 --> 00:01:23,303
+Khi quản trị bấm duyệt phiếu, hệ thống cộng tồn đúng vào kho và kệ ghi trên phiếu, đồng thời tính tổng tiền theo từng dòng hàng.
+
+14
+00:01:23,303 --> 00:01:26,723
+Tồn tại kệ B-02 tăng lên một trăm hai mươi hai thùng.
+
+15
+00:01:26,723 --> 00:01:32,336
+Phiếu đã duyệt không duyệt lại được, tránh cộng tồn hai lần cho cùng một lần nhập hàng.
+
+16
+00:01:32,736 --> 00:01:37,294
+Với phiếu xuất, hệ thống kiểm tra tồn tại đúng kho và kệ xuất trước khi trừ.
+
+17
+00:01:37,294 --> 00:01:44,251
+Tôi thử lập phiếu xuất hai trăm hộp đồ hộp cá ngừ tại kệ B-01, trong khi tồn hiện tại chỉ còn một trăm năm mươi hộp.
+
+18
+00:01:44,251 --> 00:01:51,028
+Khi bấm duyệt, phiếu bị chặn ngay và thông báo nêu rõ số lượng yêu cầu cùng số tồn còn lại, tồn kho không bị trừ.
+
+19
+00:01:51,028 --> 00:02:00,144
+Nếu một phiếu có nhiều dòng trùng mặt hàng và trùng kệ, hệ thống gộp các dòng đó trước khi kiểm tra, nên không thể lách qua bằng cách tách nhỏ số lượng.
+
+20
+00:02:00,544 --> 00:02:06,023
+Bây giờ tôi lập phiếu xuất hợp lệ: sáu mươi bao gạo thơm từ kệ A-01 giao cho khách hàng.
+
+21
+00:02:06,023 --> 00:02:09,759
+Tồn gạo tại kệ này trước khi duyệt là một trăm tám mươi bao.
+
+22
+00:02:09,759 --> 00:02:17,854
+Sau khi duyệt, tồn giảm còn một trăm hai mươi bao, phiếu chuyển sang trạng thái đã duyệt và tổng tiền được tính theo đơn giá xuất.
+
+23
+00:02:17,854 --> 00:02:27,256
+Mọi lần nhập và xuất đều lưu lại số phiếu, ngày lập, kho, đối tác, người lập và trạng thái, giúp truy vết khi cần đối chiếu sổ sách với thực tế tại kệ.
+
+24
+00:02:27,656 --> 00:02:31,321
+Mục Tồn kho theo kệ trả lời câu hỏi hàng đang nằm ở đâu.
+
+25
+00:02:31,321 --> 00:02:36,817
+Danh sách hiển thị từng dòng tồn theo kho, vị trí kệ, mã hàng, tên hàng và số lượng.
+
+26
+00:02:36,817 --> 00:02:41,725
+Hai kho Hà Nội và thành phố Hồ Chí Minh có sáu vị trí kệ trong dữ liệu mẫu.
+
+27
+00:02:41,725 --> 00:02:45,390
+Tôi lọc theo kho Hà Nội để chỉ xem các kệ thuộc kho này.
+
+28
+00:02:45,390 --> 00:02:53,504
+Cách tổ chức tồn theo kệ giúp thủ kho lấy hàng đúng vị trí, đồng thời là căn cứ để chặn xuất vượt tồn và để kiểm kê từng kệ.
+
+29
+00:02:53,904 --> 00:03:03,227
+Ở mục Kiểm kê và cảnh báo, tôi ghi số lượng thực tế của dầu ăn tại kệ A-02 là ba trăm ba mươi lăm chai, trong khi sổ sách đang ghi ba trăm bốn mươi chai.
+
+30
+00:03:03,227 --> 00:03:05,665
+Hệ thống tự tính chênh lệch âm năm chai.
+
+31
+00:03:05,665 --> 00:03:13,221
+Thủ kho ghi nhận kiểm kê, còn việc cân bằng tồn về số thực tế cần quyền quản trị, tách bạch người đếm và người chốt số liệu.
+
+32
+00:03:13,221 --> 00:03:20,472
+Sau khi cân bằng, tồn dầu ăn cập nhật thành ba trăm ba mươi lăm chai và phiếu kiểm kê lưu lại chênh lệch để giải trình.
+
+33
+00:03:20,872 --> 00:03:24,760
+Cảnh báo tự động nhắc mặt hàng tồn thấp và hàng sắp hết hạn.
+
+34
+00:03:24,760 --> 00:03:30,980
+Đồ hộp cá ngừ còn một trăm năm mươi hộp, dưới mức tối thiểu hai trăm hộp, đồng thời sắp hết hạn.
+
+35
+00:03:30,980 --> 00:03:33,961
+Mì ăn liền cũng được nhắc vì gần ngày hết hạn.
+
+36
+00:03:33,961 --> 00:03:44,652
+Sang mục Báo cáo nhập xuất tồn, mỗi mặt hàng có tồn đầu kỳ, nhập trong kỳ, xuất trong kỳ, tồn cuối và giá trị tồn theo giá nhập, tính từ các phiếu đã duyệt trong kỳ.
+
+37
+00:03:44,652 --> 00:03:49,576
+Báo cáo giúp chủ kho nắm biến động tồn mà không phải cộng tay từ từng phiếu.
+
+38
+00:03:49,976 --> 00:03:55,646
+Nhìn lại quy trình một phiếu hàng, điểm quan trọng là tồn chỉ thay đổi khi phiếu được duyệt.
+
+39
+00:03:55,646 --> 00:04:02,673
+Trước lúc duyệt, người lập còn kiểm tra được mặt hàng, kho, vị trí kệ, số lượng và đối tác trên cùng một màn hình.
+
+40
+00:04:02,673 --> 00:04:07,480
+Nếu ghi nhầm kệ hoặc nhầm số lượng, phiếu chưa duyệt chưa làm sai tồn thực tế.
+
+41
+00:04:07,480 --> 00:04:16,232
+Khi đã duyệt, phiếu trở thành chứng từ đối chiếu về sau, nên thao tác duyệt cần đúng người có quyền, đúng lúc hàng thật đã nhập hoặc xuất kho.
+
+42
+00:04:16,632 --> 00:04:21,321
+Với cảnh báo tồn thấp và sắp hết hạn, thủ kho không cần chờ hết hàng mới xử lý.
+
+43
+00:04:21,321 --> 00:04:32,540
+Mỗi buổi sáng, mở danh sách cảnh báo để xem mặt hàng nào dưới mức tối thiểu, mặt hàng nào gần ngày hết hạn, rồi ưu tiên xuất trước lô sắp hết hạn và lên kế hoạch nhập bổ sung hàng tồn thấp.
+
+44
+00:04:32,540 --> 00:04:38,832
+Cách làm này giảm nguy cơ hàng nằm lâu đến quá hạn, đồng thời tránh khách đặt hàng rồi mới biết kệ đã hết.
+
+45
+00:04:39,232 --> 00:04:44,448
+Khi cần đối chiếu, báo cáo nhập xuất tồn và danh sách tồn theo kệ bổ sung cho nhau.
+
+46
+00:04:44,448 --> 00:04:50,040
+Báo cáo cho biết trong kỳ mỗi mặt hàng nhập bao nhiêu, xuất bao nhiêu, còn lại bao nhiêu.
+
+47
+00:04:50,040 --> 00:04:56,199
+Danh sách tồn theo kệ cho biết số còn lại đang nằm ở kho nào, kệ nào để nhân viên lấy đúng vị trí.
+
+48
+00:04:56,199 --> 00:05:03,928
+Nếu chưa khớp hàng thực tế, kiểm kê ghi nhận chênh lệch và giải trình rõ ràng, thay vì sửa tay số tồn không để lại dấu vết.
+
+49
+00:05:04,328 --> 00:05:08,185
+Phân quyền theo vai trò giúp vận hành hằng ngày rõ trách nhiệm.
+
+50
+00:05:08,185 --> 00:05:15,594
+Thủ kho lập phiếu và kiểm kê tại kệ, quản trị duyệt phiếu và cân bằng số liệu, kế toán theo dõi báo cáo cùng giá trị tồn.
+
+51
+00:05:15,594 --> 00:05:20,737
+Mỗi người làm đúng phần việc của mình nên hạn chế sửa nhầm dữ liệu của bộ phận khác.
+
+52
+00:05:20,737 --> 00:05:29,432
+Phiếu nhập, phiếu xuất, kiểm kê và cảnh báo nằm chung một chương trình, chủ kho nắm được hàng ở đâu, còn bao nhiêu, biến động vì chứng từ nào.
+
+53
+00:05:29,832 --> 00:05:36,612
+Cuối cùng, mục Đối tác và phân quyền quản lý tập trung nhà cung cấp, khách hàng cùng ba vai trò người dùng.
+
+54
+00:05:36,612 --> 00:05:49,982
+Về kỹ thuật, chương trình gồm giao diện desktop, lớp nghiệp vụ dùng chung và cơ sở dữ liệu quan hệ với script tạo bảng, dữ liệu mẫu kèm theo; chưa nối cơ sở dữ liệu vẫn xem được dữ liệu mẫu để học và trình diễn.
+
+55
+00:05:49,982 --> 00:05:54,924
+Cảm ơn các bạn đã theo dõi phần mềm quản lý kho hàng và xuất nhập tồn KhoViet.
+
+56
+00:05:54,924 --> 00:05:58,536
+Nhạc nền Carefree của Kevin MacLeod, giấy phép CC BY 4.0.

@@ -86,6 +86,13 @@ faq:
     a: "Không. Câu trả lời được lưu trong hộp thư để shop kiểm tra rồi gửi sang kênh bán hàng, tránh gửi nhầm nội dung cho khách."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+video:
+  src: "/video/a002-demo.mp4"
+  poster: "/img/a002/01.webp"
+  duration: "5:06"
+  durationSeconds: 306
+  caption: "Video demo Trả Lời Nhanh: hộp thư bình luận, nhận diện ý, mẫu trả lời và trả lời hàng loạt. Phụ đề rời kèm trong gói."
+
 setup:
   - title: "Giải nén gói"
     description: "Giải nén gói sản phẩm vào một thư mục trên máy."

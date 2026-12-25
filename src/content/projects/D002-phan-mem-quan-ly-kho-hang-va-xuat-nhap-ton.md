@@ -89,6 +89,13 @@ faq:
     a: "Thủ kho ghi số lượng thực tế, hệ thống tính chênh lệch so với sổ sách, quản trị cân bằng tồn sau khi kiểm."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+video:
+  src: "/video/d002-demo.mp4"
+  poster: "/img/d002/02.webp"
+  duration: "6:01"
+  durationSeconds: 361
+  caption: "Video demo KhoViet: phiếu nhập xuất, chặn xuất vượt tồn, kiểm kê và báo cáo. Phụ đề rời kèm trong gói."
+
 setup:
   - title: "Cài môi trường"
     description: "Máy Windows có .NET 8 và SQL Server, tạo cơ sở dữ liệu bằng script kèm theo rồi nạp dữ liệu ban đầu."

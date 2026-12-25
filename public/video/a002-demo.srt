@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:11,328
+Xin chào các bạn. Đây là Trả Lời Nhanh, công cụ tự động trả lời bình luận khách hàng giúp nhận diện ý hỏi giá, hỏi giao hàng và đổi trả, rồi gợi ý câu trả lời trong hộp thư.
+
+2
+00:00:11,928 --> 00:00:24,216
+Màn hình đầu tiên là hộp thư bình luận của Shop An Nhiên. Thanh bên có bốn mục chính, huy hiệu cho biết số bình luận chưa trả lời, dòng tóm tắt hiện tổng bình luận, tỉ lệ đã xử lý và đơn đã chốt.
+
+3
+00:00:24,816 --> 00:00:39,312
+Danh sách bên trái xếp các bình luận theo thời gian, mỗi thẻ có ảnh sản phẩm thật, tên khách, nội dung hỏi, nhãn ý khách hỏi, nhãn trạng thái và kênh bán hàng như Facebook, TikTok hay Shopee. Cuộn xuống để xem các bình luận cũ hơn.
+
+4
+00:00:39,912 --> 00:00:51,648
+Khi cần xử lý nhanh một nhóm, bấm chip Hỏi giá để lọc riêng những khách đang hỏi giá. Các chip còn lại lọc hỏi giao hàng, đổi trả bảo hành và ý khác, con số trên chip cập nhật theo hộp thư.
+
+5
+00:00:52,248 --> 00:01:01,008
+Bên cạnh đó, hai ô lọc theo trạng thái và theo kênh giúp thu hẹp danh sách, chẳng hạn chỉ xem bình luận chưa trả lời để xử lý trước, tránh bỏ sót khách nào.
+
+6
+00:01:01,608 --> 00:01:12,456
+Ô tìm kiếm nhận cả tiếng Việt không dấu. Gõ dong ho, chương trình vẫn tìm đúng các bình luận nhắc tới đồng hồ, nhờ chuẩn hóa bỏ dấu trước khi so khớp nội dung và tên khách.
+
+7
+00:01:13,056 --> 00:01:22,752
+Bấm vào một bình luận, khung chi tiết bên phải hiện ảnh sản phẩm, kênh, thời gian, tồn kho, nhãn ý, nhãn trạng thái và nguyên văn câu hỏi của khách.
+
+8
+00:01:23,352 --> 00:01:33,720
+Ngay dưới câu hỏi, chương trình liệt kê các từ khóa nhận diện được và soạn sẵn câu trả lời gợi ý từ mẫu, tự điền tên khách, sản phẩm và tên shop để nhân viên đọc lại trước khi gửi.
+
+9
+00:01:34,320 --> 00:01:43,488
+Câu gợi ý sửa thoải mái trước khi gửi. Mình bổ sung thêm một câu mời khách xem ảnh thật vào cuối nội dung, phần mẫu đã điền sẵn vẫn giữ nguyên.
+
+10
+00:01:44,088 --> 00:01:56,184
+Bấm Lưu câu trả lời, bình luận được gắn nhãn Đã trả lời, số chưa trả lời trên thanh bên giảm xuống và thông báo xác nhận hiện ở góc màn hình. Câu trả lời lưu trong hộp thư để shop sao chép sang kênh bán hàng.
+
+11
+00:01:56,784 --> 00:02:07,464
+Với bình luận cần chăm sóc thêm, ô Gắn nhãn đổi trạng thái sang Cần theo dõi, Đã chốt đơn hoặc quay lại Chưa trả lời. Nhãn mới hiện ngay trên thẻ bình luận và khung chi tiết.
+
+12
+00:02:08,064 --> 00:02:18,696
+Đến giờ cao điểm, tích chọn nhiều bình luận chưa trả lời cùng lúc. Nút Trả lời hàng loạt trên thanh công cụ đếm số bình luận đã chọn và chỉ bật khi có bình luận được tích chọn.
+
+13
+00:02:19,296 --> 00:02:30,816
+Bấm Trả lời hàng loạt, hộp thoại xem trước liệt kê từng khách, ý nhận diện và câu trả lời sẽ được lưu theo mẫu tương ứng. Nhân viên kiểm tra kỹ trước khi xác nhận, tránh gửi nhầm nội dung.
+
+14
+00:02:31,416 --> 00:02:41,160
+Xác nhận xong, cả loạt bình luận chuyển sang nhãn Đã trả lời, hộp thoại đóng lại và thông báo tổng kết hiện lên. Tỉ lệ đã xử lý phía trên cũng tăng theo ngay.
+
+15
+00:02:41,760 --> 00:02:53,712
+Sang màn Mẫu trả lời, bốn mẫu cho hỏi giá, hỏi giao hàng, đổi trả bảo hành và ý khác nằm thành từng thẻ riêng. Chỗ trống tên khách, sản phẩm và tên shop tự điền khi soạn gợi ý.
+
+16
+00:02:54,312 --> 00:03:04,656
+Sửa nội dung mẫu, phần xem trước với khách đầu tiên trong hộp thư cập nhật ngay theo từng ký tự gõ vào. Thay đổi lưu tự động trên máy, dùng cho các gợi ý tiếp theo.
+
+17
+00:03:05,256 --> 00:03:17,184
+Màn Kịch bản nhận diện chứa danh sách từ khóa của từng ý khách hỏi. Chương trình chấm điểm số từ khóa khớp trong bình luận, bằng điểm thì ưu tiên đổi trả, rồi giao hàng, rồi hỏi giá.
+
+18
+00:03:17,784 --> 00:03:27,888
+Shop bổ sung thêm từ khóa mới cho ý hỏi giá rồi bấm Lưu từ khóa và nhận diện lại. Bình luận chưa trả lời được chấm lại, nhãn ý cập nhật theo kết quả mới.
+
+19
+00:03:28,488 --> 00:03:39,864
+Ô Thử một bình luận cho kiểm tra ngay một câu hỏi bất kỳ. Nhập nội dung, chọn sản phẩm liên quan rồi bấm Nhận diện, chương trình báo ý, từ khóa khớp và câu trả lời gợi ý.
+
+20
+00:03:40,464 --> 00:03:51,744
+Khi có bình luận mới từ kênh bán hàng, nút Bình luận mới mở biểu mẫu nhập tên khách, sản phẩm, kênh và nội dung. Chương trình tự nhận diện ý ngay khi thêm bình luận vào hộp thư.
+
+21
+00:03:52,344 --> 00:04:02,328
+Bình luận mới nằm ở đầu danh sách, khung chi tiết mở sẵn kèm câu trả lời gợi ý theo ý vừa nhận diện. Nhân viên sửa nếu cần rồi lưu lại như các bình luận khác.
+
+22
+00:04:02,928 --> 00:04:12,480
+Màn Thống kê tổng hợp tổng số bình luận, số chưa trả lời, tỉ lệ đã xử lý và số đơn đã chốt từ bình luận, giúp chủ shop nắm nhanh tình hình chăm sóc khách trong ngày.
+
+23
+00:04:13,080 --> 00:04:22,968
+Các biểu đồ thanh chia bình luận theo ý khách hỏi, theo nhãn trạng thái và theo kênh bán hàng, kèm sản phẩm được hỏi nhiều nhất với ảnh thật, để ưu tiên nhập hàng, đăng bài.
+
+24
+00:04:23,568 --> 00:04:37,296
+Chương trình chạy hoàn toàn trên máy người dùng bằng HTML, CSS và JavaScript thuần, không cần tài khoản hay máy chủ, không tự đăng lên mạng xã hội. Hộp thư, mẫu trả lời và từ khóa lưu trong bộ nhớ trình duyệt.
+
+25
+00:04:37,896 --> 00:04:48,408
+Tải lại trang, trạng thái hộp thư vẫn còn nguyên nhờ dữ liệu đã lưu trên máy. Khi muốn bắt đầu lại từ đầu, nút Đặt lại dữ liệu ban đầu đưa mọi thứ về trạng thái ban đầu.
+
+26
+00:04:49,008 --> 00:04:59,376
+Cảm ơn các bạn đã theo dõi phần giới thiệu Trả Lời Nhanh, công cụ tự động trả lời bình luận khách hàng. Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
