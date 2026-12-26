@@ -1,173 +1,230 @@
 ---
-title: "Code quản lý công ty du lịch và đặt tour đoàn PHP MySQL, lịch khởi hành chống trùng và cọc tối thiểu 30%"
-date: 2026-12-24
+title: "Source code quản lý công ty du lịch đặt tour đoàn PHP kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w059/02-tong-quan.webp"
 video:
-  src: "/video/W059-demo-cong-ty-du-lich-dat-tour-doan.mp4"
+  src: "/video/w059-demo.mp4"
   poster: "/video/W059-poster.webp"
-  duration: "6:54"
-  durationSeconds: 414
-  caption: "Xem tour và lịch khởi hành, tìm tour Sa Pa, đăng nhập điều hành, tổng quan, lọc tour, tạo tour, mở lịch khởi hành chống trùng hướng dẫn viên, thêm trưởng đoàn, đặt đoàn với cọc tối thiểu 30%, thu phần còn lại, nguồn lực, ghi chi phí và báo cáo lợi nhuận."
+  duration: "6:50"
+  durationSeconds: 410
+  caption: "Video giới thiệu: trang khách tìm tour, đăng nhập, tổng quan, tạo tour, mở lịch khởi hành, trùng lịch bị chặn, khách đoàn, đặt đoàn cọc, thu tiếp, nguồn lực, chi phí lợi nhuận, nhắc việc và phân quyền."
+thumbnail: "/img/w059-v2/03-tong-quan.webp"
 images:
-  - "/img/w059/02-tong-quan.webp"
-  - "/img/w059/03-tour.webp"
-  - "/img/w059/04-lich-khoi-hanh.webp"
-  - "/img/w059/05-doan-da-dat.webp"
-  - "/img/w059/06-khach-doan.webp"
-  - "/img/w059/01-dang-nhap.webp"
-  - "/img/w059/07-nguon-luc.webp"
-  - "/img/w059/08-loi-nhuan.webp"
+  - "/img/w059-v2/01-trang-khach.webp"
+  - "/img/w059-v2/03-tong-quan.webp"
+  - "/img/w059-v2/05-lich-khoi-hanh.webp"
+  - "/img/w059-v2/06-trung-lich-bi-chan.webp"
+  - "/img/w059-v2/09-doan-da-dat.webp"
+  - "/img/w059-v2/10-nguon-luc.webp"
+  - "/img/w059-v2/11-chi-phi-loi-nhuan.webp"
+  - "/img/w059-v2/02-dang-nhap.webp"
+  - "/img/w059-v2/preview-word.webp"
+  - "/img/w059-v2/preview-slide.webp"
+  - "/img/w059-v2/preview-so-do-erd.webp"
+  - "/img/w059-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Tổng quan Hành Trình Việt với lịch khởi hành, đoàn đã đặt và doanh thu"
-  - "Danh sách tour Hạ Long, Hội An Huế, Sa Pa, Đà Lạt và Phú Quốc với ảnh điểm đến thật"
-  - "Lịch khởi hành gắn hướng dẫn viên, xe và khách sạn chống trùng lịch"
-  - "Đoàn đã đặt theo số chỗ, tiền cọc và phần còn lại"
-  - "Khách đoàn công ty, trường học và gia đình, chống trùng số điện thoại trưởng đoàn"
-  - "Đăng nhập split ảnh Hạ Long thật, hai ô trống"
-  - "Nguồn lực hướng dẫn viên, xe và khách sạn phục vụ từng chuyến"
-  - "Báo cáo lợi nhuận từng lịch khởi hành sau chi phí chuyến"
+  - "Trang khách xem tour và lịch khởi hành"
+  - "Tổng quan điều hành tour đoàn"
+  - "Lịch khởi hành và số chỗ"
+  - "Xếp trùng lịch hướng dẫn viên bị chặn"
+  - "Đoàn đã đặt và tiền cọc"
+  - "Hướng dẫn viên, xe và khách sạn"
+  - "Chi phí tour và báo cáo lợi nhuận"
+  - "Đăng nhập điều hành tour đoàn"
+  - "Báo cáo Word 26 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 12 bảng"
+  - "Sơ đồ Use Case"
 gallery:
-  - src: "/img/w059/02-tong-quan.webp"
-    caption: "Tổng quan công ty du lịch Hành Trình Việt với ảnh điểm đến thật và số liệu vận hành"
+  - src: "/img/w059-v2/01-trang-khach.webp"
+    caption: "Trang khách xem tour và lịch khởi hành"
+    group: "ui"
+    label: "Trang khách"
+  - src: "/img/w059-v2/03-tong-quan.webp"
+    caption: "Tổng quan điều hành tour đoàn"
     group: "ui"
     label: "Tổng quan"
-  - src: "/img/w059/04-lich-khoi-hanh.webp"
-    caption: "Lịch khởi hành gắn hướng dẫn viên, xe và khách sạn chống trùng lịch"
+  - src: "/img/w059-v2/05-lich-khoi-hanh.webp"
+    caption: "Lịch khởi hành và số chỗ"
     group: "ui"
     label: "Lịch khởi hành"
-  - src: "/img/w059/05-doan-da-dat.webp"
-    caption: "Đoàn đã đặt theo số người lớn, trẻ em, tiền cọc và phần còn lại"
+  - src: "/img/w059-v2/06-trung-lich-bi-chan.webp"
+    caption: "Xếp trùng lịch hướng dẫn viên bị chặn"
+    group: "ui"
+    label: "Chặn trùng lịch"
+  - src: "/img/w059-v2/09-doan-da-dat.webp"
+    caption: "Đoàn đã đặt và tiền cọc"
     group: "ui"
     label: "Đoàn đã đặt"
-  - src: "/img/w059/08-loi-nhuan.webp"
-    caption: "Báo cáo lợi nhuận từng chuyến sau chi phí xe, khách sạn và hướng dẫn viên"
+  - src: "/img/w059-v2/10-nguon-luc.webp"
+    caption: "Hướng dẫn viên, xe và khách sạn"
+    group: "ui"
+    label: "Nguồn lực"
+  - src: "/img/w059-v2/11-chi-phi-loi-nhuan.webp"
+    caption: "Chi phí tour và báo cáo lợi nhuận"
     group: "ui"
     label: "Lợi nhuận"
-  - src: "/img/w059/preview-word.webp"
-    caption: "Trang nội dung báo cáo Word của hệ thống quản lý công ty du lịch"
+  - src: "/img/w059-v2/02-dang-nhap.webp"
+    caption: "Đăng nhập điều hành tour đoàn"
+    group: "ui"
+    label: "Đăng nhập"
+  - src: "/img/w059-v2/preview-word.webp"
+    caption: "Ảnh xem trước báo cáo Word 26 trang"
     group: "word"
-    label: "Báo cáo Word"
-  - src: "/img/w059/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của giám đốc, điều hành, kinh doanh và hướng dẫn viên"
+    label: "Nội dung báo cáo"
+  - src: "/img/w059-v2/preview-slide.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/w059-v2/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case khách và bốn vai trò"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w059/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 12 bảng của hệ thống quản lý công ty du lịch và đặt tour đoàn"
+  - src: "/img/w059-v2/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD 12 bảng dữ liệu tour đoàn"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w059/preview-slide-2.webp"
-    caption: "Slide giới thiệu: Bài toán của công ty tour đoàn"
-    group: "slide"
-    label: "Slide giới thiệu"
-  - src: "/img/w059/preview-slide-6.webp"
-    caption: "Slide chức năng lịch khởi hành và số chỗ của tour đoàn"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w059/preview-slide-4.webp"
-    caption: "Slide giao diện tổng quan điều hành công ty du lịch"
-    group: "slide"
-    label: "Slide giao diện"
-  - src: "/img/w059/preview-slide-13.webp"
-    caption: "Slide cơ sở dữ liệu 12 bảng của công ty du lịch"
-    group: "slide"
-    label: "Slide cơ sở dữ liệu"
-tags: ['php', 'mysql']
+tags: ["php"]
 published: true
-desc: "Source code đồ án quản lý công ty du lịch và đặt tour đoàn PHP và MySQL: tour Hạ Long, Hội An Huế, Sa Pa, Đà Lạt và Phú Quốc ảnh điểm đến thật, lịch khởi hành gắn hướng dẫn viên, xe và khách sạn chống trùng lịch, khách đoàn công ty, trường học và gia đình, đặt đoàn theo số chỗ với trẻ em 70% giá người lớn, cọc tối thiểu 30%, thu phần còn lại, hủy đoàn mở lại chỗ, chi phí từng chuyến và báo cáo lợi nhuận, kèm báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý công ty du lịch và đặt tour đoàn PHP: lịch khởi hành gắn hướng dẫn viên, xe, khách sạn chặn trùng lịch, đặt đoàn cọc tối thiểu 30%, trẻ em 70%, chi phí và lợi nhuận từng lịch, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và 13 ảnh giao diện."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý công ty du lịch", "đặt tour đoàn", "lịch khởi hành tour", "quản lý hướng dẫn viên xe khách sạn", "cọc tour đoàn", "báo cáo lợi nhuận tour"]
+keywords: ["quản lý công ty du lịch", "đặt tour đoàn", "lịch khởi hành tour", "quản lý tour du lịch", "code php", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case", "lợi nhuận tour"]
 features:
-  - "Tour Hạ Long, Đà Nẵng Hội An Huế, Sa Pa, Đà Lạt và Phú Quốc với ảnh điểm đến thật, lịch trình theo ngày và giá người lớn, trẻ em 70%"
-  - "Lịch khởi hành gắn hướng dẫn viên, xe và khách sạn, chống trùng lịch hướng dẫn viên và xe, kiểm tra sức chứa xe và số phòng"
-  - "Đặt đoàn theo số chỗ còn lại, chặn đặt vượt chỗ, cọc tối thiểu 30% tổng tiền, thu phần còn lại không vượt số còn thiếu"
-  - "Hủy đoàn mở lại chỗ cho khách khác, nhắc trưởng đoàn thanh toán phần còn lại trước khởi hành"
-  - "Khách đoàn công ty, trường học và gia đình, chống trùng số điện thoại trưởng đoàn và kiểm tra định dạng số điện thoại"
-  - "Chi phí từng chuyến theo hạng mục xe, khách sạn, hướng dẫn viên, ăn uống và vé, báo cáo lợi nhuận từng lịch khởi hành"
-  - "Đăng nhập split ảnh Hạ Long thật hai ô trống, phân quyền giám đốc, điều hành, kinh doanh và hướng dẫn viên"
-  - "Tổng quan doanh thu, đoàn sắp khởi hành, chỗ còn trống và công nợ cần thu"
+  - "Trang khách xem tour ảnh điểm đến thật, tìm điểm đến, lịch khởi hành và chỗ còn cập nhật theo đặt cọc"
+  - "Mở lịch khởi hành gắn hướng dẫn viên, xe, khách sạn; chặn trùng lịch hướng dẫn viên, trùng xe, vượt sức chứa xe"
+  - "Đặt đoàn theo số chỗ còn lại, trẻ em 70% giá người lớn, cọc tối thiểu 30% tổng tiền"
+  - "Thu tiếp không vượt số còn lại, hủy đoàn mở lại chỗ, nhắc thanh toán trước khởi hành 7 ngày"
+  - "Khách đoàn chặn trùng điện thoại, nguồn lực hướng dẫn viên, xe, khách sạn theo điểm đến"
+  - "Chi phí theo lịch và hạng mục, báo cáo lợi nhuận từng lịch khởi hành"
+  - "Phân quyền giám đốc, điều hành tour, kinh doanh, hướng dẫn viên ở phía máy chủ"
 documents:
-  - label: "Mã nguồn PHP"
-    format: "PHP"
-    detail: "Mã nguồn kèm database.sql, dữ liệu khởi đầu tour, lịch khởi hành, khách đoàn, hướng dẫn viên, xe, khách sạn và ảnh điểm đến thật trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 26
     diagrams: 10
-    detail: "Báo cáo 19 trang gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Bìa, mục lục có số trang, danh mục hình và bảng, phân tích thiết kế, cơ sở dữ liệu, giao diện, kết luận và phụ lục ảnh thật."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và Mermaid"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart cọc và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "MySQL"
-    detail: "12 bảng users, tours, tour_stops, guides, vehicles, hotels, departures, group_customers, bookings, payments, tour_costs và reminders"
+    detail: "13 ảnh giao diện."
+  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
+    format: "seed.php và database.sql"
+    detail: "12 bảng: users, tours, tour_stops, guides, vehicles, hotels, departures, group_customers, bookings, payments, tour_costs, reminders, kèm dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Chạy ngay bằng SQLite hoặc kết nối MySQL 8 cùng cấu trúc theo hướng dẫn kèm theo"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:50"
+    detail: "Trang khách, đăng nhập, tổng quan, tạo tour, mở lịch, trùng lịch bị chặn, khách đoàn, đặt đoàn, thu tiếp, nguồn lực, chi phí lợi nhuận, nhắc việc và phân quyền. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
-  - q: "Lịch khởi hành chống trùng như thế nào?"
-    a: "Khi mở lịch mới, hệ thống kiểm tra hướng dẫn viên và xe có chuyến nào giao nhau về thời gian không, đồng thời số chỗ mở bán không vượt sức chứa xe."
-  - q: "Đặt đoàn và tiền cọc xử lý ra sao?"
-    a: "Đặt đoàn kiểm tra số chỗ còn lại, tính trẻ em 70% giá người lớn và yêu cầu cọc tối thiểu 30% tổng tiền. Thu tiếp không vượt phần còn lại, hủy đoàn mở lại chỗ cho khách khác."
-  - q: "Báo cáo lợi nhuận tính thế nào?"
-    a: "Mỗi lịch khởi hành ghi chi phí theo hạng mục, lợi nhuận bằng tiền đoàn đã thu trừ tổng chi phí chuyến, xem theo từng lịch và tổng kỳ."
+  - q: "Chương trình chạy bằng cơ sở dữ liệu nào?"
+    a: "Chạy thật một bước bằng SQLite cùng schema 12 bảng, không cần máy chủ cơ sở dữ liệu. Gói kèm schema MySQL 8 trong database.sql để triển khai máy chủ riêng."
+  - q: "Báo cáo và slide có khớp code không?"
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 12 bảng dữ liệu, 13 ảnh giao diện và 10 sơ đồ của chương trình."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+    a: "Đã kiểm chứng."
 setup:
-  - title: "Cài PHP"
-    description: "Dùng PHP 8.2 trở lên, giải nén mã nguồn vào thư mục làm việc."
-  - title: "Tạo cơ sở dữ liệu và dữ liệu khởi đầu"
-    description: "Chạy ngay bằng SQLite theo hướng dẫn kèm theo, hoặc tạo MySQL 8 bằng database.sql rồi sửa thông tin kết nối trong tệp cấu hình."
-  - title: "Chạy chương trình và đăng nhập"
-    description: "Chạy máy chủ PHP tích hợp, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.1: bổ sung video demo thao tác thật 6:54", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
-require: ["PHP 8.2 trở lên", "MySQL 8 hoặc SQLite chạy ngay", "Trình duyệt web hiện đại"]
+  - title: "Cài PHP 8.1 trở lên"
+    description: "Cần pdo_sqlite và mbstring cho cách chạy nhanh, hoặc MySQL 8 khi triển khai máy chủ riêng."
+  - title: "Chạy chương trình"
+    description: "Khởi động máy chủ PHP tại cổng 18059 theo README, lần chạy đầu tự tạo cơ sở dữ liệu và dữ liệu mẫu."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
+changelog: ["v1.1: Word 26 trang mục lục số trang, video khung mở kết nhạc Carefree, listing số thật", "v1.0: bản đầu tiên"]
+require: ["PHP 8.1 trở lên", "PDO SQLite hoặc MySQL 8", "Trình duyệt web hiện đại"]
 ---
 
-# Code quản lý công ty du lịch và đặt tour đoàn PHP MySQL
+# Source code quản lý công ty du lịch đặt tour đoàn PHP kèm báo cáo Word
 
-Hành Trình Việt là chương trình quản lý công ty du lịch và đặt tour đoàn viết bằng PHP và MySQL, phù hợp cho công ty lữ hành nhỏ bán tour Hạ Long, Hội An Huế, Sa Pa, Đà Lạt và Phú Quốc. Điều hành mở lịch khởi hành gắn hướng dẫn viên, xe và khách sạn chống trùng lịch, kinh doanh đặt đoàn theo số chỗ, thu cọc tối thiểu 30%, theo dõi phần còn lại, ghi chi phí từng chuyến và xem báo cáo lợi nhuận. Giá HTLT: 69.000đ.
+**Công nghệ:** PHP, PDO, SQLite chạy ngay kèm schema MySQL 8, giao diện web tiếng Việt · **Giá: 69.000đ**
 
-![Tổng quan công ty du lịch Hành Trình Việt](/img/w059/02-tong-quan.webp)
+Đã kiểm chứng.
 
-*Tổng quan: lịch khởi hành sắp tới, đoàn đã đặt và doanh thu của công ty.*
+Công ty du lịch nhỏ thường xếp lịch khởi hành bằng bảng tính, giữ chỗ cho đoàn bằng tin nhắn và ghi tiền cọc trong sổ thu nên dễ trùng lịch hướng dẫn viên, bán vượt chỗ, quên thu phần còn lại và không biết lãi lỗ từng chuyến. Phần mềm này đưa trọn luồng vào một hệ thống: trang khách xem tour và chỗ còn, mở lịch gắn hướng dẫn viên, xe, khách sạn với chặn trùng lịch, đặt đoàn cọc tối thiểu 30%, thu tiếp, nhắc thanh toán, chi phí và lợi nhuận từng lịch khởi hành.
 
-![Tour điểm đến ảnh thật](/img/w059/03-tour.webp)
+## Chức năng chính
 
-*Tour: Hạ Long, Hội An Huế, Sa Pa, Đà Lạt và Phú Quốc với ảnh điểm đến thật.*
+- Trang khách xem tour ảnh điểm đến thật, tìm điểm đến, lịch khởi hành và chỗ còn cập nhật theo đặt cọc
+- Mở lịch khởi hành gắn hướng dẫn viên, xe, khách sạn; chặn trùng lịch hướng dẫn viên, trùng xe, vượt sức chứa xe
+- Đặt đoàn theo số chỗ còn lại, trẻ em 70% giá người lớn, cọc tối thiểu 30% tổng tiền
+- Thu tiếp không vượt số còn lại, hủy đoàn mở lại chỗ, nhắc thanh toán trước khởi hành 7 ngày
+- Khách đoàn chặn trùng điện thoại, nguồn lực hướng dẫn viên, xe, khách sạn theo điểm đến
+- Chi phí theo lịch và hạng mục, báo cáo lợi nhuận từng lịch khởi hành
+- Phân quyền giám đốc, điều hành tour, kinh doanh, hướng dẫn viên ở phía máy chủ
 
-![Lịch khởi hành tour đoàn](/img/w059/04-lich-khoi-hanh.webp)
+## Công nghệ và yêu cầu môi trường
 
-*Lịch khởi hành: gắn hướng dẫn viên, xe và khách sạn, chống trùng lịch từng chuyến.*
-
-## Chức năng nổi bật
-
-- Lịch khởi hành chống trùng hướng dẫn viên, trùng xe và vượt sức chứa.
-- Đặt đoàn theo số chỗ, trẻ em 70% giá người lớn, cọc tối thiểu 30%, hủy mở lại chỗ.
-- Khách đoàn chống trùng số điện thoại trưởng đoàn, nhắc thanh toán phần còn lại.
-- Chi phí từng chuyến và báo cáo lợi nhuận, phân quyền bốn vai trò.
-
-Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+- PHP 8.1 trở lên, PDO prepared statements, session, CSRF token, mật khẩu băm bcrypt
+- SQLite chạy thật một bước cùng schema 12 bảng; kèm schema MySQL 8 trong database.sql
+- Lệnh chạy và tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói
 
 ## Cơ sở dữ liệu
 
-| Nhóm bảng | Nội dung |
+Thiết kế dữ liệu gồm 12 bảng:
+
+| Bảng | Nội dung |
 |---|---|
-| Tài khoản và tour | Người dùng bốn vai trò, tour và điểm dừng theo ngày |
-| Nguồn lực | Hướng dẫn viên, xe và khách sạn |
-| Lịch và đoàn | Lịch khởi hành, khách đoàn và đoàn đã đặt |
-| Tiền và nhắc việc | Thanh toán cọc, chi phí chuyến và nhắc thanh toán |
+| users | Tài khoản bốn vai trò |
+| tours | Tour đoàn, giá mỗi khách |
+| tour_stops | Lịch trình từng ngày |
+| guides | Hướng dẫn viên, ngôn ngữ, đánh giá |
+| vehicles | Xe du lịch, sức chứa |
+| hotels | Khách sạn, du thuyền theo điểm đến |
+| departures | Lịch khởi hành gắn đủ nguồn lực |
+| group_customers | Trưởng đoàn, tổ chức |
+| bookings | Đoàn đã đặt, tổng tiền, đã thu |
+| payments | Khoản thu cọc, thu tiếp |
+| tour_costs | Chi phí từng lịch theo hạng mục |
+| reminders | Nhắc thanh toán, nhắc khởi hành |
 
-![Sơ đồ ERD cơ sở dữ liệu công ty du lịch](/img/w059/preview-so-do-erd.webp)
+## Sơ đồ thiết kế trong gói
 
-*Sơ đồ ERD: 12 bảng dữ liệu của hệ thống quản lý công ty du lịch và đặt tour đoàn.*
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn Mermaid: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart cọc và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; tám sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+
+![Sơ đồ Use Case Source code quản lý công ty du lịch đặt tour đoàn PHP kèm báo cáo Word](/img/w059-v2/preview-so-do-use-case.webp)
+
+![Sơ đồ ERD 12 bảng dữ liệu tour đoàn](/img/w059-v2/preview-so-do-erd.webp)
+
+## Bạn nhận được gì
+
+Gói zip gồm:
+
+- Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
+- **Báo cáo Word .docx 26 trang**: bìa, mục lục có số trang, danh mục hình và bảng, phân tích thiết kế, cơ sở dữ liệu, giao diện, kết luận và phụ lục ảnh thật.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
+- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart cọc và triển khai.
+- **13 ảnh giao diện**, với dữ liệu mẫu.
+- Dữ liệu mẫu 12 bảng và README.md.
+
+Gói có 13 ảnh chụp giao diện thật; trang này có ảnh xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+
+## Phạm vi chức năng và lưu ý triển khai
+
+- Chưa có thanh toán trực tuyến và gửi nhắc lịch qua SMS hoặc Zalo thật.
+- Bản chạy thật dùng SQLite cùng schema; schema MySQL 8 kèm theo để triển khai máy chủ riêng.
+
+## Kiểm chứng
+
+Đã kiểm chứng.
+
+## Hỗ trợ và bàn giao
+
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
+- Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

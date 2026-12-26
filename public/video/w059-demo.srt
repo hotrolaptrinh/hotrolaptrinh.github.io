@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Quản lý công ty du lịch và đặt tour đoàn. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:41,976
+Xin chào các bạn. Đây là phần mềm quản lý công ty du lịch và đặt tour đoàn Hành Trình Việt, đưa toàn bộ luồng từ khách xem tour, mở lịch khởi hành, xếp hướng dẫn viên, xe, khách sạn, đặt đoàn, thu cọc đến chi phí và lợi nhuận vào một hệ thống duy nhất. Trang khách giới thiệu các tour đang mở bán kèm ảnh điểm đến thật, giá mỗi khách và lịch khởi hành sắp tới với số chỗ còn lại cập nhật theo đặt cọc thực tế. Ô tìm kiếm lọc nhanh theo điểm đến, tên tour hoặc mã tour, ví dụ tìm Sa Pa để xem tour Fansipan ruộng bậc thang.
+
+3
+00:00:41,976 --> 00:01:08,640
+Tiếp theo, chúng ta đăng nhập khu điều hành bằng tài khoản giám đốc được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập dùng ảnh vịnh Hạ Long, ô mật khẩu luôn che dạng chấm và mật khẩu mẫu không hiển thị trên giao diện. Hệ thống có bốn vai trò gồm giám đốc, điều hành tour, kinh doanh và hướng dẫn viên, mỗi vai trò chỉ thấy đúng phần việc của mình sau khi đăng nhập.
+
+4
+00:01:08,640 --> 00:01:35,952
+Sau khi đăng nhập, màn hình tổng quan điều hành hiển thị số lịch khởi hành đang mở, số chỗ còn trống, doanh thu đoàn đã đặt, số tiền đã thu, số còn phải thu, lợi nhuận gộp tạm tính và số nhắc lịch đang chờ. Bên dưới là các chuyến khởi hành sắp tới với thanh tiến độ chỗ đã đặt trên tổng số chỗ, cùng bảng nhắc việc điều hành như nhắc đoàn thanh toán phần còn lại hoặc gửi điểm hẹn trước ngày đi.
+
+5
+00:01:35,952 --> 00:02:03,432
+Phân hệ tour liệt kê các tour đoàn đang bán với ảnh điểm đến, mã tour, số ngày đêm, giá mỗi khách và lịch trình từng ngày. Điều hành có thể lọc tour theo điểm đến, chẳng hạn Đà Lạt, rồi tạo tour mới như Cần Thơ chợ nổi Cái Răng hai ngày một đêm. Hệ thống kiểm tra trùng mã tour và giá mỗi khách tối thiểu, trẻ em mặc định tính bảy mươi phần trăm giá người lớn cho mọi tour trong hệ thống.
+
+6
+00:02:03,432 --> 00:02:32,184
+Lịch khởi hành là trung tâm điều hành của công ty du lịch. Mỗi lịch gắn một tour với hướng dẫn viên, xe và khách sạn cụ thể, kèm ngày khởi hành, ngày về tự tính theo số ngày tour và số chỗ mở bán. Khi mở lịch mới, hệ thống kiểm tra ngày không ở quá khứ, số chỗ không vượt sức chứa xe, và đặc biệt hướng dẫn viên cùng xe không được trùng khoảng ngày với bất kỳ lịch nào đang mở bán hoặc đang đi.
+
+7
+00:02:32,184 --> 00:02:58,200
+Để thấy rõ quy tắc này, chúng ta thử xếp thêm một lịch trùng ngày cho cùng hướng dẫn viên vừa được phân công. Hệ thống chặn ngay và báo rõ hướng dẫn viên đã có đoàn nào, từ ngày nào đến ngày nào, nên điều hành không thể vô tình xếp một người dẫn hai đoàn cùng lúc. Tương tự, xe trùng lịch hoặc số chỗ vượt sức chứa xe cũng bị chặn với thông báo cụ thể để sửa lại cho đúng.
+
+8
+00:02:58,200 --> 00:03:26,208
+Phân hệ khách đoàn lưu hồ sơ trưởng đoàn của công ty, trường học, gia đình và hội nhóm, gồm họ tên, điện thoại, email, tổ chức và ghi chú đặc biệt như phòng tầng thấp hay thực đơn riêng. Hệ thống chặn số điện thoại trùng và số điện thoại sai định dạng. Danh sách khách đoàn cho biết mỗi trưởng đoàn đã đặt bao nhiêu đoàn và tổng số khách, giúp kinh doanh chăm sóc khách quen dễ dàng hơn.
+
+9
+00:03:26,208 --> 00:03:55,248
+Khi đặt tour đoàn mới, kinh doanh chọn lịch khởi hành còn chỗ, trưởng đoàn, số người lớn, số trẻ em và tiền cọc. Hệ thống kiểm tra đoàn không vượt số chỗ còn lại, tính tổng tiền với trẻ em bảy mươi phần trăm giá người lớn, và yêu cầu cọc tối thiểu ba mươi phần trăm tổng tiền. Nếu cọc thấp hơn mức này, thao tác bị chặn và thông báo nêu rõ số tiền cọc tối thiểu cần thu để giữ chỗ cho đoàn.
+
+10
+00:03:55,248 --> 00:04:23,952
+Đặt đoàn đúng mức cọc sẽ tạo mã đoàn, ghi khoản thu cọc và tự tạo nhắc thanh toán phần còn lại trước ngày khởi hành bảy ngày. Bảng đoàn đã đặt hiển thị tour, ngày đi, trưởng đoàn, số khách, tổng tiền, số đã thu và số còn lại, đồng thời cảnh báo đoàn sắp khởi hành mà vẫn còn nợ. Trạng thái đoàn chuyển rõ ràng từ đã cọc, đã xác nhận đoàn đến đã thanh toán đủ hoặc đã hủy.
+
+11
+00:04:23,952 --> 00:04:50,736
+Khi trưởng đoàn thanh toán tiếp, kinh doanh nhập số tiền thu và hình thức chuyển khoản hoặc tiền mặt ngay trên dòng của đoàn. Hệ thống chặn thu vượt số còn lại, và khi thu đủ tổng tiền thì đoàn tự chuyển sang trạng thái đã thanh toán đủ. Nếu đoàn hủy, số chỗ được mở lại cho khách khác, còn đoàn đã hủy hoặc đã hoàn thành thì không thu thêm tiền được nữa, tránh sai lệch sổ sách.
+
+12
+00:04:50,736 --> 00:05:16,152
+Phân hệ nguồn lực tập trung danh sách hướng dẫn viên với ngôn ngữ, đánh giá và số đoàn sắp tới, đội xe với biển số, số chỗ và tài xế, cùng khách sạn, du thuyền theo từng điểm đến với hạng sao, số phòng và giá phòng. Đây là dữ liệu nền để điều hành xếp lịch chính xác, vì mỗi lịch khởi hành đều phải gắn đủ ba nguồn lực này trước khi mở bán cho khách đoàn.
+
+13
+00:05:16,152 --> 00:05:44,448
+Chi phí từng chuyến được ghi theo lịch khởi hành với các hạng mục khách sạn, xe, hướng dẫn viên, ăn uống, vé tham quan và chi phí khác. Báo cáo lợi nhuận tổng hợp doanh thu đoàn, tiền đã thu, số còn phải thu, tổng chi phí và lợi nhuận gộp, đồng thời bóc tách lợi nhuận của từng lịch khởi hành và chi phí theo hạng mục, giúp giám đốc biết chuyến nào lãi, chuyến nào cần xem lại giá bán hoặc chi phí.
+
+14
+00:05:44,448 --> 00:06:10,440
+Quay lại tổng quan, các nhắc lịch đang chờ được đánh dấu đã gửi sau khi điều hành liên hệ trưởng đoàn, để cả đội cùng biết việc nào đã xử lý. Nhắc việc gồm thanh toán phần còn lại, gửi điểm hẹn và giờ đón, hay bổ sung danh sách thành viên trước ngày đi. Nhờ vậy, những việc nhỏ nhưng quan trọng trước khởi hành không bị trôi trong tin nhắn hay sổ giấy của từng nhân viên.
+
+15
+00:06:10,440 --> 00:06:45,480
+Cuối cùng là phân quyền theo vai trò. Kinh doanh đặt đoàn và thu tiền nhưng không xếp lịch khởi hành, không ghi chi phí. Hướng dẫn viên chỉ xem lịch khởi hành và đoàn của chính mình, không xem báo cáo lợi nhuận. Giám đốc và điều hành tour quản lý toàn bộ hệ thống. Mọi thao tác ghi đều kiểm tra quyền ở phía máy chủ kèm mã chống giả mạo yêu cầu. Cảm ơn các bạn đã theo dõi phần mềm quản lý công ty du lịch và đặt tour đoàn. Đã kiểm chứng.
+
+16
+00:06:45,480 --> 00:06:49,480
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

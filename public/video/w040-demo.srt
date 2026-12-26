@@ -1,0 +1,195 @@
+1
+00:00:06,000 --> 00:00:07,160
+Xin chào các bạn.
+
+2
+00:00:07,160 --> 00:00:16,149
+Đây là hệ thống quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Hương Thảo, viết bằng Laravel PHP, cơ sở dữ liệu MySQL kèm bản SQLite chạy ngay.
+
+3
+00:00:16,149 --> 00:00:25,719
+Tiệm có mười hai mẫu bánh ảnh thật, bốn size từ mười sáu đến hai mươi tám xăng ti mét, bếp sản xuất theo công đoạn và quầy bán bánh lẻ trong ngày.
+
+4
+00:00:25,719 --> 00:00:30,938
+Trang đăng nhập chia đôi với ảnh bánh thật, hai ô email và mật khẩu luôn để trống.
+
+5
+00:00:30,938 --> 00:00:34,128
+Chủ tiệm đăng nhập để vận hành toàn bộ hệ thống.
+
+6
+00:00:42,000 --> 00:00:50,919
+Màn hình tổng quan cho thấy đơn giao hôm nay, đơn chờ xác nhận, việc đang ở bếp, doanh thu hôm nay, tiền còn phải thu và nguyên liệu sắp hết.
+
+7
+00:00:50,919 --> 00:01:00,126
+Bên dưới là các đơn sắp giao với ảnh mẫu, mã đơn, trạng thái, khách hàng, số điện thoại, giờ giao, chữ viết trên bánh, tổng tiền và tiền cọc đã thu.
+
+8
+00:01:00,126 --> 00:01:06,456
+Chủ tiệm nhìn một màn hình là biết hôm nay bếp phải làm gì trước và còn khoản tiền nào chưa thu.
+
+9
+00:01:18,000 --> 00:01:22,044
+Danh mục mẫu bánh lọc theo vị và chủ đề, tìm theo tên mẫu.
+
+10
+00:01:22,044 --> 00:01:29,842
+Mỗi thẻ có ảnh thật của mẫu, mô tả cốt bánh và kem, vị chính, thời gian đặt trước tối thiểu và giá của cả bốn size.
+
+11
+00:01:29,842 --> 00:01:34,752
+Giá size lớn tính theo hệ số so với size mười sáu và làm tròn nghìn đồng.
+
+12
+00:01:34,752 --> 00:01:38,507
+Ở đây tôi lọc các mẫu vị dâu tây để khách dễ chọn.
+
+13
+00:01:38,507 --> 00:01:43,128
+Mẫu ưng ý bấm đặt mẫu này là sang biểu mẫu với mẫu đã chọn sẵn.
+
+14
+00:01:54,000 --> 00:01:57,104
+Chủ tiệm thêm mẫu bánh mới ngay cuối trang danh mục.
+
+15
+00:01:57,104 --> 00:02:07,543
+Tôi thêm mẫu Hoa Nhài Kem Sữa, vị vani, chủ đề sinh nhật, giá size mười sáu là bốn trăm năm mươi nghìn đồng, đặt trước tối thiểu tám giờ, kèm mô tả cốt bánh và kem.
+
+16
+00:02:07,543 --> 00:02:10,928
+Mẫu mới xuất hiện trong danh mục để thu ngân nhận đơn.
+
+17
+00:02:10,928 --> 00:02:18,264
+Mẫu đã có đơn đặt sẽ không xóa được để giữ lịch sử, còn giá và thời gian đặt trước sửa được trong từng thẻ mẫu.
+
+18
+00:02:30,000 --> 00:02:32,481
+Bây giờ đặt bánh cho khách Nguyễn Thu Hà.
+
+19
+00:02:32,481 --> 00:02:40,201
+Chọn mẫu Kem Tươi Dâu Vườn, size hai mươi xăng ti mét, vị dâu tây, chữ viết chúc mừng sinh nhật Hà và giờ giao sau ba ngày.
+
+20
+00:02:40,201 --> 00:02:44,061
+Biểu mẫu tự tính tổng tiền và cọc tối thiểu ba mươi phần trăm.
+
+21
+00:02:44,061 --> 00:02:53,160
+Tôi thử nhập cọc một trăm nghìn đồng, thấp hơn mức tối thiểu, hệ thống chặn ngay và báo rõ đơn đặt trước cần cọc tối thiểu ba mươi phần trăm tổng tiền.
+
+22
+00:03:15,000 --> 00:03:18,050
+Nâng tiền cọc lên ba trăm nghìn đồng và tạo đơn.
+
+23
+00:03:18,050 --> 00:03:26,923
+Hệ thống kiểm tra thêm điện thoại mười số, giờ giao đủ thời gian đặt trước, đơn trùng cùng khách cùng mẫu cùng giờ và khung giờ bếp tối đa sáu bánh.
+
+24
+00:03:26,923 --> 00:03:32,745
+Đơn mới được tạo ở trạng thái chờ xác nhận, hiện mã đơn, tổng tiền và tiền cọc trong thông báo.
+
+25
+00:03:32,745 --> 00:03:38,568
+Lúc này nguyên liệu chưa bị trừ, tiệm còn kiểm tra lịch bếp trước khi xác nhận chính thức với khách.
+
+26
+00:03:51,000 --> 00:03:56,480
+Trang đơn hàng tìm theo mã đơn, tên khách hoặc số điện thoại, lọc theo trạng thái và ngày giao.
+
+27
+00:03:56,480 --> 00:04:00,042
+Tôi tìm đúng đơn của chị Hà rồi chuyển sang đã xác nhận.
+
+28
+00:04:00,042 --> 00:04:09,084
+Ngay lúc xác nhận, hệ thống trừ nguyên liệu theo định lượng của mẫu nhân hệ số size trong một giao dịch, đồng thời tạo việc bếp hạn trước giờ giao một giờ.
+
+29
+00:04:09,084 --> 00:04:14,016
+Thiếu nguyên liệu nào, hệ thống chặn và nêu tên nguyên liệu còn thiếu để tiệm nhập thêm.
+
+30
+00:04:27,000 --> 00:04:29,913
+Màn hình bếp xếp việc theo hạn hoàn thành.
+
+31
+00:04:29,913 --> 00:04:37,358
+Mỗi thẻ hiện mã đơn, mẫu bánh, size, vị, khách hàng, chữ viết trên bánh, hạn bếp, giờ giao và thợ phụ trách.
+
+32
+00:04:37,358 --> 00:04:42,861
+Năm công đoạn gồm chuẩn bị nguyên liệu, nướng cốt, trang trí, đóng hộp và hoàn thành.
+
+33
+00:04:42,861 --> 00:04:52,248
+Thợ bếp bấm hoàn thành công đoạn này để chuyển bước, trạng thái đơn tự cập nhật theo, đóng hộp xong đơn chuyển sang sẵn sàng giao cho khách.
+
+34
+00:05:03,000 --> 00:05:12,516
+Trang nguyên liệu cho thấy tồn kho, mức tối thiểu và giá nhập của bột mì, đường, trứng, bơ, kem tươi, sô cô la, dâu tây và các nguyên liệu đặc trưng.
+
+35
+00:05:12,516 --> 00:05:15,489
+Dòng sắp hết được làm nổi kèm nhãn cảnh báo.
+
+36
+00:05:15,489 --> 00:05:19,652
+Tôi nhập thêm dâu tây tươi để chuẩn bị cho các đơn sắp tới.
+
+37
+00:05:19,652 --> 00:05:27,384
+Điều chỉnh xuất kho vượt tồn sẽ bị chặn, tồn không bao giờ âm, và thêm nguyên liệu trùng tên cũng bị hệ thống từ chối.
+
+38
+00:05:39,000 --> 00:05:43,172
+Quầy bán bánh lẻ trong ngày gồm hộp macaron, macaron lẻ và croissant.
+
+39
+00:05:43,172 --> 00:05:46,702
+Mỗi món có ảnh thật, giá và số phần còn lại.
+
+40
+00:05:46,702 --> 00:05:53,121
+Tôi thử bán vượt số tồn của hộp macaron, hệ thống chặn và báo quầy chỉ còn bao nhiêu phần.
+
+41
+00:05:53,121 --> 00:06:04,032
+Sau đó bán hai phần macaron lẻ chọn vị, tồn trừ ngay, hóa đơn quầy hôm nay ghi mã, món, số lượng, thành tiền và giờ bán để cuối ngày đối chiếu tiền mặt.
+
+42
+00:06:15,000 --> 00:06:26,021
+Báo cáo dành riêng cho chủ tiệm tổng hợp doanh thu bánh đã giao, doanh thu bán quầy, tiền cọc đang giữ, tiền còn phải thu, số đơn theo từng trạng thái, mẫu bánh bán chạy và nguyên liệu sắp hết.
+
+43
+00:06:26,021 --> 00:06:32,472
+Từ đây chủ tiệm quyết định nhập thêm nguyên liệu nào, mẫu nào nên đẩy mạnh và khung giờ nào bếp thường kín lịch.
+
+44
+00:06:32,472 --> 00:06:37,848
+Thu ngân và thợ bếp mở trang này sẽ bị chặn ở máy chủ, không chỉ ẩn trên giao diện.
+
+45
+00:06:51,000 --> 00:06:54,524
+Cuối cùng, đăng xuất và đăng nhập bằng tài khoản thợ bếp.
+
+46
+00:06:54,524 --> 00:07:00,397
+Thanh điều hướng chỉ còn tổng quan, mẫu bánh, bếp sản xuất và nguyên liệu, đúng phần việc của bếp.
+
+47
+00:07:00,397 --> 00:07:07,151
+Thợ bếp xem việc, chuyển công đoạn và điều chỉnh kho, nhưng không đặt bánh, không bán quầy và không xem báo cáo.
+
+48
+00:07:07,151 --> 00:07:15,080
+Hệ thống quản lý tiệm bánh Hương Thảo giúp lịch bếp, tiền cọc và tồn nguyên liệu luôn khớp nhau trong một vòng vận hành trọn vẹn.
+
+49
+00:07:15,080 --> 00:07:17,136
+Cảm ơn các bạn đã theo dõi.

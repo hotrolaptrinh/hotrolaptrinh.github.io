@@ -1,0 +1,147 @@
+1
+00:00:06,000 --> 00:00:07,271
+Xin chào các bạn.
+
+2
+00:00:07,271 --> 00:00:14,580
+Đây là Anh Ngữ Sao Mai, chương trình quản lý trung tâm ngoại ngữ và lớp học, viết bằng ASP.NET Core C Sharp.
+
+3
+00:00:14,580 --> 00:00:21,888
+Trang chủ giới thiệu sáu khóa học tiếng Anh, tiếng Nhật, tiếng Hàn, các lớp sắp khai giảng và đội ngũ giáo viên.
+
+4
+00:00:34,000 --> 00:00:39,236
+Khách truy cập tìm kiếm khóa học theo từ khóa, hoặc lọc theo ngôn ngữ và trình độ.
+
+5
+00:00:39,236 --> 00:00:44,181
+Ở đây chúng ta lọc các khóa tiếng Nhật, gồm sơ cấp N5 và trung cấp N3.
+
+6
+00:00:44,181 --> 00:00:47,963
+Mỗi khóa hiển thị ảnh thật, thời lượng, số buổi và học phí.
+
+7
+00:00:47,963 --> 00:00:58,144
+Mở chi tiết khóa học, bạn xem mô tả đầy đủ cùng các lớp thuộc khóa, lịch học và số chỗ còn trống của từng lớp, để chọn lớp phù hợp trước khi đăng ký.
+
+8
+00:01:06,000 --> 00:01:12,543
+Danh sách lớp học cho thấy giáo viên phụ trách, ngày khai giảng, sĩ số hiện tại và chỗ còn trống của từng lớp.
+
+9
+00:01:12,543 --> 00:01:19,632
+Lớp giao tiếp nền tảng K13 đã đủ tám trên tám học viên, hệ thống đánh dấu rõ trạng thái hết chỗ ngay trên danh sách.
+
+10
+00:01:36,000 --> 00:01:38,304
+Học viên đăng nhập bằng tài khoản của mình.
+
+11
+00:01:38,304 --> 00:01:42,912
+Trang đăng nhập có bố cục chia đôi với ảnh lớp học thật, hai ô nhập để trống.
+
+12
+00:01:42,912 --> 00:01:57,504
+Sau khi đăng nhập, trang học viên của tôi tổng hợp các lớp đã đăng ký, lịch học sắp tới, lịch sử điểm danh, học phí đã đóng theo từng đợt, công nợ còn lại và kết quả kiểm tra đầu vào, giúp học viên theo dõi toàn bộ quá trình học tại một nơi duy nhất.
+
+13
+00:02:10,000 --> 00:02:14,803
+Để đăng ký lớp mới, học viên chọn lớp còn chỗ trong danh sách đăng ký học.
+
+14
+00:02:14,803 --> 00:02:17,628
+Chúng ta đăng ký lớp IELTS K09 sắp khai giảng.
+
+15
+00:02:17,628 --> 00:02:26,952
+Hệ thống kiểm tra học viên chưa đăng ký cùng lớp, lớp chưa đủ sĩ số và chưa kết thúc, rồi tạo đăng ký với tổng học phí bằng học phí của khóa.
+
+16
+00:02:26,952 --> 00:02:32,320
+Đăng ký trùng lớp hoặc lớp đã đủ sĩ số sẽ bị chặn kèm thông báo rõ nguyên nhân.
+
+17
+00:02:42,000 --> 00:02:46,704
+Trước khi xếp lớp, học viên đăng ký kiểm tra đầu vào theo ngôn ngữ và khung giờ.
+
+18
+00:02:46,704 --> 00:02:49,056
+Ngày kiểm tra trong quá khứ sẽ bị chặn.
+
+19
+00:02:49,056 --> 00:03:00,816
+Sau buổi kiểm tra, quản trị viên ghi điểm và trình độ gợi ý, học viên xem kết quả ngay trong trang của mình để chọn khóa và lớp đúng trình độ, tránh học quá dễ hoặc quá khó so với năng lực hiện tại.
+
+20
+00:03:14,000 --> 00:03:15,929
+Tiếp theo là khu vực giáo viên.
+
+21
+00:03:15,929 --> 00:03:21,717
+Giáo viên xem các lớp mình phụ trách cùng lịch dạy theo ngày, giờ, phòng học và chủ đề buổi học.
+
+22
+00:03:21,717 --> 00:03:29,159
+Mở buổi học cần điểm danh, giáo viên chọn trạng thái cho từng học viên gồm có mặt, vắng, đi muộn hoặc có phép, rồi lưu lại.
+
+23
+00:03:29,159 --> 00:03:39,632
+Hệ thống chỉ cho phép giáo viên điểm danh buổi học của lớp mình phụ trách và học viên đang học của lớp đó, nên dữ liệu điểm danh luôn đúng người, đúng lớp và đúng buổi học.
+
+24
+00:03:56,000 --> 00:03:58,882
+Quản trị viên đăng nhập vào bảng điều khiển tổng quan.
+
+25
+00:03:58,882 --> 00:04:11,456
+Tại đây hiển thị tổng số học viên, số lớp đang mở, doanh thu học phí đã thu, công nợ còn lại, các lớp sắp đầy sĩ số và buổi học sắp tới, giúp ban quản lý nắm nhanh tình hình vận hành của trung tâm mỗi ngày.
+
+26
+00:04:26,000 --> 00:04:33,325
+Quản trị viên thêm khóa học mới với mã khóa, tên khóa, ngôn ngữ, trình độ, thời lượng, số buổi, học phí và mô tả.
+
+27
+00:04:33,325 --> 00:04:36,256
+Mã khóa trùng với khóa đã có sẽ bị chặn.
+
+28
+00:04:36,256 --> 00:04:45,632
+Khóa mới sau khi lưu xuất hiện ngay trong danh sách quản trị và trang khóa học công khai để học viên tìm hiểu và đăng ký vào các lớp thuộc khóa.
+
+29
+00:05:04,000 --> 00:05:09,339
+Khi xếp lịch buổi học, quản trị viên chọn lớp, phòng học, giáo viên, ngày học và khung giờ.
+
+30
+00:05:09,339 --> 00:05:11,587
+Buổi học hợp lệ được lưu thành công.
+
+31
+00:05:11,587 --> 00:05:26,200
+Nếu xếp một buổi khác trùng phòng hoặc trùng giáo viên trong cùng khung giờ, hệ thống chặn lại và thông báo rõ lớp, phòng hoặc giáo viên đang bị trùng, để quản trị viên chọn lại phòng, giáo viên hoặc khung giờ khác, tránh xung đột lịch học tại trung tâm.
+
+32
+00:05:52,000 --> 00:05:54,185
+Cuối cùng là thu học phí theo đợt.
+
+33
+00:05:54,185 --> 00:05:58,829
+Mỗi đăng ký học hiển thị học phí khóa, số đã đóng và công nợ còn lại.
+
+34
+00:05:58,829 --> 00:06:03,200
+Số tiền thu vượt công nợ sẽ bị chặn kèm số tiền tối đa được thu.
+
+35
+00:06:03,200 --> 00:06:06,752
+Thu hợp lệ theo đợt cập nhật ngay công nợ của học viên.
+
+36
+00:06:06,752 --> 00:06:10,030
+Báo cáo doanh thu tổng hợp theo khóa học và ngôn ngữ.
+
+37
+00:06:10,030 --> 00:06:19,864
+Cảm ơn các bạn đã theo dõi phần giới thiệu Anh Ngữ Sao Mai, chương trình quản lý trung tâm ngoại ngữ và lớp học trọn vẹn từ đăng ký học tới báo cáo doanh thu.

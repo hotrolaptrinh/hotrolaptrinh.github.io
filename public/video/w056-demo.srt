@@ -1,0 +1,135 @@
+1
+00:00:05,000 --> 00:00:12,149
+Chào mừng bạn đến với hệ thống quản lý xưởng cơ khí gia công theo đơn hàng Thành Đạt, viết bằng ASP.NET Core C Sharp.
+
+2
+00:00:12,149 --> 00:00:17,297
+Trang đăng nhập chia đôi với ảnh thật thợ hàn, hai ô email và mật khẩu để trống.
+
+3
+00:00:17,297 --> 00:00:25,304
+Bốn vai trò chủ xưởng, điều phối sản xuất, kiểm tra chất lượng và kế toán dùng tài khoản riêng, phân quyền kiểm tra ngay tại máy chủ.
+
+4
+00:00:37,000 --> 00:00:46,880
+Đăng nhập bằng tài khoản chủ xưởng, màn hình tổng quan hiện số đơn đang xử lý, số đơn quá hạn giao, tổng công nợ khách còn phải thu và vật liệu chạm mức tối thiểu.
+
+5
+00:00:46,880 --> 00:00:52,643
+Bảng đơn cần theo dõi xếp theo hạn giao kèm trạng thái, nhãn quá hạn và thanh tiến độ công đoạn.
+
+6
+00:00:52,643 --> 00:01:00,328
+Bên dưới là thẻ máy móc trong xưởng với ảnh thật, loại gia công, đơn giá giờ máy và trạng thái đang chạy, sẵn sàng hay bảo trì.
+
+7
+00:01:13,000 --> 00:01:22,413
+Vào mục đơn gia công, danh sách hiện mã đơn, chi tiết, số bản vẽ, khách hàng, trạng thái, tiến độ, hạn giao, giá trị và công nợ còn lại.
+
+8
+00:01:22,413 --> 00:01:28,375
+Tìm theo mã đơn GC2601 cho ra đúng đơn mặt bích thép của Công ty Cơ điện An Phát.
+
+9
+00:01:28,375 --> 00:01:38,416
+Lọc theo trạng thái giúp điều phối nhìn riêng đơn đã nhận, đang gia công, chờ kiểm tra chất lượng hay đã giao đủ, đơn quá hạn luôn được đánh dấu đỏ.
+
+10
+00:01:49,000 --> 00:02:00,751
+Nhận một đơn mới: trục cam máy xay lúa cải tiến cho Xưởng máy nông nghiệp Bé Tư, số lượng bốn mươi chi tiết, đơn giá ba trăm tám mươi lăm nghìn đồng, dùng thép tròn C45, khách đặt cọc bốn triệu đồng.
+
+11
+00:02:00,751 --> 00:02:09,496
+Hệ thống kiểm tra trùng khách, chi tiết, bản vẽ và hạn giao đang xử lý, kiểm tra tồn vật liệu và tiền cọc không vượt giá trị đơn ngay khi tạo.
+
+12
+00:02:35,000 --> 00:02:38,647
+Trang chi tiết đơn gom toàn bộ vòng đời của đơn vào một nơi.
+
+13
+00:02:38,647 --> 00:02:43,858
+Thêm bản vẽ bản sửa đổi B với kích thước chính, dung sai cổ trục và vật liệu yêu cầu.
+
+14
+00:02:43,858 --> 00:02:54,800
+Sau đó xếp công đoạn một là tiện thô trục cam trên máy tiện CNC, công đoạn hai là mài cổ trục trên máy mài phẳng, mỗi công đoạn gắn một máy và một thợ với khoảng giờ dự kiến rõ ràng.
+
+15
+00:03:30,000 --> 00:03:37,961
+Thử xếp thêm một công đoạn trùng giờ máy tiện CNC, hệ thống chặn ngay và báo rõ máy đã có lịch trùng của công đoạn nào, thuộc đơn nào.
+
+16
+00:03:37,961 --> 00:03:42,207
+Đây là kiểm tra khoảng giờ giao nhau theo máy và theo thợ tại máy chủ.
+
+17
+00:03:42,207 --> 00:03:48,576
+Khi lịch hợp lệ, bấm xuất vật liệu để bắt đầu gia công, kho thép tròn được trừ đúng lượng vật liệu của đơn.
+
+18
+00:04:10,000 --> 00:04:19,256
+Chạy công đoạn theo đúng thứ tự: bắt đầu tiện thô, kết thúc ghi ba mươi chín chi tiết đạt và một chi tiết hỏng, tổng đạt cộng hỏng không vượt số lượng đơn.
+
+19
+00:04:19,256 --> 00:04:24,700
+Công đoạn mài chỉ bắt đầu khi công đoạn tiện đã hoàn thành, chạy vượt thứ tự sẽ bị chặn.
+
+20
+00:04:24,700 --> 00:04:29,056
+Khi công đoạn cuối xong, đơn tự chuyển sang trạng thái chờ kiểm tra chất lượng.
+
+21
+00:05:05,000 --> 00:05:08,488
+Đăng xuất và đăng nhập bằng tài khoản kiểm tra chất lượng.
+
+22
+00:05:08,488 --> 00:05:13,139
+Vai trò này chỉ ghi kết quả kiểm tra, không tạo đơn và không thu tiền.
+
+23
+00:05:13,139 --> 00:05:22,149
+Kiểm mẫu hai mươi chi tiết, mười chín đạt và một lỗi, tỷ lệ lỗi trong giới hạn mười phần trăm nên kết luận đạt, đơn chuyển sang chờ giao hàng.
+
+24
+00:05:22,149 --> 00:05:25,928
+Nếu lỗi vượt mười phần trăm, hệ thống không cho kết luận đạt.
+
+25
+00:06:38,000 --> 00:06:41,508
+Đăng nhập bằng tài khoản kế toán để ghi giao hàng và thu tiền.
+
+26
+00:06:41,508 --> 00:06:50,780
+Giao đợt một hai mươi lăm chi tiết, đợt hai mười lăm chi tiết cho đủ bốn mươi, giao vượt số lượng đơn sẽ bị chặn và chỉ giao được sau khi đạt kiểm tra chất lượng.
+
+27
+00:06:50,780 --> 00:06:57,296
+Thu phần công nợ còn lại mười một triệu bốn trăm nghìn đồng, thu vượt số còn nợ cũng bị chặn kèm số tiền cụ thể.
+
+28
+00:07:24,000 --> 00:07:33,143
+Kho vật liệu hiện ảnh thật, quy cách, tồn kho, mức tối thiểu và giá mua của thép tấm, thép tròn, nhôm định hình, inox và đồng thau.
+
+29
+00:07:33,143 --> 00:07:38,368
+Máy móc hiện phay CNC, tiện CNC, tiện cơ, cắt laser, hàn MIG và mài phẳng.
+
+30
+00:07:38,368 --> 00:07:45,552
+Xóa vật liệu đang dùng trong đơn hoặc máy đang có công đoạn đều bị chặn để giữ lịch sử sản xuất.
+
+31
+00:07:47,000 --> 00:07:52,166
+Mục công nợ liệt kê từng đơn còn phải thu với tổng tiền, đã thu và còn nợ.
+
+32
+00:07:52,166 --> 00:07:59,629
+Báo cáo sản xuất theo kỳ gồm giá trị đơn nhận, tiền đã thu, đơn quá hạn, lượt kiểm tra đạt và hiệu quả từng máy.
+
+33
+00:07:59,629 --> 00:08:06,230
+Toàn bộ số liệu tính từ phiếu thu, phiếu giao và công đoạn gốc nên luôn khớp với vận hành thật của xưởng.
+
+34
+00:08:06,230 --> 00:08:07,952
+Cảm ơn bạn đã theo dõi.

@@ -1,186 +1,176 @@
 ---
-title: "Code quản lý xưởng cơ khí gia công theo đơn hàng ASP.NET Core C#, bản vẽ công đoạn QC công nợ"
-date: 2026-12-24
+title: "Source code quản lý xưởng cơ khí gia công theo đơn hàng ASP.NET Core C# Thành Đạt kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w056/00-bia.webp"
 video:
-  src: "/video/W056-demo-xuong-co-khi.mp4"
+  src: "/video/w056-demo.mp4"
   poster: "/video/W056-poster.webp"
-  duration: "6:49"
-  durationSeconds: 409
-  caption: "Đăng nhập, tổng quan xưởng, đơn gia công theo bản vẽ, chi tiết công đoạn phân máy và thợ, kiểm tra QC, kho vật liệu, máy móc, công nợ khách hàng và báo cáo sản xuất doanh thu."
+  duration: "8:16"
+  durationSeconds: 496
+  caption: "Video giới thiệu: đăng nhập bốn vai trò, tổng quan xưởng, đơn gia công theo bản vẽ, nhận đơn mới, bản vẽ dung sai, xếp công đoạn chống trùng lịch máy và thợ, chạy công đoạn đúng thứ tự, kiểm tra QC theo mẫu, giao hàng từng đợt, thu công nợ, kho vật liệu, máy móc và báo cáo sản xuất."
+thumbnail: "/img/w056-v2/02-tong-quan.webp"
 images:
-  - "/img/w056/01-dang-nhap.webp"
-  - "/img/w056/02-tong-quan.webp"
-  - "/img/w056/03-don-gia-cong.webp"
-  - "/img/w056/04-chi-tiet-don.webp"
-  - "/img/w056/05-vat-lieu.webp"
-  - "/img/w056/06-may-moc.webp"
-  - "/img/w056/07-cong-no.webp"
-  - "/img/w056/08-bao-cao.webp"
+  - "/img/w056-v2/02-tong-quan.webp"
+  - "/img/w056-v2/03-don-gia-cong.webp"
+  - "/img/w056-v2/04-chi-tiet-don.webp"
+  - "/img/w056-v2/05-vat-lieu.webp"
+  - "/img/w056-v2/06-may-moc.webp"
+  - "/img/w056-v2/08-cong-no.webp"
+  - "/img/w056-v2/10-bao-cao.webp"
+  - "/img/w056-v2/01-dang-nhap.webp"
+  - "/img/w056-v2/preview-word.webp"
+  - "/img/w056-v2/preview-slide.webp"
+  - "/img/w056-v2/preview-so-do-erd.webp"
+  - "/img/w056-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Đăng nhập split ảnh thợ hàn thật, hai ô trống"
-  - "Tổng quan xưởng với đơn cần theo dõi, tiến độ công đoạn và máy móc"
-  - "Đơn gia công theo bản vẽ, tìm kiếm lọc trạng thái và cảnh báo quá hạn"
-  - "Chi tiết đơn với bản vẽ kích thước dung sai, công đoạn, QC, giao hàng và thu tiền"
-  - "Kho vật liệu thép nhôm inox đồng với ảnh thật và cảnh báo sắp hết"
-  - "Máy móc trong xưởng với ảnh thật phay CNC, tiện, cắt laser, hàn và mài"
-  - "Công nợ khách hàng theo đơn, cọc và các đợt thu tiền"
-  - "Báo cáo sản xuất, doanh thu, đơn quá hạn và hiệu quả từng máy"
+  - "Tổng quan xưởng cơ khí Thành Đạt, đơn cần theo dõi và máy móc"
+  - "Danh sách đơn gia công theo bản vẽ, tìm kiếm và lọc trạng thái"
+  - "Chi tiết đơn, bản vẽ kích thước dung sai, công đoạn, QC và giao hàng"
+  - "Kho vật liệu thép, nhôm, inox, đồng với tồn kho và mức tối thiểu"
+  - "Máy móc phay CNC, tiện, cắt laser, hàn và mài kèm ảnh thật"
+  - "Công nợ từng đơn, tiền cọc, đã thu và còn phải thu"
+  - "Báo cáo sản xuất và hiệu quả từng máy"
+  - "Màn hình đăng nhập chia đôi ảnh thợ hàn thật"
+  - "Báo cáo Word 22 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 11 bảng, 12 khóa ngoại"
+  - "Sơ đồ Use Case"
 gallery:
-  - src: "/img/w056/02-tong-quan.webp"
-    caption: "Tổng quan xưởng, đơn cần theo dõi theo hạn giao và tiến độ công đoạn"
+  - src: "/img/w056-v2/02-tong-quan.webp"
+    caption: "Tổng quan xưởng cơ khí Thành Đạt, đơn cần theo dõi và máy móc"
     group: "ui"
-    label: "Tổng quan"
-  - src: "/img/w056/03-don-gia-cong.webp"
-    caption: "Nhận đơn gia công theo bản vẽ, kiểm tra tồn vật liệu và chống trùng đơn"
+    label: "Tổng quan xưởng"
+  - src: "/img/w056-v2/03-don-gia-cong.webp"
+    caption: "Danh sách đơn gia công theo bản vẽ, tìm kiếm và lọc trạng thái"
     group: "ui"
     label: "Đơn gia công"
-  - src: "/img/w056/04-chi-tiet-don.webp"
-    caption: "Chi tiết đơn gồm bản vẽ, công đoạn máy thợ, QC, giao hàng và thu tiền"
+  - src: "/img/w056-v2/04-chi-tiet-don.webp"
+    caption: "Chi tiết đơn, bản vẽ kích thước dung sai, công đoạn, QC và giao hàng"
     group: "ui"
     label: "Chi tiết đơn"
-  - src: "/img/w056/06-may-moc.webp"
-    caption: "Máy móc trong xưởng với ảnh thật khớp từng máy"
+  - src: "/img/w056-v2/05-vat-lieu.webp"
+    caption: "Kho vật liệu thép, nhôm, inox, đồng với tồn kho và mức tối thiểu"
+    group: "ui"
+    label: "Kho vật liệu"
+  - src: "/img/w056-v2/06-may-moc.webp"
+    caption: "Máy móc phay CNC, tiện, cắt laser, hàn và mài kèm ảnh thật"
     group: "ui"
     label: "Máy móc"
-  - src: "/img/w056/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của chủ xưởng, điều phối, QC và kế toán"
+  - src: "/img/w056-v2/08-cong-no.webp"
+    caption: "Công nợ từng đơn, tiền cọc, đã thu và còn phải thu"
+    group: "ui"
+    label: "Công nợ"
+  - src: "/img/w056-v2/10-bao-cao.webp"
+    caption: "Báo cáo sản xuất và hiệu quả từng máy"
+    group: "ui"
+    label: "Báo cáo sản xuất"
+  - src: "/img/w056-v2/01-dang-nhap.webp"
+    caption: "Màn hình đăng nhập chia đôi ảnh thợ hàn thật"
+    group: "ui"
+    label: "Đăng nhập"
+  - src: "/img/w056-v2/preview-word.webp"
+    caption: "Ảnh xem trước báo cáo Word 22 trang"
+    group: "word"
+    label: "Nội dung báo cáo"
+  - src: "/img/w056-v2/preview-slide.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/w056-v2/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w056/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 11 bảng của hệ thống quản lý xưởng cơ khí"
+  - src: "/img/w056-v2/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD 11 bảng, 12 khóa ngoại"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w056/preview-word-2.webp"
-    caption: "Trang báo cáo Word: chức năng hệ thống quản lý xưởng cơ khí theo nhóm"
-    group: "word"
-    label: "Chức năng"
-  - src: "/img/w056/preview-word-4.webp"
-    caption: "Trang báo cáo Word: nghiệp vụ QC, giao hàng từng đợt và cơ sở dữ liệu 11 bảng"
-    group: "word"
-    label: "Nghiệp vụ và dữ liệu"
-  - src: "/img/w056/preview-word-8.webp"
-    caption: "Trang báo cáo Word: giao diện đơn gia công và chi tiết đơn theo bản vẽ"
-    group: "word"
-    label: "Giao diện trong báo cáo"
-  - src: "/img/w056/preview-word-9.webp"
-    caption: "Trang báo cáo Word: giao diện kho vật liệu và máy móc trong xưởng"
-    group: "word"
-    label: "Kho và máy móc"
-  - src: "/img/w056/preview-slide-2.webp"
-    caption: "Slide giới thiệu: Bài toán của xưởng gia công"
-    group: "slide"
-    label: "Slide giới thiệu"
-  - src: "/img/w056/preview-slide-5.webp"
-    caption: "Slide chức năng đơn gia công theo bản vẽ"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w056/preview-slide-4.webp"
-    caption: "Slide giao diện tổng quan xưởng cơ khí"
-    group: "slide"
-    label: "Slide giao diện"
-  - src: "/img/w056/preview-slide-13.webp"
-    caption: "Slide cơ sở dữ liệu 11 bảng của xưởng cơ khí"
-    group: "slide"
-    label: "Slide cơ sở dữ liệu"
-tags: ['aspnet-core', 'csharp', 'sql-server']
+tags: ["asp.net-core", "csharp", "dotnet"]
 published: true
-desc: "Source code đồ án quản lý xưởng cơ khí gia công theo đơn hàng ASP.NET Core C# và SQL Server: nhận đơn theo bản vẽ kèm kích thước và dung sai, kho vật liệu thép nhôm inox đồng, xếp công đoạn phân máy CNC tiện hàn mài và thợ với chống trùng lịch, tiến độ sản xuất, kiểm tra chất lượng QC theo mẫu, giao hàng từng đợt, cọc và công nợ khách hàng, báo cáo sản xuất và hiệu quả từng máy, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý xưởng cơ khí gia công theo đơn hàng ASP.NET Core C# .NET 8: nhận đơn theo bản vẽ kèm kích thước và dung sai, chống trùng đơn và kiểm tra tồn vật liệu, xếp công đoạn phân máy và thợ chống trùng lịch, chạy đúng thứ tự, kiểm tra QC theo mẫu, giao hàng từng đợt, cọc và công nợ, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ và ảnh giao diện thật."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
 keywords: ["quản lý xưởng cơ khí", "gia công theo đơn hàng", "quản lý công đoạn gia công", "phần mềm xưởng cơ khí ASP.NET", "kiểm tra QC gia công", "công nợ xưởng gia công"]
 features:
-  - "Đơn gia công theo bản vẽ với khách hàng, chi tiết, số bản vẽ, số lượng, đơn giá, vật liệu, ngày nhận, hạn giao và tiền cọc"
-  - "Bản vẽ và kích thước theo từng đơn gồm kích thước chính, dung sai, vật liệu yêu cầu và bản sửa đổi"
-  - "Kho vật liệu thép tấm, thép tròn, nhôm định hình, inox và đồng với tồn kho, mức tối thiểu, nhập kho và ảnh thật khớp từng vật liệu"
-  - "Công đoạn gắn máy và thợ theo thứ tự, chống trùng lịch máy và lịch thợ theo khoảng giờ giao nhau, ghi sản lượng đạt và hỏng"
-  - "Kiểm tra chất lượng QC theo mẫu sau khi xong mọi công đoạn, tỷ lệ lỗi vượt 10% không kết luận đạt"
-  - "Giao hàng từng đợt sau QC đạt, không giao vượt số lượng đơn, giao đủ tự đóng trạng thái"
-  - "Công nợ theo đơn với cọc và thu tiền từng đợt, không thu vượt số còn nợ"
-  - "Đăng nhập split ảnh thật, phân quyền chủ xưởng, điều phối sản xuất, QC và kế toán; báo cáo sản xuất và hiệu quả từng máy"
+  - "Đơn gia công theo bản vẽ chống trùng, kiểm tra tồn vật liệu, tiền cọc và cảnh báo quá hạn"
+  - "Bản vẽ và bản sửa đổi với kích thước chính, dung sai, vật liệu yêu cầu"
+  - "Công đoạn phân máy và thợ chống trùng lịch, chạy đúng thứ tự, ghi sản lượng đạt và hỏng"
+  - "Kiểm tra QC theo mẫu, lỗi vượt 10% không kết luận đạt"
+  - "Giao hàng từng đợt sau QC đạt, thu tiền không vượt công nợ còn lại"
+  - "Phân quyền chủ xưởng, điều phối, QC và kế toán kiểm tra ở máy chủ"
 documents:
-  - label: "Mã nguồn ASP.NET Core"
-    format: "ASP.NET Core C# .NET 8"
-    detail: "Mã nguồn kèm database.sql SQL Server, dữ liệu khởi đầu 6 khách hàng, 6 vật liệu, 6 máy, 6 thợ, 8 đơn gia công và ảnh thật trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 22
     diagrams: 10
-    detail: "Báo cáo gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Mục lục, phân tích thiết kế, cơ sở dữ liệu 11 bảng, giao diện, kiểm chứng, kết luận và tài liệu tham khảo."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
-  - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "SQL Server"
-    detail: "11 bảng users, customers, materials, machines, workers, work_orders, drawings, operations, qc_checks, deliveries và payments"
-  - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Chạy một lệnh với .NET SDK 8, dữ liệu khởi tạo tự tạo ở lần chạy đầu"
-faq:
-  - q: "Xếp công đoạn có chống trùng lịch máy và thợ không?"
-    a: "Có. Công đoạn xếp theo thứ tự, hệ thống kiểm tra khoảng giờ giao nhau của cả máy lẫn thợ và chặn xếp trùng lịch, đồng thời không cho chạy vượt công đoạn trước."
-  - q: "QC và giao hàng được kiểm soát thế nào?"
-    a: "QC chỉ thực hiện khi mọi công đoạn hoàn thành, kiểm tra theo mẫu và tỷ lệ lỗi vượt 10% không kết luận đạt. Giao hàng chỉ sau QC đạt, giao từng đợt không vượt số lượng đơn."
-  - q: "Công nợ và kho vật liệu có chặn vượt không?"
-    a: "Nhận đơn kiểm tra tồn vật liệu trước, xuất kho khi bắt đầu gia công và hủy đơn hoàn vật liệu. Thu tiền theo đơn không được vượt số công nợ còn lại."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
-setup:
-  - title: "Cài .NET SDK 8"
-    description: "Dùng .NET SDK 8.0 trở lên, giải nén mã nguồn vào thư mục làm việc."
-  - title: "Chạy chương trình"
-    description: "Chạy dotnet run trong thư mục mã nguồn, lần chạy đầu chương trình tự tạo cơ sở dữ liệu và nạp dữ liệu khởi đầu của xưởng. Bản database.sql dùng cho SQL Server cùng cấu trúc 11 bảng."
-  - title: "Đăng nhập và đổi mật khẩu"
-    description: "Đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word, slide 14 trang và 10 sơ đồ"]
-require: [".NET SDK 8.0 trở lên", "SQL Server cho bản database.sql", "Trình duyệt web hiện đại"]
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
 ---
 
-# Code quản lý xưởng cơ khí gia công theo đơn hàng ASP.NET Core C#
+# Phần mềm quản lý xưởng cơ khí gia công theo đơn hàng Thành Đạt (ASP.NET Core C#)
 
-Thành Đạt là chương trình quản lý xưởng cơ khí gia công theo đơn hàng xây dựng bằng ASP.NET Core C# và SQL Server, phù hợp cho xưởng gia công cơ khí nhận đơn theo bản vẽ. Hệ thống quản lý đơn gia công, bản vẽ và kích thước, kho vật liệu, công đoạn gắn máy và thợ, tiến độ sản xuất, kiểm tra chất lượng QC, giao hàng từng đợt và công nợ khách hàng. Giá HTLT: 69.000đ.
+**Công nghệ:** ASP.NET Core, C#, .NET 8, SQL Server kèm SQLite cùng cấu trúc, giao diện web tiếng Việt · **Giá: 69.000đ**
 
-![Tổng quan xưởng cơ khí Thành Đạt](/img/w056/02-tong-quan.webp)
+**Từ khóa:** phần mềm quản lý xưởng cơ khí, code gia công theo đơn hàng, quản lý công đoạn gia công, kiểm tra QC gia công, ASP.NET Core quản lý xưởng.
 
-*Tổng quan: đơn cần theo dõi theo hạn giao, tiến độ công đoạn và máy móc trong xưởng.*
+## Giới thiệu
 
-![Đơn gia công theo bản vẽ](/img/w056/03-don-gia-cong.webp)
+Chương trình quản lý xưởng cơ khí gia công theo đơn hàng mang thương hiệu Thành Đạt, phù hợp xưởng nhận việc theo bản vẽ của từng khách. Hệ thống quản lý đơn gia công kèm kích thước và dung sai, kho vật liệu thép, nhôm, inox, đồng, máy móc và đội thợ, xếp công đoạn chống trùng lịch, kiểm tra chất lượng QC trước giao hàng, giao từng đợt và theo dõi công nợ từng khách.
 
-*Đơn gia công: nhận đơn theo bản vẽ, kiểm tra tồn vật liệu, tìm kiếm và lọc trạng thái.*
+Đã kiểm chứng.
 
-![Chi tiết đơn gia công](/img/w056/04-chi-tiet-don.webp)
+## Tính năng nổi bật
 
-*Chi tiết đơn: bản vẽ kích thước dung sai, công đoạn máy thợ, QC, giao hàng và thu tiền.*
+- **Đơn gia công theo bản vẽ:** chống trùng khách, chi tiết, bản vẽ và hạn giao; kiểm tra tồn vật liệu và tiền cọc không vượt giá trị đơn; cảnh báo đơn quá hạn.
+- **Bản vẽ và kích thước:** kích thước chính, dung sai, vật liệu yêu cầu và bản sửa đổi theo từng đơn.
+- **Công đoạn máy và thợ:** xếp theo thứ tự, phân máy phay CNC, tiện, cắt laser, hàn, mài và thợ phụ trách, chống trùng lịch máy và lịch thợ theo khoảng giờ giao nhau, xuất vật liệu khi bắt đầu, ghi sản lượng đạt và hỏng.
+- **Kiểm tra QC:** kiểm theo mẫu sau khi xong mọi công đoạn, tổng đạt cộng lỗi bằng số mẫu, lỗi vượt 10% không kết luận đạt.
+- **Giao hàng và công nợ:** giao từng đợt sau QC đạt, không giao vượt số lượng đơn, thu tiền theo đợt không vượt số còn nợ.
+- **Kho, máy, khách, thợ:** vật liệu và máy móc kèm ảnh thật, tồn kho và mức tối thiểu, đội thợ theo tay nghề.
+- **Phân quyền và báo cáo:** chủ xưởng, điều phối sản xuất, QC và kế toán kiểm tra ở máy chủ; báo cáo giá trị đơn nhận, tiền đã thu, đơn quá hạn và hiệu quả từng máy.
 
-## Chức năng nổi bật
+Dữ liệu ban đầu gồm 6 khách hàng, 6 vật liệu, 6 máy, 6 thợ và 8 đơn gia công kèm bản vẽ, công đoạn, QC, giao hàng và thu tiền, ảnh vật liệu và máy móc thật có ghi nguồn.
 
-- Nhận đơn theo bản vẽ, chống trùng khách, chi tiết, bản vẽ và hạn giao; kiểm tra tồn vật liệu trước khi nhận.
-- Công đoạn xếp theo thứ tự, chống trùng lịch máy và lịch thợ theo khoảng giờ giao nhau.
-- QC theo mẫu sau khi xong mọi công đoạn, tỷ lệ lỗi vượt 10% không kết luận đạt, không đạt quay lại gia công.
-- Giao hàng từng đợt sau QC đạt, không giao vượt số lượng; thu tiền không vượt công nợ còn lại.
-- Báo cáo giá trị đơn nhận, tiền đã thu, đơn quá hạn và hiệu quả từng máy.
+## Công nghệ và cài đặt
 
-Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+- ASP.NET Core C# .NET 8, lớp Web nghiệp vụ và lớp Db dữ liệu, biểu tượng SVG, giao diện tông xanh thép trên nền sáng, trang đăng nhập chia đôi với ảnh thợ hàn thật.
+- Bản chạy ngay dùng SQLite tự tạo cơ sở dữ liệu 11 bảng ở lần chạy đầu; database.sql cho SQL Server khớp cùng cấu trúc 11 bảng, 12 khóa ngoại để chuyển sang máy chủ cơ sở dữ liệu khi triển khai chính thức.
+- Cài đặt: .NET SDK 8.0 trở lên, giải nén mã nguồn, chạy dotnet run. Tài khoản ban đầu trong README kèm mã nguồn, đổi mật khẩu trước khi dùng thật.
 
-## Cơ sở dữ liệu
+## Tài liệu đi kèm
 
-| Nhóm bảng | Nội dung |
-|---|---|
-| Người dùng và khách hàng | Tài khoản 4 vai trò, khách hàng đặt gia công |
-| Vật liệu, máy và thợ | Kho vật liệu, máy móc trong xưởng, đội thợ |
-| Đơn và bản vẽ | Đơn gia công, bản vẽ kích thước dung sai, công đoạn |
-| QC, giao hàng, thanh toán | Kiểm tra chất lượng, giao hàng từng đợt, cọc và thu tiền |
+- Báo cáo Word 22 trang: mục lục, khảo sát, phân tích thiết kế, cơ sở dữ liệu 11 bảng, giao diện thật, kiểm chứng, kết luận, tài liệu tham khảo.
+- Slide thuyết trình 14 trang dùng ảnh giao diện thật và sơ đồ.
+- 10 sơ đồ PNG kèm SVG nguồn: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart, triển khai.
+- Video giới thiệu thao tác thật 8:16 kèm phụ đề rời và poster.
 
-![Sơ đồ ERD cơ sở dữ liệu quản lý xưởng cơ khí](/img/w056/preview-so-do-erd.webp)
+## Ghi chú trung thực
 
-*Sơ đồ ERD: 11 bảng dữ liệu của hệ thống quản lý xưởng cơ khí.*
+- Bản chạy ngay dùng SQLite; lược đồ và dữ liệu SQL Server đi kèm chưa chạy trên máy chủ SQL Server thật trong môi trường đóng gói.
+- Chương trình ghi nhận cọc và thu tiền theo đợt, chưa tích hợp cổng thanh toán trực tuyến hay gửi thông báo qua kênh ngoài.
+
+## Giá bán
+
+**Giá: 69.000đ**, phù hợp làm đồ án, bài tập lớn môn lập trình web ASP.NET Core hoặc nền tảng vận hành cho xưởng cơ khí quy mô nhỏ.
+
+## Câu hỏi thường gặp
+
+**Xếp công đoạn có bị trùng lịch máy hoặc trùng thợ không?**
+Hệ thống kiểm tra khoảng giờ giao nhau theo cả máy và thợ tại máy chủ; công đoạn bị trùng sẽ bị chặn kèm thông báo nêu rõ lịch bị trùng, đồng thời không cho chạy vượt công đoạn trước.
+
+**QC và giao hàng được kiểm soát thế nào?**
+QC chỉ thực hiện khi mọi công đoạn hoàn thành, kiểm theo mẫu và lỗi vượt 10% thì không kết luận đạt. Giao hàng chỉ sau QC đạt, giao từng đợt không vượt số lượng đơn.
+
+**Chương trình có cần cài SQL Server mới chạy được không?**
+Không. Bản chạy ngay dùng SQLite tự tạo dữ liệu ở lần chạy đầu. Tệp database.sql đi kèm để chuyển sang SQL Server khi triển khai chính thức.

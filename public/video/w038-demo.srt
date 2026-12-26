@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Web thương mại điện tử bán giày Sải Bước. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:32,184
+Xin chào các bạn. Đây là Sải Bước, website thương mại điện tử bán giày chạy bộ, sneaker và giày sân tập, viết bằng Laravel và PHP. Trang chủ giới thiệu bộ sưu tập Đường Chạy Mùa Đông, mười bốn mẫu giày của mười thương hiệu và hai trăm năm mươi hai biến thể size nhân màu. Khách có thể xem khuyến mãi theo bộ sưu tập, các mẫu bán chạy nhất và chọn nhanh theo thương hiệu ngay tại đây.
+
+3
+00:00:32,184 --> 00:01:02,592
+Vào cửa hàng, khách lọc giày theo thương hiệu, loại giày, bộ sưu tập, màu còn hàng, size còn hàng và mức giá tối đa, đồng thời sắp xếp theo bán chạy, giá hoặc đánh giá. Ô tìm kiếm hỗ trợ gõ không dấu, ví dụ gõ chay bo vẫn tìm được giày chạy bộ. Mỗi thẻ sản phẩm hiển thị ảnh thật, thương hiệu, đánh giá, số đôi đã bán, đệm giày và giá hiệu lực sau khuyến mãi.
+
+4
+00:01:02,592 --> 00:01:28,776
+Ở trang chi tiết, khách xem ảnh, chất liệu, trọng lượng, độ chênh gót mũi, loại đệm và nhóm người dùng phù hợp. Điểm quan trọng nhất của shop giày là chọn đúng size: các ô size theo từng màu ghi rõ còn bao nhiêu đôi, size hết hàng bị khóa. Bên dưới là ma trận size nhân màu tồn kho để khách và nhân viên đối chiếu nhanh trước khi đặt.
+
+5
+00:01:28,776 --> 00:01:53,928
+Nếu chưa chắc về size, khách mở bảng quy đổi size giữa hệ châu Âu, Mỹ nam, Mỹ nữ và Anh, kèm chiều dài bàn chân tương ứng. Website cũng cho so sánh tối đa ba mẫu cạnh nhau về giá, đánh giá, trọng lượng, độ chênh gót mũi, đệm, chất liệu và mục đích sử dụng, giúp khách chọn mẫu hợp chân và hợp nhu cầu nhất.
+
+6
+00:01:53,928 --> 00:02:22,008
+Khi đã chọn size còn hàng, khách thêm giày vào giỏ. Hệ thống bắt buộc chọn size trước và chặn đặt vượt tồn kho của từng biến thể. Tại giỏ hàng, khách kiểm tra lại size, màu, đơn giá, thành tiền, điều chỉnh số lượng và áp mã giảm giá. Mã chỉ dùng được khi còn hạn và đơn đạt mức tối thiểu, phí giao hàng được tính rõ ngay trong bảng tổng.
+
+7
+00:02:22,008 --> 00:02:46,608
+Tiếp theo là đặt hàng với họ tên, số điện thoại, địa chỉ giao hàng, ghi chú và hình thức thanh toán khi nhận hàng hoặc chuyển khoản. Sau khi đặt, khách nhận mã đơn và tra cứu tại trang theo dõi đơn bằng mã đơn cùng số điện thoại. Đơn mới ở trạng thái chờ xác nhận và chưa trừ tồn kho, cửa hàng gọi xác nhận rồi mới đóng gói.
+
+8
+00:02:46,608 --> 00:03:10,584
+Khách hàng đăng nhập bằng tài khoản được ghi trong hướng dẫn cài đặt kèm mã nguồn để xem mục Đơn của tôi. Với đơn đã giao, khách gửi yêu cầu đổi size trong mười lăm ngày nếu giày còn nguyên trạng, chọn size mới còn hàng và ghi lý do đổi. Chỉ chủ đơn mới gửi được, và mỗi dòng đơn chỉ có tối đa một yêu cầu đang chờ xử lý.
+
+9
+00:03:10,584 --> 00:03:34,560
+Phía quản trị, màn hình tổng quan hiển thị số mẫu giày, số biến thể, tổng đôi còn trong kho, doanh thu đơn đã xác nhận, đơn chờ xác nhận, yêu cầu đổi size chờ duyệt, biến thể sắp hết hàng và size bán chạy nhất. Danh sách đơn gần nhất cùng bảng size bán chạy giúp quản trị viên nắm tình hình bán hàng ngay khi đăng nhập.
+
+10
+00:03:34,560 --> 00:04:02,976
+Trong quản trị đơn hàng, nhân viên xem chi tiết từng dòng giày, size, màu và số lượng của mỗi đơn. Khi xác nhận đơn, hệ thống kiểm tra tồn và trừ đúng số lượng trong một giao dịch an toàn. Đơn chuyển lần lượt sang đang giao rồi đã giao; nếu hủy đơn đã xác nhận hoặc đang giao, tồn kho được hoàn lại tự động. Chuyển trạng thái trái quy tắc bị chặn ở phía máy chủ.
+
+11
+00:04:02,976 --> 00:04:27,720
+Quản trị sản phẩm cho phép thêm mẫu giày mới kèm ma trận size khởi tạo, sửa giá bán, giá khuyến mãi và bật tắt hiển thị. Trang biến thể liệt kê từng tổ hợp màu và size cùng mã SKU và tồn kho, lọc theo mẫu giày để cập nhật số đôi còn lại. Biến thể tồn thấp được làm nổi bật để nhân viên nhập thêm hàng kịp thời.
+
+12
+00:04:27,720 --> 00:04:51,312
+Phần khuyến mãi quản lý ba bộ sưu tập với mức giảm theo phần trăm, trạng thái đang áp dụng và thời gian hiệu lực. Giá hiệu lực của sản phẩm là giá thấp hơn giữa giá khuyến mãi riêng và giá giảm theo bộ sưu tập đang bật. Quản trị viên cũng tạo mã giảm giá theo phần trăm hoặc số tiền cố định, kèm mức đơn tối thiểu và hạn dùng.
+
+13
+00:04:51,312 --> 00:05:16,176
+Yêu cầu đổi size của khách tập trung tại trang duyệt đổi size. Khi duyệt, hệ thống trừ tồn size mới, nhập lại kho size cũ và cập nhật dòng đơn cho khách. Nếu size mới không còn đủ hàng, yêu cầu không được duyệt để tránh bán vượt kho. Quản trị viên cũng có thể từ chối yêu cầu không phù hợp với điều kiện đổi.
+
+14
+00:05:16,176 --> 00:05:37,992
+Báo cáo bán hàng tổng hợp size bán chạy theo số đôi và doanh thu, doanh thu theo thương hiệu, số đơn theo từng trạng thái và danh sách biến thể sắp hết hàng. Báo cáo size bán chạy tính trên các đơn đã xác nhận, đang giao và đã giao, là căn cứ để cửa hàng nhập thêm đúng những size khách mua nhiều nhất.
+
+15
+00:05:37,992 --> 00:06:07,032
+Tổng kết lại, Sải Bước có đầy đủ luồng bán giày trực tuyến: lọc và tìm kiếm không dấu, ma trận size tồn kho, chọn size bắt buộc, bảng quy đổi size, so sánh mẫu, giỏ hàng và mã giảm, đặt hàng, theo dõi đơn, đổi size, cùng quản trị sản phẩm, biến thể, đơn hàng, khuyến mãi và báo cáo. Cảm ơn các bạn đã theo dõi. Đã kiểm chứng.
+
+16
+00:06:07,032 --> 00:06:11,032
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

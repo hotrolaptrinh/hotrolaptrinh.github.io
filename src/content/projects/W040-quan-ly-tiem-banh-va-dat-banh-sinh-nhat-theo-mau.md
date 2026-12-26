@@ -1,189 +1,181 @@
 ---
-title: "Code quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Laravel MySQL, bếp sản xuất, POS bán tại quầy"
-date: 2026-12-23
+title: "Source code quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Laravel MySQL Hương Thảo kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w040/03-mau-banh.webp"
 video:
-  src: "/video/W040-demo-tiem-banh-dat-banh-sinh-nhat.mp4"
+  src: "/video/w040-demo.mp4"
   poster: "/video/W040-poster.webp"
-  duration: "6:18"
-  durationSeconds: 378
-  caption: "Đăng nhập chủ tiệm, tổng quan, danh mục mẫu bánh lọc vị, thêm mẫu mới, đặt bánh thử cọc thấp bị chặn rồi tạo đơn hợp lệ, tìm đơn theo số điện thoại, xác nhận đơn trừ nguyên liệu, bếp sản xuất, bán tại quầy chặn vượt tồn, báo cáo doanh thu và tiền cọc."
+  duration: "7:35"
+  durationSeconds: 455
+  caption: "Video giới thiệu: đăng nhập chủ tiệm, tổng quan, mẫu bánh ảnh thật, thêm mẫu, đặt bánh cọc tối thiểu 30%, đơn hàng, bếp sản xuất năm công đoạn, nguyên liệu, bán tại quầy và báo cáo doanh thu."
+thumbnail: "/img/w040-v2/02-mau-banh.webp"
 images:
-  - "/img/w040/01-dang-nhap.webp"
-  - "/img/w040/02-tong-quan.webp"
-  - "/img/w040/03-mau-banh.webp"
-  - "/img/w040/04-dat-banh.webp"
-  - "/img/w040/05-don-hang.webp"
-  - "/img/w040/06-bep-san-xuat.webp"
-  - "/img/w040/07-ban-tai-quay.webp"
-  - "/img/w040/08-bao-cao.webp"
+  - "/img/w040-v2/02-mau-banh.webp"
+  - "/img/w040-v2/01-tong-quan.webp"
+  - "/img/w040-v2/03-dat-banh.webp"
+  - "/img/w040-v2/04-don-hang.webp"
+  - "/img/w040-v2/05-bep-san-xuat.webp"
+  - "/img/w040-v2/06-nguyen-lieu.webp"
+  - "/img/w040-v2/07-ban-tai-quay.webp"
+  - "/img/w040-v2/08-bao-cao.webp"
+  - "/img/w040-v2/09-dang-nhap.webp"
+  - "/img/w040-v2/preview-word.webp"
+  - "/img/w040-v2/preview-slide.webp"
+  - "/img/w040-v2/preview-so-do-erd.webp"
+  - "/img/w040-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Đăng nhập split ảnh bánh thật, hai ô trống"
-  - "Tổng quan tiệm bánh Hương Thảo"
-  - "Mẫu bánh sinh nhật ảnh thật, giá theo size"
-  - "Đặt bánh theo mẫu, size, vị, chữ viết và giờ giao"
-  - "Đơn hàng đặt bánh và tiền cọc"
-  - "Bếp sản xuất theo công đoạn"
-  - "POS bán bánh tại quầy"
-  - "Báo cáo doanh thu và tiền cọc"
+  - "Mẫu bánh sinh nhật ảnh thật, lọc vị và chủ đề, giá bốn size"
+  - "Tổng quan đơn giao hôm nay, việc bếp và tiền còn phải thu"
+  - "Đặt bánh theo giờ giao, chữ viết và tiền cọc tối thiểu 30%"
+  - "Đơn hàng theo giờ giao và trạng thái"
+  - "Bếp sản xuất năm công đoạn theo hạn hoàn thành"
+  - "Tồn nguyên liệu theo định lượng và cảnh báo sắp hết"
+  - "Bán bánh lẻ tại quầy trừ tồn ngay"
+  - "Báo cáo doanh thu, tiền cọc và mẫu bán chạy"
+  - "Màn hình đăng nhập chia đôi ảnh bánh thật"
+  - "Báo cáo Word 23 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 8 bảng, 7 khóa ngoại"
+  - "Sơ đồ Use Case"
 gallery:
-  - src: "/img/w040/03-mau-banh.webp"
-    caption: "Mẫu bánh sinh nhật ảnh thật, lọc vị và chủ đề, giá bốn size 16 đến 28cm"
+  - src: "/img/w040-v2/02-mau-banh.webp"
+    caption: "Mẫu bánh sinh nhật ảnh thật, lọc vị và chủ đề, giá bốn size"
     group: "ui"
     label: "Mẫu bánh"
-  - src: "/img/w040/04-dat-banh.webp"
-    caption: "Đặt bánh theo giờ giao, chữ viết trên bánh và tiền cọc tối thiểu 30%"
+  - src: "/img/w040-v2/01-tong-quan.webp"
+    caption: "Tổng quan đơn giao hôm nay, việc bếp và tiền còn phải thu"
+    group: "ui"
+    label: "Tổng quan"
+  - src: "/img/w040-v2/03-dat-banh.webp"
+    caption: "Đặt bánh theo giờ giao, chữ viết và tiền cọc tối thiểu 30%"
     group: "ui"
     label: "Đặt bánh"
-  - src: "/img/w040/06-bep-san-xuat.webp"
-    caption: "Bếp sản xuất năm công đoạn đến khi đóng hộp"
+  - src: "/img/w040-v2/04-don-hang.webp"
+    caption: "Đơn hàng theo giờ giao và trạng thái"
+    group: "ui"
+    label: "Đơn hàng"
+  - src: "/img/w040-v2/05-bep-san-xuat.webp"
+    caption: "Bếp sản xuất năm công đoạn theo hạn hoàn thành"
     group: "ui"
     label: "Bếp sản xuất"
-  - src: "/img/w040/07-ban-tai-quay.webp"
-    caption: "POS bán bánh lẻ tại quầy, trừ tồn ngay và chặn bán vượt tồn"
+  - src: "/img/w040-v2/06-nguyen-lieu.webp"
+    caption: "Tồn nguyên liệu theo định lượng và cảnh báo sắp hết"
+    group: "ui"
+    label: "Nguyên liệu"
+  - src: "/img/w040-v2/07-ban-tai-quay.webp"
+    caption: "Bán bánh lẻ tại quầy trừ tồn ngay"
     group: "ui"
     label: "Bán tại quầy"
-  - src: "/img/w040/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của chủ tiệm, thợ bếp và thu ngân"
+  - src: "/img/w040-v2/08-bao-cao.webp"
+    caption: "Báo cáo doanh thu, tiền cọc và mẫu bán chạy"
+    group: "ui"
+    label: "Báo cáo"
+  - src: "/img/w040-v2/09-dang-nhap.webp"
+    caption: "Màn hình đăng nhập chia đôi ảnh bánh thật"
+    group: "ui"
+    label: "Đăng nhập"
+  - src: "/img/w040-v2/preview-word.webp"
+    caption: "Ảnh xem trước báo cáo Word 23 trang"
+    group: "word"
+    label: "Nội dung báo cáo"
+  - src: "/img/w040-v2/preview-slide.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/w040-v2/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w040/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 8 bảng của hệ thống quản lý tiệm bánh"
+  - src: "/img/w040-v2/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD 8 bảng, 7 khóa ngoại"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w040/preview-word-03.webp"
-    caption: "Báo cáo Word trang 3: Phân tích yêu cầu chức năng và quy tắc nghiệp vụ đặt bánh"
-    group: "word"
-    label: "Báo cáo Word trang 3"
-  - src: "/img/w040/preview-word-04.webp"
-    caption: "Báo cáo Word trang 4: Thiết kế hệ thống Laravel MVC và thiết kế cơ sở dữ liệu"
-    group: "word"
-    label: "Báo cáo Word trang 4"
-  - src: "/img/w040/preview-word-05.webp"
-    caption: "Báo cáo Word trang 5: Cài đặt, triển khai và bảng kiểm chứng chức năng"
-    group: "word"
-    label: "Báo cáo Word trang 5"
-  - src: "/img/w040/preview-word-08.webp"
-    caption: "Báo cáo Word trang 8: Phụ lục giao diện đặt bánh và quản lý đơn, cọc"
-    group: "word"
-    label: "Báo cáo Word trang 8"
-  - src: "/img/w040/preview-slide-02.webp"
-    caption: "Slide thuyết trình 2: Bài toán của tiệm bánh theo mẫu"
-    group: "slide"
-    label: "Slide 2"
-  - src: "/img/w040/preview-slide-05.webp"
-    caption: "Slide thuyết trình 5: Đặt bánh theo giờ giao, chữ viết trên bánh và tiền cọc"
-    group: "slide"
-    label: "Slide 5"
-  - src: "/img/w040/preview-slide-07.webp"
-    caption: "Slide thuyết trình 7: Bếp sản xuất theo công đoạn"
-    group: "slide"
-    label: "Slide 7"
-  - src: "/img/w040/preview-slide-13.webp"
-    caption: "Slide thuyết trình 13: Kiểm chứng logic riêng: chống trùng, cọc và tồn kho"
-    group: "slide"
-    label: "Slide 13"
-tags: ['laravel', 'php', 'mysql']
+tags: ["laravel", "php", "mysql"]
 published: true
-desc: "Source code đồ án quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Laravel MySQL: mẫu bánh ảnh thật, size 16 đến 28cm, vị và chữ viết, đặt trước theo giờ giao chặn trùng và kín khung giờ bếp, cọc tối thiểu 30%, bếp năm công đoạn, tồn nguyên liệu trừ hoàn theo định lượng, POS bán tại quầy, báo cáo doanh thu và cọc, kèm báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Laravel MySQL: 12 mẫu bánh ảnh thật size 16 đến 28cm, đặt trước theo giờ giao chặn trùng và kín khung giờ bếp, cọc tối thiểu 30%, bếp năm công đoạn, tồn nguyên liệu trừ hoàn theo định lượng, bán tại quầy, báo cáo doanh thu và cọc, kèm báo cáo Word 23 trang, slide 14 trang, 10 sơ đồ và ảnh giao diện thật."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý tiệm bánh", "đặt bánh sinh nhật theo mẫu", "phần mềm tiệm bánh Laravel", "quản lý bếp bánh", "POS bán bánh tại quầy", "đồ án Laravel MySQL"]
+keywords: ["quản lý tiệm bánh", "đặt bánh sinh nhật theo mẫu", "phần mềm tiệm bánh Laravel", "quản lý bếp bánh", "bán bánh tại quầy", "đồ án Laravel MySQL"]
 features:
-  - "Mẫu bánh ảnh thật có giấy phép: lọc vị và chủ đề, giá tự tính theo bốn size 16, 20, 24 và 28cm, thời gian đặt trước riêng từng mẫu"
-  - "Đặt bánh theo giờ giao: chữ viết tối đa 40 ký tự, cọc tối thiểu 30% và không vượt tổng tiền, chặn đơn trùng, đơn quá gấp và khung giờ bếp đã kín 6 bánh mỗi giờ"
-  - "Bếp sản xuất năm công đoạn từ chuẩn bị đến đóng hộp, hạn hoàn thành trước giờ giao, phân quyền chủ tiệm, thợ bếp và thu ngân"
-  - "Nguyên liệu theo định lượng: xác nhận đơn trừ kho nhân theo size, hủy đơn hoàn kho, cảnh báo sắp hết theo tồn tối thiểu"
-  - "POS bán bánh lẻ và hộp quà tại quầy, trừ tồn ngay, chặn bán vượt tồn, hóa đơn trong ngày"
-  - "Báo cáo doanh thu bánh đặt, doanh thu quầy, tiền cọc đang giữ và mẫu bán chạy"
+  - "Mẫu bánh ảnh thật, lọc vị và chủ đề, giá bốn size 16 đến 28cm"
+  - "Đặt bánh theo giờ giao, chữ viết trên bánh, tiền cọc tối thiểu 30%"
+  - "Chặn đơn trùng, đặt quá gấp, khung giờ bếp tối đa 6 bánh"
+  - "Bếp sản xuất năm công đoạn, hạn trước giờ giao"
+  - "Tồn nguyên liệu theo định lượng, cảnh báo sắp hết, hủy đơn hoàn kho"
+  - "Bán tại quầy trừ tồn ngay, báo cáo doanh thu và tiền cọc"
+  - "Phân quyền chủ tiệm, thợ bếp, thu ngân kiểm tra ở máy chủ"
 documents:
-  - label: "Mã nguồn Laravel"
-    format: "Laravel PHP, MySQL"
-    detail: "Mã nguồn kèm migration, seeder, database.sql 8 bảng và ảnh mẫu bánh thật trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 23
     diagrams: 10
-    detail: "Báo cáo 15 trang gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Mục lục, phân tích thiết kế, cơ sở dữ liệu 8 bảng, giao diện, kiểm chứng, kết luận và tài liệu tham khảo."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
-  - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "database.sql"
-    detail: "8 bảng người dùng, mẫu bánh, nguyên liệu, định lượng, đơn bánh, việc bếp, hàng quầy và hóa đơn quầy"
-  - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Cài bằng Composer, migrate và seed, hoặc nạp database.sql vào MySQL"
-  - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 6:18"
-    detail: "Đăng nhập chủ tiệm, tổng quan, danh mục mẫu bánh lọc vị, thêm mẫu mới, đặt bánh thử cọc thấp bị chặn rồi tạo đơn hợp lệ, tìm đơn theo số điện thoại, xác nhận đơn trừ nguyên liệu, bếp sản xuất, bán tại quầy chặn vượt tồn, báo cáo doanh thu và tiền cọc. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
-faq:
-  - q: "Đặt bánh theo mẫu tính giá và cọc như thế nào?"
-    a: "Giá gốc là size 16cm, các size 20, 24 và 28cm nhân hệ số rồi làm tròn nghìn đồng. Tiền cọc tối thiểu 30% tổng tiền và không được vượt tổng tiền; cọc thấp hơn bị chặn kèm thông báo."
-  - q: "Hệ thống chống trùng đơn và kín bếp ra sao?"
-    a: "Cùng số điện thoại, cùng mẫu và cùng giờ giao được coi là đơn trùng. Mỗi mẫu có thời gian đặt trước riêng, đặt quá gấp bị chặn. Bếp nhận tối đa 6 bánh cho mỗi khung giờ giao, khung đã kín sẽ không nhận thêm."
-  - q: "Nguyên liệu trừ và hoàn khi nào?"
-    a: "Khi xác nhận đơn, nguyên liệu trừ theo định lượng của mẫu nhân hệ số size. Hủy đơn đã xác nhận hoàn lại nguyên liệu và xóa việc bếp tương ứng."
-  - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 6:18 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
-setup:
-  - title: "Cài PHP, Composer và MySQL"
-    description: "Dùng PHP 8.3 trở lên, Composer và MySQL, hoặc SQLite cùng schema để chạy thử."
-  - title: "Giải nén và cài thư viện"
-    description: "Giải nén mã nguồn rồi chạy composer install, sao chép .env.example thành .env và cấu hình cơ sở dữ liệu."
-  - title: "Tạo dữ liệu và chạy"
-    description: "Chạy php artisan migrate --seed rồi php artisan serve và mở địa chỉ máy chủ cục bộ được thông báo."
-changelog: ["v1.1: bổ sung video quay thao tác thật 6:18", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel MySQL, báo cáo Word 15 trang, slide 14 trang và 10 sơ đồ"]
-require: ["PHP 8.3 trở lên", "Composer", "MySQL hoặc SQLite", "Trình duyệt web hiện đại"]
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
 ---
 
-# Code quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Laravel MySQL
+# Phần mềm quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu Hương Thảo (Laravel MySQL)
 
-Tiệm Bánh Hương Thảo là phần mềm quản lý tiệm bánh và đặt bánh sinh nhật theo mẫu bằng Laravel MySQL: mẫu bánh ảnh thật, chọn size 16 đến 28cm, vị bánh và chữ viết riêng, đặt trước theo giờ giao, bếp sản xuất năm công đoạn, tồn nguyên liệu theo định lượng, POS bán tại quầy, báo cáo doanh thu và tiền cọc. Giá HTLT: 69.000đ. Phù hợp làm đồ án, bài tập lớn môn lập trình web Laravel hoặc nền tảng vận hành cho tiệm bánh quy mô nhỏ.
+**Công nghệ:** Laravel, PHP, MySQL kèm SQLite chạy ngay, Blade, giao diện web tiếng Việt · **Giá: 69.000đ**
 
-![Mẫu bánh sinh nhật ảnh thật](/img/w040/03-mau-banh.webp)
+**Từ khóa:** phần mềm quản lý tiệm bánh, code đặt bánh sinh nhật theo mẫu, quản lý bếp bánh, bán bánh tại quầy, đồ án Laravel MySQL.
 
-*Mẫu bánh sinh nhật: ảnh thật đúng từng mẫu, lọc vị và chủ đề, giá bốn size.*
+## Giới thiệu
 
-![Đặt bánh theo giờ giao](/img/w040/04-dat-banh.webp)
+Chương trình quản lý tiệm bánh Hương Thảo giúp tiệm nhận đơn bánh sinh nhật theo mẫu có kiểm soát: khách chọn mẫu bánh ảnh thật, size 16 đến 28cm, vị bánh, chữ viết riêng và giờ giao. Hệ thống tính tiền theo size, yêu cầu cọc tối thiểu 30%, chặn đơn trùng, đơn đặt quá gấp và khung giờ bếp đã kín. Khi xác nhận, nguyên liệu được trừ theo định lượng; bếp theo dõi năm công đoạn đến khi đóng hộp. Quầy bán bánh lẻ trừ tồn ngay, chủ tiệm xem báo cáo doanh thu, tiền cọc và mẫu bán chạy.
 
-*Đặt bánh: size, vị, chữ viết, giờ giao và tiền cọc tối thiểu 30%.*
+Đã kiểm chứng.
 
-![Bếp sản xuất theo công đoạn](/img/w040/06-bep-san-xuat.webp)
+## Tính năng nổi bật
 
-*Bếp sản xuất: năm công đoạn từ chuẩn bị đến đóng hộp, hạn trước giờ giao.*
+- **Mẫu bánh:** 12 mẫu ảnh thật, lọc theo vị và chủ đề, tìm theo tên, giá bốn size, thời gian đặt trước riêng từng mẫu, chủ tiệm sửa giá ngay trong thẻ mẫu.
+- **Đặt bánh:** size, vị, chữ viết tối đa 40 ký tự, giờ giao và địa chỉ; tiền cọc tối thiểu 30% và không vượt tổng tiền; chặn đơn trùng, đơn quá gấp và khung giờ bếp đã kín 6 bánh mỗi giờ.
+- **Đơn hàng:** danh sách theo giờ giao và trạng thái, tìm theo khách, số điện thoại hoặc mã đơn, chuyển trạng thái đúng luồng.
+- **Bếp sản xuất:** năm công đoạn chuẩn bị nguyên liệu, nướng cốt, trang trí, đóng hộp, hoàn thành; hạn hoàn thành trước giờ giao một giờ.
+- **Nguyên liệu:** tồn theo định lượng từng mẫu nhân hệ số size, xác nhận đơn trừ kho, hủy đơn hoàn kho, cảnh báo sắp hết theo tồn tối thiểu.
+- **Bán tại quầy:** bánh lẻ và hộp quà trừ tồn ngay, chặn bán vượt tồn, hóa đơn trong ngày.
+- **Báo cáo:** doanh thu bánh đặt, doanh thu quầy, tiền cọc đang giữ, tiền còn phải thu và mẫu bán chạy.
+- **Phân quyền:** chủ tiệm, thợ bếp và thu ngân rõ ràng, kiểm tra ở máy chủ cho mọi yêu cầu.
 
-## Chức năng nổi bật
+## Công nghệ và cài đặt
 
-- Chặn đơn trùng, đơn đặt quá gấp và khung giờ bếp đã kín.
-- Xác nhận đơn trừ nguyên liệu theo định lượng nhân size, hủy đơn hoàn kho.
-- POS bán tại quầy trừ tồn ngay, chặn bán vượt tồn.
-- Phân quyền chủ tiệm, thợ bếp và thu ngân.
-- Báo cáo doanh thu, tiền cọc đang giữ và mẫu bán chạy.
+- Laravel PHP, MySQL kèm SQLite cùng cấu trúc 8 bảng, 7 khóa ngoại; migration, seeder và database.sql khớp nhau, ảnh mẫu bánh thật trong mã nguồn có ghi nguồn và giấy phép.
+- Yêu cầu PHP 8.2 trở lên, Composer, MySQL 8 hoặc SQLite. Cài bằng Composer, migrate kèm dữ liệu khởi tạo, hoặc nạp database.sql vào MySQL. Tài khoản ban đầu trong README kèm mã nguồn, đổi mật khẩu trước khi dùng thật.
 
-Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+## Tài liệu đi kèm
 
-## Cơ sở dữ liệu
+- Báo cáo Word 23 trang: mục lục, khảo sát, phân tích thiết kế, cơ sở dữ liệu 8 bảng, giao diện thật, kiểm chứng, kết luận, tài liệu tham khảo.
+- Slide thuyết trình 14 trang dùng ảnh giao diện thật và sơ đồ.
+- 10 sơ đồ PNG kèm SVG nguồn: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart, triển khai.
+- Video giới thiệu thao tác thật 7:35 kèm phụ đề rời và poster.
 
-| Nhóm bảng | Nội dung |
-|---|---|
-| Người dùng | Tài khoản chủ tiệm, thợ bếp và thu ngân |
-| Mẫu bánh và định lượng | Mẫu bánh, nguyên liệu và định lượng từng mẫu |
-| Đơn bánh và bếp | Đơn đặt trước, tiền cọc, trạng thái và việc bếp |
-| Bán tại quầy | Hàng quầy, tồn bán lẻ và hóa đơn quầy |
+## Ghi chú trung thực
 
-![Sơ đồ ERD cơ sở dữ liệu tiệm bánh](/img/w040/preview-so-do-erd.webp)
+- Máy chủ MySQL thật, thanh toán trực tuyến, kết nối đơn vị giao hàng và thiết bị thật của tiệm chưa kiểm chứng trong môi trường đóng gói; bản SQLite cùng cấu trúc chạy ngay.
+- Chương trình ghi nhận tiền cọc và thu tiền, chưa tích hợp cổng thanh toán trực tuyến.
 
-*Sơ đồ ERD: 8 bảng dữ liệu của hệ thống quản lý tiệm bánh.*
+## Giá bán
+
+**Giá: 69.000đ**, phù hợp làm đồ án, bài tập lớn môn lập trình web Laravel hoặc nền tảng vận hành cho tiệm bánh quy mô nhỏ.
+
+## Câu hỏi thường gặp
+
+**Chạy thử không có MySQL được không?**
+Được, cấu hình mặc định dùng SQLite, tạo file cơ sở dữ liệu trống rồi chạy migrate kèm dữ liệu khởi tạo.
+
+**Đổi giá mẫu bánh ở đâu?**
+Chủ tiệm sửa giá size 16cm và thời gian đặt trước ngay trong thẻ mẫu, giá các size còn lại tính theo hệ số.
+
+**Hủy đơn đã xác nhận có hoàn nguyên liệu không?**
+Có, hệ thống cộng lại nguyên liệu đã trừ và gỡ việc bếp.
