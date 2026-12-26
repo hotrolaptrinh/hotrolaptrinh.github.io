@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý xưởng gỗ nội thất. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:35,616
+Xin chào các bạn. Đây là phần mềm quản lý xưởng gỗ nội thất, giúp chủ xưởng báo giá đồ gỗ tùy chỉnh theo kích thước, lập định mức vật liệu, theo dõi tiến độ sản xuất, giao lắp và bảo hành trên một màn hình duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập gọn gàng, không hiển thị mật khẩu mẫu, và chỉ người có tài khoản mới vào được khu vực quản lý đơn hàng của xưởng.
+
+3
+00:00:35,616 --> 00:01:08,448
+Sau khi đăng nhập, màn hình chính hiển thị năm chỉ số quan trọng: tổng số đơn tùy chỉnh, số đơn đang sản xuất, số đơn quá hạn giao lắp, doanh thu đã bàn giao và tổng giá trị báo giá đang chờ khách chốt. Ngay bên dưới là bảng đơn hàng với mã đơn, sản phẩm, khách hàng, kích thước rộng cao sâu, hạn giao lắp, trạng thái và báo giá. Bên cạnh là bảng định mức vật liệu của đơn đang chọn, giúp đối chiếu nhanh mà không cần mở từng đơn.
+
+4
+00:01:08,448 --> 00:01:38,016
+Ô tìm kiếm hỗ trợ gõ có dấu hoặc không dấu. Ví dụ gõ tu bep không dấu, hệ thống vẫn tìm đúng đơn tủ bếp chữ L của khách hàng tương ứng. Bộ lọc trạng thái giúp xem riêng nhóm đơn đang báo giá, đang sản xuất hay chờ giao lắp. Khi từ khóa không khớp đơn nào, hệ thống hiển thị trạng thái trống bằng tiếng Việt rõ ràng, kèm nút xem lại tất cả đơn để quay về danh sách đầy đủ ban đầu.
+
+5
+00:01:38,016 --> 00:02:04,776
+Danh sách đơn được phân trang năm đơn mỗi trang, ghi rõ đang hiển thị từ đơn nào đến đơn nào trong tổng số đơn. Cách này giữ màn hình gọn khi xưởng có nhiều đơn, đồng thời vẫn tra cứu nhanh theo mã đơn, tên khách hoặc tên sản phẩm. Mỗi dòng đơn đều cho thấy vật liệu chính, kích thước ba chiều và số lượng, đúng đặc thù đồ gỗ làm theo yêu cầu riêng của từng khách hàng.
+
+6
+00:02:04,776 --> 00:02:34,920
+Bây giờ chúng ta lập một đơn tùy chỉnh mới. Chỉ cần nhập khách hàng, tên sản phẩm, chọn vật liệu chính như ván MFC chống ẩm hoặc gỗ sồi tự nhiên, nhập kích thước rộng, cao, sâu theo mét, số lượng, thợ phụ trách và hạn giao lắp. Hệ thống kiểm tra trường bắt buộc, kích thước phải lớn hơn không và nằm trong giới hạn của xưởng, số lượng từ một đến một trăm, tránh nhập nhầm gây sai báo giá.
+
+7
+00:02:34,920 --> 00:03:03,264
+Ngay khi tạo đơn, hệ thống tự lập định mức vật liệu, còn gọi là BOM. Diện tích bề mặt quy đổi được tính từ ba kích thước, vật liệu chính cộng thêm mười phần trăm hao hụt khi cắt xẻ, phụ kiện bản lề và ray giảm chấn tính theo số lượng, sơn phủ PU tính theo diện tích. Bảng định mức ghi rõ số lượng gốc, tỷ lệ hao hụt, số lượng định mức, đơn giá và thành tiền từng dòng.
+
+8
+00:03:03,264 --> 00:03:31,440
+Báo giá cho khách gồm tổng tiền vật liệu theo định mức cộng nhân công theo diện tích quy đổi, sau đó cộng lợi nhuận hai mươi phần trăm trên chi phí và làm tròn đến nghìn đồng. Nhờ vậy, chủ xưởng giải thích được từng khoản với khách: vật liệu bao nhiêu, nhân công bao nhiêu, hao hụt đã tính ra sao. Báo giá không còn là con số ước lượng cảm tính, mà có căn cứ rõ ràng từ kích thước thật của sản phẩm.
+
+9
+00:03:31,440 --> 00:03:59,496
+Ở trang chi tiết đơn, chúng ta phân thợ phụ trách cho từng đơn. Hệ thống ghi tên thợ kèm tổ chuyên môn như tổ mộc, tổ sơn hay lắp đặt. Mỗi thợ tối đa đảm nhận ba đơn đang sản xuất cùng lúc; nếu thợ đã quá tải, hệ thống chặn và yêu cầu chọn người khác. Quy tắc này giúp chủ xưởng điều độ nhân công hợp lý, tránh dồn việc cho một người rồi trễ hạn giao lắp với khách.
+
+10
+00:03:59,496 --> 00:04:28,608
+Tiến độ đơn đi theo quy trình chặt chẽ: báo giá, đã chốt, đang sản xuất, hoàn thiện, chờ giao lắp, đã bàn giao, rồi bảo hành nếu khách báo lỗi. Hệ thống chỉ cho chuyển sang bước tiếp theo hợp lệ, không nhảy cóc trạng thái. Khi bấm chuyển sang đang sản xuất, hệ thống kiểm tra đã phân thợ chưa và tồn kho có đủ vật liệu theo định mức hay không, đủ mới trừ kho đúng một lần duy nhất.
+
+11
+00:04:28,608 --> 00:04:57,240
+Bảng tồn kho vật liệu hiển thị gỗ sồi, ván MFC, phụ kiện và sơn phủ cùng đơn giá. Sau khi đơn bắt đầu sản xuất, tồn kho giảm đúng số lượng định mức đã tính, kể cả phần hao hụt của vật liệu chính. Nếu kho thiếu vật liệu, hệ thống báo rõ thiếu loại nào và còn bao nhiêu, để xưởng nhập thêm trước khi sản xuất, tránh tình trạng đang làm dở mới phát hiện thiếu ván hoặc thiếu sơn.
+
+12
+00:04:57,240 --> 00:05:24,432
+Khi sản phẩm hoàn thiện, đơn chuyển sang chờ giao lắp rồi đã bàn giao. Hệ thống ghi ngày bàn giao và thời hạn bảo hành mười hai tháng. Đơn quá hạn giao lắp được gắn nhãn cảnh báo ngay trên danh sách và trang chi tiết, giúp chủ xưởng ưu tiên xử lý. Doanh thu đã bàn giao trên màn hình chính cũng cập nhật theo các đơn hoàn thành, phục vụ đối chiếu thu tiền với khách hàng.
+
+13
+00:05:24,432 --> 00:05:50,784
+Nếu khách báo lỗi sau bàn giao, nhân viên tiếp nhận bảo hành ngay trên trang chi tiết đơn. Hệ thống tự xác định còn hạn bảo hành hay đã hết hạn tính từ ngày bàn giao: còn hạn thì miễn phí sửa chữa và phí tự đặt về không, hết hạn mới tính phí theo mức nhập vào. Đơn chưa bàn giao sẽ không tiếp nhận bảo hành, tránh ghi nhầm phiếu cho đơn còn đang sản xuất trong xưởng.
+
+14
+00:05:50,784 --> 00:06:18,888
+Phần mềm phân quyền hai vai trò: quản trị được tạo và xóa đơn, tài khoản thợ xem đơn và cập nhật tiến độ, phân thợ, tiếp nhận bảo hành. Đơn đang sản xuất không xóa được để tránh mất dấu vết thi công. Mọi thao tác chuyển trạng thái, phân thợ hay bảo hành đều yêu cầu đăng nhập, người chưa đăng nhập sẽ bị đưa về màn hình đăng nhập, bảo vệ dữ liệu khách hàng và báo giá của xưởng.
+
+15
+00:06:18,888 --> 00:06:49,128
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý xưởng gỗ nội thất: báo giá theo kích thước, định mức vật liệu kèm hao hụt, phân thợ chống quá tải, trừ tồn kho khi sản xuất, cảnh báo quá hạn, giao lắp và bảo hành theo hạn. Cảm ơn các bạn đã theo dõi. Toàn bộ mã nguồn, dữ liệu mẫu, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao. Đã kiểm chứng.
+
+16
+00:06:49,128 --> 00:06:53,128
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0, http://creativecommons.org/licenses/by/4.0/

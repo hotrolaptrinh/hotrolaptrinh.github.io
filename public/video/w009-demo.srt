@@ -1,0 +1,183 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý dịch vụ vệ sinh công nghiệp theo ca và checklist. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:04,242
+Xin chào các bạn.
+
+3
+00:00:04,242 --> 00:00:18,860
+Đây là phần mềm quản lý dịch vụ vệ sinh công nghiệp theo ca và checklist, dành cho đơn vị vệ sinh điều phối nhiều điểm làm việc như văn phòng, nhà xưởng, trung tâm thương mại, bệnh viện và trường học.
+
+4
+00:00:18,860 --> 00:00:26,168
+Trước tiên, chúng ta đăng nhập bằng tài khoản quản lý được ghi trong hướng dẫn cài đặt kèm mã nguồn.
+
+5
+00:00:26,168 --> 00:00:33,696
+Màn hình đăng nhập có ảnh thật máy chà sàn công nghiệp, hai ô nhập để trống và không hiển thị mật khẩu.
+
+6
+00:00:33,696 --> 00:00:48,109
+Sau khi đăng nhập, phần đầu trang hiển thị sáu chỉ số chính: số hợp đồng, số ca làm, số ca đang làm, số ca đã nghiệm thu, tổng giá trị hợp đồng đang thực hiện và số vật tư sắp hết.
+
+7
+00:00:48,109 --> 00:00:51,792
+Các con số tính trực tiếp từ dữ liệu vận hành.
+
+8
+00:00:51,792 --> 00:01:00,360
+Thanh điều hướng giúp chuyển nhanh tới tuyến việc, ca và checklist, hợp đồng, nhân viên, vật tư và báo cáo.
+
+9
+00:01:00,360 --> 00:01:10,854
+Bên trái là tuyến việc theo ca, xếp các điểm làm việc theo thứ tự giờ ca tăng dần, giống một tuyến di chuyển trong ngày của đội vệ sinh.
+
+10
+00:01:10,854 --> 00:01:18,647
+Mỗi điểm ghi địa điểm, khách hàng, giờ ca, nhân viên phụ trách, nhãn trạng thái và tiến độ checklist.
+
+11
+00:01:18,647 --> 00:01:27,984
+Màu sắc phân biệt ca đã lên lịch, đang làm và đã nghiệm thu, giúp quản lý nhìn một lượt là biết ca nào cần ưu tiên xử lý.
+
+12
+00:01:27,984 --> 00:01:32,865
+Bên phải là danh sách ca làm kèm checklist nghiệm thu từng mục.
+
+13
+00:01:32,865 --> 00:01:44,485
+Mỗi ca hiển thị khách hàng, địa điểm, nhân viên, giờ ca, thanh tiến độ và các ô tick của từng đầu việc như quét lau sàn, vệ sinh kính hay thu gom rác.
+
+14
+00:01:44,485 --> 00:01:55,176
+Ô tìm kiếm lọc theo khách hàng, địa điểm hoặc nhân viên, còn bộ lọc trạng thái giúp xem riêng ca đã lên lịch, đang làm hoặc đã nghiệm thu.
+
+15
+00:01:55,176 --> 00:02:04,419
+Để tạo hợp đồng mới, quản lý điền tên khách hàng, địa điểm thi công, giá trị hợp đồng và tần suất vệ sinh rồi bấm thêm hợp đồng.
+
+16
+00:02:04,419 --> 00:02:14,096
+Hệ thống chống trùng khách hàng và địa điểm đang thực hiện, kiểm tra giá trị phải lớn hơn không, và báo lỗi tiếng Việt rõ nguyên nhân.
+
+17
+00:02:14,096 --> 00:02:19,440
+Hợp đồng mới xuất hiện ngay trong bảng kèm nhãn trạng thái đang thực hiện.
+
+18
+00:02:19,440 --> 00:02:22,574
+Tiếp theo là lập ca và phân công nhân viên.
+
+19
+00:02:22,574 --> 00:02:31,247
+Quản lý chọn hợp đồng, chọn nhân viên, nhập giờ ca và danh sách checklist cách nhau bằng dấu phẩy, tối đa hai mươi mục.
+
+20
+00:02:31,247 --> 00:02:43,272
+Hệ thống chặn phân công trùng giờ cho cùng một nhân viên và chặn mục checklist bị trùng, để lịch ca không chồng chéo và đầu việc nghiệm thu luôn rõ ràng ngay từ đầu.
+
+21
+00:02:43,272 --> 00:02:49,708
+Khi nhân viên đến điểm làm việc, họ tick từng mục checklist ngay trên ca được phân công.
+
+22
+00:02:49,708 --> 00:02:58,996
+Mỗi lần tick, thanh tiến độ cập nhật theo tỉ lệ mục đã xong trên tổng số mục, đồng thời ca chuyển từ đã lên lịch sang đang làm.
+
+23
+00:02:58,996 --> 00:03:06,456
+Cách làm này giúp quản lý theo dõi tiến độ từ xa mà không cần gọi điện hỏi từng đầu việc nhỏ trong ca.
+
+24
+00:03:06,456 --> 00:03:10,361
+Điểm nổi bật của phần mềm là nghiệm thu có điều kiện.
+
+25
+00:03:10,361 --> 00:03:19,939
+Nếu bấm nghiệm thu khi checklist chưa hoàn thành đủ, hệ thống chặn lại và báo rõ tiến độ hiện tại, ví dụ mới xong một trên ba mục.
+
+26
+00:03:19,939 --> 00:03:31,728
+Chỉ khi mọi mục đều đã tick, ca mới nghiệm thu được, và sau nghiệm thu checklist bị khóa, không tick thêm hay sửa đổi được nữa để giữ nguyên biên bản công việc.
+
+27
+00:03:31,728 --> 00:03:41,116
+Phần hợp đồng vệ sinh liệt kê khách hàng, địa điểm, tần suất, giá trị và trạng thái đang thực hiện, tạm dừng hay đã kết thúc.
+
+28
+00:03:41,116 --> 00:03:49,753
+Quản lý có thể xóa hợp đồng chưa có ca, nhưng hợp đồng đang có ca làm sẽ bị chặn xóa và hệ thống nhắc xóa ca trước.
+
+29
+00:03:49,753 --> 00:03:55,536
+Quy tắc này tránh mất dữ liệu phân công và lịch sử nghiệm thu của khách hàng.
+
+30
+00:03:55,536 --> 00:04:08,652
+Phần nhân viên và phân công hiển thị đội vệ sinh theo vai trò nhân viên vệ sinh, giám sát ca và lái xe tuyến, kèm khu vực phụ trách, số ca đang đảm nhận và số ca đã nghiệm thu.
+
+31
+00:04:08,652 --> 00:04:13,794
+Quản lý thêm nhân viên mới ngay tại đây, hệ thống chống trùng họ tên.
+
+32
+00:04:13,794 --> 00:04:20,352
+Nhìn số ca của từng người, quản lý cân đối lại lịch để tránh dồn việc vào một nhân viên.
+
+33
+00:04:20,352 --> 00:04:32,577
+Phần vật tư và báo cáo quản lý tồn kho nước lau sàn, khăn microfiber, túi rác, dung dịch khử khuẩn, găng tay và nước lau kính, kèm đơn giá và thành tiền.
+
+34
+00:04:32,577 --> 00:04:37,212
+Vật tư xuống tới mức cảnh báo sẽ hiện nhãn sắp hết màu đỏ.
+
+35
+00:04:37,212 --> 00:04:47,040
+Báo cáo tổng hợp giá trị hợp đồng đang thực hiện, chi phí vật tư tồn kho và tiến độ checklist toàn hệ thống theo phần trăm.
+
+36
+00:04:47,040 --> 00:04:55,889
+Quản lý cũng thêm vật tư mới với số lượng, đơn vị và đơn giá, hệ thống chống trùng tên và kiểm tra số lượng không âm.
+
+37
+00:04:55,889 --> 00:05:00,957
+Khi nhập thêm hàng, tồn kho và chi phí trong báo cáo cập nhật theo.
+
+38
+00:05:00,957 --> 00:05:12,000
+Nhờ cảnh báo sắp hết, đội vận hành chủ động mua bổ sung trước ca làm, tránh tình trạng đến điểm vệ sinh mới phát hiện thiếu túi rác hay dung dịch.
+
+39
+00:05:11,1000 --> 00:05:16,319
+Phần mềm phân quyền hai vai trò là quản lý và nhân viên.
+
+40
+00:05:16,319 --> 00:05:29,278
+Nhân viên đăng nhập xem tuyến việc, tick checklist và nghiệm thu ca, nhưng không tạo, sửa hay xóa hợp đồng, nhân viên và vật tư được, hệ thống chặn ngay ở phía máy chủ.
+
+41
+00:05:29,278 --> 00:05:36,528
+Tài khoản mẫu chỉ dùng nội bộ, khi vận hành thật cần đổi mật khẩu theo hướng dẫn kèm mã nguồn.
+
+42
+00:05:36,528 --> 00:05:56,526
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý dịch vụ vệ sinh công nghiệp: hợp đồng chống trùng, tuyến việc theo ca, phân công chống trùng giờ, checklist nghiệm thu có điều kiện, nhân viên theo khu vực, vật tư cảnh báo sắp hết và báo cáo tổng hợp.
+
+43
+00:05:56,526 --> 00:05:58,644
+Cảm ơn các bạn đã theo dõi.
+
+44
+00:05:58,644 --> 00:06:06,486
+Toàn bộ mã nguồn, dữ liệu khởi tạo, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao.
+
+45
+00:06:06,486 --> 00:06:07,584
+Đã kiểm chứng.
+
+46
+00:06:07,584 --> 00:06:11,584
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

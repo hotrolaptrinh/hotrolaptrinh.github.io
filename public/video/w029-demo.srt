@@ -1,0 +1,44 @@
+1
+00:00:04,300 --> 00:00:18,772
+Xin chào các bạn. Đây là phần mềm Quản lý quán cà phê POS theo bàn và ca thu ngân, viết bằng PHP, chạy ngay với SQLite hoặc triển khai MySQL trên XAMPP. Thu ngân đăng nhập để bắt đầu ca làm việc.
+
+2
+00:00:24,000 --> 00:00:35,496
+Màn hình tổng quan cho thấy doanh thu hôm nay, số bàn đang phục vụ, món trong hàng chờ bếp bar và nguyên liệu sắp hết. Danh sách món bán chạy giúp quản lý nắm nhịp bán hàng ngay khi mở quán.
+
+3
+00:00:44,000 --> 00:00:57,968
+Sơ đồ bàn POS chia ba khu vực: sân vườn, trong nhà và tầng hai. Bàn trống, bàn có khách và bàn chờ thanh toán phân biệt bằng màu. Thu ngân mở Bàn ba cho khách, nhập tên khách rồi vào trang gọi món.
+
+4
+00:01:08,000 --> 00:01:22,688
+Tại bàn, thu ngân tìm món, mở topping và ghi chú ít đá. Hai ly cà phê sữa đá thêm trân châu đen được gửi xuống bar. Thêm một bánh tiramisu từ bếp bánh, hóa đơn tại bàn cập nhật ngay thành một trăm mười sáu nghìn đồng.
+
+5
+00:01:52,000 --> 00:02:04,888
+Màn hình bếp bar xếp phiếu theo thứ tự khách gọi. Bar nhận làm, làm xong rồi đánh dấu đã ra món. Trạng thái đi một chiều, không nhảy cóc, để thu ngân luôn biết món nào đã tới bàn.
+
+6
+00:02:22,000 --> 00:02:35,728
+Khi khách muốn chia tiền, thu ngân tách bánh tiramisu sang hóa đơn riêng: hóa đơn gốc còn bảy mươi bốn nghìn, hóa đơn mới bốn mươi hai nghìn chờ thanh toán. Khách đổi ý trả chung thì gộp lại, tổng trở về một trăm mười sáu nghìn.
+
+7
+00:03:08,000 --> 00:03:20,768
+Thanh toán tiền mặt hoàn tất, nguyên liệu tự trừ theo định lượng từng món. Trang ca thu ngân hiển thị tiền đầu ca, doanh thu trong ca và tiền mặt kỳ vọng trong két để đối soát khi đóng ca, ghi rõ thừa hoặc thiếu.
+
+8
+00:03:58,000 --> 00:04:09,304
+Tồn nguyên liệu cập nhật sau thanh toán, cảnh báo khi chạm mức tối thiểu và cho nhập kho kèm lịch sử biến động. Báo cáo tổng hợp món bán chạy, doanh thu theo ngày và doanh thu theo từng ca.
+
+9
+00:04:48,000 --> 00:05:00,144
+Thực đơn gồm hai mươi mốt món và sáu topping, giá sửa xong áp dụng ngay cho hóa đơn mới. Đăng nhập vai pha chế, hệ thống chỉ hiện sơ đồ bàn và bếp bar, không vào được báo cáo hay ca thu ngân.
+
+10
+00:05:40,000 --> 00:05:53,224
+Vai quản lý có thêm trang nhân viên và phân quyền cho ba vai: quản lý, thu ngân, pha chế. Một ca vận hành trọn vẹn khép kín từ bàn, món, bếp bar, hóa đơn, két tiền đến kho nguyên liệu.
+
+11
+00:06:35,500 --> 00:06:40,084
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

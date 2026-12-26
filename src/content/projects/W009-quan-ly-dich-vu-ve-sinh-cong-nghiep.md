@@ -1,264 +1,209 @@
 ---
-title: "Source code quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite kèm báo cáo Word"
-date: 2026-12-19
+title: "Source code quản lý dịch vụ vệ sinh công nghiệp theo ca checklist Python SQLite kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w009-v5/02-tuyen-viec.webp"
 video:
-  src: "/video/W009-demo-ve-sinh-cong-nghiep.mp4"
+  src: "/video/w009-demo.mp4"
   poster: "/video/W009-poster.webp"
-  duration: "6:03"
-  durationSeconds: 364
-  caption: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết."
+  duration: "6:12"
+  durationSeconds: 372
+  caption: "Video giới thiệu: đăng nhập, tuyến việc theo ca, tìm kiếm lọc ca, tạo hợp đồng, lập ca phân công, tick checklist, chặn nghiệm thu khi chưa đủ, nhân viên, vật tư cảnh báo sắp hết và báo cáo."
+thumbnail: "/img/w009-v2/03-tuyen-viec-theo-ca.webp"
 images:
-  - "/img/w009-v5/02-tuyen-viec.webp"
-  - "/img/w009-v5/03-ca-checklist.webp"
-  - "/img/w009-v5/05-hop-dong.webp"
-  - "/img/w009-v5/04-tim-kiem-loc.webp"
-  - "/img/w009-v5/06-nhan-vien.webp"
-  - "/img/w009-v5/07-vat-tu.webp"
-  - "/img/w009-v5/08-bao-cao.webp"
-  - "/img/w009-v5/01-dang-nhap.webp"
+  - "/img/w009-v2/03-tuyen-viec-theo-ca.webp"
+  - "/img/w009-v2/07-tick-checklist.webp"
+  - "/img/w009-v2/08-chan-nghiem-thu.webp"
+  - "/img/w009-v2/06-lap-ca-phan-cong.webp"
+  - "/img/w009-v2/05-them-hop-dong.webp"
+  - "/img/w009-v2/10-vat-tu-bao-cao.webp"
+  - "/img/w009-v2/09-nhan-vien-phan-cong.webp"
+  - "/img/w009-v2/01-dang-nhap.webp"
 imageCaptions:
-  - "Tuyến việc theo ca sắp xếp theo giờ, màu theo trạng thái"
-  - "Ca làm và checklist nghiệm thu từng mục"
-  - "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới"
-  - "Tìm kiếm theo khách hàng, địa điểm, nhân viên và lọc trạng thái ca"
-  - "Nhân viên theo vai trò và khu vực phân công"
-  - "Vật tư tồn kho và cảnh báo sắp hết"
-  - "Báo cáo tổng hợp hợp đồng, ca và vật tư"
-  - "Đăng nhập chia đôi với ảnh máy chà sàn, hai ô trống"
+  - "Tuyến việc theo ca xếp theo giờ"
+  - "Tick từng mục checklist, thanh tiến độ"
+  - "Chặn nghiệm thu khi checklist chưa đủ"
+  - "Lập ca và phân công nhân viên"
+  - "Tạo hợp đồng vệ sinh"
+  - "Vật tư cảnh báo sắp hết và báo cáo"
+  - "Nhân viên theo vai trò và khu vực"
+  - "Màn hình đăng nhập vệ sinh công nghiệp"
 gallery:
-  - src: "/img/w009-v5/02-tuyen-viec.webp"
-    caption: "Tổng quan vận hành: 3 hợp đồng đang chạy 55.000.000đ, ca hôm nay, tuyến việc và vật tư sắp hết"
+  - src: "/img/w009-v2/03-tuyen-viec-theo-ca.webp"
+    caption: "Tuyến việc theo ca xếp theo giờ"
     group: "ui"
-    label: "Tổng quan vận hành"
-  - src: "/img/w009-v5/03-ca-checklist.webp"
-    caption: "Bảng ca làm với thanh tiến độ checklist và trạng thái nghiệm thu từng ca"
+    label: "Tuyến việc"
+  - src: "/img/w009-v2/07-tick-checklist.webp"
+    caption: "Tick từng mục checklist, thanh tiến độ"
     group: "ui"
-    label: "Ca làm và checklist"
-  - src: "/img/w009-v5/04-tim-kiem-loc.webp"
-    caption: "Ngăn chi tiết ca: tick checklist từng mục, đủ 100% mới nghiệm thu được"
+    label: "Checklist"
+  - src: "/img/w009-v2/08-chan-nghiem-thu.webp"
+    caption: "Chặn nghiệm thu khi checklist chưa đủ"
     group: "ui"
-    label: "Chi tiết ca"
-  - src: "/img/w009-v5/05-hop-dong.webp"
-    caption: "Hợp đồng vệ sinh và biểu mẫu tạo hợp đồng mới có nhãn rõ ràng"
+    label: "Nghiệm thu"
+  - src: "/img/w009-v2/06-lap-ca-phan-cong.webp"
+    caption: "Lập ca và phân công nhân viên"
     group: "ui"
-    label: "Hợp đồng"
-  - src: "/img/w009-v5/08-bao-cao.webp"
-    caption: "Vật tư tồn kho, cảnh báo sắp hết và báo cáo giá trị hợp đồng"
+    label: "Lập ca"
+  - src: "/img/w009-v2/10-vat-tu-bao-cao.webp"
+    caption: "Vật tư cảnh báo sắp hết và báo cáo"
     group: "ui"
-    label: "Vật tư và báo cáo"
-  - src: "/img/w009-v5/01-dang-nhap.webp"
-    caption: "Đăng nhập chia đôi với ảnh máy chà sàn, hai ô trống"
+    label: "Vật tư, báo cáo"
+  - src: "/img/w009-v2/01-dang-nhap.webp"
+    caption: "Màn hình đăng nhập vệ sinh công nghiệp"
     group: "ui"
     label: "Đăng nhập"
-  - src: "/img/w009-v5/06-nhan-vien.webp"
-    caption: "Nhân viên theo vai trò và khu vực phân công"
-    group: "ui"
-    label: "Nhân viên"
-  - src: "/img/w009-v5/preview-word-1.webp"
-    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung phân tích chức năng"
+  - src: "/img/w009-v2/preview-word-p1.webp"
+    caption: "Ảnh xem trước báo cáo Word 27 trang: trang nội dung"
     group: "word"
-    label: "Trang nội dung báo cáo"
-  - src: "/img/w009-v5/preview-word-2.webp"
-    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung thiết kế hệ thống"
+    label: "Nội dung báo cáo"
+  - src: "/img/w009-v2/preview-word-p2.webp"
+    caption: "Ảnh xem trước báo cáo Word 27 trang: phụ lục ảnh thật"
     group: "word"
-    label: "Trang thiết kế báo cáo"
-  - src: "/img/w009-v5/preview-word-3.webp"
-    caption: "Ảnh xem trước báo cáo Word 20 trang: trang nội dung giao diện và kiểm chứng"
-    group: "word"
-    label: "Trang ERD trong báo cáo"
-  - src: "/img/w009-v2/preview-slide-bia.webp"
+    label: "Phụ lục báo cáo"
+  - src: "/img/w009-v2/preview-slide-p1.webp"
     caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
     group: "slide"
     label: "Slide bìa"
-  - src: "/img/w009-v2/preview-slide-chuc-nang.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: chức năng theo vai trò quản lý và nhân viên"
+  - src: "/img/w009-v2/preview-slide-p7.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: checklist nghiệm thu"
     group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w009-v2/preview-slide-erd.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu 5 bảng"
-    group: "slide"
-    label: "Slide ERD"
+    label: "Slide checklist"
   - src: "/img/w009-v2/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của quản lý dịch vụ và nhân viên vệ sinh"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w009-v2/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 5 bảng SQLite: contracts, employees, shifts, checklist_items, supplies"
+    caption: "Sơ đồ ERD 5 bảng: contracts, employees, shifts, checklist_items, supplies"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w009-v5/preview-so-do-ngu-canh.webp"
-    caption: "Sơ đồ ngữ cảnh hệ thống quản lý dịch vụ vệ sinh công nghiệp"
-    group: "diagram"
-    label: "Sơ đồ ngữ cảnh"
-  - src: "/img/w009-v5/preview-so-do-kien-truc.webp"
-    caption: "Sơ đồ kiến trúc hệ thống quản lý dịch vụ vệ sinh công nghiệp"
-    group: "diagram"
-    label: "Sơ đồ kiến trúc"
-tags: ['python', 'sqlite']
+tags: ["python"]
 published: true
-desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite: tuyến việc, hợp đồng, phân công nhân viên, checklist nghiệm thu, vật tư cảnh báo sắp hết, kèm báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý dịch vụ vệ sinh công nghiệp Python SQLite: hợp đồng chống trùng, tuyến việc theo ca, phân công chống trùng giờ, checklist nghiệm thu có điều kiện, vật tư cảnh báo sắp hết, báo cáo tổng hợp, kèm báo cáo Word 27 trang, slide 14 trang, 10 sơ đồ và 10 ảnh giao diện."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý dịch vụ vệ sinh công nghiệp", "checklist ca làm", "hợp đồng vệ sinh", "tuyến việc nhân viên", "nghiệm thu dịch vụ", "đồ án Python SQLite"]
+keywords: ["vệ sinh công nghiệp", "quản lý ca vệ sinh", "checklist nghiệm thu", "hợp đồng vệ sinh", "tuyến việc theo ca", "đồ án Python", "SQLite", "báo cáo Word", "slide thuyết trình", "ERD"]
 features:
-  - "Tuyến việc theo ca trực quan: điểm làm việc sắp xếp theo giờ, màu theo trạng thái đã lên lịch, đang làm, đã nghiệm thu, kèm tiến độ checklist"
-  - "Checklist từng mục cho mỗi ca; hệ thống chặn nghiệm thu khi chưa đủ mục và báo tiến độ done/total, khóa checklist sau nghiệm thu"
-  - "Hợp đồng vệ sinh tạo, sửa, xóa có chống trùng khách hàng và địa điểm đang hoạt động; lập ca phân công chống trùng giờ nhân viên"
-  - "Tìm kiếm ca theo khách hàng, địa điểm, nhân viên; lọc theo trạng thái ca"
-  - "Nhân viên theo vai trò và khu vực; vật tư tồn kho kèm cảnh báo sắp hết theo mức tối thiểu"
-  - "Báo cáo giá trị hợp đồng đang thực hiện, chi phí vật tư và tiến độ checklist toàn hệ thống; phân quyền quản lý và nhân viên chặn ở máy chủ"
+  - "Tuyến việc theo ca xếp điểm làm việc theo giờ, màu và nhãn theo trạng thái, tiến độ checklist từng ca"
+  - "Hợp đồng vệ sinh chống trùng khách hàng và địa điểm đang thực hiện, tần suất và giá trị hợp đồng"
+  - "Lập ca phân công chống trùng giờ, checklist 1-20 mục, chống mục trùng"
+  - "Tick từng mục checklist, chặn nghiệm thu khi chưa đủ kèm tiến độ, khóa checklist sau nghiệm thu"
+  - "Tìm kiếm theo khách hàng, địa điểm, nhân viên; lọc trạng thái ca"
+  - "Nhân viên theo vai trò, khu vực; vật tư tồn kho cảnh báo sắp hết; báo cáo giá trị hợp đồng, chi phí vật tư"
 documents:
-  - label: "Mã nguồn Python 3 và SQLite"
-    format: "app.py"
-    detail: "Chạy bằng một lệnh, chỉ dùng thư viện chuẩn"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 20
+    pages: 27
     diagrams: 10
-    detail: "Phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục vận hành"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục ảnh thật, vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Dùng ảnh giao diện và sơ đồ của chương trình"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart chặn nghiệm thu và triển khai"
   - label: "Ảnh giao diện"
-    format: "PNG và WebP"
-    detail: "8 ảnh giao diện"
-  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
-    format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng SQLite, dữ liệu mẫu gồm 6 hợp đồng, 6 nhân viên, 8 ca và 26 mục checklist"
+    format: "PNG"
+    detail: "10 ảnh giao diện."
+  - label: "Cơ sở dữ liệu và dữ liệu khởi tạo"
+    format: "database/schema.sql và database/seed.sql (SQLite)"
+    detail: "5 bảng: contracts, employees, shifts, checklist_items, supplies, kèm dữ liệu khởi tạo."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
-    detail: "Tài khoản mẫu theo vai trò và lệnh chạy chương trình"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 6:03"
-    detail: "Đăng nhập, tuyến việc theo ca, giao ca mới kèm checklist, tick đủ checklist, nghiệm thu ca, thống kê hợp đồng và vật tư sắp hết. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
+    format: "MP4 1600x900, 6:12"
+    detail: "Đăng nhập, tuyến việc theo ca, tìm kiếm lọc ca, tạo hợp đồng, lập ca phân công, tick checklist, chặn nghiệm thu, nhân viên, vật tư và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
-  - q: "Máy chưa cài MySQL hoặc XAMPP có chạy được không?"
-    a: "Được. Chương trình chỉ cần Python 3.10 trở lên, cơ sở dữ liệu SQLite có sẵn trong Python và tự tạo file data.db kèm dữ liệu mẫu khi chạy lần đầu."
+  - q: "Nghiệm thu ca hoạt động thế nào?"
+    a: "Nhân viên tick từng mục checklist trong ca. Bấm nghiệm thu khi chưa đủ mục sẽ bị chặn kèm tiến độ đã xong trên tổng số mục; tick đủ mới nghiệm thu được và checklist bị khóa sau nghiệm thu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 20 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, 5 bảng dữ liệu, 10 ảnh giao diện và 10 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Checklist mỗi ca có sửa được không?"
-    a: "Được. Khi lập ca, quản lý nhập danh sách mục checklist riêng cho ca đó (1 đến 20 mục) và có thể thêm mục vào ca chưa nghiệm thu. Dữ liệu mẫu nằm trong database/seed.sql."
-  - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 6:03 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng."
 setup:
   - title: "Cài Python 3.10 trở lên"
-    description: "Không cần cài thư viện ngoài, MySQL hay XAMPP. SQLite đã đi kèm Python."
+    description: "Không cần cài thư viện ngoài vì chương trình chỉ dùng thư viện chuẩn và SQLite đi kèm Python."
   - title: "Chạy chương trình"
-    description: "Chạy `python3 app.py` trên macOS/Linux hoặc `py app.py` trên Windows, sau đó mở `http://127.0.0.1:3102`."
+    description: "Chạy python3 app.py rồi mở http://127.0.0.1:3102; dữ liệu khởi tạo tự nạp ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.4: video quay thao tác thật 6:03, đăng nhập ảnh máy chà sàn hai ô trống, đủ 10 sơ đồ, nhãn Đã kiểm chứng", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 20 trang, slide 14 trang, 10 sơ đồ, 8 ảnh giao diện, preview Word/slide/sơ đồ", "v1.1: bổ sung video giới thiệu thao tác 1:24 và siết tìm kiếm theo cụm đề tài"]
-require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
+changelog: ["v1.1: Word 27 trang mục lục số trang, video khung mở kết nhạc Carefree, đồng bộ trang bán", "v1.0: hợp đồng, tuyến việc theo ca, checklist nghiệm thu, vật tư và báo cáo"]
+require: ["Python 3.10 trở lên", "Trình duyệt web hiện đại"]
 ---
 
-# Source code quản lý dịch vụ vệ sinh công nghiệp theo ca Python SQLite kèm báo cáo Word
+# Source code quản lý dịch vụ vệ sinh công nghiệp theo ca checklist Python SQLite kèm báo cáo Word
 
-Đơn vị vệ sinh công nghiệp phục vụ văn phòng, nhà xưởng, trung tâm thương mại, bệnh viện và trường học theo hợp đồng định kỳ, với công việc lặp lại theo ca và theo tuyến điểm. Quản lý bằng sổ giấy hoặc bảng tính rời rạc dễ dẫn tới phân công trùng giờ, checklist thất lạc hoặc tick đủ sau khi rời hiện trường, không biết ca nào đang làm dở và vật tư hết giữa ca. Phần mềm này đưa toàn bộ việc đó lên một giao diện web: tuyến việc trực quan theo giờ ca, hợp đồng theo khách hàng và địa điểm, lập ca phân công nhân viên kèm checklist riêng, nghiệm thu có điều kiện khi đủ mọi hạng mục, vật tư cảnh báo sắp hết và báo cáo tổng hợp. Chương trình chạy bằng Python 3 và SQLite, không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu riêng, mở lên là có dữ liệu mẫu để sử dụng ngay.
+Đơn vị vệ sinh công nghiệp phục vụ nhiều điểm làm việc cùng lúc nên dễ phân công trùng giờ, nghiệm thu ca khi đầu việc chưa làm đủ và thiếu vật tư ngay tại hiện trường. Phần mềm này quản lý 6 hợp đồng, 8 ca làm và 26 mục checklist khởi tạo trên một màn hình: tuyến việc xếp theo giờ ca, phân công chống trùng giờ, tick từng mục checklist và chỉ nghiệm thu khi đã đủ, vật tư cảnh báo sắp hết, báo cáo giá trị hợp đồng và chi phí vật tư. Chương trình viết bằng Python 3 thư viện chuẩn và SQLite, không cần cài thư viện ngoài.
 
-## Chức năng theo vai trò
+## Chức năng chính
 
-### Quản lý dịch vụ
-
-- Toàn bộ chức năng vận hành ca của nhân viên.
-- Tạo, sửa, xóa hợp đồng vệ sinh; lập ca và phân công nhân viên kèm checklist.
-- Thêm, xóa nhân viên; thêm, sửa tồn kho, xóa vật tư.
-- Xem báo cáo giá trị hợp đồng, chi phí vật tư và tiến độ checklist.
-
-### Nhân viên vệ sinh
-
-- Xem tuyến việc theo ca, thống kê hợp đồng, ca làm và vật tư sắp hết.
-- Tìm kiếm ca theo khách hàng, địa điểm, nhân viên; lọc theo trạng thái.
-- Tick checklist từng mục và nghiệm thu ca khi đã đủ hạng mục.
-- Không tạo, sửa, xóa được dữ liệu gốc; hệ thống chặn ở máy chủ với mã 403.
-
-Khách hàng của dịch vụ không đăng nhập trực tiếp; nhân viên và quản lý thao tác trên hệ thống.
-
-## Nghiệp vụ nổi bật
-
-- **Tuyến việc theo ca:** điểm làm việc sắp xếp theo giờ, màu nền theo trạng thái đã lên lịch, đang làm, đã nghiệm thu, kèm tiến độ checklist từng ca.
-- **Nghiệm thu có điều kiện:** hệ thống chỉ cho nghiệm thu khi checklist đủ mọi mục; thiếu mục bị chặn kèm tiến độ dạng done/total, ví dụ "Chưa đủ checklist nghiệm thu (0/4)". Sau nghiệm thu, checklist bị khóa.
-- **Chống trùng hợp đồng:** không tạo được hợp đồng mới trùng khách hàng và địa điểm đang hoạt động.
-- **Chống phân công trùng giờ:** một nhân viên không bị xếp hai ca cùng giờ; checklist mỗi ca từ 1 đến 20 mục, không trùng mục.
-- **Vật tư cảnh báo sắp hết:** tồn kho dưới mức tối thiểu gắn nhãn đỏ; báo cáo chi phí vật tư và tiến độ checklist toàn hệ thống.
-- **Kiểm tra dữ liệu đầu vào:** tên quá ngắn, giá trị hợp đồng không dương, giờ ca sai định dạng, checklist rỗng, mã không tồn tại và JSON hỏng đều bị chặn kèm thông báo tiếng Việt.
+- Tuyến việc theo ca xếp điểm làm việc theo giờ, màu và nhãn theo trạng thái, tiến độ checklist từng ca
+- Hợp đồng vệ sinh chống trùng khách hàng và địa điểm đang thực hiện, tần suất và giá trị hợp đồng
+- Lập ca phân công chống trùng giờ, checklist 1-20 mục, chống mục trùng
+- Tick từng mục checklist, chặn nghiệm thu khi chưa đủ kèm tiến độ, khóa checklist sau nghiệm thu
+- Tìm kiếm theo khách hàng, địa điểm, nhân viên; lọc trạng thái ca
+- Nhân viên theo vai trò, khu vực; vật tư tồn kho cảnh báo sắp hết; báo cáo tổng hợp
 
 ## Công nghệ và yêu cầu môi trường
 
-- Python 3.10 trở lên, chỉ dùng thư viện chuẩn.12.
-- SQLite đi kèm Python; file dữ liệu `data.db` tự tạo và nạp dữ liệu mẫu ở lần chạy đầu.
-- Giao diện HTML, CSS, JavaScript thuần; chạy trên Windows, macOS hoặc Linux.
-- Lệnh chạy: `python3 app.py`, sau đó mở `http://127.0.0.1:3102`. Trên Windows có thể dùng `py app.py`.
+- Python 3.10 trở lên, không thư viện ngoài, không cần MySQL hay XAMPP
+- Dữ liệu chạy lưu ở data.db SQLite, tự tạo từ database/schema.sql và database/seed.sql ở lần chạy đầu; thiết kế dữ liệu gồm 5 bảng contracts, employees, shifts, checklist_items, supplies
+- Giao diện HTML, CSS, JavaScript trong app.py
+- Lệnh chạy: python3 app.py, sau đó mở http://127.0.0.1:3102
 - Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
-Chương trình dùng 5 bảng SQLite:
+Thiết kế dữ liệu gồm 5 bảng:
 
 | Bảng | Nội dung |
 |---|---|
-| contracts | Hợp đồng: khách hàng, địa điểm, giá trị, trạng thái, tần suất |
-| employees | Nhân viên: họ tên, vai trò, khu vực phụ trách |
-| shifts | Ca làm: hợp đồng, nhân viên, giờ ca, trạng thái |
-| checklist_items | Mục checklist của ca: tên hạng mục, đã hoàn thành hay chưa |
-| supplies | Vật tư: tồn kho, đơn vị, đơn giá, mức cảnh báo sắp hết |
-
-Dữ liệu mẫu gồm 6 nhân viên, 6 hợp đồng, 8 ca làm, 26 mục checklist và 6 vật tư; tổng giá trị hợp đồng đang thực hiện 102.000.000đ, có ca đang làm dở checklist 2/4, ca đã nghiệm thu và 2 vật tư sắp hết.
+| contracts | Hợp đồng, khách hàng, địa điểm, tần suất, giá trị, trạng thái |
+| employees | Nhân viên, vai trò, khu vực phụ trách |
+| shifts | Ca làm nối hợp đồng với nhân viên, giờ ca, trạng thái |
+| checklist_items | Mục checklist của từng ca, cờ đã làm |
+| supplies | Vật tư, tồn kho, đơn giá, mức cảnh báo sắp hết |
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống và Sequence nghiệm thu. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn Mermaid: Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart chặn nghiệm thu và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; tám sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
-![Sơ đồ Use Case phần mềm quản lý dịch vụ vệ sinh công nghiệp với quản lý và nhân viên](/img/w009-v2/preview-so-do-use-case.webp)
+![Sơ đồ Use Case Source code quản lý dịch vụ vệ sinh công nghiệp theo ca checklist Python SQLite kèm báo cáo Word](/img/w009-v2/preview-so-do-use-case.webp)
 
-*Sơ đồ Use Case: quản lý dịch vụ và nhân viên vệ sinh với các chức năng tuyến việc, checklist, nghiệm thu, hợp đồng, phân công và vật tư.*
-
-![Sơ đồ ERD cơ sở dữ liệu vệ sinh công nghiệp gồm contracts employees shifts checklist_items supplies](/img/w009-v2/preview-so-do-erd.webp)
-
-*Sơ đồ ERD: 5 bảng contracts, employees, shifts, checklist_items, supplies và quan hệ giữa hợp đồng, nhân viên, ca làm, checklist.*
+![Sơ đồ ERD 5 bảng contracts, employees, shifts, checklist_items, supplies](/img/w009-v2/preview-so-do-erd.webp)
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 6,7 MB gồm:
+- Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
+- **Báo cáo Word .docx 27 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục ảnh thật, vận hành.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
+- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart chặn nghiệm thu và triển khai.
+- **10 ảnh giao diện**, với dữ liệu khởi tạo.
+- `database/schema.sql` và `database/seed.sql` dữ liệu 5 bảng và README.md.
 
-- `app.py`: mã nguồn chính, chạy ngay bằng một lệnh.
-- `README.md`: hướng dẫn cài đặt, tài khoản mẫu và giới hạn.
-- `database/schema.sql` và `database/seed.sql`: cấu trúc 5 bảng và dữ liệu mẫu chạy được trên cơ sở dữ liệu trống.
-- `kiem-thu/test_app.py`: script kiểm thử tự động.
-- **Báo cáo Word .docx 26 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
-- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity ca nghiệm thu, Activity hợp đồng phân công, kiến trúc hệ thống, Sequence nghiệm thu.
-- **7 ảnh giao diện** bản PNG và WebP, cùng preview 3 trang Word, 3 slide, 2 sơ đồ.
-
-Có video giới thiệu thao tác 6:03 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 8 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.
-
-## Phù hợp với môn học và loại đồ án nào
-
-Phù hợp đồ án hoặc bài tập lớn các môn lập trình web, cơ sở dữ liệu, phân tích thiết kế hệ thống và lập trình Python. Quy mô vừa một đơn vị dịch vụ vệ sinh, đủ chức năng để trình bày và bảo vệ: có phân quyền, CRUD, tìm kiếm, lọc, nghiệp vụ checklist nghiệm thu có điều kiện, chống trùng dữ liệu, báo cáo, sơ đồ UML và kiểm thử. Nếu dùng cho khóa luận, nên bổ sung phần khảo sát thực tế tại một đơn vị dịch vụ cụ thể, đổi tên đề tài, dữ liệu mẫu và thông tin trên bìa báo cáo, đồng thời đọc kỹ code để trả lời câu hỏi của giảng viên.
+Gói có 10 ảnh chụp giao diện thật; trang này có ảnh xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Phục vụ một đơn vị dịch vụ, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ nên khởi động lại chương trình phải đăng nhập lại.
-- Mật khẩu mặc định lưu dạng văn bản thường để dễ đọc code; triển khai thật cần băm mật khẩu, HTTPS và sao lưu dữ liệu.
-- Chưa có chấm công GPS, chụp ảnh hiện trường, ký nghiệm thu của khách hàng, hóa đơn, thanh toán và ứng dụng di động.
-- Chưa có sinh ca tự động theo tần suất hợp đồng, quản lý tài khoản trên giao diện, phân trang và xuất báo cáo Excel/PDF.
+- Một đơn vị dịch vụ, một tiến trình máy chủ; phiên đăng nhập lưu trong bộ nhớ.
+- Chưa có chấm công GPS, ảnh hiện trường, ký nghiệm thu khách hàng, hóa đơn, sinh ca tự động và ứng dụng di động.
 
+## Kiểm chứng
+
+Đã kiểm chứng.
 
 ## Hỗ trợ và bàn giao
 
-- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
-- Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu, checklist và mức cảnh báo vật tư trong code.
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu khởi tạo như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu khởi tạo và thông tin trên bìa báo cáo.
 - Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
-- Nhắn mã **W009** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

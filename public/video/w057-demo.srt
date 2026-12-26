@@ -1,0 +1,183 @@
+1
+00:00:04,100 --> 00:00:12,125
+Chào mừng bạn đến với Trang Sách Nhỏ, website bán sách truyện và văn phòng phẩm học tập dành cho phụ huynh, học sinh và các nhà sách nhỏ.
+
+2
+00:00:12,075 --> 00:00:21,062
+Ngay tại trang chủ, khách hàng nhìn thấy hình ảnh nhà sách thật, các sản phẩm nổi bật đang giảm giá, combo tiết kiệm và các thể loại sách được sắp xếp rõ ràng.
+
+3
+00:00:21,062 --> 00:00:27,887
+Bìa sách hiển thị đúng tên truyện, giá bán và giá bìa đặt cạnh nhau để phụ huynh dễ so sánh trước khi chọn mua cho con.
+
+4
+00:00:27,887 --> 00:00:37,087
+Thanh điều hướng phía trên dẫn tới trang sách, combo tiết kiệm, giỏ hàng và đơn của tôi, giúp khách mới vào trang vẫn tìm được đúng nơi cần đến chỉ sau một lần bấm.
+
+5
+00:00:40,100 --> 00:00:51,087
+Tại trang sách và văn phòng phẩm, khách hàng tìm theo tên hoặc mã sản phẩm, lọc theo thể loại thiếu nhi, văn học kinh điển, truyện trinh thám, đồng thời lọc theo tác giả và sắp xếp theo giá.
+
+6
+00:00:51,037 --> 00:00:54,837
+Bây giờ chúng ta tìm cuốn Alice ở xứ sở thần tiên.
+
+7
+00:00:54,837 --> 00:01:04,762
+Trang chi tiết hiển thị bìa sách thật, tác giả Lewis Carroll, số trang, nhà xuất bản, giá bán, tồn kho hiện tại và đánh giá của những khách hàng đã đọc trước đó.
+
+8
+00:01:04,762 --> 00:01:09,825
+Thông tin đầy đủ giúp phụ huynh yên tâm chọn đúng cuốn sách phù hợp với độ tuổi của trẻ.
+
+9
+00:01:09,825 --> 00:01:17,387
+Mỗi thẻ sản phẩm đều có điểm đánh giá trung bình và số lượng còn trong kho, nên khách không cần mở từng trang chi tiết vẫn so sánh được.
+
+10
+00:01:36,100 --> 00:01:40,700
+Để mua hàng và theo dõi đơn, khách hàng đăng nhập bằng tài khoản của mình.
+
+11
+00:01:40,650 --> 00:01:47,762
+Trang đăng nhập có bố cục chia đôi với hình ảnh nhà sách thật, hai ô nhập để trống và thông tin đăng nhập được che kín trong lúc nhập.
+
+12
+00:01:47,762 --> 00:01:57,662
+Sau khi đăng nhập thành công, khách hàng quay lại cửa hàng, giỏ hàng và đơn hàng của riêng mình được gắn với tài khoản, còn nhân viên và chủ nhà sách sẽ vào khu quản trị theo đúng vai trò.
+
+13
+00:01:57,662 --> 00:02:03,512
+Khách chưa có tài khoản có thể đăng ký ngay trên hệ thống với họ tên, thư điện tử và số điện thoại.
+
+14
+00:02:12,100 --> 00:02:19,387
+Sau khi đọc xong, khách hàng viết đánh giá cho cuốn Những cuộc phiêu lưu của Sherlock Holmes với nhận xét về nội dung và chất lượng bìa cứng.
+
+15
+00:02:19,337 --> 00:02:26,287
+Mỗi khách chỉ đánh giá một lần cho mỗi sản phẩm, nhân viên nhà sách có thể ẩn hoặc hiện đánh giá để kiểm duyệt nội dung.
+
+16
+00:02:26,287 --> 00:02:30,237
+Tiếp theo, khách thêm hai cuốn Sherlock Holmes vào giỏ hàng.
+
+17
+00:02:30,237 --> 00:02:37,075
+Hệ thống kiểm tra tồn kho ngay khi thêm, cộng dồn số lượng đã có trong giỏ và chỉ chấp nhận khi kho còn đủ sách để giao.
+
+18
+00:02:37,075 --> 00:02:43,075
+Điểm sao và nội dung nhận xét hiển thị ngay dưới thông tin sách, giúp phụ huynh khác tham khảo trước khi mua.
+
+19
+00:03:14,100 --> 00:03:20,512
+Trang combo giới thiệu bộ truyện thiếu nhi kinh điển và bộ vào năm học mới với giá thấp hơn mua lẻ từng món.
+
+20
+00:03:20,462 --> 00:03:26,862
+Tồn kho của combo được tính theo thành phần còn ít nhất, nên combo chỉ bán được khi mọi thành phần đều còn hàng.
+
+21
+00:03:26,862 --> 00:03:31,975
+Khách thêm combo truyện vào giỏ, nhập mã giảm giá dành cho học sinh rồi đặt hàng.
+
+22
+00:03:31,975 --> 00:03:43,075
+Hệ thống kiểm tra hạn dùng, lượt dùng, giá trị đơn tối thiểu và mức giảm tối đa của mã, tính lại tiền hàng, tiền giảm, phí vận chuyển và tổng thanh toán ngay tại máy chủ trước khi tạo đơn.
+
+23
+00:03:43,075 --> 00:03:50,425
+Khách có thể chọn thanh toán khi nhận hàng hoặc chuyển khoản, ghi chú giờ giao hàng mong muốn và địa chỉ nhận sách ngay trong biểu mẫu đặt hàng.
+
+24
+00:04:16,100 --> 00:04:24,237
+Khi khách nhập số lượng vượt quá tồn kho, chẳng hạn đặt chín mươi chín cuốn Dracula, hệ thống chặn ngay và báo rõ kho chỉ còn bao nhiêu cuốn.
+
+25
+00:04:24,187 --> 00:04:31,062
+Cách kiểm tra này áp dụng cả khi thêm vào giỏ và khi thanh toán, với từng sản phẩm lẻ lẫn từng thành phần trong combo.
+
+26
+00:04:31,062 --> 00:04:37,587
+Nhờ vậy nhà sách không nhận đơn vượt khả năng giao hàng, khách hàng cũng không phải chờ xác nhận rồi mới biết sách đã hết.
+
+27
+00:04:37,587 --> 00:04:44,175
+Thông báo lỗi viết bằng tiếng Việt, nêu rõ nguyên nhân và số lượng còn lại để khách tự điều chỉnh số lượng rồi thử lại.
+
+28
+00:04:56,100 --> 00:05:00,837
+Bây giờ chúng ta đăng xuất tài khoản khách và đăng nhập bằng tài khoản chủ nhà sách.
+
+29
+00:05:00,787 --> 00:05:09,850
+Khu quản trị tổng quan cho thấy đơn đang chờ xác nhận, đơn quá hạn giao dự kiến, sản phẩm tồn thấp cần nhập thêm và doanh thu từ những đơn đã giao thành công.
+
+30
+00:05:09,850 --> 00:05:17,275
+Nhân viên xử lý đơn và tồn kho trong phạm vi của mình, còn chủ nhà sách quản lý thêm sản phẩm, combo và mã giảm giá.
+
+31
+00:05:17,275 --> 00:05:21,100
+Mọi thao tác ngoài quyền đều bị chặn ngay tại máy chủ.
+
+32
+00:05:21,100 --> 00:05:27,450
+Tổng quan quản trị gom những việc cần xử lý trong ngày vào một màn hình duy nhất, thay vì phải mở nhiều trang rời rạc.
+
+33
+00:05:44,100 --> 00:05:50,850
+Tại trang quản trị đơn hàng, nhân viên lọc các đơn đang chờ xác nhận và bấm xác nhận, đóng gói cho đơn mới nhất.
+
+34
+00:05:50,800 --> 00:05:57,837
+Trạng thái đơn đi đúng thứ tự chờ xác nhận, đóng gói, đang giao rồi đã giao; hệ thống không cho chuyển nhảy cóc.
+
+35
+00:05:57,837 --> 00:06:06,700
+Nếu khách hủy đơn khi còn chờ xác nhận hoặc đang đóng gói, tồn kho từng sản phẩm, thành phần combo và lượt dùng mã giảm giá đều được hoàn lại đầy đủ.
+
+36
+00:06:06,700 --> 00:06:13,100
+Mỗi lần chuyển trạng thái, hệ thống ghi lại thời điểm xử lý để nhà sách truy vết khi khách hỏi về tiến độ giao sách.
+
+37
+00:06:26,100 --> 00:06:36,862
+Chủ nhà sách thêm sản phẩm mới là Truyện cổ Andersen chọn lọc với mã SKU riêng, giá bán, giá bìa, tồn kho ban đầu, số trang, nhà xuất bản và mô tả ngắn.
+
+38
+00:06:36,812 --> 00:06:43,137
+Hệ thống chống trùng mã SKU, không cho xuất kho âm và ghi lại mọi biến động tồn trong sổ theo dõi.
+
+39
+00:06:43,137 --> 00:06:50,300
+Sản phẩm chỉ xóa được khi chưa nằm trong đơn hàng hoặc combo nào, giúp dữ liệu bán hàng cũ luôn nguyên vẹn để đối chiếu về sau.
+
+40
+00:06:50,300 --> 00:06:56,037
+Sau khi lưu, cuốn sách mới xuất hiện ngay trong danh sách quản trị để nhà sách kiểm tra lại thông tin.
+
+41
+00:06:56,037 --> 00:07:02,387
+Biểu mẫu thêm sản phẩm yêu cầu đủ thông tin cơ bản và kiểm tra giá bán, tồn kho không âm trước khi lưu.
+
+42
+00:07:47,100 --> 00:07:56,050
+Cuối cùng là báo cáo bán sách với doanh thu đã giao theo kỳ, tổng giảm giá đã áp dụng, sản phẩm bán chạy nhất, doanh thu theo thể loại và tồn kho hiện tại.
+
+43
+00:07:56,000 --> 00:08:03,012
+Chủ nhà sách nhìn nhanh được mặt hàng nào đang bán tốt, thể loại nào cần nhập thêm và chương trình giảm giá đang hiệu quả đến đâu.
+
+44
+00:08:03,012 --> 00:08:11,237
+Trang Sách Nhỏ phù hợp cho đồ án tốt nghiệp và nhà sách nhỏ muốn bán sách truyện, văn phòng phẩm học tập trên một hệ thống gọn nhẹ, dễ cài đặt.
+
+45
+00:08:11,237 --> 00:08:18,175
+Báo cáo hỗ trợ nhà sách quyết định nhập thêm truyện thiếu nhi, văn học kinh điển hay văn phòng phẩm theo đúng nhu cầu thật của khách.
+
+46
+00:08:19,100 --> 00:08:23,625
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

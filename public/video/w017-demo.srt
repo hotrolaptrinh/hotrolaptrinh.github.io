@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý studio chụp ảnh. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:30,264
+Xin chào các bạn. Đây là phần mềm quản lý studio chụp ảnh, với lưới giờ theo phòng chụp, gói chụp, nhiếp ảnh gia, tiền cọc và chọn ảnh hậu kỳ trên một màn hình duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Mật khẩu chỉ hiện dạng dấu chấm khi gõ, không lộ trên màn hình quay.
+
+3
+00:00:30,264 --> 00:00:54,984
+Sau khi đăng nhập, màn hình lịch chụp ngày hai mươi tháng mười hai hiển thị bốn chỉ số chính: tám lịch đặt, doanh thu gói chụp mười tám triệu tám trăm nghìn đồng, đã thu cọc bảy triệu bốn trăm nghìn và còn phải thu mười một triệu bốn trăm nghìn. Bên dưới là lưới giờ từ tám giờ đến mười bảy giờ theo bốn phòng chụp, ô trống và buổi đã đặt hiện rõ trạng thái cọc ngay trên lưới.
+
+4
+00:00:54,984 --> 00:01:18,960
+Để xem lịch ngày khác, bấm Ngày sau để sang ngày hai mươi mốt, nơi thương hiệu Trà An chụp sản phẩm buổi sáng ở Phòng Sản Phẩm. Cũng có thể gõ trực tiếp ngày mười chín vào ô Ngày xem lịch rồi bấm Xem ngày để thấy hai buổi chụp hôm đó, sau đó quay lại ngày hai mươi. Cách xem theo ngày giúp lễ tân kiểm tra phòng trống trước khi nhận thêm khách.
+
+5
+00:01:18,960 --> 00:01:41,016
+Danh sách lịch chụp hỗ trợ tìm kiếm có dấu hoặc không dấu. Gõ lan anh không dấu vẫn tìm ra đúng lịch của gia đình chị Nguyễn Lan Anh. Bộ lọc trạng thái cho phép xem riêng các lịch đã cọc, chờ cọc hay đang hậu kỳ, kèm phân trang năm lịch mỗi trang với nút Trang trước và Trang sau rõ ràng bằng tiếng Việt.
+
+6
+00:01:41,016 --> 00:02:05,376
+Bây giờ chúng ta đặt một lịch mới cho gia đình chị Trần Thu Hà vào mười giờ ngày hai mươi, gói gia đình tại Phòng Hoàng Hôn, cọc năm trăm nghìn đồng. Nếu chọn nhiếp ảnh gia Nguyễn Minh Anh, người đang chụp cho gia đình chị Lan Anh cùng khung giờ, hệ thống chặn ngay và báo lỗi nhiếp ảnh gia đã có lịch trùng khung giờ này, ngay tại biểu mẫu mà không mất thông tin đã nhập.
+
+7
+00:02:05,376 --> 00:02:30,456
+Chỉ cần đổi sang nhiếp ảnh gia Lê Thu Hằng rồi đặt lại, lịch mới được tạo thành công. Lưới ngày hai mươi lập tức hiện thêm ô mười giờ đến mười hai giờ ở Phòng Hoàng Hôn, đã cọc năm trăm nghìn, còn lại một triệu ba trăm nghìn đồng. Tổng số lịch tăng lên chín, doanh thu tăng lên hai mươi triệu sáu trăm nghìn đồng, cập nhật ngay trên thẻ chỉ số.
+
+8
+00:02:30,456 --> 00:02:52,776
+Tiếp theo là một lịch chụp sản phẩm cho thương hiệu cà phê An Phú vào mười ba giờ ngày hai mươi mốt, cọc một triệu đồng, ghi chú chụp bao bì cà phê Tết nền trắng. Sau khi đặt, lưới ngày hai mươi mốt có hai buổi chụp, tổng số lịch là mười, doanh thu hai mươi hai triệu tám trăm nghìn, đã thu cọc tám triệu chín trăm nghìn đồng.
+
+9
+00:02:52,776 --> 00:03:15,720
+Lịch vừa đặt tìm lại rất nhanh: gõ thu ha không dấu trong ô tìm kiếm sẽ ra đúng lịch của gia đình chị Trần Thu Hà với số đã cọc, còn lại và tổng tiền. Xóa từ khóa, danh sách trở lại đầy đủ mười lịch trên hai trang. Lễ tân cũng có thể bấm Trang sau, Trang trước để duyệt toàn bộ lịch đặt trong tuần.
+
+10
+00:03:15,720 --> 00:03:38,304
+Khi khách chuyển khoản thêm, phần cập nhật trạng thái cho phép chuyển lịch của thương hiệu Trà An từ chờ cọc sang đã cọc, kèm cọc thêm năm trăm nghìn đồng. Hệ thống kiểm tra tổng tiền cọc không được vượt giá gói, nếu nhập quá tay sẽ báo lỗi rõ ràng. Sau cập nhật, đã thu cọc tăng lên chín triệu bốn trăm nghìn đồng.
+
+11
+00:03:38,304 --> 00:04:02,280
+Sau buổi chụp, khách chọn ảnh để hậu kỳ theo tên file. Ở đây chúng ta ghi nhận thêm ảnh IMG không không không bốn cho lịch chụp sản phẩm của shop mỹ phẩm Hoa Sen, kèm ghi chú ảnh bìa sản phẩm. Số ảnh chọn bị chặn không vượt số ảnh hậu kỳ kèm theo của gói, và bảng phía dưới liệt kê toàn bộ ảnh đã chọn của từng khách.
+
+12
+00:04:02,280 --> 00:04:25,872
+Phần gói chụp đang bán gồm bốn gói: chân dung cơ bản một giờ, gia đình hai giờ, cưới studio bốn giờ và sản phẩm hai giờ, mỗi gói ghi rõ giá, thời lượng, số ảnh hậu kỳ và số lịch đã đặt. Ngay bên dưới là ba nhiếp ảnh gia với chuyên môn chân dung, cưới và sản phẩm, kèm số lịch mỗi người đang phụ trách.
+
+13
+00:04:25,872 --> 00:04:47,448
+Biểu đồ doanh thu theo gói cho thấy gói cưới studio dẫn đầu với chín triệu đồng, tiếp theo là gói sản phẩm sáu triệu sáu trăm nghìn, gói gia đình năm triệu bốn trăm nghìn và chân dung cơ bản một triệu tám trăm nghìn. Quản lý nhìn một biểu đồ là biết gói nào đang bán chạy để điều chỉnh chương trình khuyến mãi và phân công ekip.
+
+14
+00:04:47,448 --> 00:05:09,048
+Nếu tìm một từ khóa không có kết quả, hệ thống hiện trạng thái trống bằng tiếng Việt, hướng dẫn xóa từ khóa hoặc chọn trạng thái khác thay vì để bảng trắng khó hiểu. Giao diện cũng co giãn tốt trên điện thoại, lưới lịch cuộn trong khung riêng, chữ và nút bấm vẫn đủ lớn để lễ tân thao tác khi đang đứng tại quầy.
+
+15
+00:05:09,048 --> 00:05:36,024
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý studio chụp ảnh: lưới giờ theo phòng, đặt lịch chống trùng nhiếp ảnh gia và phòng, tiền cọc, trạng thái buổi chụp, chọn ảnh hậu kỳ và doanh thu theo gói. Cảm ơn các bạn đã theo dõi. Toàn bộ mã nguồn, cơ sở dữ liệu, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao đầy đủ.
+
+16
+00:05:36,024 --> 00:05:40,024
+Đã kiểm chứng. Chạy thật trên giao diện. Không nhạc nền.
