@@ -1,0 +1,143 @@
+1
+00:00:06,000 --> 00:00:10,993
+Chào mừng bạn đến với phần mềm quản lý cho thuê thiết bị sự kiện theo lịch đặt.
+
+2
+00:00:10,993 --> 00:00:15,432
+Màn hình đăng nhập chia đôi với ảnh sân khấu thật, hai ô nhập đang trống.
+
+3
+00:00:16,000 --> 00:00:19,209
+Nhân viên điều phối đăng nhập bằng tài khoản quản trị.
+
+4
+00:00:19,209 --> 00:00:25,336
+Chương trình có hai vai trò là quản trị và nhân viên, phân quyền được kiểm tra ngay ở máy chủ.
+
+5
+00:00:34,000 --> 00:00:37,420
+Đây là dòng thời gian đặt lịch, màn hình làm việc chính.
+
+6
+00:00:37,420 --> 00:00:45,400
+Bốn chỉ số trên cùng cho biết số đơn đã đặt chờ giao, số đơn đang giao cho khách, tổng tiền cọc đang giữ và doanh thu thuê.
+
+7
+00:00:45,400 --> 00:00:52,240
+Mỗi đơn là một sự kiện trên dòng thời gian với khách hàng, thiết bị, tiền thuê, tiền cọc và trạng thái rõ ràng.
+
+8
+00:01:02,000 --> 00:01:07,138
+Khi khách gọi lại, nhân viên tìm nhanh theo tên khách, tên sự kiện hoặc số điện thoại.
+
+9
+00:01:07,138 --> 00:01:13,132
+Bộ lọc trạng thái tách riêng đơn đã đặt, đang giao, đã trả và đã hủy để điều phối trong ngày.
+
+10
+00:01:13,132 --> 00:01:17,984
+Nhãn trạng thái có chữ đi kèm màu nên nhìn nhanh vẫn phân biệt được từng đơn.
+
+11
+00:01:36,000 --> 00:01:42,867
+Màn hình thiết bị và gói thuê liệt kê mười hai loại thiết bị với tổng một trăm linh hai đơn vị trong kho.
+
+12
+00:01:42,867 --> 00:01:50,020
+Mỗi loại có mã, nhóm, số lượng, giá thuê mỗi ngày, tiền cọc mỗi đơn vị và trạng thái sẵn sàng, bảo trì hoặc hỏng.
+
+13
+00:01:50,020 --> 00:01:56,028
+Lọc theo năm nhóm âm thanh, ánh sáng, màn hình, bàn ghế và sân khấu giúp kiểm tra kho rất nhanh.
+
+14
+00:01:56,028 --> 00:02:01,464
+Cuối màn hình là ba gói thuê trọn bộ kèm thiết bị thành phần và giá gói mỗi ngày.
+
+15
+00:02:25,000 --> 00:02:28,914
+Bây giờ đặt thuê lẻ hai loa kéo trong một ngày cho tiệc cưới.
+
+16
+00:02:28,914 --> 00:02:35,065
+Nhân viên nhập tên khách, số điện thoại, tên sự kiện, thời gian nhận và trả, chọn thiết bị cùng số lượng.
+
+17
+00:02:35,065 --> 00:02:40,377
+Hệ thống tự kiểm tra số lượng còn trống trong khoảng thời gian giao nhau trước khi nhận đơn.
+
+18
+00:02:40,377 --> 00:02:46,528
+Đơn được tạo ở trạng thái đã đặt, tiền thuê tính theo số ngày và tiền cọc tính theo từng thiết bị.
+
+19
+00:03:11,000 --> 00:03:14,818
+Tiếp theo, một khách khác muốn thuê thêm ba loa trong cùng khung giờ.
+
+20
+00:03:14,818 --> 00:03:20,819
+Kho chỉ còn hai loa nên hệ thống chặn ngay và báo rõ số lượng còn lại, không tạo đơn vượt kho.
+
+21
+00:03:20,819 --> 00:03:25,456
+Nhân viên sửa lại thành hai loa, đúng số còn trống, và đơn được nhận bình thường.
+
+22
+00:03:25,456 --> 00:03:32,820
+Đây là điểm cốt lõi của chương trình: chống đặt trùng theo số lượng thật trong khoảng thời gian giao nhau, chứ không chỉ nhìn theo ngày.
+
+23
+00:03:32,820 --> 00:03:40,184
+Nhờ vậy hai sự kiện cùng buổi tối vẫn chia nhau thiết bị đúng kho, và nhân viên biết ngay còn bao nhiêu để tư vấn khách.
+
+24
+00:04:47,000 --> 00:04:50,285
+Ngoài thuê lẻ, chương trình có đặt theo gói trọn bộ.
+
+25
+00:04:50,285 --> 00:04:56,257
+Gói tiệc nhỏ gồm loa kéo, micro không dây và đèn sân khấu, tính tiền theo giá gói mỗi ngày.
+
+26
+00:04:56,257 --> 00:05:02,528
+Tiền cọc vẫn cộng theo từng thiết bị thành phần để khi trả đồ đối chiếu phí hư hỏng rõ ràng.
+
+27
+00:05:32,000 --> 00:05:37,320
+Đến ngày sự kiện, nhân viên bấm cập nhật để giao đồ, đơn chuyển sang trạng thái đã giao.
+
+28
+00:05:37,320 --> 00:05:42,920
+Tiền thuê được thu một lần ngay trên thẻ đơn, thu lần hai sẽ bị chặn để tránh thu trùng.
+
+29
+00:06:01,000 --> 00:06:06,078
+Khi khách trả đồ, nhân viên nhập phí hư hỏng và ghi chú, ví dụ xước nhẹ vỏ loa.
+
+30
+00:06:06,078 --> 00:06:12,760
+Chương trình tự tính tiền hoàn cọc bằng cọc đã thu trừ phí hư hỏng và hiện rõ con số để đọc lại cho khách.
+
+31
+00:06:36,000 --> 00:06:39,108
+Nếu khách hủy đơn, lịch thiết bị được giải phóng ngay.
+
+32
+00:06:39,108 --> 00:06:45,607
+Đơn đã hủy vẫn nằm trên dòng thời gian để đối chiếu, nhưng không còn giữ thiết bị và không thu tiền thuê.
+
+33
+00:06:45,607 --> 00:06:52,672
+Ngay sau đó, một khách khác đặt lại hai loa trong cùng khung giờ và được nhận bình thường, chứng tỏ lịch đã trống thật.
+
+34
+00:06:52,672 --> 00:06:59,736
+Vòng đời đơn được giữ chặt: đã đặt mới giao được, đang giao mới trả được, chuyển sai trạng thái bị chặn ở máy chủ.
+
+35
+00:08:31,000 --> 00:08:39,976
+Cuối cùng là báo cáo doanh thu theo tháng, cọc đang giữ, phí hư hỏng và thiết bị được thuê nhiều nhất, giúp đơn vị quyết định đầu tư thêm thiết bị nào.
+
+36
+00:08:39,976 --> 00:08:42,424
+Cảm ơn bạn đã theo dõi phần giới thiệu.

@@ -1,0 +1,147 @@
+1
+00:00:04,000 --> 00:00:05,168
+Xin chào quý vị.
+
+2
+00:00:05,168 --> 00:00:21,523
+Đây là phần giới thiệu Website đặt vé xem phim Ánh Sao Cinema, ứng dụng web giúp chuỗi rạp bán vé trực tuyến: khách chọn phim, chọn rạp, chọn suất chiếu, giữ ghế trên sơ đồ phòng chiếu và thanh toán ngay, còn quản trị viên quản lý mã giảm giá trong cùng một hệ thống.
+
+3
+00:00:21,523 --> 00:00:29,700
+Trang chủ giới thiệu sáu phim đang chiếu và sắp chiếu, mỗi phim có poster, thể loại, thời lượng, ngày khởi chiếu và nút đặt vé rõ ràng.
+
+4
+00:00:35,200 --> 00:00:38,837
+Khách tìm phim rất nhanh bằng ô tìm kiếm ngay trên trang chủ.
+
+5
+00:00:38,837 --> 00:00:44,433
+Gõ từ khóa Ngân Hà, danh sách lọc còn đúng phim Dải Ngân Hà mà không cần tải lại trang.
+
+6
+00:00:44,433 --> 00:00:52,267
+Mở trang chi tiết, khách xem poster, thể loại khoa học viễn tưởng và phiêu lưu, thời lượng một trăm hai mươi tám phút cùng nội dung phim.
+
+7
+00:00:52,267 --> 00:01:02,060
+Bên phải là khu vực chọn ngày và chọn rạp: hệ thống có ba rạp Nguyễn Trãi, Thảo Điền và Tân Bình, suất chiếu của từng rạp tải ngay bằng AJAX khi đổi lựa chọn.
+
+8
+00:01:07,600 --> 00:01:11,293
+Chúng ta chọn suất mười chín giờ ba mươi tại rạp Nguyễn Trãi.
+
+9
+00:01:11,293 --> 00:01:15,555
+Sơ đồ ghế hiện đủ sáu hàng, mười cột, với màn hình ở phía trên.
+
+10
+00:01:15,555 --> 00:01:22,089
+Ghế thường giá tám mươi lăm nghìn đồng, ghế VIP ở hàng C và hàng D giá một trăm hai mươi nghìn đồng.
+
+11
+00:01:22,089 --> 00:01:27,202
+Ghế đã có khách đặt hiện mờ và không bấm được, ghế đang bảo trì cũng bị khóa.
+
+12
+00:01:27,202 --> 00:01:38,850
+Chọn hai ghế VIP D5 và D6, tạm tính cập nhật ngay thành hai trăm bốn mươi nghìn đồng, bỏ chọn một ghế thì số tiền giảm theo, chọn lại thì tiền tăng trở lại, luôn khớp với ghế đang chọn.
+
+13
+00:01:44,300 --> 00:01:46,033
+Tiếp theo là mã giảm giá.
+
+14
+00:01:46,033 --> 00:01:50,078
+Nhập thử một mã sai, hệ thống báo rõ để khách kiểm tra lại.
+
+15
+00:01:50,078 --> 00:01:59,901
+Nhập đúng mã ANHSAO10, chương trình giảm mười phần trăm cho đơn từ một trăm năm mươi nghìn đồng, tức giảm hai mươi bốn nghìn, thành tiền còn hai trăm mười sáu nghìn đồng.
+
+16
+00:01:59,901 --> 00:02:07,123
+Mọi con số đều được tính lại ở phía máy chủ khi đặt vé, nên khách không thể tự sửa số tiền trên trình duyệt.
+
+17
+00:02:07,123 --> 00:02:15,790
+Mã hết hạn, mã chưa tới ngày áp dụng, mã đã dùng hết lượt hoặc đơn chưa đủ mức tối thiểu đều bị từ chối kèm lý do cụ thể.
+
+18
+00:02:21,300 --> 00:02:28,238
+Khi bấm thanh toán mà chưa đăng nhập, hệ thống yêu cầu đăng nhập trước khi đặt vé, tránh đơn hàng không có chủ.
+
+19
+00:02:28,238 --> 00:02:32,864
+Khách mới đăng ký tài khoản bằng họ tên, email, mật khẩu và số điện thoại.
+
+20
+00:02:32,864 --> 00:02:38,067
+Email đã có người dùng sẽ bị báo rõ, mật khẩu quá ngắn cũng không được chấp nhận.
+
+21
+00:02:38,067 --> 00:02:46,740
+Màn hình đăng nhập chia đôi với poster phim thật, hai ô nhập để trống, trên điện thoại ảnh thu thành dải phía trên và biểu mẫu không tràn ngang.
+
+22
+00:03:01,500 --> 00:03:10,021
+Đăng nhập xong, chúng ta quay lại suất chiếu mười chín giờ ba mươi, chọn lại hai ghế D5 và D6, áp dụng mã ANHSAO10 và xác nhận đặt vé.
+
+23
+00:03:10,021 --> 00:03:21,666
+Hệ thống kiểm tra ghế còn trống, ghế thuộc đúng phòng chiếu, suất chiếu chưa bắt đầu và phương thức thanh toán hợp lệ, rồi tạo đơn hàng cùng hai vé với mã vé riêng trong một giao dịch duy nhất.
+
+24
+00:03:21,666 --> 00:03:27,630
+Thông báo đặt vé thành công hiện kèm mã đơn, khách bấm xem vé của tôi ngay từ hộp thông báo.
+
+25
+00:03:44,600 --> 00:03:55,220
+Trang Vé của tôi liệt kê mọi đơn đã thanh toán: tên phim, rạp, phòng chiếu, giờ chiếu, từng ghế kèm mã vé, mã giảm giá đã dùng và tổng tiền hai trăm mười sáu nghìn đồng.
+
+26
+00:03:55,220 --> 00:04:02,683
+Quay lại sơ đồ ghế của suất mười chín giờ ba mươi, hai ghế D5 và D6 giờ đã mờ, không ai chọn trùng được nữa.
+
+27
+00:04:02,683 --> 00:04:07,850
+Mỗi khách chỉ xem được vé của chính mình, tài khoản khác không nhìn thấy đơn hàng này.
+
+28
+00:04:09,000 --> 00:04:10,746
+Bây giờ đến phần quản trị.
+
+29
+00:04:10,746 --> 00:04:20,347
+Quản trị viên đăng nhập và thấy thêm mục Mã giảm giá trên thanh điều hướng, trong khi khách thường không vào được trang này kể cả khi gửi yêu cầu trực tiếp.
+
+30
+00:04:20,347 --> 00:04:32,857
+Danh sách mã hiện mã ANHSAO10 cùng số lượt đã dùng, mã cuối tuần, mã sinh nhật và mã Tết đã hết hạn, kèm loại giảm, mức giảm, đơn tối thiểu, thời gian hiệu lực và trạng thái đang mở hay đã tắt.
+
+31
+00:04:32,857 --> 00:04:36,930
+Bảng có tìm kiếm và sắp xếp để quản trị viên tra cứu nhanh.
+
+32
+00:04:38,000 --> 00:04:46,631
+Quản trị viên tạo mã mới TET2027 giảm cố định ba mươi nghìn đồng cho đơn từ hai trăm nghìn, giới hạn một trăm lượt và đặt thời gian hiệu lực.
+
+33
+00:04:46,631 --> 00:04:52,756
+Hệ thống chặn mã trùng, chặn mức giảm phần trăm vượt quá một trăm, chặn ngày kết thúc trước ngày bắt đầu.
+
+34
+00:04:52,756 --> 00:05:00,551
+Tạo xong, mã mới áp dụng ngay ở bước thanh toán: đơn hai trăm bốn mươi nghìn được giảm ba mươi nghìn, còn hai trăm mười nghìn đồng.
+
+35
+00:05:00,551 --> 00:05:09,460
+Toàn bộ chương trình dùng PHP thuần theo cấu trúc tách lớp, cơ sở dữ liệu MySQL, thư viện giao diện đóng gói sẵn nên chạy được cả khi không có mạng.
+
+36
+00:05:23,000 --> 00:05:36,544
+Website đặt vé xem phim Ánh Sao Cinema giúp khách tìm phim, chọn suất, giữ đúng ghế, dùng mã giảm giá minh bạch và xem lại vé bất cứ lúc nào; giúp rạp chống đặt trùng ghế, khóa ghế bảo trì và quản lý ưu đãi theo từng đợt.
+
+37
+00:05:36,544 --> 00:05:40,690
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

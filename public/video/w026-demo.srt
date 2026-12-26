@@ -1,0 +1,143 @@
+1
+00:00:04,000 --> 00:00:08,615
+Chào mừng bạn đến với phần mềm quản lý nhà thuốc GPP theo lô và hạn dùng.
+
+2
+00:00:08,615 --> 00:00:18,541
+Đây là hệ thống bán lẻ thuốc theo nguyên tắc lô hạn gần nhất xuất trước, chặn bán thuốc hết hạn và bán vượt tồn, dành cho quản trị viên, dược sĩ và thu ngân.
+
+3
+00:00:18,541 --> 00:00:22,904
+Màn đăng nhập chia hai phần với ảnh kệ thuốc thật, biểu mẫu để trống.
+
+4
+00:00:22,904 --> 00:00:26,128
+Quản trị viên Phạm Thu Hằng đăng nhập vào hệ thống.
+
+5
+00:00:40,000 --> 00:00:48,192
+Trang tổng quan cho thấy doanh thu hôm nay, biểu đồ doanh thu bảy ngày gần nhất, số đầu thuốc, số lô đang kinh doanh và giá trị tồn kho.
+
+6
+00:00:48,192 --> 00:00:57,950
+Ngay bên phải là cảnh báo hạn dùng và tồn kho: lô đã hết hạn bị khóa bán chờ thu hồi, lô sắp hết hạn được ưu tiên xuất trước, thuốc tồn thấp cần đặt hàng bổ sung.
+
+7
+00:00:57,950 --> 00:01:01,624
+Hóa đơn bán gần nhất và thuốc bán chạy cũng hiển thị tại đây.
+
+8
+00:01:18,000 --> 00:01:22,828
+Danh mục thuốc hiển thị tồn khả dụng và hạn dùng gần nhất của từng đầu thuốc.
+
+9
+00:01:22,828 --> 00:01:28,911
+Ô tìm kiếm hiểu cả tiếng Việt không dấu, gõ khang sinh vẫn tìm ra Amoxicillin năm trăm mi li gam.
+
+10
+00:01:28,911 --> 00:01:32,360
+Lọc theo nhóm thuốc giúp thu hẹp danh sách nhanh chóng.
+
+11
+00:01:32,360 --> 00:01:38,944
+Dược sĩ thêm thuốc mới Thuốc ho Bảo Thanh với hoạt chất ô mai, mật ong, cam thảo, nhóm hô hấp và giá bán.
+
+12
+00:01:38,944 --> 00:01:43,835
+Thuốc mới vào danh mục với tồn bằng không, chờ nhập lô đầu tiên trước khi bán.
+
+13
+00:01:43,835 --> 00:01:55,248
+Mỗi đầu thuốc còn hiển thị nhóm thuốc, hoạt chất, đơn vị đóng gói, giá bán và nhãn thuốc kê đơn nếu có, giúp dược sĩ tư vấn đúng và tránh bán thuốc kê đơn khi chưa có đơn của bác sĩ.
+
+14
+00:02:20,000 --> 00:02:28,277
+Mục lô nhập và hạn dùng quản lý từng lô theo chuẩn GPP: số lô, hạn dùng, số lượng nhập, số lượng còn, giá nhập và nhà cung cấp.
+
+15
+00:02:28,277 --> 00:02:32,969
+Lọc lô đã hết hạn cho thấy hai lô bị khóa bán, chờ lập biên bản thu hồi.
+
+16
+00:02:32,969 --> 00:02:38,053
+Lọc sắp hết hạn trong ba mươi ngày giúp dược sĩ ưu tiên xuất các lô này trước.
+
+17
+00:02:38,053 --> 00:02:44,179
+Khi nhập lô mới, hệ thống chặn nhập lô đã hết hạn dùng và chặn trùng số lô của cùng một thuốc.
+
+18
+00:02:44,179 --> 00:02:49,588
+Lô PAR hai sáu không một của Paracetamol được nhập kho thành công với hạn dùng dài.
+
+19
+00:02:49,588 --> 00:02:58,256
+Toàn bộ lịch sử biến động kho được ghi lại theo từng lô, từ nhập kho đến bán hàng, để đối chiếu khi kiểm kê và phục vụ thanh tra GPP.
+
+20
+00:03:30,000 --> 00:03:39,065
+Trang cảnh báo GPP gom ba nhóm việc cần xử lý: lô hết hạn đã khóa bán, lô sắp hết hạn trong ba mươi ngày và thuốc tồn dưới mức tối thiểu.
+
+21
+00:03:39,065 --> 00:03:43,896
+Dược sĩ dựa vào đây để thu hồi, ưu tiên bán và đặt hàng bổ sung kịp thời.
+
+22
+00:03:58,000 --> 00:04:05,239
+Bán hàng POS chia hai cột: bên trái chọn thuốc với giá, tồn khả dụng và hạn gần nhất; bên phải là hóa đơn bán lẻ.
+
+23
+00:04:05,239 --> 00:04:12,734
+Thu ngân tìm paracetamol, thêm ba vỉ Paracetamol năm trăm mi li gam, rồi thêm hai tuýp Vitamin C một nghìn mi li gam.
+
+24
+00:04:12,734 --> 00:04:19,589
+Nhập tên khách Lê Thị Hoa, số điện thoại và tiền khách đưa hai trăm nghìn đồng, hệ thống tự tính tiền thừa.
+
+25
+00:04:19,589 --> 00:04:29,839
+Thanh toán thành công, hóa đơn ghi rõ xuất lô PAR hai bốn không tám, đúng lô hạn gần nhất theo nguyên tắc FEFO, kèm hạn dùng của lô để truy vết khi cần thu hồi.
+
+26
+00:04:29,839 --> 00:04:39,064
+Nếu khách mua số lượng lớn hơn tồn của lô gần nhất, hệ thống tự bắc cầu sang lô hạn xa hơn trong cùng một hóa đơn, vẫn giữ đúng thứ tự hạn dùng.
+
+27
+00:05:16,000 --> 00:05:19,485
+Trường hợp bán không an toàn cũng bị chặn ngay tại quầy.
+
+28
+00:05:19,485 --> 00:05:25,647
+Ibuprofen bốn trăm mi li gam còn sáu mươi tám hộp khả dụng và chín hộp thuộc lô hết hạn đã bị khóa.
+
+29
+00:05:25,647 --> 00:05:30,688
+Thu ngân thử bán bảy mươi hộp, vượt tồn khả dụng vì phần hết hạn không được tính.
+
+30
+00:05:30,688 --> 00:05:36,352
+Hệ thống chặn thanh toán và báo rõ tồn khả dụng còn lại, tránh bán thuốc hết hạn cho khách.
+
+31
+00:06:00,000 --> 00:06:04,118
+Hóa đơn bán lẻ tra cứu theo mã, tên khách hoặc số điện thoại.
+
+32
+00:06:04,118 --> 00:06:12,219
+Mở chi tiết hóa đơn thấy từng dòng thuốc, lô xuất theo FEFO và hạn dùng của lô, phục vụ kiểm tra GPP và thu hồi theo lô.
+
+33
+00:06:12,219 --> 00:06:21,873
+Báo cáo doanh thu tổng hợp theo ngày, theo thu ngân, thuốc bán chạy, giá trị tồn kho và giá trị lô sắp hết hạn, kèm xuất file CSV để đối chiếu.
+
+34
+00:06:21,873 --> 00:06:30,312
+Quản trị viên còn quản lý nhân viên và phân quyền ba vai trò, dược sĩ quản lý kho và báo cáo, thu ngân chỉ bán hàng tại quầy.
+
+35
+00:06:46,000 --> 00:06:50,800
+Quản lý nhà thuốc GPP theo lô và hạn dùng đã sẵn sàng vận hành tại quầy.
+
+36
+00:06:50,800 --> 00:06:55,600
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

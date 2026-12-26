@@ -1,0 +1,63 @@
+1
+00:00:00,500 --> 00:00:02,800
+Phần mềm quản lý bãi giữ xe thẻ tháng theo khu ô xe. Đã kiểm chứng.
+
+2
+00:00:05,000 --> 00:00:28,496
+Xin chào các bạn. Đây là phần mềm quản lý bãi giữ xe thẻ tháng theo khu ô xe, chạy bằng Python và cơ sở dữ liệu SQLite, không cần cài thêm thư viện ngoài. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn.
+
+3
+00:00:29,996 --> 00:00:53,612
+Sau khi đăng nhập, màn hình chính hiển thị sơ đồ ô xe theo khu. Phía trên là bốn chỉ số tổng quan: số ô còn trống, số xe đang trong bãi, số thẻ tháng đã hết hạn và tổng doanh thu đã thu. Các con số này được tính trực tiếp từ dữ liệu vận hành.
+
+4
+00:00:55,112 --> 00:01:15,344
+Bãi xe được chia thành ba khu: khu A cho xe máy, khu B cho ô tô và khu C cho xe đạp điện, mỗi khu có mười hai ô. Ô màu xanh là ô trống, ô màu hồng là ô đang có xe, còn ô màu xám là ô đang bảo trì và không chọn được.
+
+5
+00:01:16,844 --> 00:01:37,148
+Bây giờ chúng ta cho một xe vãng lai vào bãi. Bấm vào một ô trống để chọn nhanh, nhập biển số xe, chọn loại xe rồi bấm cho xe vào. Hệ thống ghi lại thời điểm vào và đổi trạng thái ô thành đang có xe ngay lập tức.
+
+6
+00:01:38,648 --> 00:02:01,304
+Nếu nhập lại đúng biển số đang ở trong bãi, hệ thống sẽ chặn và báo lỗi rõ ràng. Tương tự, xe không thể vào ô đang có xe, ô bảo trì, hoặc ô dành cho loại xe khác. Đây là các kiểm tra giúp tránh trùng lặp và sai lệch dữ liệu.
+
+7
+00:02:02,804 --> 00:02:19,724
+Khi xe vãng lai ra khỏi bãi, bấm nút cho xe ra ở dòng tương ứng. Hệ thống tính phí theo giờ, ghi phiếu thu vào báo cáo doanh thu và trả ô xe về trạng thái trống để đón lượt xe tiếp theo.
+
+8
+00:02:21,224 --> 00:02:43,520
+Tiếp theo là màn hình thẻ tháng. Tại đây có thể tìm thẻ theo biển số, tên chủ xe hoặc mã thẻ, gõ có dấu hay không dấu đều được. Danh sách hiển thị ô cố định, phí tháng, ngày hết hạn, trạng thái và phí quá hạn nếu có.
+
+9
+00:02:45,020 --> 00:03:01,964
+Lọc theo trạng thái đã hết hạn để xem các thẻ cần xử lý. Phí quá hạn được tự tính theo số ngày quá hạn và loại xe, giúp nhân viên thu đúng số tiền khi chủ xe đến gia hạn hoặc lấy xe ra.
+
+10
+00:03:03,464 --> 00:03:24,344
+Để thêm thẻ tháng mới, nhập mã thẻ, biển số, chủ xe, loại xe, ngày bắt đầu và ngày hết hạn rồi bấm thêm thẻ. Hệ thống kiểm tra dữ liệu trùng mã, biển số hợp lệ, khoảng ngày và phí tháng trước khi lưu.
+
+11
+00:03:25,844 --> 00:03:44,324
+Khi cần sửa thông tin, bấm nút sửa ở dòng của thẻ. Biểu mẫu được điền sẵn dữ liệu hiện tại, chúng ta chỉnh sửa rồi lưu lại. Danh sách thẻ được cập nhật ngay mà không cần tải lại trang.
+
+12
+00:03:45,824 --> 00:04:01,040
+Gia hạn thẻ được thực hiện bằng một nút bấm. Hệ thống cộng thêm một tháng vào ngày hết hạn, đồng thời ghi phiếu thu gia hạn để báo cáo doanh thu theo tháng luôn đầy đủ và chính xác.
+
+13
+00:04:02,540 --> 00:04:19,172
+Màn hình báo cáo doanh thu tổng hợp tiền thu theo từng tháng và theo loại phiếu: thẻ tháng, gia hạn thẻ và lượt xe vào ra. Quản trị viên dễ dàng đối chiếu doanh thu giữa các tháng trong năm.
+
+14
+00:04:20,672 --> 00:04:39,944
+Phần mềm phân quyền hai vai trò: quản trị viên và nhân viên trực bãi. Nhân viên thao tác xe vào ra, thêm và gia hạn thẻ, nhưng chỉ quản trị viên mới được xóa thẻ, giúp hạn chế mất dữ liệu do thao tác nhầm.
+
+15
+00:04:41,444 --> 00:05:02,756
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý bãi giữ xe thẻ tháng: sơ đồ ô xe theo khu, thẻ tháng, xe vào ra, phí quá hạn và báo cáo doanh thu. Cảm ơn các bạn đã theo dõi, hẹn gặp lại trong các video tiếp theo.
+
+16
+00:05:05,000 --> 00:05:07,800
+Đã kiểm chứng. Cảm ơn các bạn đã theo dõi.
