@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý cảng cá thu mua và đấu giá. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:32,184
+Xin chào các bạn. Đây là phần mềm quản lý cảng cá thu mua và đấu giá, gói trọn phiên thu mua buổi sáng từ tàu cập bến, cân lô cá, thương lái trả giá, chốt bán, thu tiền, nhập kho lạnh đến báo cáo cuối ngày. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập có ảnh thật tàu cá neo tại cảng.
+
+3
+00:00:32,184 --> 00:00:59,064
+Sau khi đăng nhập, bảng lô cân đấu giá hiện ra với sáu chỉ số của phiên sáng: số lô cập bến hôm nay, khối lượng tính tiền, số phiên đang đấu, doanh thu đã bán, số tiền đã thu và tồn kho lạnh. Bảng bên dưới liệt kê từng lô với cân tổng, bì cộng đá, khối lượng tính tiền, giá khởi điểm, giá cao nhất, lượt trả và trạng thái kèm nhãn chữ rõ ràng.
+
+4
+00:00:59,064 --> 00:01:24,552
+Ô tìm kiếm hỗ trợ gõ có dấu hoặc không dấu, ví dụ gõ ca thu không dấu vẫn tìm ra đúng lô cá thu. Bộ lọc trạng thái giúp xem riêng nhóm đang đấu giá, chờ đấu giá hay đã bán. Khi không có lô nào khớp, chương trình hiện trạng thái trống bằng tiếng Việt và nút xem lại tất cả lô cá, tránh để người dùng nhìn vào một bảng trắng khó hiểu.
+
+5
+00:01:24,552 --> 00:01:46,608
+Chọn một lô, chi tiết hiện ở cột bên phải với giá cao nhất chữ lớn, giá khởi điểm, thành tiền dự kiến và từng lượt trả của thương lái xếp theo thời gian. Lô cá thu này có năm trăm hai mươi ki lô gam tính tiền, khởi điểm tám mươi lăm nghìn đồng một ki lô gam và đang được ba thương lái tranh nhau trong phiên sáng hôm nay.
+
+6
+00:01:46,608 --> 00:02:08,064
+Khi ghi một lượt trả giá, chương trình kiểm tra ngay giá trả có cao hơn giá hiện tại hay không. Nếu thương lái trả chín mươi nghìn trong khi giá dẫn đầu đã là chín mươi bốn nghìn năm trăm, chương trình nhắc lỗi ngay dưới ô nhập và giữ nguyên giá dẫn đầu, tránh ghi nhầm một lượt trả thấp trong lúc phiên đấu đang sôi động tại bến.
+
+7
+00:02:08,064 --> 00:02:29,232
+Ngược lại, lượt trả chín mươi sáu nghìn đồng một ki lô gam vượt lên dẫn đầu thì giá cao nhất, thương lái dẫn đầu và thành tiền dự kiến của lô cập nhật ngay trên bảng lẫn cột chi tiết. Nhân viên điều hành chỉ cần nhìn một chỗ là biết lô đang ở mức giá nào, ai đang giữ giá cao nhất và thành tiền dự kiến là bao nhiêu.
+
+8
+00:02:29,232 --> 00:02:50,736
+Khi phiên đấu kết thúc, bấm chốt đấu giá, chương trình trao lô cho người trả cao nhất và chuyển lô sang trạng thái đã bán. Thành tiền được tính bằng khối lượng tính tiền nhân giá chốt, kèm số đã thu và phần còn nợ hiện rõ trong cột chi tiết, để bộ phận thu tiền đối chiếu ngay với thương lái thắng đấu giá của lô đó.
+
+9
+00:02:50,736 --> 00:03:12,312
+Thu tiền được ghi theo từng đợt bằng tiền mặt hoặc chuyển khoản. Chương trình cộng dồn các đợt đã thu và chặn ngay nếu số tiền nhập vào vượt quá phần còn nợ của lô. Nhờ vậy, sổ thu tiền tại cảng luôn khớp với thành tiền chốt bán, không xảy ra cảnh thu thừa hay ghi trùng một đợt thanh toán cho cùng một lô cá.
+
+10
+00:03:12,312 --> 00:03:38,520
+Lô cá mới được nhập từ phiếu cân điện tử: chọn tàu cập bến, loài cá, cân tổng, bì, đá và giá khởi điểm. Chương trình tự tính khối lượng tính tiền bằng cân tổng trừ bì và đá, đồng thời chặn các phiếu cân cho kết quả bằng không hoặc âm. Lô mới sau khi lưu sẽ nằm ở hàng chờ đấu giá để mở phiên khi thương lái đã sẵn sàng.
+
+11
+00:03:38,520 --> 00:04:02,400
+Với lô còn chờ đấu giá, nhân viên có thể sửa lại phiếu cân nếu cân nhầm hoặc ghi sai giá khởi điểm. Khi mọi thứ đã đúng, bấm mở phiên đấu giá để chuyển lô sang trạng thái đang đấu và bắt đầu ghi nhận các lượt trả của thương lái. Lô đã mở phiên thì không sửa phiếu cân được nữa, giữ cho phiên đấu minh bạch từ đầu đến cuối.
+
+12
+00:04:02,400 --> 00:04:25,104
+Mục tàu và ngư dân liệt kê các tàu cập bến kèm mã tàu, chủ tàu, số điện thoại, số lô đã nhập và tổng khối lượng tính tiền của từng tàu. Thêm tàu mới chỉ cần điền mã, tên tàu, chủ tàu và số điện thoại; chương trình chặn ngay nếu mã tàu bị trùng, tránh nhầm lẫn khi lập phiếu cân cho các chuyến biển tiếp theo.
+
+13
+00:04:25,104 --> 00:04:48,456
+Lô đã bán có thể nhập kho lạnh theo phòng, ghi số ngày lưu để chương trình tính ngày hết hạn. Mục kho lạnh cho biết tồn kho từng phòng, ngày nhập và ngày hết hạn của từng lô, kèm sức chứa tối đa của kho. Nếu nhập vượt sức chứa cấu hình, chương trình chặn lại để nhân viên sắp xếp phòng khác hoặc xuất kho trước.
+
+14
+00:04:48,456 --> 00:05:10,512
+Cuối phiên, báo cáo ngày tổng kết số lô cập bến, khối lượng tính tiền, doanh thu đã bán, số tiền đã thu, tồn kho lạnh và ba loài cá nổi bật theo khối lượng. Quản lý cảng nhìn một trang là nắm được kết quả phiên sáng, đối chiếu được tiền đã thu với doanh thu và lên kế hoạch cho phiên thu mua ngày hôm sau.
+
+15
+00:05:10,512 --> 00:05:40,008
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ cảng cá thu mua: phiếu cân trừ bì đá, đấu giá tăng dần có kiểm tra giá, chốt bán cho người trả cao nhất, thu tiền theo đợt không vượt còn nợ, kho lạnh theo phòng và báo cáo ngày. Cảm ơn các bạn đã theo dõi. Toàn bộ mã nguồn, dữ liệu mẫu, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao. Đã kiểm chứng.
+
+16
+00:05:40,008 --> 00:05:44,008
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.

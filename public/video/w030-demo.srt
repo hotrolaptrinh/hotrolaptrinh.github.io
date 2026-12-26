@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý gara ô tô. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:31,656
+Xin chào các bạn. Đây là phần mềm quản lý gara ô tô và lệnh sửa chữa, đưa toàn bộ luồng từ tiếp nhận xe, báo giá, sửa chữa, xuất phụ tùng đến bàn giao và nhắc bảo dưỡng vào một hệ thống duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản lý được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập giới thiệu rõ bốn vai trò sử dụng hệ thống.
+
+3
+00:00:31,656 --> 00:01:01,128
+Sau khi đăng nhập, màn hình tổng quan xưởng hiển thị các chỉ số chính gồm lệnh đang xử lý, lệnh đã hoàn thành, doanh thu hóa đơn và phụ tùng sắp hết. Ngay bên dưới là bảng kanban lệnh sửa chữa với năm trạng thái: chờ sửa, đang sửa, chờ phụ tùng, hoàn thành và đã bàn giao. Mỗi thẻ ghi mã lệnh, biển số, dòng xe, khách hàng, kỹ thuật viên và thời gian hẹn trả.
+
+4
+00:01:01,128 --> 00:01:28,776
+Phân hệ khách hàng và xe lưu hồ sơ chủ xe, số điện thoại, địa chỉ cùng biển số, hãng xe, dòng xe, năm sản xuất, màu, số khung và số km hiện tại. Ô tìm kiếm lọc nhanh theo tên khách, biển số, hãng xe hoặc số điện thoại. Khi thêm xe mới, hệ thống kiểm tra trùng biển số để tránh hai hồ sơ cho cùng một xe trong gara.
+
+5
+00:01:28,776 --> 00:01:57,072
+Tiếp nhận xe là điểm bắt đầu của mỗi lượt sửa chữa. Cố vấn chọn xe, nhập số km vào xưởng, yêu cầu của khách và thời gian hẹn trả. Hệ thống tự sinh mã phiếu tiếp nhận, đồng thời cập nhật số km hiện tại của xe nếu số km mới lớn hơn. Danh sách phiếu gần đây cho biết xe nào đang chờ báo giá, xe nào đang sửa và xe nào đã bàn giao.
+
+6
+00:01:57,072 --> 00:02:20,232
+Tiếp theo là lập báo giá sửa chữa từ phiếu tiếp nhận. Mỗi dòng báo giá phân biệt rõ tiền công và phụ tùng, kèm số lượng và đơn giá, nên khách hàng nhìn thấy chi phí dự kiến trước khi quyết định. Báo giá mới ở trạng thái chờ khách duyệt, và chỉ khi khách đồng ý thì gara mới mở lệnh sửa chữa chính thức cho xe.
+
+7
+00:02:20,232 --> 00:02:45,624
+Ở màn hình chi tiết báo giá, chúng ta xem lại yêu cầu của khách, số km vào xưởng, từng dòng tiền công, phụ tùng và tổng tiền dự kiến. Khi khách đã duyệt, cố vấn chọn kỹ thuật viên phụ trách rồi bấm xác nhận. Hệ thống chuyển báo giá sang đã duyệt, mở lệnh sửa ở trạng thái chờ sửa và chép các dòng tiền công sang lệnh sửa.
+
+8
+00:02:45,624 --> 00:03:10,704
+Chi tiết lệnh sửa chữa tập trung mọi thông tin của một xe: khách hàng, biển số, yêu cầu ban đầu, kỹ thuật viên, tiền công, phụ tùng đã xuất và tổng tiền tạm tính. Quản lý hoặc cố vấn có thể phân công lại kỹ thuật viên, còn trạng thái chỉ chuyển theo đúng thứ tự cho phép, từ chờ sửa sang đang sửa hoặc chờ phụ tùng, rồi mới tới hoàn thành.
+
+9
+00:03:10,704 --> 00:03:35,088
+Khi sửa xe, phụ tùng được xuất trực tiếp cho lệnh sửa để gắn đúng xe và trừ tồn kho ngay lập tức. Nếu số lượng yêu cầu vượt quá tồn hiện có, hệ thống chặn xuất và báo rõ còn bao nhiêu trong kho. Khi xuất đúng số lượng, tồn kho giảm tương ứng, phiếu xuất ghi người xuất và đơn giá tại thời điểm xuất để đối chiếu về sau.
+
+10
+00:03:35,088 --> 00:04:00,240
+Trong quá trình sửa, gara có thể bổ sung dòng tiền công phát sinh, ví dụ kiểm tra phanh hoặc vệ sinh họng ga, và tổng tiền lệnh sửa tự cập nhật. Khi công việc xong, lệnh chuyển sang hoàn thành. Từ thời điểm này, hệ thống không cho xuất thêm phụ tùng hay thêm tiền công nữa, giúp số liệu bàn giao ổn định và tránh sửa đổi sau khi đã chốt.
+
+11
+00:04:00,240 --> 00:04:24,168
+Bàn giao chỉ thực hiện được khi lệnh sửa đã hoàn thành. Hệ thống cộng tiền công và phụ tùng đã xuất thành tiền trước thuế, tính thuế giá trị gia tăng tám phần trăm, rồi xuất hóa đơn với tổng thanh toán rõ ràng. Đồng thời, lệnh sửa và phiếu tiếp nhận chuyển sang đã bàn giao, và một nhắc bảo dưỡng kỳ tới được tạo tự động cho xe.
+
+12
+00:04:24,168 --> 00:04:49,272
+Kho phụ tùng hiển thị mã, tên, đơn vị, tồn kho, mức tối thiểu, đơn giá và vị trí kệ của từng mặt hàng. Bộ lọc sắp hết giúp nhân viên kho thấy ngay những phụ tùng chạm hoặc xuống dưới mức tối thiểu để đặt hàng bổ sung. Phụ tùng mới nhập vào kho được kiểm tra trùng mã, tránh một mặt hàng bị tách thành hai mã khác nhau.
+
+13
+00:04:49,272 --> 00:05:12,816
+Nhắc bảo dưỡng theo dõi kỳ chăm sóc tiếp theo của từng xe theo cả số km và ngày hẹn. Hệ thống tự phân loại đã tới hạn, sắp tới hạn hoặc chưa tới hạn, dựa trên số km hiện tại và ngày hẹn sắp đến. Nhân viên có thể tạo nhắc thủ công cho các hạng mục riêng và đánh dấu đã xử lý khi khách đã đưa xe tới làm.
+
+14
+00:05:12,816 --> 00:05:35,232
+Báo cáo vận hành dành cho quản lý tổng hợp doanh thu hóa đơn, số lệnh theo từng trạng thái, năng suất của từng kỹ thuật viên và các phụ tùng xuất kho nhiều nhất, kèm giá trị tồn kho hiện tại. Phân hệ nhân sự quản lý tài khoản của bốn vai trò, mật khẩu được băm an toàn và tài khoản mẫu không hiển thị trên màn hình đăng nhập.
+
+15
+00:05:35,232 --> 00:05:59,640
+Cuối cùng, hệ thống phân quyền chặt chẽ theo vai trò: kỹ thuật viên chỉ cập nhật lệnh được phân công cho mình, nhân viên kho tập trung vào kho và xuất phụ tùng, cố vấn xử lý khách hàng, báo giá và bàn giao, còn quản lý xem được báo cáo và nhân sự. Cảm ơn các bạn đã theo dõi phần mềm quản lý gara ô tô. Đã kiểm chứng.
+
+16
+00:05:59,640 --> 00:06:03,640
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

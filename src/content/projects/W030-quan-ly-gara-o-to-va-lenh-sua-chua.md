@@ -1,200 +1,233 @@
 ---
-title: "Source code quản lý gara ô tô và lệnh sửa chữa PHP MVC"
-date: 2026-12-23
+title: "Source code quản lý gara ô tô và lệnh sửa chữa PHP MVC kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w030/02-tong-quan-kanban.webp"
 video:
-  src: "/video/W030-demo-quan-ly-gara-o-to.mp4"
+  src: "/video/w030-demo.mp4"
   poster: "/video/W030-poster.webp"
-  duration: "7:03"
-  durationSeconds: 423
-  caption: "Tiếp nhận xe, lập báo giá, khách duyệt mở lệnh sửa, kanban năm trạng thái, xuất phụ tùng trừ tồn, bàn giao hóa đơn và nhắc bảo dưỡng."
+  duration: "6:04"
+  durationSeconds: 364
+  caption: "Video giới thiệu: đăng nhập, tổng quan kanban, khách hàng và xe, tiếp nhận, báo giá, duyệt báo giá mở lệnh sửa, xuất phụ tùng chặn vượt tồn, bàn giao hóa đơn, kho phụ tùng, nhắc bảo dưỡng, báo cáo và phân quyền."
+thumbnail: "/img/w030-v2/02-tong-quan-kanban.webp"
 images:
-  - "/img/w030/02-tong-quan-kanban.webp"
-  - "/img/w030/07-kanban-lenh-sua-chua.webp"
-  - "/img/w030/05-bao-gia.webp"
-  - "/img/w030/08-chi-tiet-lenh-sua.webp"
-  - "/img/w030/09-kho-phu-tung.webp"
-  - "/img/w030/03-khach-hang-va-xe.webp"
-  - "/img/w030/04-tiep-nhan-xe.webp"
-  - "/img/w030/10-hoa-don-ban-giao.webp"
-  - "/img/w030/11-nhac-bao-duong.webp"
-  - "/img/w030/12-bao-cao-van-hanh.webp"
-  - "/img/w030/01-dang-nhap.webp"
+  - "/img/w030-v2/02-tong-quan-kanban.webp"
+  - "/img/w030-v2/07-kanban-lenh-sua.webp"
+  - "/img/w030-v2/05-bao-gia.webp"
+  - "/img/w030-v2/08-chi-tiet-lenh-sua.webp"
+  - "/img/w030-v2/10-kho-phu-tung.webp"
+  - "/img/w030-v2/09-hoa-don-ban-giao.webp"
+  - "/img/w030-v2/11-nhac-bao-duong.webp"
+  - "/img/w030-v2/01-dang-nhap.webp"
 imageCaptions:
-  - "Tổng quan xưởng với bảng kanban lệnh sửa chữa và nhắc bảo dưỡng sắp tới"
-  - "Bảng kanban năm trạng thái: chờ sửa, đang sửa, chờ phụ tùng, hoàn thành, đã bàn giao"
-  - "Báo giá tiền công và phụ tùng, khách duyệt mới mở lệnh sửa"
-  - "Chi tiết lệnh sửa, phân công kỹ thuật viên và xuất phụ tùng theo lệnh"
-  - "Kho phụ tùng với tồn, mức tối thiểu, vị trí kệ và cảnh báo sắp hết"
-  - "Hồ sơ khách hàng và xe với biển số, số km và lịch sử sửa chữa"
-  - "Tiếp nhận xe vào xưởng, ghi số km và yêu cầu của khách"
-  - "Hóa đơn bàn giao tính tiền công, phụ tùng và thuế giá trị gia tăng 8%"
-  - "Nhắc bảo dưỡng theo số km và ngày hẹn"
-  - "Báo cáo doanh thu, năng suất kỹ thuật viên và phụ tùng xuất nhiều"
-  - "Đăng nhập theo vai trò quản lý, cố vấn dịch vụ, kỹ thuật viên, nhân viên kho"
+  - "Tổng quan xưởng và bảng kanban lệnh sửa chữa"
+  - "Kanban lệnh sửa năm trạng thái"
+  - "Lập báo giá tiền công và phụ tùng"
+  - "Chi tiết lệnh sửa và phụ tùng đã xuất"
+  - "Kho phụ tùng, lọc sắp hết"
+  - "Hóa đơn bàn giao kèm thuế 8%"
+  - "Nhắc bảo dưỡng theo km và ngày hẹn"
+  - "Màn hình đăng nhập gara ô tô"
 gallery:
-  - src: "/img/w030/02-tong-quan-kanban.webp"
+  - src: "/img/w030-v2/02-tong-quan-kanban.webp"
     caption: "Tổng quan xưởng và bảng kanban lệnh sửa chữa"
     group: "ui"
     label: "Tổng quan"
-  - src: "/img/w030/05-bao-gia.webp"
-    caption: "Báo giá tiền công và phụ tùng rõ từng dòng"
+  - src: "/img/w030-v2/07-kanban-lenh-sua.webp"
+    caption: "Kanban lệnh sửa năm trạng thái"
+    group: "ui"
+    label: "Kanban lệnh sửa"
+  - src: "/img/w030-v2/05-bao-gia.webp"
+    caption: "Lập báo giá tiền công và phụ tùng"
     group: "ui"
     label: "Báo giá"
-  - src: "/img/w030/08-chi-tiet-lenh-sua.webp"
-    caption: "Chi tiết lệnh sửa, phân công và xuất phụ tùng trừ tồn"
+  - src: "/img/w030-v2/08-chi-tiet-lenh-sua.webp"
+    caption: "Chi tiết lệnh sửa và phụ tùng đã xuất"
     group: "ui"
-    label: "Lệnh sửa"
-  - src: "/img/w030/09-kho-phu-tung.webp"
-    caption: "Kho phụ tùng chặn xuất vượt tồn"
+    label: "Chi tiết lệnh sửa"
+  - src: "/img/w030-v2/10-kho-phu-tung.webp"
+    caption: "Kho phụ tùng, lọc sắp hết"
     group: "ui"
     label: "Kho phụ tùng"
-  - src: "/img/w030/12-bao-cao-van-hanh.webp"
-    caption: "Báo cáo doanh thu và năng suất kỹ thuật viên"
+  - src: "/img/w030-v2/09-hoa-don-ban-giao.webp"
+    caption: "Hóa đơn bàn giao kèm thuế 8%"
     group: "ui"
-    label: "Báo cáo"
-  - src: "/img/w030/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của bốn vai trò trong gara"
+    label: "Hóa đơn"
+  - src: "/img/w030-v2/11-nhac-bao-duong.webp"
+    caption: "Nhắc bảo dưỡng theo km và ngày hẹn"
+    group: "ui"
+    label: "Nhắc bảo dưỡng"
+  - src: "/img/w030-v2/01-dang-nhap.webp"
+    caption: "Màn hình đăng nhập gara ô tô"
+    group: "ui"
+    label: "Đăng nhập"
+  - src: "/img/w030-v2/preview-word-p1.webp"
+    caption: "Ảnh xem trước báo cáo Word 26 trang: trang nội dung"
+    group: "word"
+    label: "Nội dung báo cáo"
+  - src: "/img/w030-v2/preview-word-p2.webp"
+    caption: "Ảnh xem trước báo cáo Word 26 trang: phụ lục ảnh thật"
+    group: "word"
+    label: "Phụ lục báo cáo"
+  - src: "/img/w030-v2/preview-slide-p1.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
+    group: "slide"
+    label: "Slide bìa"
+  - src: "/img/w030-v2/preview-slide-p3.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: ảnh giao diện thật trong slide"
+    group: "slide"
+    label: "Slide giao diện"
+  - src: "/img/w030-v2/preview-slide-p7.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế cơ sở dữ liệu"
+    group: "slide"
+    label: "Slide cơ sở dữ liệu"
+  - src: "/img/w030-v2/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case bốn vai trò"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w030/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 12 bảng của hệ thống quản lý gara ô tô"
+  - src: "/img/w030-v2/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD 12 bảng dữ liệu gara ô tô"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w030/preview-word-03.webp"
-    caption: "Báo cáo Word trang 3: quy tắc khách duyệt báo giá, xuất kho không vượt tồn và nhắc bảo dưỡng"
-    group: "word"
-    label: "Quy tắc nghiệp vụ"
-  - src: "/img/w030/preview-word-09.webp"
-    caption: "Báo cáo Word trang 9: thiết kế cơ sở dữ liệu 12 bảng của gara ô tô"
-    group: "word"
-    label: "Cơ sở dữ liệu"
-  - src: "/img/w030/preview-word-13.webp"
-    caption: "Báo cáo Word trang 13: bảng kanban năm trạng thái và chi tiết lệnh sửa chữa"
-    group: "word"
-    label: "Giao diện kanban"
-  - src: "/img/w030/preview-word-16.webp"
-    caption: "Báo cáo Word trang 16: bảng kiểm thử tiếp nhận, báo giá, xuất phụ tùng và bàn giao"
-    group: "word"
-    label: "Kiểm thử"
-  - src: "/img/w030/preview-slide-03.webp"
-    caption: "Slide 3: giải pháp trọn luồng từ tiếp nhận xe đến nhắc bảo dưỡng kỳ tới"
-    group: "slide"
-    label: "Giải pháp"
-  - src: "/img/w030/preview-slide-04.webp"
-    caption: "Slide 4: tổng quan xưởng và bảng kanban lệnh sửa chữa"
-    group: "slide"
-    label: "Tổng quan kanban"
-  - src: "/img/w030/preview-slide-06.webp"
-    caption: "Slide 6: luồng cố vấn dịch vụ tiếp nhận xe, lập báo giá và phân công kỹ thuật viên"
-    group: "slide"
-    label: "Luồng cố vấn"
-  - src: "/img/w030/preview-slide-13.webp"
-    caption: "Slide 13: kiểm thử tiếp nhận, báo giá, lệnh sửa, bàn giao và phân quyền"
-    group: "slide"
-    label: "Kiểm thử"
-tags: ['php', 'mysql', 'sqlite']
+tags: ["php"]
 published: true
-desc: "Source code đồ án quản lý gara ô tô PHP MVC thuần, SQLite chạy thật kèm schema MySQL: tiếp nhận xe, báo giá, kanban lệnh sửa chữa, kho phụ tùng chặn xuất vượt tồn, hóa đơn thuế 8%, nhắc bảo dưỡng, kèm báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý gara ô tô PHP MVC: tiếp nhận xe, báo giá, lệnh sửa kanban 5 trạng thái, kho phụ tùng chặn xuất vượt tồn, hóa đơn thuế 8%, nhắc bảo dưỡng, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và 13 ảnh giao diện."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
-keywords: ["quản lý gara ô tô", "lệnh sửa chữa", "báo giá sửa xe", "kho phụ tùng ô tô", "nhắc bảo dưỡng", "code php mvc"]
+testStatus: "Đã kiểm chứng"
+keywords: ["quản lý gara ô tô", "lệnh sửa chữa", "báo giá sửa xe", "kho phụ tùng ô tô", "nhắc bảo dưỡng", "code php mvc", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
-  - "Hồ sơ khách và xe, tiếp nhận xe ghi số km và yêu cầu sửa chữa"
-  - "Báo giá tiền công và phụ tùng, khách duyệt mới mở lệnh sửa chữa"
-  - "Bảng kanban năm trạng thái, phân công kỹ thuật viên từng lệnh"
-  - "Kho phụ tùng trừ tồn ngay khi xuất, chặn xuất vượt tồn"
-  - "Bàn giao kèm hóa đơn thuế giá trị gia tăng 8%, tự hẹn nhắc bảo dưỡng kỳ tới"
-  - "Nhắc bảo dưỡng theo số km và ngày hẹn, báo cáo doanh thu và năng suất kỹ thuật viên"
-  - "Phân quyền quản lý, cố vấn dịch vụ, kỹ thuật viên, nhân viên kho"
+  - "Tiếp nhận xe, lập báo giá tiền công và phụ tùng; khách duyệt mới mở lệnh sửa chữa"
+  - "Bảng kanban năm trạng thái: chờ sửa, đang sửa, chờ phụ tùng, hoàn thành, đã bàn giao"
+  - "Phân công kỹ thuật viên, kỹ thuật viên chỉ cập nhật lệnh của mình"
+  - "Kho phụ tùng: tồn, mức tối thiểu, vị trí kệ, cảnh báo sắp hết, chặn xuất vượt tồn"
+  - "Bàn giao hóa đơn tính đúng tiền công, phụ tùng và thuế giá trị gia tăng 8%"
+  - "Nhắc bảo dưỡng đã tới hạn và sắp tới hạn theo km, ngày hẹn; tự hẹn kỳ tới sau bàn giao"
+  - "Báo cáo doanh thu, năng suất kỹ thuật viên, phụ tùng xuất nhiều, giá trị tồn kho"
+  - "Phân quyền quản lý, cố vấn dịch vụ, kỹ thuật viên, nhân viên kho ở phía máy chủ"
 documents:
-  - label: "Mã nguồn PHP MVC"
-    format: "PHP 8.1+"
-    detail: "Kiến trúc PHP MVC thuần, SQLite chạy thật một bước, kèm schema MySQL trong database.sql"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 17
+    pages: 26
     diagrams: 10
-    detail: "Chức năng, kiến trúc, cơ sở dữ liệu 12 bảng, giao diện và kiểm thử"
+    detail: "Bìa, mục lục có số trang, danh mục hình và bảng, phân tích thiết kế, cơ sở dữ liệu, giao diện, kết luận và phụ lục ảnh thật."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và SVG"
+    format: "PNG và Mermaid"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart hóa đơn và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "12 ảnh giao diện thật của chương trình"
-  - label: "Cơ sở dữ liệu và dữ liệu vận hành ban đầu"
-    format: "database.sql"
-    detail: "12 bảng khách, xe, tiếp nhận, báo giá, lệnh sửa, phụ tùng, hóa đơn và nhắc bảo dưỡng"
+    detail: "13 ảnh giao diện."
+  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
+    format: "database/seed.json và database/database.sql"
+    detail: "12 bảng: users, customers, vehicles, parts, intakes, quotes, quote_items, work_orders, labor_items, part_issues, invoices, reminders, kèm dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Chạy SQLite một bước hoặc triển khai MySQL/MariaDB"
+    format: "README.md"
+    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:04"
+    detail: "Đăng nhập, tổng quan kanban, khách và xe, tiếp nhận, báo giá, duyệt báo giá, xuất phụ tùng, bàn giao hóa đơn, kho, nhắc bảo dưỡng, báo cáo và phân quyền. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
-  - q: "Chương trình dùng công nghệ gì?"
-    a: "PHP 8.1 trở lên, kiến trúc PHP MVC thuần với PDO, session, CSRF và mật khẩu băm bcrypt. SQLite chạy thật cùng schema; gói kèm database.sql 12 bảng để triển khai MySQL/MariaDB."
-  - q: "Luồng sửa xe diễn ra thế nào?"
-    a: "Cố vấn tiếp nhận xe và lập báo giá; khách duyệt mới mở lệnh sửa trên bảng kanban, phân công kỹ thuật viên, xuất phụ tùng trừ tồn, hoàn thành rồi bàn giao kèm hóa đơn."
-  - q: "Xuất phụ tùng vượt tồn có bị chặn không?"
-    a: "Có. Hệ thống kiểm tra tồn trước khi xuất, vượt tồn sẽ bị chặn và tồn kho không đổi."
+  - q: "Chương trình chạy bằng cơ sở dữ liệu nào?"
+    a: "Chạy thật một bước bằng SQLite cùng schema 12 bảng, không cần máy chủ cơ sở dữ liệu. Gói kèm schema MySQL/MariaDB trong database/database.sql để triển khai máy chủ riêng."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Báo cáo Word 17 trang, slide 14 trang và 10 sơ đồ dùng đúng chức năng và cơ sở dữ liệu 12 bảng của chương trình."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 12 bảng dữ liệu, 13 ảnh giao diện và 10 sơ đồ của chương trình."
+  - q: "Tài khoản mẫu là gì?"
+    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
-  - title: "Cài PHP"
-    description: "Dùng PHP 8.1 trở lên, có sẵn trong XAMPP trên Windows."
-  - title: "Giải nén mã nguồn"
-    description: "Giải nén gói, mở thư mục mã nguồn quản lý gara ô tô."
-  - title: "Chạy chương trình"
-    description: "Nạp dữ liệu ban đầu rồi chạy máy chủ PHP tích hợp theo hướng dẫn cài đặt; hoặc import database.sql vào MySQL/MariaDB."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MVC, báo cáo Word 17 trang, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 7:03"]
-require: ["PHP 8.1 trở lên hoặc XAMPP", "Trình duyệt web hiện đại"]
+  - title: "Cài PHP 8.1 trở lên"
+    description: "Cần PDO SQLite cho cách chạy nhanh, hoặc MySQL/MariaDB khi triển khai máy chủ riêng."
+  - title: "Nạp dữ liệu và chạy chương trình"
+    description: "Sao chép cấu hình mẫu, chạy lệnh nạp dữ liệu ban đầu, rồi khởi động máy chủ PHP tại cổng 18030 theo README."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
+changelog: ["v1.1: Word 26 trang mục lục số trang, video khung mở kết nhạc Carefree, listing số thật", "v1.0: bản đầu tiên"]
+require: ["PHP 8.1 trở lên", "PDO SQLite hoặc MySQL/MariaDB", "Trình duyệt web hiện đại"]
 ---
 
-# Source code quản lý gara ô tô và lệnh sửa chữa PHP MVC
+# Source code quản lý gara ô tô và lệnh sửa chữa PHP MVC kèm báo cáo Word
 
-Phần mềm quản lý gara ô tô trọn luồng bằng PHP MVC thuần: hồ sơ khách và xe, tiếp nhận xe, báo giá tiền công và phụ tùng, lệnh sửa chữa theo bảng kanban năm trạng thái, phân công kỹ thuật viên, kho phụ tùng chặn xuất vượt tồn, bàn giao kèm hóa đơn thuế 8% và nhắc bảo dưỡng theo số km/ngày hẹn. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành gara quy mô vừa.
+Gara nhỏ thường tiếp nhận xe bằng sổ giấy, báo giá bằng kinh nghiệm và xuất phụ tùng không gắn với từng xe nên dễ tranh cãi khi bàn giao, thất thoát kho và quên gọi khách tới hạn bảo dưỡng. Phần mềm này đưa trọn luồng vào một hệ thống: hồ sơ khách và xe, tiếp nhận, báo giá minh bạch, khách duyệt mới mở lệnh sửa kanban năm trạng thái, phân công kỹ thuật viên, kho phụ tùng chặn xuất vượt tồn, bàn giao hóa đơn thuế 8% và nhắc bảo dưỡng theo km, ngày hẹn.
 
-![Tổng quan xưởng và bảng kanban lệnh sửa chữa](/img/w030/02-tong-quan-kanban.webp)
+## Chức năng chính
 
-*Tổng quan xưởng: lệnh sửa theo từng trạng thái, doanh thu và nhắc bảo dưỡng sắp tới.*
+- Tiếp nhận xe, lập báo giá tiền công và phụ tùng; khách duyệt mới mở lệnh sửa chữa
+- Bảng kanban năm trạng thái: chờ sửa, đang sửa, chờ phụ tùng, hoàn thành, đã bàn giao
+- Phân công kỹ thuật viên, kỹ thuật viên chỉ cập nhật lệnh của mình
+- Kho phụ tùng: tồn, mức tối thiểu, vị trí kệ, cảnh báo sắp hết, chặn xuất vượt tồn
+- Bàn giao hóa đơn tính đúng tiền công, phụ tùng và thuế giá trị gia tăng 8%
+- Nhắc bảo dưỡng đã tới hạn và sắp tới hạn theo km, ngày hẹn; tự hẹn kỳ tới sau bàn giao
+- Báo cáo doanh thu, năng suất kỹ thuật viên, phụ tùng xuất nhiều, giá trị tồn kho
+- Phân quyền quản lý, cố vấn dịch vụ, kỹ thuật viên, nhân viên kho ở phía máy chủ
 
-![Báo giá sửa chữa](/img/w030/05-bao-gia.webp)
+## Công nghệ và yêu cầu môi trường
 
-*Báo giá rõ tiền công, phụ tùng và tổng dự kiến trước khi khách duyệt.*
-
-## Chức năng nổi bật
-
-- Tiếp nhận xe, lập báo giá; khách duyệt mới mở lệnh sửa chữa.
-- Bảng kanban: chờ sửa, đang sửa, chờ phụ tùng, hoàn thành, đã bàn giao.
-- Kho phụ tùng: tồn, mức tối thiểu, vị trí kệ, cảnh báo sắp hết, chặn xuất vượt tồn.
-- Hóa đơn bàn giao tính đúng tiền công, phụ tùng và thuế giá trị gia tăng 8%.
-- Nhắc bảo dưỡng theo km và ngày, tự hẹn kỳ tới sau bàn giao.
-- Báo cáo doanh thu, năng suất kỹ thuật viên, phụ tùng xuất nhiều, giá trị tồn kho.
-
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
+- PHP 8.1 trở lên, kiến trúc MVC thuần gồm routes, controllers, models, views
+- PDO prepared statements, session, CSRF token, mật khẩu băm bcrypt
+- SQLite chạy thật một bước cùng schema 12 bảng; kèm schema MySQL trong database/database.sql
+- Lệnh chạy và tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói
 
 ## Cơ sở dữ liệu
 
+Thiết kế dữ liệu gồm 12 bảng:
+
 | Bảng | Nội dung |
 |---|---|
-| users | Quản lý, cố vấn dịch vụ, kỹ thuật viên, nhân viên kho |
-| customers / vehicles | Khách hàng và xe, biển số, số km |
-| parts | Phụ tùng, tồn kho, mức tối thiểu, vị trí kệ |
+| users | Tài khoản bốn vai trò |
+| customers | Khách hàng chủ xe |
+| vehicles | Xe, biển số, số km hiện tại |
+| parts | Kho phụ tùng, tồn và vị trí kệ |
 | intakes | Phiếu tiếp nhận xe |
-| quotes / quote_items | Báo giá và từng dòng tiền công, phụ tùng |
-| work_orders / labor_items | Lệnh sửa chữa và tiền công |
-| part_issues | Phiếu xuất phụ tùng theo lệnh sửa |
-| invoices | Hóa đơn bàn giao, thuế 8% |
-| reminders | Nhắc bảo dưỡng theo km và ngày hẹn |
+| quotes | Báo giá sửa chữa |
+| quote_items | Dòng báo giá tiền công, phụ tùng |
+| work_orders | Lệnh sửa năm trạng thái |
+| labor_items | Tiền công thực tế |
+| part_issues | Phiếu xuất phụ tùng |
+| invoices | Hóa đơn bàn giao thuế 8% |
+| reminders | Nhắc bảo dưỡng theo km, ngày |
 
-![Sơ đồ ERD cơ sở dữ liệu quản lý gara ô tô](/img/w030/preview-so-do-erd.webp)
+## Sơ đồ thiết kế trong gói
 
-*Sơ đồ ERD: 12 bảng dữ liệu của hệ thống quản lý gara ô tô.*
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn Mermaid: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart hóa đơn và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; tám sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+
+![Sơ đồ Use Case Source code quản lý gara ô tô và lệnh sửa chữa PHP MVC kèm báo cáo Word](/img/w030-v2/preview-so-do-use-case.webp)
+
+![Sơ đồ ERD 12 bảng dữ liệu gara ô tô](/img/w030-v2/preview-so-do-erd.webp)
+
+## Bạn nhận được gì
+
+Gói zip gồm:
+
+- Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
+- **Báo cáo Word .docx 26 trang**: bìa, mục lục có số trang, danh mục hình và bảng, phân tích thiết kế, cơ sở dữ liệu, giao diện, kết luận và phụ lục ảnh thật.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
+- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart hóa đơn và triển khai.
+- **13 ảnh giao diện**, với dữ liệu mẫu.
+- Dữ liệu mẫu 12 bảng và README.md.
+
+Gói có 13 ảnh chụp giao diện thật; trang này có ảnh xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+
+## Phạm vi chức năng và lưu ý triển khai
+
+- Chưa có đặt lịch trực tuyến cho khách, thanh toán trực tuyến và nhắn tin tự động.
+- Bản chạy thật dùng SQLite cùng schema; schema MySQL kèm theo để triển khai máy chủ riêng.
+
+## Kiểm chứng
+
+Đã kiểm chứng.
+
+## Hỗ trợ và bàn giao
+
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
+- Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

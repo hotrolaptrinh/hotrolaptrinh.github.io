@@ -1,0 +1,155 @@
+1
+00:00:00,300 --> 00:00:01,536
+Xin chào các bạn.
+
+2
+00:00:01,536 --> 00:00:10,188
+Đây là phần mềm Quản lý trung tâm đào tạo lái xe, thương hiệu Vững Tay Lái, viết bằng PHP tám thuần và cơ sở dữ liệu SQLite.
+
+3
+00:00:10,000 --> 00:00:16,314
+Màn hình đăng nhập dành cho quản trị và nhân viên trung tâm, với ảnh thật xe tập lái và ba tính năng chính.
+
+4
+00:00:16,314 --> 00:00:21,575
+Trước tiên hệ thống thử đăng nhập với mật khẩu chưa đúng và báo lỗi rõ ràng bằng tiếng Việt.
+
+5
+00:00:21,575 --> 00:00:25,521
+Sau đó quản trị đăng nhập đúng tài khoản để vào màn hình vận hành.
+
+6
+00:00:25,521 --> 00:00:31,045
+Thông tin đăng nhập không in trên màn hình, chỉ ghi trong tài liệu hướng dẫn kèm theo gói phần mềm.
+
+7
+00:00:31,045 --> 00:00:37,096
+Trang đăng nhập dùng ảnh thật xe tập lái, bố cục tách đôi rõ ràng và hiển thị tốt cả trên điện thoại.
+
+8
+00:00:50,000 --> 00:00:52,125
+Đây là trang tổng quan của trung tâm.
+
+9
+00:00:52,125 --> 00:01:00,626
+Bốn chỉ số quan trọng nhất hiện ngay đầu trang: tổng số học viên, số xe tập đang sẵn sàng, số buổi học trong hôm nay và tổng học phí còn thiếu.
+
+10
+00:01:00,626 --> 00:01:10,986
+Bên dưới là phân bố học viên theo bốn trạng thái Đang học, Chờ thi, Đã đậu và Đã nghỉ, cùng danh sách các buổi học sắp tới với học viên, giáo viên và biển số xe tương ứng.
+
+11
+00:01:10,986 --> 00:01:17,096
+Quản trị chỉ cần nhìn một màn hình là nắm được nhịp vận hành của cả trung tâm trong ngày và trong tuần.
+
+12
+00:01:30,000 --> 00:01:34,850
+Trang học viên quản lý hồ sơ theo hạng bằng A một, B một, B hai và C.
+
+13
+00:01:34,850 --> 00:01:39,969
+Nhân viên tìm nhanh theo tên hoặc số điện thoại, lọc theo hạng bằng và trạng thái học tập.
+
+14
+00:01:39,969 --> 00:01:45,089
+Mỗi dòng hiển thị khóa đào tạo, tổng học phí, số tiền còn thiếu và trạng thái hiện tại.
+
+15
+00:01:45,089 --> 00:01:50,747
+Trạng thái có thể đổi ngay tại chỗ khi học viên chuyển từ Đang học sang Chờ thi hoặc Đã đậu.
+
+16
+00:01:50,747 --> 00:01:56,136
+Chỉ quản trị mới có quyền xóa học viên, nhân viên thông thường không thực hiện được thao tác này.
+
+17
+00:02:10,000 --> 00:02:13,199
+Bây giờ ghi danh một học viên mới hạng B hai.
+
+18
+00:02:13,199 --> 00:02:18,725
+Form gồm họ tên, số điện thoại, hạng bằng, khóa đào tạo, học phí và số tiền đóng trước.
+
+19
+00:02:18,725 --> 00:02:22,215
+Khi chọn khóa, học phí tự điền theo bảng giá của khóa.
+
+20
+00:02:22,215 --> 00:02:29,486
+Lưu xong, học viên mới xuất hiện ngay trong danh sách với trạng thái Đang học, sẵn sàng được xếp lịch thực hành trong tuần.
+
+21
+00:02:29,486 --> 00:02:37,048
+Nếu họ tên, số điện thoại hoặc học phí chưa hợp lệ, hệ thống từ chối lưu và yêu cầu kiểm tra lại ngay trên form.
+
+22
+00:02:50,000 --> 00:02:54,071
+Đây là ma trận lịch học tuần, màn hình trung tâm của hệ thống.
+
+23
+00:02:54,071 --> 00:02:59,013
+Bảy ngày nhân bốn khung giờ bảy giờ, chín giờ, mười ba giờ và mười lăm giờ.
+
+24
+00:02:59,013 --> 00:03:04,828
+Mỗi ô lịch cho biết học viên, loại buổi, biển số xe, giáo viên và điểm thi thử nếu có.
+
+25
+00:03:04,828 --> 00:03:12,097
+Khi thử xếp một buổi trùng xe trong cùng khung giờ, hệ thống chặn ngay, không lưu buổi mới và báo rõ lỗi trùng lịch.
+
+26
+00:03:12,097 --> 00:03:17,912
+Đây là tính năng quan trọng nhất giúp trung tâm tránh cảnh hai học viên cùng chờ một xe tập.
+
+27
+00:03:32,000 --> 00:03:36,633
+Đổi sang khung giờ trống, buổi thực hành được xếp thành công và hiện ngay trên ma trận.
+
+28
+00:03:36,633 --> 00:03:44,611
+Hệ thống đồng thời chặn trùng giáo viên và trùng học viên, nên một xe, một giáo viên và một học viên không bao giờ bị xếp hai buổi cùng lúc.
+
+29
+00:03:44,611 --> 00:03:52,332
+Điểm thi thử ghi trực tiếp theo thang một trăm, ngưỡng đạt từ tám mươi điểm, giúp trung tâm biết học viên nào sẵn sàng bước vào kỳ thi thật.
+
+30
+00:03:52,332 --> 00:03:56,192
+Học viên chưa đạt sẽ được xếp thêm buổi thực hành trước khi thi lại.
+
+31
+00:04:12,000 --> 00:04:18,691
+Trang học phí theo dõi từng học viên: tổng học phí, số đã đóng, số còn thiếu và thanh tiến độ phần trăm.
+
+32
+00:04:18,691 --> 00:04:21,310
+Học viên đóng đủ được gắn nhãn rõ ràng.
+
+33
+00:04:21,310 --> 00:04:25,674
+Khi thử ghi thu vượt quá số còn thiếu, hệ thống chặn và không lưu.
+
+34
+00:04:25,674 --> 00:04:32,656
+Ghi thu đúng số tiền từng phần thì tiến độ cập nhật ngay, giúp kế toán trung tâm đối chiếu không sót khoản nào.
+
+35
+00:04:32,656 --> 00:04:38,184
+Tổng học phí còn thiếu cũng cộng dồn lên trang tổng quan để quản trị theo dõi dòng tiền.
+
+36
+00:04:52,000 --> 00:05:03,189
+Cuối cùng là danh mục nguồn lực: bốn khóa đào tạo theo hạng bằng, đội ngũ giáo viên đang dạy và dàn xe tập lái theo biển số, trong đó xe bảo dưỡng được đánh dấu riêng và không xuất hiện khi xếp lịch.
+
+37
+00:05:03,189 --> 00:05:09,547
+Toàn bộ hệ thống chạy bằng một lệnh PHP duy nhất, không cần cài thêm thư viện, dùng tốt trên máy tính và điện thoại.
+
+38
+00:05:09,547 --> 00:05:15,904
+Kèm theo phần mềm là báo cáo, slide thuyết trình và mười sơ đồ thiết kế phục vụ học tập và trình bày đồ án.
+
+39
+00:05:32,000 --> 00:05:36,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

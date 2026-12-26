@@ -1,0 +1,44 @@
+1
+00:00:05,300 --> 00:00:30,620
+Xin chào các bạn. Đây là phần mềm Quản lý tiệm cầm đồ và tài sản thanh lý, sổ cầm đồ điện tử viết bằng Java mười bảy và Spring Boot. Màn hình đăng nhập dành cho hai vai trò: chủ tiệm và nhân viên. Hệ thống thử đăng nhập với mật khẩu chưa đúng và báo lỗi rõ ràng, sau đó chủ tiệm Trần Văn Lộc đăng nhập đúng để vào sổ. Thông tin đăng nhập không in trên màn hình, chỉ ghi trong tài liệu hướng dẫn kèm theo.
+
+2
+00:00:42,000 --> 00:01:00,336
+Đây là màn hình tổng quan của tiệm. Dư nợ đang cầm là một trăm lẻ sáu triệu năm trăm nghìn đồng với mười hợp đồng, hai hợp đồng sắp đến hạn trong bảy ngày và hai hợp đồng đã quá hạn. Danh sách sắp đến hạn giúp nhân viên gọi khách nhắc chuộc hoặc gia hạn, còn khu vực quá hạn là nơi chủ tiệm cân nhắc thanh lý tài sản.
+
+3
+00:01:02,000 --> 00:01:21,296
+Sổ khách hàng gồm mười khách với họ tên, số điện thoại, căn cước, địa chỉ, số hợp đồng đang cầm và dư nợ của từng khách. Nhân viên tìm nhanh khách Hồ Thanh An đang có hai hợp đồng, rồi thêm khách mới Trịnh Văn Sơn vào sổ. Số điện thoại được kiểm tra đúng mười số, sai định dạng sẽ bị chặn và báo rõ cách sửa.
+
+4
+00:02:10,000 --> 00:02:27,328
+Tiếp theo là nhận tài sản cầm. Khách Trần Chí Cường mang đến một chiếc iPhone mười bốn, nhân viên chọn khách, phân loại điện thoại, mô tả tình trạng máy và định giá tại quầy là mười ba triệu năm trăm nghìn đồng. Tài sản sau khi nhận chuyển sang trạng thái chờ lập hợp đồng, sẵn sàng để giải ngân.
+
+5
+00:03:10,000 --> 00:03:29,968
+Từ tài sản đã định giá, nhân viên lập hợp đồng cầm mới: số tiền cầm mười triệu đồng, không vượt định giá, lãi suất ba phần trăm mỗi tháng, thời hạn hai kỳ. Hệ thống tự sinh mã hợp đồng, tính lãi mỗi kỳ là ba trăm nghìn đồng và ghi giao dịch giải ngân. Trang chi tiết cho thấy lãi còn phải trả đến hôm nay và tổng tiền chuộc.
+
+6
+00:03:52,000 --> 00:04:06,736
+Khi khách đến đóng lãi gia hạn một kỳ, hệ thống thu đúng ba trăm nghìn đồng, ngày đến hạn lùi thêm ba mươi ngày và lãi còn phải trả về không đồng vì kỳ đầu đã đóng đủ. Mọi khoản thu đều ghi thành giao dịch trong lịch sử của hợp đồng, kèm người thực hiện tại quầy.
+
+7
+00:04:28,000 --> 00:04:42,424
+Khách chuộc đồ ngay sau gia hạn nên chỉ trả tiền gốc mười triệu đồng cộng lãi không đồng. Hệ thống đóng hợp đồng, trả lại tài sản cho khách và ghi giao dịch chuộc. Hợp đồng đã chuộc không thể chuộc hay gia hạn lại, tránh thao tác trùng trên sổ.
+
+8
+00:04:56,000 --> 00:05:12,104
+Khu vực quá hạn và thanh lý liệt kê các hợp đồng đã qua ngày đến hạn. Chủ tiệm thanh lý chiếc Galaxy S23 của hợp đồng quá hạn với giá tám triệu hai trăm nghìn đồng, hệ thống ghi giá bán, tính chênh lệch so với tiền cầm và lãi, rồi chuyển tài sản sang trạng thái đã thanh lý.
+
+9
+00:05:38,000 --> 00:05:54,536
+Điểm nổi bật là hệ thống chặn chặt các thao tác sai quy trình. Khi thử chuộc lại hợp đồng vừa thanh lý, chương trình báo rõ tài sản đã thanh lý nên không thể chuộc đồ. Việc chặn thực hiện ở phía máy chủ, kể cả khi gửi yêu cầu trực tiếp, nên dữ liệu sổ luôn nhất quán.
+
+10
+00:06:02,000 --> 00:06:22,064
+Báo cáo của chủ tiệm tổng hợp dư nợ, lãi dự thu, lãi đã thu, dư nợ theo loại tài sản và kết quả thanh lý. Sau đó nhân viên Nguyễn Thu Hà đăng nhập: nhân viên vẫn nhận đồ, lập hợp đồng, gia hạn và chuộc đồ tại quầy, nhưng không xem được báo cáo dư nợ của chủ tiệm. Phân quyền này cũng được chặn ở phía máy chủ.
+
+11
+00:06:44,000 --> 00:06:48,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

@@ -1,0 +1,135 @@
+1
+00:00:04,000 --> 00:00:09,005
+Chào mừng bạn đến với PawCare, phần mềm quản lý shop thú cưng và lịch grooming.
+
+2
+00:00:09,005 --> 00:00:17,305
+Hệ thống gom bán lẻ sản phẩm, đặt lịch tắm cắt tỉa chống trùng nhân viên và nhắc tiêm phòng tẩy giun vào một ứng dụng web duy nhất.
+
+3
+00:00:17,305 --> 00:00:22,057
+Màn đăng nhập chia hai phần với ảnh salon grooming thật, biểu mẫu để trống.
+
+4
+00:00:22,057 --> 00:00:25,288
+Quản trị viên Trần Thu Hằng đăng nhập vào hệ thống.
+
+5
+00:00:40,000 --> 00:00:48,691
+Trang tổng quan cho thấy hôm nay shop có ba lịch grooming đang chờ, bốn nhắc tiêm và tẩy giun đến hạn, doanh thu hôm nay từ hóa đơn đầu ngày.
+
+6
+00:00:48,691 --> 00:00:54,608
+Năm thẻ số liệu gồm sản phẩm đang bán, thú cưng đã đăng ký, chủ nuôi, lịch hôm nay và doanh thu.
+
+7
+00:00:54,608 --> 00:01:01,696
+Bên dưới là lịch grooming sắp tới theo từng bé và nhắc sức khỏe đến hạn kèm số điện thoại chủ nuôi để liên hệ ngay.
+
+8
+00:01:18,000 --> 00:01:26,137
+Mục sản phẩm quản lý mười hai mặt hàng theo năm danh mục: thức ăn, đồ chơi, vệ sinh, phụ kiện và chăm sóc sức khỏe.
+
+9
+00:01:26,137 --> 00:01:32,788
+Nhân viên tìm nhanh theo tên, mã SKU hoặc thương hiệu, lọc theo danh mục để thu hẹp danh sách.
+
+10
+00:01:32,788 --> 00:01:37,529
+Giá bán và tồn kho hiển thị rõ, hàng còn ít được gắn nhãn cảnh báo.
+
+11
+00:01:37,529 --> 00:01:43,968
+Thêm sản phẩm mới với mã SKU riêng, hệ thống chặn SKU trùng và giá, tồn âm ngay từ máy chủ.
+
+12
+00:02:42,000 --> 00:02:48,276
+Bán hàng tại quầy chia hai cột: bên trái chọn sản phẩm với giá và tồn còn lại, bên phải là giỏ hàng.
+
+13
+00:02:48,276 --> 00:02:56,247
+Nhân viên thêm hai gói pate mèo và một bao cát vệ sinh cho khách Trần Thị Bình, nhập số điện thoại và chọn thanh toán tiền mặt.
+
+14
+00:02:56,247 --> 00:02:58,319
+Tổng tiền tự cộng theo từng dòng.
+
+15
+00:02:58,319 --> 00:03:04,344
+Bấm thanh toán, hệ thống kiểm tra toàn bộ giỏ, trừ tồn kho và sinh mã hóa đơn mới ngay tại quầy.
+
+16
+00:03:35,000 --> 00:03:37,684
+Trường hợp bán vượt tồn cũng bị chặn an toàn.
+
+17
+00:03:37,684 --> 00:03:46,093
+Lồng vận chuyển chỉ còn sáu cái, nhân viên tăng số lượng trong giỏ vượt quá tồn, hệ thống giữ giỏ ở mức tồn tối đa và hiện thông báo rõ ràng.
+
+18
+00:03:46,093 --> 00:03:54,800
+Phía máy chủ còn gom số lượng theo sản phẩm kể cả giỏ trùng dòng, một dòng thiếu hàng thì toàn bộ thanh toán bị chặn và không dòng nào bị trừ kho.
+
+19
+00:03:57,000 --> 00:04:06,223
+Mục thú cưng và chủ nuôi lưu hồ sơ từng bé: loài, giống, giới tính, ngày sinh, cân nặng và ghi chú chăm sóc như da nhạy cảm hay sợ tiếng máy sấy.
+
+20
+00:04:06,223 --> 00:04:09,849
+Mỗi bé gắn với một chủ nuôi kèm số điện thoại và địa chỉ.
+
+21
+00:04:09,849 --> 00:04:19,008
+Hệ thống kiểm tra số điện thoại mười số, ngày sinh không ở tương lai và cân nặng hợp lệ, đồng thời chặn xóa hồ sơ đang được lịch hẹn tham chiếu.
+
+22
+00:04:38,000 --> 00:04:40,410
+Lịch grooming là trái tim của PawCare.
+
+23
+00:04:40,410 --> 00:04:47,578
+Năm gói dịch vụ từ vệ sinh nhanh ba mươi phút đến spa thư giãn hai giờ, giờ kết thúc tự tính theo thời lượng gói.
+
+24
+00:04:47,578 --> 00:04:53,667
+Đặt lịch cho bé Milo với nhân viên Nguyễn Thảo Linh vào khung giờ còn trống, lịch được lưu ngay.
+
+25
+00:04:53,667 --> 00:04:59,566
+Thử đặt tiếp một lịch giao giờ cho cùng nhân viên, hệ thống chặn và nêu rõ lịch đang giữ chỗ.
+
+26
+00:04:59,566 --> 00:05:03,752
+Lịch kề biên vẫn đặt được, hủy lịch thì khung giờ được giải phóng.
+
+27
+00:05:42,000 --> 00:05:46,416
+Mục gói dịch vụ trình bày giá và thời lượng từng gói để tư vấn khách nhanh.
+
+28
+00:05:46,416 --> 00:05:53,659
+Mục nhắc tiêm phòng và tẩy giun liệt kê các bé quá hạn, đến hạn trong bảy ngày và sắp tới, kèm tên, số điện thoại chủ nuôi.
+
+29
+00:05:53,659 --> 00:06:01,608
+Nhân viên liên hệ nhắc lịch, sau khi bé được tiêm hoặc uống thuốc tẩy giun thì đánh dấu đã thực hiện để hệ thống ghi ngày và thôi nhắc.
+
+30
+00:06:32,000 --> 00:06:41,022
+Báo cáo doanh thu dành cho quản trị viên: tổng doanh thu, số hóa đơn, doanh thu theo ngày, theo phương thức thanh toán và sản phẩm bán chạy nhất.
+
+31
+00:06:41,022 --> 00:06:45,253
+Xuất file CSV mở đúng tiếng Việt trong Excel để đối chiếu cuối ngày.
+
+32
+00:06:45,253 --> 00:06:50,168
+Nhân viên thường không xem được báo cáo, gọi trực tiếp cũng bị chặn phân quyền.
+
+33
+00:07:12,000 --> 00:07:15,690
+PawCare đã sẵn sàng vận hành tại shop thú cưng của bạn.
+
+34
+00:07:15,690 --> 00:07:20,520
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
