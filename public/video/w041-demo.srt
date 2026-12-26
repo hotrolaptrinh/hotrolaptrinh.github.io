@@ -1,0 +1,115 @@
+1
+00:00:04,000 --> 00:00:09,382
+Chào mừng bạn đến với website thương mại điện tử bán mỹ phẩm chính hãng Sen Hồng Beauty.
+
+2
+00:00:09,382 --> 00:00:18,127
+Cửa hàng có mười tám sản phẩm của mười hai thương hiệu thuộc năm danh mục, mỗi biến thể hiển thị rõ dung tích, màu sắc, tồn kho và hạn sử dụng.
+
+3
+00:00:18,127 --> 00:00:24,976
+Khách lọc danh mục chống nắng, hệ thống còn đúng ba sản phẩm kem chống nắng của La Roche-Posay, Anessa và Avène.
+
+4
+00:00:38,000 --> 00:00:41,807
+Ô tìm kiếm giúp khách tìm nhanh son môi trong toàn bộ cửa hàng.
+
+5
+00:00:41,807 --> 00:00:56,552
+Mở chi tiết kem chống nắng La Roche-Posay Anthelios, khách thấy hai biến thể mười lăm mi li và năm mươi mi li, giá bán, số lượng còn và hạn sử dụng của từng biến thể, cùng loại da phù hợp, thành phần nổi bật, xuất xứ và đánh giá của khách hàng.
+
+6
+00:01:10,000 --> 00:01:20,545
+Với kem chống nắng Anessa, biến thể hai mươi mi li đã quá hạn sử dụng nên hệ thống gắn nhãn lô đã quá hạn, ngừng bán và khóa lựa chọn, dù kho vẫn còn ba sản phẩm.
+
+7
+00:01:20,545 --> 00:01:23,930
+Biến thể sáu mươi mi li còn hạn vẫn bán bình thường.
+
+8
+00:01:23,930 --> 00:01:27,640
+Đây là cách cửa hàng tránh bán mỹ phẩm hết hạn cho khách.
+
+9
+00:01:32,000 --> 00:01:36,452
+Màn đăng nhập chia hai phần với ảnh son môi thật, biểu mẫu để trống.
+
+10
+00:01:36,452 --> 00:01:39,398
+Khách hàng Hồ Thanh An đăng nhập để đặt hàng.
+
+11
+00:01:39,398 --> 00:01:45,224
+Tài khoản khách chỉ mua sắm và theo dõi đơn, khu quản trị được bảo vệ riêng theo vai trò.
+
+12
+00:01:56,000 --> 00:02:00,907
+Khách chọn biến thể mười lăm mi li chỉ còn bốn sản phẩm nhưng thử đặt hai mươi.
+
+13
+00:02:00,907 --> 00:02:05,441
+Giỏ hàng chặn ngay ở tồn kho tối đa bốn, không cho đặt vượt tồn bán được.
+
+14
+00:02:05,441 --> 00:02:08,360
+Mã sinh nhật đã hết hạn áp dụng nên bị từ chối.
+
+15
+00:02:08,360 --> 00:02:16,496
+Mã Sen Hồng mười còn hiệu lực giảm mười phần trăm, tức năm mươi mốt nghìn sáu trăm đồng trên tạm tính năm trăm mười sáu nghìn đồng.
+
+16
+00:02:38,000 --> 00:02:41,830
+Khách điền số điện thoại và địa chỉ giao hàng rồi đặt hàng.
+
+17
+00:02:41,830 --> 00:02:46,958
+Đơn sau giảm bốn trăm sáu mươi bốn nghìn bốn trăm đồng được miễn phí giao hàng.
+
+18
+00:02:46,958 --> 00:02:51,956
+Trang theo dõi đơn hiển thị mã đơn, trạng thái chờ xác nhận và chi tiết tiền.
+
+19
+00:02:51,956 --> 00:02:56,240
+Đơn chờ chưa trừ kho, khách tra cứu bằng mã đơn kèm số điện thoại.
+
+20
+00:03:08,000 --> 00:03:13,353
+Quản trị viên đăng nhập vào khu quản trị, xem doanh thu đã xác nhận và các đơn gần đây.
+
+21
+00:03:13,353 --> 00:03:20,553
+Tại tab đơn hàng, quản trị xác nhận đơn vừa đặt; lúc này hệ thống mới kiểm tra tồn bán được và trừ kho từng biến thể.
+
+22
+00:03:20,553 --> 00:03:25,352
+Chuyển trạng thái ngược quy trình sẽ bị chặn, hủy đơn đã xác nhận sẽ hoàn kho.
+
+23
+00:03:44,000 --> 00:03:51,738
+Tab tồn kho và hạn dùng liệt kê từng biến thể với giá, tồn và hạn sử dụng; biến thể quá hạn gắn nhãn ngừng bán để xử lý.
+
+24
+00:03:51,738 --> 00:03:58,509
+Quản trị tạo mã khuyến mãi mới Sen Hồng mười lăm, giảm mười lăm phần trăm cho đơn từ tám trăm nghìn đồng.
+
+25
+00:03:58,509 --> 00:04:01,088
+Hệ thống chặn tạo mã trùng với mã đã có.
+
+26
+00:04:22,000 --> 00:04:29,875
+Báo cáo doanh thu tổng hợp theo danh mục, sản phẩm bán chạy và đơn theo trạng thái, giúp cửa hàng quyết định nhập hàng và chạy khuyến mãi.
+
+27
+00:04:29,875 --> 00:04:35,752
+Toàn bộ quy trình từ lọc sản phẩm, đặt hàng đến xác nhận trừ kho vận hành thống nhất trên cùng dữ liệu.
+
+28
+00:04:44,000 --> 00:04:49,128
+Web thương mại điện tử bán mỹ phẩm chính hãng Sen Hồng Beauty đã sẵn sàng vận hành.
+
+29
+00:04:49,128 --> 00:04:53,576
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

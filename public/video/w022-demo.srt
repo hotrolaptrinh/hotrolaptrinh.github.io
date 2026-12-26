@@ -1,0 +1,95 @@
+1
+00:00:04,000 --> 00:00:08,135
+Chào mừng bạn đến với phần mềm quản lý dịch vụ sửa chữa điện lạnh.
+
+2
+00:00:08,135 --> 00:00:19,097
+Hệ thống điều phối phiếu sửa điều hòa, tủ lạnh, máy giặt và tủ đông tại nhà khách, từ tiếp nhận, lịch hẹn, phân công kỹ thuật viên, báo giá linh kiện đến bàn giao và bảo hành.
+
+3
+00:00:19,097 --> 00:00:24,923
+Màn đăng nhập chia hai phần với ảnh kỹ thuật viên đo áp suất gas dàn nóng, biểu mẫu để trống.
+
+4
+00:00:24,923 --> 00:00:27,304
+Điều phối viên đăng nhập vào hệ thống.
+
+5
+00:00:40,000 --> 00:00:50,308
+Trang tổng quan cho thấy mười hai phiếu sửa chữa, mười phiếu đang mở, giá trị chờ báo giá ba triệu một trăm sáu mươi nghìn đồng và doanh thu đã bàn giao một triệu một trăm bảy mươi nghìn đồng.
+
+6
+00:00:50,308 --> 00:00:57,664
+Lịch hẹn hôm nay xếp theo giờ đến nhà khách, còn phiếu chờ báo giá và chờ linh kiện được gom ngay bên phải để điều phối viên xử lý trước.
+
+7
+00:01:22,000 --> 00:01:29,239
+Danh sách phiếu sửa chữa hiển thị trạng thái, khách hàng, lịch hẹn, kỹ thuật viên phụ trách và tổng báo giá của từng phiếu.
+
+8
+00:01:29,239 --> 00:01:34,123
+Ô tìm kiếm hiểu cả tiếng Việt không dấu, gõ dieu hoa vẫn tìm ra các phiếu điều hòa.
+
+9
+00:01:34,123 --> 00:01:41,656
+Lọc theo trạng thái chờ báo giá giúp thu hẹp danh sách, rồi chọn phiếu tủ lạnh Samsung của khách Trần Minh Tuấn để xem chi tiết.
+
+10
+00:02:24,000 --> 00:02:30,403
+Chi tiết phiếu gồm lỗi khách báo, chẩn đoán của kỹ thuật viên, lịch hẹn và bảng báo giá minh bạch ba thành phần.
+
+11
+00:02:30,403 --> 00:02:43,267
+Phiếu tủ lạnh này có công sửa năm trăm nghìn đồng, phí đi lại năm mươi nghìn đồng và block tủ lạnh một triệu tám trăm nghìn đồng và một ký gas lạnh R32 một trăm tám mươi nghìn đồng, tổng hai triệu năm trăm ba mươi nghìn đồng.
+
+12
+00:02:43,267 --> 00:02:49,728
+Khi thêm linh kiện vào báo giá, hệ thống kiểm tra tồn kho rồi tự trừ tồn, không đủ tồn sẽ bị chặn kèm số còn lại.
+
+13
+00:03:29,000 --> 00:03:35,936
+Phân công kỹ thuật viên theo chuyên môn thiết bị và chặn quá tải: mỗi người tối đa bốn phiếu đang kiểm tra hoặc đang sửa.
+
+14
+00:03:35,936 --> 00:03:44,879
+Phiếu điều hòa Panasonic của khách Phạm Quốc Bảo được gán cho kỹ thuật viên Trần Văn Tuấn, rồi chuyển sang đang kiểm tra theo đúng workflow mười trạng thái.
+
+15
+00:03:44,879 --> 00:03:49,064
+Hệ thống chỉ hiện các bước chuyển hợp lệ, nhảy cóc trạng thái sẽ bị chặn.
+
+16
+00:04:29,000 --> 00:04:37,711
+Tiếp nhận yêu cầu sửa chữa mới chỉ cần nhập khách hàng, số điện thoại, địa chỉ, loại thiết bị, hãng model, mô tả lỗi, lịch hẹn và kỹ thuật viên.
+
+17
+00:04:37,711 --> 00:04:48,056
+Khách Trần Chí Cường báo điều hòa Mitsubishi không mát, phiếu mới được tạo với mã riêng và đưa ngay vào danh sách để điều phối viên theo dõi, phân công và hẹn giờ đến nhà.
+
+18
+00:05:24,000 --> 00:05:30,720
+Màn lịch hẹn xếp toàn bộ hẹn đến nhà khách theo thời gian, kèm địa chỉ, số điện thoại và kỹ thuật viên phụ trách.
+
+19
+00:05:30,720 --> 00:05:41,544
+Màn linh kiện cho thấy tồn kho tám loại linh kiện như bo mạch điều hòa, block tủ lạnh và gas lạnh R32, đồng thời hiển thị tải phiếu của từng kỹ thuật viên để tránh phân công quá tải.
+
+20
+00:06:04,000 --> 00:06:10,818
+Màn bảo hành và báo cáo tổng hợp doanh thu đã bàn giao, giá trị chờ báo giá và số phiếu theo từng trạng thái.
+
+21
+00:06:10,818 --> 00:06:18,200
+Phiếu máy giặt đã bàn giao còn hạn bảo hành được tiếp nhận bảo hành ngay, hệ thống tự miễn phí công sửa và phí đi lại.
+
+22
+00:06:18,200 --> 00:06:21,640
+Nếu đã hết hạn, hệ thống báo lập báo giá mới cho khách.
+
+23
+00:06:42,000 --> 00:06:46,362
+Quản lý dịch vụ sửa chữa điện lạnh đã sẵn sàng vận hành tại cơ sở.
+
+24
+00:06:46,362 --> 00:06:51,120
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

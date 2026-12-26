@@ -1,0 +1,107 @@
+1
+00:00:04,000 --> 00:00:09,134
+Chào mừng bạn đến với hệ thống quản lý cửa hàng kính mắt và đo khúc xạ Kính Mắt An Nhiên.
+
+2
+00:00:09,134 --> 00:00:13,749
+Màn đăng nhập chia hai phần với ảnh không gian cửa hàng thật, biểu mẫu để trống.
+
+3
+00:00:13,749 --> 00:00:22,864
+Chủ cửa hàng đăng nhập để bắt đầu ngày làm việc; kỹ thuật viên đo khúc xạ và nhân viên bán hàng có quyền riêng, thao tác ngoài quyền bị chặn ngay tại máy chủ.
+
+4
+00:00:34,000 --> 00:00:40,213
+Tổng quan hiện lịch đo hôm nay, đơn kính sắp đến hẹn giao, khách đến hạn đo lại và biến thể gọng sắp hết.
+
+5
+00:00:40,213 --> 00:00:46,840
+Doanh thu tháng, đơn đang gia công và tồn gọng tròng nằm ngay trên một màn hình để cửa hàng phối hợp nhịp nhàng.
+
+6
+00:00:58,000 --> 00:01:04,569
+Kho gọng kính quản lý chín mẫu gọng theo dáng, chất liệu, màu và kích thước, kèm ảnh thật từng mẫu.
+
+7
+00:01:04,569 --> 00:01:07,622
+Lọc dáng mắt mèo cho khách thích gọng nổi bật.
+
+8
+00:01:07,622 --> 00:01:16,912
+Tròng kính theo loại và chiết suất: đơn tròng, chống ánh sáng xanh, siêu mỏng, đổi màu và đa tròng, tồn kho theo từng cặp độ cầu và độ loạn.
+
+9
+00:01:40,000 --> 00:01:43,945
+Hồ sơ khách hàng lưu lịch sử toa đo khúc xạ của từng người.
+
+10
+00:01:43,945 --> 00:01:49,427
+Tìm khách theo số điện thoại, mở hồ sơ của anh Trần Chí Cường để xem toa gần nhất.
+
+11
+00:01:49,427 --> 00:01:55,912
+Khi đo lại, kỹ thuật viên nhập độ cầu, độ loạn, trục, độ cộng và khoảng cách đồng tử cho hai mắt.
+
+12
+00:02:24,000 --> 00:02:31,707
+Mắt trái có độ loạn nhưng chưa nhập trục, hệ thống chặn ngay và báo trục phải từ một đến một trăm tám mươi độ, tránh cắt sai tròng.
+
+13
+00:02:31,707 --> 00:02:40,296
+Bổ sung trục một trăm bảy mươi lăm độ rồi lưu: toa mới vào lịch sử, hẹn đo lại sau sáu tháng được nhắc tự động, quá hẹn hiện cảnh báo ở tổng quan.
+
+14
+00:03:00,000 --> 00:03:03,933
+Lịch đo khúc xạ xếp mỗi lượt ba mươi phút theo từng kỹ thuật viên.
+
+15
+00:03:03,933 --> 00:03:06,912
+Đặt lịch đo lại cho khách vào khung giờ còn trống.
+
+16
+00:03:06,912 --> 00:03:15,552
+Khi đặt thêm một khách khác trùng khung giờ cùng kỹ thuật viên, hệ thống chặn và báo trùng, không xếp hai khách một lúc; giờ đã qua cũng bị chặn.
+
+17
+00:03:40,000 --> 00:03:45,040
+Đơn cắt kính gắn toa hai mắt của đúng khách với biến thể gọng và tròng đã chọn.
+
+18
+00:03:45,040 --> 00:03:47,912
+Tìm đơn theo mã để kiểm tra tiến độ gia công.
+
+19
+00:03:47,912 --> 00:03:55,504
+Khi lên đơn mới, thử đặt cọc thấp hơn mức tối thiểu, hệ thống chặn vì cọc phải đạt ít nhất ba mươi phần trăm tổng tiền.
+
+20
+00:04:26,000 --> 00:04:32,686
+Đặt cọc đủ mức, đơn được lên và tồn kho trừ đúng biến thể gọng cùng tròng theo cặp độ trong một giao dịch.
+
+21
+00:04:32,686 --> 00:04:40,066
+Đơn đi tuần tự qua cắt tròng, lắp kính, kiểm tra chất lượng, sẵn sàng rồi giao khách; hủy ở hai bước đầu sẽ hoàn tồn.
+
+22
+00:04:40,066 --> 00:04:42,968
+Thu tiền từng phần không vượt số còn phải thu.
+
+23
+00:05:12,000 --> 00:05:19,086
+Bảo hành chỉ nhận kính đã giao và còn hạn riêng của gọng hoặc tròng, tính từ ngày giao cộng số tháng bảo hành từng phần.
+
+24
+00:05:19,086 --> 00:05:25,464
+Báo cáo tổng hợp doanh thu sáu tháng, đơn theo trạng thái, mẫu gọng được chọn nhiều và khách đến hạn đo lại.
+
+25
+00:05:44,000 --> 00:05:52,088
+Toàn bộ quy trình từ lịch đo, toa hai mắt, đơn cắt theo toa, thu cọc đến bảo hành vận hành thống nhất trên cùng dữ liệu của cửa hàng.
+
+26
+00:06:02,000 --> 00:06:06,947
+Quản lý cửa hàng kính mắt và đo khúc xạ Kính Mắt An Nhiên đã sẵn sàng vận hành.
+
+27
+00:06:06,947 --> 00:06:11,456
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

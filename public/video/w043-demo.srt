@@ -1,0 +1,99 @@
+1
+00:00:04,000 --> 00:00:08,243
+Chào mừng bạn đến với phần mềm quản lý nhà trọ và chung cư mini An Cư.
+
+2
+00:00:08,243 --> 00:00:14,183
+Màn đăng nhập chia hai phần với ảnh tòa nhà thật, biểu mẫu để trống, không hiển thị sẵn tài khoản.
+
+3
+00:00:14,183 --> 00:00:28,912
+Chủ nhà đăng nhập vào tổng quan vận hành: chín trên mười bốn phòng đang có khách thuê, ba phòng còn trống, tiền đã thu trong tháng, hai hóa đơn quá hạn, hợp đồng sắp hết hạn và sự cố đang chờ xử lý, cùng biểu đồ tiền đã thu sáu tháng gần nhất.
+
+4
+00:00:38,000 --> 00:00:45,712
+Hệ thống vận hành ba tòa nhà tại Thành phố Hồ Chí Minh với ảnh mặt tiền thật, số phòng đang thuê và còn trống của từng tòa.
+
+5
+00:00:45,712 --> 00:00:57,248
+Tại danh sách phòng, nhân viên lọc trạng thái còn trống và thấy ngay ba phòng P202, B1 và C202 kèm ảnh phòng, diện tích, nội thất, giá thuê và tiền cọc để giới thiệu cho khách đến xem.
+
+6
+00:01:12,000 --> 00:01:17,538
+Hồ sơ khách thuê lưu họ tên, số điện thoại, email, nghề nghiệp, quê quán và phòng hiện tại.
+
+7
+00:01:17,538 --> 00:01:28,248
+Khi lập hợp đồng cho phòng P101 đang có khách thuê, hệ thống chặn ngay vì hai hợp đồng chồng thời gian trên cùng một phòng, tránh cho thuê trùng và tranh chấp với khách đang ở.
+
+8
+00:01:46,000 --> 00:01:53,932
+Với phòng P202 còn trống, nhân viên lập hợp đồng mới giá thuê hai triệu chín trăm nghìn đồng một tháng, tiền cọc bằng một tháng tiền thuê.
+
+9
+00:01:53,932 --> 00:01:57,899
+Hợp đồng lưu thành công và trạng thái phòng tự chuyển sang đang thuê.
+
+10
+00:01:57,899 --> 00:02:04,624
+Danh sách hợp đồng sắp hết hạn trong ba mươi ngày giúp chủ nhà chủ động hỏi khách gia hạn hoặc chuẩn bị cho thuê lại.
+
+11
+00:02:20,000 --> 00:02:31,925
+Cuối tháng, nhân viên ghi chỉ số điện nước của phòng P202: điện từ năm trăm đến sáu trăm ba mươi hai, tức một trăm ba mươi hai ki lô oát giờ; nước từ sáu mươi đến sáu mươi tám, tức tám mét khối.
+
+12
+00:02:31,925 --> 00:02:39,978
+Hệ thống tính ngay tiền điện lũy tiến hai trăm bảy mươi bảy nghìn tám trăm sáu mươi đồng và tiền nước một trăm hai mươi nghìn đồng.
+
+13
+00:02:39,978 --> 00:02:42,560
+Ghi chỉ số cuối nhỏ hơn đầu kỳ sẽ bị chặn.
+
+14
+00:03:10,000 --> 00:03:14,513
+Từ hợp đồng và chỉ số đã ghi, nhân viên lập hóa đơn tháng cho phòng P202.
+
+15
+00:03:14,513 --> 00:03:24,281
+Tổng hóa đơn ba triệu năm trăm bốn mươi bảy nghìn tám trăm sáu mươi đồng gồm tiền phòng hai triệu chín trăm nghìn, điện lũy tiến, nước, phí dịch vụ và gửi xe.
+
+16
+00:03:24,281 --> 00:03:29,968
+Lập lại hóa đơn cùng hợp đồng trong cùng tháng sẽ bị chặn để tránh thu trùng tiền của khách.
+
+17
+00:03:46,000 --> 00:03:52,100
+Chi tiết hóa đơn hiển thị bảng kê từng khoản, hạn thanh toán, tiền cọc đang giữ và lịch sử thanh toán.
+
+18
+00:03:52,100 --> 00:03:54,612
+Thu số tiền vượt quá số còn nợ sẽ bị chặn.
+
+19
+00:03:54,612 --> 00:04:04,720
+Khách chuyển trước hai triệu đồng, hệ thống ghi nhận thu một phần và còn nợ một triệu năm trăm bốn mươi bảy nghìn tám trăm sáu mươi đồng, đối chiếu rõ ràng từng lần thu.
+
+20
+00:04:14,000 --> 00:04:19,980
+Khách thuê và nhân viên báo sự cố theo mức độ ưu tiên, như điều hòa chảy nước cần xử lý sớm.
+
+21
+00:04:19,980 --> 00:04:27,129
+Sự cố đi theo quy trình mới báo, đang xử lý, đã xong kèm chi phí sửa chữa, và sự cố đã xong không mở lại được.
+
+22
+00:04:27,129 --> 00:04:35,384
+Bảng giá điện lũy tiến sáu bậc, nước, dịch vụ và gửi xe minh bạch, kèm ví dụ tính tiền điện một trăm ba mươi hai ki lô oát giờ.
+
+23
+00:05:06,000 --> 00:05:18,024
+Báo cáo dành cho chủ nhà tổng hợp doanh thu đã thu theo tháng, theo từng tòa, tỷ lệ lấp đầy, tiền cọc đang giữ, công nợ quá hạn và phòng trống cần cho thuê, giúp quyết định giá thuê và chăm sóc khách thuê kịp thời.
+
+24
+00:05:18,000 --> 00:05:22,047
+Quản lý nhà trọ và chung cư mini An Cư đã sẵn sàng vận hành.
+
+25
+00:05:22,047 --> 00:05:26,904
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

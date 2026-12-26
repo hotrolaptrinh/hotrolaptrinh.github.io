@@ -1,0 +1,103 @@
+1
+00:00:04,000 --> 00:00:09,268
+Chào mừng bạn đến với hệ thống quản lý đại lý gas và giao bình tận nhà Gas An Tâm.
+
+2
+00:00:09,268 --> 00:00:19,419
+Trang đặt giao công khai có tám loại bình mười hai ký, bốn mươi lăm ký, sáu ký và lon mini, kèm ảnh bình gas thật, giá bán, cọc vỏ và số bình đầy còn tại kho.
+
+3
+00:00:19,419 --> 00:00:24,880
+Khách lọc quy cách bốn mươi lăm ký, hệ thống còn đúng hai loại bình dành cho quán ăn.
+
+4
+00:00:38,000 --> 00:00:41,559
+Ô tìm kiếm giúp khách tìm nhanh bình vỏ cam trong bảng giá.
+
+5
+00:00:41,559 --> 00:00:47,289
+Mỗi loại bình hiển thị rõ giá hôm nay, cọc vỏ khi khách chưa có vỏ đổi và chu kỳ nhắc đổi bình.
+
+6
+00:00:47,289 --> 00:00:56,096
+Khách chọn loại bình, kho giao gần nhất, ngày và khung giờ ngay trong biểu mẫu đặt giao tận nhà, khách quen được áp chiết khấu theo số điện thoại.
+
+7
+00:01:10,000 --> 00:01:18,386
+Khi khách đặt hai mươi bình bốn mươi lăm ký tại kho Thủ Đức chỉ còn bốn bình đầy, hệ thống chặn ngay và báo kho không còn đủ bình đầy cho số lượng này.
+
+8
+00:01:18,386 --> 00:01:25,384
+Đơn trùng cùng khách, cùng loại bình, cùng ngày và khung giờ đang chờ giao cũng bị chặn, tránh giao trùng và hứa vượt tồn kho.
+
+9
+00:01:32,000 --> 00:01:36,285
+Màn đăng nhập chia hai phần với ảnh kho bình thật, biểu mẫu để trống.
+
+10
+00:01:36,285 --> 00:01:39,017
+Chủ đại lý đăng nhập vào hệ thống điều hành.
+
+11
+00:01:39,017 --> 00:01:46,904
+Nhân viên giao chỉ thấy đơn thuộc tuyến của mình, thu ngân thu tiền công nợ, mọi thao tác ngoài quyền bị chặn ngay tại máy chủ.
+
+12
+00:01:56,000 --> 00:02:02,599
+Tổng quan cảnh báo tồn bình đầy thấp tại kho Bình Chánh và Thủ Đức, vỏ nợ quá hạn trả và nhắc đổi bình sắp tới.
+
+13
+00:02:02,599 --> 00:02:09,258
+Tại đơn giao bình, chủ đại lý phân tuyến cho đơn đang chờ, bắt đầu giao rồi xác nhận giao kèm số vỏ rỗng thu về.
+
+14
+00:02:09,258 --> 00:02:16,808
+Khách thiếu vỏ sẽ được ghi nợ vỏ kèm hạn trả mười bốn ngày, tồn bình đầy và vỏ rỗng tại kho cập nhật ngay trong cùng giao dịch.
+
+15
+00:02:38,000 --> 00:02:42,314
+Kho bình đầy và vỏ rỗng theo dõi tồn từng loại bình tại từng kho.
+
+16
+00:02:42,314 --> 00:02:48,420
+Khi nhà máy cấp hàng, đại lý nhập bình đầy và xuất vỏ rỗng đi nạp, xuất vượt tồn vỏ bị chặn.
+
+17
+00:02:48,420 --> 00:02:55,256
+Màn loại bình và giá quản lý giá bán, cọc vỏ, chu kỳ nhắc đổi và lịch sử điều chỉnh giá từng loại bình.
+
+18
+00:03:08,000 --> 00:03:15,424
+Màn thu tiền và công nợ liệt kê đơn còn phải thu, thu một phần hoặc thu đủ theo từng đơn và chặn thu vượt công nợ còn lại.
+
+19
+00:03:15,424 --> 00:03:18,771
+Đơn nợ vỏ quá hạn trả được liệt kê riêng để nhắc khách.
+
+20
+00:03:18,771 --> 00:03:23,456
+Nhắc đổi bình theo chu kỳ giúp hộ gia đình và quán ăn không bị gián đoạn bếp.
+
+21
+00:03:44,000 --> 00:03:49,682
+Hồ sơ khách hàng ghi chiết khấu khách quen và chu kỳ dùng gas riêng của từng hộ, từng quán.
+
+22
+00:03:49,682 --> 00:03:52,804
+Thêm khách mới hệ thống chống trùng số điện thoại.
+
+23
+00:03:52,804 --> 00:03:59,360
+Báo cáo doanh thu tổng hợp theo ngày giao, loại bình, nhân viên giao và hình thức thu tiền trong kỳ chọn.
+
+24
+00:04:22,000 --> 00:04:31,336
+Toàn bộ quy trình từ đặt giao công khai, phân tuyến, giao bình đối chiếu vỏ, thu tiền công nợ đến nhắc đổi bình vận hành thống nhất trên cùng dữ liệu của đại lý.
+
+25
+00:04:44,000 --> 00:04:48,740
+Quản lý đại lý gas và giao bình tận nhà Gas An Tâm đã sẵn sàng vận hành.
+
+26
+00:04:48,740 --> 00:04:53,480
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

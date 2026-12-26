@@ -1,16 +1,16 @@
 ---
 title: "Source code web bán túi xách Java Spring Boot, bộ sưu tập, lookbook phối đồ, biến thể tồn kho, mã giảm giá và đổi trả"
-date: 2026-12-23
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w037/01-trang-chu.webp"
 video:
-  src: "/video/W037-demo-ban-tui-xach.mp4"
+  src: "/video/w037-demo.mp4"
   poster: "/video/W037-poster.webp"
-  duration: "6:37"
-  durationSeconds: 397
-  caption: "Tìm và lọc mẫu túi, xem lookbook phối đồ, chọn biến thể màu và kích thước, áp mã giảm giá, đặt hàng, theo dõi đơn, gửi yêu cầu đổi trả và quản trị xác nhận trừ tồn, duyệt đổi trả nhập lại kho."
+  duration: "6:58"
+  durationSeconds: 418
+  caption: "Video giới thiệu: trang chủ bộ sưu tập, tìm không dấu và lọc mẫu túi, lookbook phối đồ, chi tiết biến thể màu kích thước, giỏ hàng áp mã giảm giá, đặt hàng, theo dõi đơn, đổi trả và quản trị xác nhận trừ tồn, duyệt đổi trả, báo cáo bán chạy."
+thumbnail: "/img/w037/01-trang-chu.webp"
 images:
   - "/img/w037/01-trang-chu.webp"
   - "/img/w037/04-chi-tiet-bien-the.webp"
@@ -62,45 +62,59 @@ gallery:
     caption: "Sơ đồ ERD 9 bảng của hệ thống web bán túi xách"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ['java', 'spring-boot', 'mysql']
+tags: ["java", "spring-boot"]
 published: true
-desc: "Source code đồ án web thương mại điện tử bán túi xách Java Spring Boot: bộ sưu tập theo mùa, lookbook phối đồ, tìm lọc so sánh mẫu, biến thể màu và kích thước kèm tồn kho, giỏ hàng chặn đặt vượt tồn, mã giảm giá, đặt hàng và theo dõi đơn, đổi trả duyệt nhập lại kho, quản trị và báo cáo mẫu bán chạy, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án web thương mại điện tử bán túi xách Java 17 Spring Boot 3.3: 4 bộ sưu tập theo mùa, 12 mẫu túi ảnh thật, 30 biến thể màu kích thước kèm tồn kho, lookbook phối đồ, tìm lọc so sánh, giỏ hàng chặn vượt tồn, mã giảm giá theo điều kiện, đặt hàng theo dõi đơn, đổi trả duyệt nhập lại kho, quản trị và báo cáo bán chạy, kèm báo cáo Word 29 trang, slide 16 trang, 10 sơ đồ và video giới thiệu 6:58."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
-keywords: ["web bán túi xách spring boot", "lookbook phối đồ", "biến thể tồn kho", "mã giảm giá", "đổi trả nhập lại kho", "báo cáo bán chạy"]
+testStatus: "Đã kiểm chứng"
+keywords: ["web bán túi xách", "website thương mại điện tử thời trang", "đồ án Spring Boot bán hàng", "lookbook phối đồ", "quản lý biến thể tồn kho", "mã giảm giá giỏ hàng"]
 features:
-  - "Ảnh sản phẩm thật cho từng mẫu túi, bộ sưu tập theo mùa, lookbook phối đồ kiểu tạp chí gắn mẫu túi chủ đạo"
-  - "Tìm kiếm, lọc theo bộ sưu tập, chất liệu, màu, kích thước và so sánh mẫu túi"
-  - "Biến thể màu và kích thước kèm tồn kho riêng, giỏ hàng chặn đặt vượt tồn"
-  - "Mã giảm giá phần trăm hoặc số tiền, điều kiện đơn tối thiểu và trần giảm"
-  - "Đặt hàng, theo dõi đơn theo mốc trạng thái, hủy đơn hoàn tồn"
-  - "Đổi trả có duyệt và nhập lại kho biến thể khi nhận hàng trả"
-  - "Quản trị sản phẩm, biến thể, tồn kho, đơn hàng, mã giảm giá, lookbook và báo cáo mẫu bán chạy"
+  - "Bốn bộ sưu tập theo mùa, 12 mẫu túi ảnh chụp thật lưu trong mã nguồn, lookbook phối đồ gắn mẫu chủ đạo"
+  - "Tìm tiếng Việt có dấu và không dấu, lọc bộ sưu tập, chất liệu, màu, kích thước, sắp xếp và so sánh 2 đến 3 mẫu"
+  - "30 biến thể màu và kích thước với SKU, tồn kho riêng; giỏ hàng và đặt hàng chặn số lượng vượt tồn từng biến thể"
+  - "Mã giảm giá phần trăm hoặc số tiền kèm đơn tối thiểu, trần giảm, hạn và lượt dùng; miễn phí giao đơn từ 1.000.000đ"
+  - "Đặt hàng thanh toán khi nhận, theo dõi đơn bốn mốc, đổi màu hoặc trả hàng cho đơn đã giao"
+  - "Quản trị xác nhận đơn trừ tồn, hủy đơn hoàn tồn, duyệt đổi trả chọn nhập lại kho, chặn thao tác sai vai và sai trạng thái"
+  - "Quản trị sản phẩm, biến thể, tồn kho, mã giảm giá, lookbook và báo cáo mẫu bán chạy, doanh thu theo bộ sưu tập"
 documents:
   - label: "Mã nguồn Java Spring Boot"
     format: "Java 17, Spring Boot 3.3"
-    detail: "Chạy một bước với H2, dữ liệu cửa hàng và ảnh sản phẩm thật kèm sẵn trong gói"
+    detail: "Chạy một bước với H2, dữ liệu cửa hàng và ảnh sản phẩm thật kèm sẵn trong gói, kèm file jar."
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 29
     diagrams: 10
-    detail: "Chức năng, kiến trúc, cơ sở dữ liệu 9 bảng, giao diện và kiểm thử"
+    detail: "Mục lục, danh mục hình bảng, chức năng, kiến trúc, cơ sở dữ liệu 9 bảng, giao diện và kiểm chứng."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
-    slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    slides: 16
+    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, triển khai module, Use Case, Activity, State, Sequence, Class, ERD và lưu đồ."
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "15 ảnh giao diện thật của chương trình"
+    detail: "16 ảnh giao diện thật gồm đăng nhập trên điện thoại."
+  - label: "Video giới thiệu"
+    format: "MP4"
+    detail: "6:58 quay thao tác thật kèm phụ đề rời."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database.sql"
-    detail: "9 bảng người dùng, bộ sưu tập, sản phẩm, biến thể, đơn hàng, mã giảm giá, lookbook và đổi trả cho MySQL"
+    detail: "9 bảng người dùng, bộ sưu tập, sản phẩm, biến thể, đơn hàng, mã giảm giá, lookbook và đổi trả cho MySQL."
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
-    detail: "Chạy một bước hoặc chuyển sang MySQL theo hướng dẫn kèm gói"
+    detail: "Chạy một bước hoặc chuyển sang MySQL theo hướng dẫn kèm gói."
+setup:
+  - title: "Cài JDK"
+    description: "Dùng JDK 17 trở lên và Maven."
+  - title: "Giải nén mã nguồn"
+    description: "Giải nén gói, mở thư mục mã nguồn web bán túi xách."
+  - title: "Chạy chương trình"
+    description: "Chạy bash run.sh hoặc mvn spring-boot:run rồi mở http://localhost:18037; hoặc chạy file jar kèm gói."
+require:
+  - "JDK 17 trở lên và Maven"
+  - "Trình duyệt web hiện đại"
 faq:
   - q: "Chương trình dùng công nghệ gì?"
     a: "Java 17 và Spring Boot 3.3, chạy ngay một bước với H2 và dữ liệu cửa hàng kèm sẵn; gói kèm database.sql 9 bảng để triển khai sang MySQL khi cần."
@@ -109,56 +123,27 @@ faq:
   - q: "Đổi trả xử lý ra sao?"
     a: "Khách gửi yêu cầu đổi màu hoặc kích thước từ đơn đã giao, quản trị duyệt và chọn nhập lại kho khi nhận hàng trả, tồn biến thể được cộng lại đúng mẫu."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Báo cáo Word, slide 14 trang và 10 sơ đồ dùng đúng chức năng và cơ sở dữ liệu 9 bảng của chương trình."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
-setup:
-  - title: "Cài JDK"
-    description: "Dùng JDK 17 trở lên và Maven."
-  - title: "Giải nén mã nguồn"
-    description: "Giải nén gói, mở thư mục mã nguồn web bán túi xách."
-  - title: "Chạy chương trình"
-    description: "Chạy mvn spring-boot:run rồi mở trình duyệt theo hướng dẫn kèm gói; hoặc đóng gói jar và chạy một bước."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn Java Spring Boot, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:37"]
-require: ["JDK 17 trở lên và Maven", "Trình duyệt web hiện đại"]
+    a: "Báo cáo Word 29 trang, slide 16 trang và 10 sơ đồ dùng đúng chức năng và cơ sở dữ liệu 9 bảng của chương trình."
+changelog:
+  - "Cập nhật báo cáo Word 29 trang, slide 16 trang, video giới thiệu 6:58 và đồng bộ trang bán."
 ---
 
-# Source code web bán túi xách Java Spring Boot, bộ sưu tập, lookbook phối đồ, biến thể tồn kho, mã giảm giá và đổi trả
+Web thương mại điện tử bán túi xách Maison Túi với bộ sưu tập theo mùa, lookbook phối đồ và biến thể tồn kho thật.
 
-Website thương mại điện tử bán túi xách Maison Túi viết bằng Java Spring Boot: bộ sưu tập theo mùa, lookbook phối đồ kiểu tạp chí, tìm lọc so sánh mẫu, biến thể màu và kích thước kèm tồn kho, giỏ hàng chặn đặt vượt tồn, mã giảm giá, đặt hàng và theo dõi đơn, đổi trả có duyệt và nhập lại kho, quản trị sản phẩm, đơn hàng, mã giảm và báo cáo mẫu bán chạy. Phù hợp làm đồ án, báo cáo tốt nghiệp và vận hành shop túi xách quy mô vừa.
+## Mô tả chi tiết
 
-![Trang chủ cửa hàng Maison Túi](/img/w037/01-trang-chu.webp)
+Maison Túi là website thương mại điện tử bán túi xách viết bằng Java 17 Spring Boot 3.3, cơ sở dữ liệu H2 chạy thật ngay khi mở, kèm schema MySQL trong database.sql đối chiếu một một. Cửa hàng có 4 bộ sưu tập theo mùa, 12 mẫu túi ảnh chụp thật, 30 biến thể màu và kích thước có tồn kho riêng, lookbook phối đồ kiểu tạp chí gắn mẫu chủ đạo, tìm kiếm có dấu và không dấu, lọc và so sánh mẫu, mã giảm giá theo điều kiện đơn, giỏ hàng chặn vượt tồn, đặt hàng thanh toán khi nhận, theo dõi đơn bốn mốc, đổi màu và trả hàng có duyệt nhập lại kho. Khu quản trị gồm tổng quan doanh thu, xử lý đơn trừ tồn khi xác nhận và hoàn tồn khi hủy, sản phẩm và tồn biến thể, mã giảm giá, lookbook, báo cáo mẫu bán chạy và doanh thu theo bộ sưu tập.
 
-*Trang chủ Maison Túi: bộ sưu tập Thu Đông, mã giảm giá và mẫu nổi bật.*
+## Công nghệ
 
-![Chi tiết mẫu và biến thể](/img/w037/04-chi-tiet-bien-the.webp)
+Java 17, Spring Boot 3.3, JdbcTemplate, H2 chạy một bước kèm database.sql 9 bảng, 8 khóa ngoại cho MySQL.
 
-*Chi tiết mẫu: chọn biến thể màu và kích thước, tồn kho hiển thị theo từng biến thể.*
+## Bạn nhận được gì
 
-## Chức năng nổi bật
+- Mã nguồn đầy đủ kèm file jar, database.sql, hướng dẫn cài đặt và ảnh sản phẩm thật có ghi nguồn giấy phép.
+- Báo cáo Word 29 trang: mục lục, danh mục hình bảng, chức năng, kiến trúc, cơ sở dữ liệu, giao diện và kiểm chứng.
+- Slide thuyết trình 16 trang dùng ảnh giao diện và sơ đồ.
+- 10 sơ đồ PNG kèm nguồn SVG.
+- 16 ảnh giao diện và video giới thiệu 6:58 kèm phụ đề rời.
 
-- Bộ sưu tập theo mùa và lookbook phối đồ gắn mẫu chủ đạo.
-- Tìm, lọc, so sánh mẫu túi theo chất liệu, màu và kích thước.
-- Biến thể tồn kho riêng, chặn đặt vượt tồn, xác nhận đơn trừ tồn, hủy hoàn tồn.
-- Mã giảm giá phần trăm hoặc số tiền với điều kiện và trần giảm.
-- Theo dõi đơn, đổi trả duyệt nhập lại kho, báo cáo mẫu bán chạy.
-
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
-
-## Cơ sở dữ liệu
-
-| Bảng | Nội dung |
-|---|---|
-| nguoi_dung | Khách hàng và quản trị viên |
-| bo_suu_tap | Bộ sưu tập theo mùa |
-| san_pham | Mẫu túi, giá, chất liệu, kiểu dáng, ảnh sản phẩm |
-| bien_the | Màu, kích thước, tồn kho, SKU |
-| don_hang | Đơn hàng và trạng thái |
-| chi_tiet_don | Dòng đơn theo biến thể |
-| ma_giam_gia | Mã giảm giá và hạn dùng |
-| lookbook | Trang phối đồ gắn mẫu chủ đạo |
-| yeu_cau_doi_tra | Yêu cầu đổi trả và trạng thái duyệt |
-
-![Sơ đồ ERD cơ sở dữ liệu web bán túi xách](/img/w037/preview-so-do-erd.webp)
-
-*Sơ đồ ERD: 9 bảng dữ liệu của hệ thống web bán túi xách.*
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

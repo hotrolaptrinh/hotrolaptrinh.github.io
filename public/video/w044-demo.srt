@@ -1,0 +1,115 @@
+1
+00:00:04,000 --> 00:00:08,867
+Chào mừng bạn đến với phần mềm quản lý tiệm sửa xe máy và phụ tùng Thành Phát.
+
+2
+00:00:08,867 --> 00:00:20,349
+Đây là hệ thống tiếp nhận xe chống trùng lịch thợ và bàn nâng, lập báo giá chờ khách duyệt, quản lý kho phụ tùng, bảo hành và nhắc bảo dưỡng, dành cho chủ tiệm, thợ sửa xe và thu ngân.
+
+3
+00:00:20,349 --> 00:00:24,842
+Màn đăng nhập chia hai phần với ảnh tiệm sửa xe thật, biểu mẫu để trống.
+
+4
+00:00:24,842 --> 00:00:27,712
+Chủ tiệm Trần Quốc Bảo đăng nhập vào hệ thống.
+
+5
+00:00:34,000 --> 00:00:41,797
+Trang tổng quan cho thấy số xe đang sửa và chờ phụ tùng, số báo giá chờ khách duyệt, doanh thu hôm nay và số xe sắp đến hạn bảo dưỡng.
+
+6
+00:00:41,797 --> 00:00:52,504
+Bên dưới là các phiếu sửa đang mở theo thợ và bàn nâng, phụ tùng sắp hết trong kho như bugi iridium chỉ còn hai cái, cùng những lịch nhắc bảo dưỡng gần nhất để tiệm chủ động gọi khách.
+
+7
+00:01:00,000 --> 00:01:06,638
+Mục phiếu sửa chữa liệt kê mọi phiếu theo mã, biển số, khách hàng, thợ phụ trách và trạng thái.
+
+8
+00:01:06,638 --> 00:01:09,224
+Ô tìm kiếm tra nhanh theo biển số xe.
+
+9
+00:01:09,224 --> 00:01:15,792
+Khi tiếp nhận xe mới, nhân viên chọn xe của khách, phân thợ, xếp bàn nâng và nhập giờ hẹn sửa.
+
+10
+00:01:15,792 --> 00:01:20,544
+Hệ thống kiểm tra ngay lịch của thợ và bàn nâng trước khi tạo phiếu.
+
+11
+00:01:34,000 --> 00:01:38,906
+Phiếu đang sửa của thợ Nguyễn Đức Thắng tại bàn nâng hai hẹn từ tám giờ trong ba tiếng.
+
+12
+00:01:38,906 --> 00:01:45,448
+Thử tiếp nhận thêm một xe cho cùng thợ vào đúng tám giờ, hệ thống chặn trùng lịch và báo rõ mã phiếu đang chiếm giờ.
+
+13
+00:01:45,448 --> 00:01:52,384
+Nhưng hẹn vào mười một giờ, đúng lúc phiếu trước kết thúc, thì lịch kề nhau vẫn nhận được và phiếu mới được tạo thành công.
+
+14
+00:02:10,000 --> 00:02:14,137
+Trong chi tiết phiếu, thợ lập báo giá gồm dịch vụ và phụ tùng.
+
+15
+00:02:14,137 --> 00:02:17,673
+Thêm dịch vụ vệ sinh kim phun và họng ga vào báo giá.
+
+16
+00:02:17,673 --> 00:02:25,880
+Với phụ tùng, xuất kho trừ tồn ngay: bugi iridium chỉ còn hai cái, thử xuất năm cái sẽ bị chặn vượt tồn kèm số tồn còn lại.
+
+17
+00:02:25,880 --> 00:02:32,752
+Xuất đúng một cái thì thành công, tồn kho còn một cái và hạng mục vào báo giá với hạn bảo hành rõ ràng.
+
+18
+00:02:50,000 --> 00:02:57,876
+Quy trình phiếu đi từng bước chặt chẽ: đang báo giá, chờ khách duyệt, khách duyệt rồi mới bắt đầu sửa, sửa xong chuyển hoàn thành.
+
+19
+00:02:57,876 --> 00:03:00,541
+Chuyển trạng thái sai quy trình đều bị chặn.
+
+20
+00:03:00,541 --> 00:03:08,720
+Khi phiếu hoàn thành mà khách chưa thanh toán, thử giao xe sẽ bị chặn kèm số tiền còn phải thu, tránh giao xe khi công nợ chưa rõ ràng.
+
+21
+00:03:26,000 --> 00:03:33,896
+Tại quầy thu tiền, thu ngân thu tiền cọc hai trăm nghìn đồng bằng chuyển khoản, rồi thu nốt hai trăm sáu mươi lăm nghìn đồng tiền mặt.
+
+22
+00:03:33,896 --> 00:03:36,135
+Thu vượt số còn phải thu cũng bị chặn.
+
+23
+00:03:36,135 --> 00:03:44,326
+Khi đã thu đủ, phiếu chuyển sang đã giao xe, hệ thống tự tính hạn bảo hành cho từng hạng mục và hẹn nhắc thay nhớt sau hai nghìn ki lô mét.
+
+24
+00:03:44,326 --> 00:03:49,688
+Khách quay lại phản ánh xe khó nổ, yêu cầu bảo hành còn hạn được tiếp nhận ngay trên phiếu.
+
+25
+00:04:18,000 --> 00:04:23,732
+Kho phụ tùng lọc nhanh những mặt hàng sắp hết dưới mức tối thiểu để chủ tiệm nhập hàng kịp thời.
+
+26
+00:04:23,732 --> 00:04:29,106
+Mục nhắc bảo dưỡng theo dõi cả mốc ki lô mét và mốc ngày, cảnh báo sắp đến hạn và quá hạn.
+
+27
+00:04:29,106 --> 00:04:37,584
+Báo cáo doanh thu tổng hợp theo ngày, theo hình thức thu, doanh thu theo thợ, phụ tùng bán chạy và công nợ còn phải thu của các phiếu đang mở.
+
+28
+00:05:04,000 --> 00:05:08,849
+Quản lý tiệm sửa xe máy và phụ tùng Thành Phát đã sẵn sàng vận hành tại tiệm.
+
+29
+00:05:08,849 --> 00:05:13,384
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

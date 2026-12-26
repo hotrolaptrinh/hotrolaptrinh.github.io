@@ -1,0 +1,123 @@
+1
+00:00:04,000 --> 00:00:08,464
+Chào mừng bạn đến với web thương mại điện tử bán túi xách Maison Túi.
+
+2
+00:00:08,464 --> 00:00:17,134
+Cửa hàng bán túi theo bộ sưu tập mùa, kèm lookbook phối đồ kiểu tạp chí, biến thể màu và kích thước có tồn kho thật cho từng biến thể.
+
+3
+00:00:17,134 --> 00:00:21,275
+Màn đăng nhập chia hai phần với ảnh túi thật, biểu mẫu để trống.
+
+4
+00:00:21,275 --> 00:00:26,968
+Từ trang chủ, khách xem bộ sưu tập nổi bật, mẫu bán chạy và các trang lookbook phối sẵn.
+
+5
+00:00:40,000 --> 00:00:46,648
+Trang sản phẩm lọc theo bộ sưu tập, chất liệu, màu sắc, kích thước và sắp xếp theo giá hoặc bán chạy.
+
+6
+00:00:46,648 --> 00:00:52,836
+Ô tìm kiếm hiểu cả tiếng Việt không dấu, gõ tui tote vẫn tìm ra Túi Tote Da Caramel Sông Hồng.
+
+7
+00:00:52,836 --> 00:01:00,472
+Mỗi thẻ sản phẩm hiển thị ảnh chụp thật, giá bán, giá gốc, các chấm màu của biến thể và tổng số chiếc còn trong kho.
+
+8
+00:01:24,000 --> 00:01:32,113
+Trang chi tiết mẫu túi cho chọn đúng biến thể màu và kích thước, mỗi biến thể ghi rõ số chiếc còn lại, hết hàng thì không chọn được.
+
+9
+00:01:32,113 --> 00:01:35,739
+Khách chọn màu be sữa kích thước lớn rồi thêm vào giỏ hàng.
+
+10
+00:01:35,739 --> 00:01:39,058
+Giỏ hàng chặn số lượng vượt tồn kho của từng biến thể.
+
+11
+00:01:39,058 --> 00:01:48,216
+Mã giảm giá CHAOTHU10 giảm mười phần trăm, đơn này được giảm một trăm tám mươi chín nghìn đồng và miễn phí giao hàng vì tổng đơn trên một triệu đồng.
+
+12
+00:02:10,000 --> 00:02:13,164
+Để đặt hàng, khách đăng nhập bằng tài khoản của mình.
+
+13
+00:02:13,164 --> 00:02:22,716
+Hồ Thanh An đăng nhập, quay lại giỏ hàng, kiểm tra người nhận, số điện thoại, địa chỉ giao và ghi chú giao giờ hành chính, rồi bấm đặt hàng thanh toán khi nhận.
+
+14
+00:02:22,716 --> 00:02:29,224
+Hệ thống kiểm tra lại tồn kho từng biến thể và điều kiện mã giảm trước khi lưu đơn ở trạng thái chờ xác nhận.
+
+15
+00:02:54,000 --> 00:02:58,716
+Đơn mới hiện ngay trong mục đơn của tôi với mã đơn, tổng tiền và trạng thái.
+
+16
+00:02:58,716 --> 00:03:07,590
+Trang theo dõi đơn hiển thị bốn mốc chờ xác nhận, đã xác nhận, đang giao và đã giao, kèm chi tiết từng chiếc túi, biến thể và số tiền phải trả.
+
+17
+00:03:07,590 --> 00:03:14,664
+Với đơn đã giao, khách gửi yêu cầu đổi màu hoặc trả hàng ngay trong trang này, kèm lý do cụ thể để cửa hàng duyệt.
+
+18
+00:03:34,000 --> 00:03:37,535
+Quản trị viên Trần Ngọc Anh đăng nhập vào khu vực quản trị.
+
+19
+00:03:37,535 --> 00:03:43,826
+Tổng quan cho thấy doanh thu đã xác nhận, số đơn chờ xác nhận, yêu cầu đổi trả chờ duyệt và tổng tồn kho.
+
+20
+00:03:43,826 --> 00:03:50,656
+Đơn hàng gần đây cùng các biến thể sắp hết hàng hiển thị ngay tại đây để cửa hàng chủ động nhập thêm mẫu bán chạy.
+
+21
+00:04:18,000 --> 00:04:20,867
+Trang xử lý đơn hàng lọc theo từng trạng thái.
+
+22
+00:04:20,867 --> 00:04:30,591
+Khi quản trị xác nhận đơn mới của Hồ Thanh An, hệ thống trừ tồn kho đúng biến thể đã đặt; nếu kho không đủ, thao tác xác nhận bị chặn kèm thông báo rõ ràng.
+
+23
+00:04:30,591 --> 00:04:36,761
+Đơn sau đó được bàn giao vận chuyển và đánh dấu đã giao theo đúng luồng, không nhảy cóc trạng thái.
+
+24
+00:04:36,761 --> 00:04:39,504
+Hủy đơn đã xác nhận sẽ hoàn tồn kho tự động.
+
+25
+00:05:08,000 --> 00:05:16,388
+Yêu cầu đổi trả của khách được duyệt tại đây: quản trị ghi chú cho khách và chọn nhập lại kho khi nhận hàng, tồn kho biến thể được cộng lại tương ứng.
+
+26
+00:05:16,388 --> 00:05:24,776
+Báo cáo mẫu bán chạy xếp hạng theo số chiếc đã bán, kèm doanh thu theo mẫu và theo bộ sưu tập, giúp cửa hàng quyết định nhập thêm mẫu nào cho mùa tới.
+
+27
+00:05:54,000 --> 00:06:02,867
+Khu vực sản phẩm và tồn kho cho thêm mẫu túi mới, sửa thông tin, ẩn mẫu ngừng bán, thêm biến thể màu kích thước và cập nhật tồn từng biến thể.
+
+28
+00:06:02,867 --> 00:06:06,301
+Mã giảm giá, trang lookbook cũng được quản trị tại đây.
+
+29
+00:06:06,301 --> 00:06:15,792
+Toàn bộ chương trình chạy bằng Java Spring Boot với cơ sở dữ liệu H2 ngay khi mở, kèm schema MySQL đối chiếu để chuyển sang máy chủ thật khi triển khai.
+
+30
+00:06:38,000 --> 00:06:42,348
+Web thương mại điện tử bán túi xách Maison Túi đã sẵn sàng vận hành.
+
+31
+00:06:42,348 --> 00:06:46,952
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý phòng gym và PT — Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:31,656
+Xin chào các bạn. Đây là phần mềm quản lý phòng gym và huấn luyện viên PT, theo dõi hội viên, gói tập, lịch buổi tập và chỉ số cơ thể trên một màn hình duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Giao diện được thiết kế cho lễ tân thao tác nhanh trên máy tính tại quầy, chữ rõ ràng và các nút bấm lớn dễ nhìn.
+
+3
+00:00:31,656 --> 00:00:57,072
+Sau khi đăng nhập, màn hình tổng quan hiển thị bốn chỉ số chính: tổng số hội viên, doanh thu đã thu, số hội viên sắp hết hạn trong mười bốn ngày và số buổi PT đã đặt. Các con số này được tính trực tiếp từ dữ liệu vận hành của phòng tập. Nhờ vậy quản lý không cần mở nhiều sổ sách hay bảng tính rời, mọi thông tin quan trọng đều nằm ngay trước mắt.
+
+4
+00:00:57,072 --> 00:01:23,472
+Ngay bên dưới là danh sách hội viên với gói tập, huấn luyện viên phụ trách, ngày bắt đầu, ngày hết hạn, số tiền đã thu và trạng thái. Nhãn trạng thái giúp lễ tân nhận biết nhanh ai đang tập, ai sắp hết hạn, ai tạm dừng và ai đã hết hạn. Màu nhãn trạng thái được dùng thống nhất trong toàn hệ thống, nhìn lướt qua là biết hội viên nào cần chăm sóc trước.
+
+5
+00:01:23,472 --> 00:01:48,120
+Ô tìm kiếm hỗ trợ gõ có dấu hoặc không dấu. Ví dụ, gõ tên hội viên không dấu vẫn tìm ra đúng hồ sơ. Ngoài ra còn có bộ lọc theo trạng thái để xem riêng nhóm sắp hết hạn cần nhắc gia hạn. Kết quả tìm kiếm cập nhật ngay trên bảng, kèm phân trang rõ ràng khi danh sách hội viên dài hơn một trang hiển thị.
+
+6
+00:01:48,120 --> 00:02:15,024
+Để thêm hội viên mới, bấm nút thêm hội viên và điền họ tên, gói tập, huấn luyện viên, ngày bắt đầu, ngày hết hạn, số tiền đã thu và trạng thái. Hệ thống kiểm tra tên không được trống, ngày kết thúc phải sau ngày bắt đầu và số tiền không được âm. Sau khi lưu, hội viên mới xuất hiện ngay trong danh sách và tổng doanh thu trên màn hình cũng được cập nhật tương ứng.
+
+7
+00:02:15,024 --> 00:02:39,216
+Khi cần cập nhật hồ sơ, bấm nút sửa ở dòng của hội viên. Biểu mẫu được điền sẵn dữ liệu hiện tại, chúng ta có thể đổi gói tập, đổi huấn luyện viên phụ trách hoặc gia hạn bằng cách dời ngày hết hạn rồi lưu lại. Mọi thay đổi đều ghi thẳng vào hồ sơ, lần mở lại sau lễ tân vẫn thấy đúng thông tin mới nhất của hội viên.
+
+8
+00:02:39,216 --> 00:03:01,080
+Phần tiến độ cân nặng hiển thị các lần đo của hội viên theo thời gian, kèm tỷ lệ mỡ cơ thể. Huấn luyện viên nhìn vào biểu đồ này để điều chỉnh giáo án và tư vấn gói tập tiếp theo cho hội viên. Dữ liệu đo được lưu theo từng mốc thời gian, tạo thành lịch sử tiến độ đầy đủ để đối chiếu giữa các tháng tập.
+
+9
+00:03:01,080 --> 00:03:22,416
+Bên phải là lịch PT sắp tới với khung giờ bắt đầu, giờ kết thúc, huấn luyện viên và ghi chú buổi tập. Mỗi buổi mặc định kéo dài sáu mươi phút nếu chưa nhập giờ kết thúc. Danh sách lịch sắp tới sắp xếp theo thời gian, giúp huấn luyện viên chuẩn bị bài tập trước khi hội viên đến phòng.
+
+10
+00:03:22,416 --> 00:03:44,352
+Để đặt lịch tập mới, chọn hội viên, huấn luyện viên, thời gian bắt đầu, thời gian kết thúc và ghi chú. Hệ thống kiểm tra trùng lịch theo khoảng thời gian của từng huấn luyện viên trước khi lưu. Thông tin ghi chú buổi tập giúp huấn luyện viên nhớ mục tiêu của từng buổi, tránh lặp lại bài tập không cần thiết.
+
+11
+00:03:44,352 --> 00:04:06,360
+Nếu đặt một buổi chồng lên buổi đã có của cùng huấn luyện viên, hệ thống sẽ chặn và báo lỗi nghiệp vụ rõ ràng. Ngược lại, buổi nối tiếp ngay sau giờ kết thúc của buổi trước vẫn đặt được bình thường. Thông báo lỗi hiển thị ngay trong biểu mẫu, lễ tân sửa lại khung giờ khác mà không mất các thông tin đã nhập.
+
+12
+00:04:06,360 --> 00:04:27,504
+Buổi tập cũng có thể sửa giờ, đổi huấn luyện viên hoặc xóa khi hội viên báo nghỉ. Lịch đã hủy sẽ không còn chặn khung giờ, nên lễ tân đặt lại buổi khác vào đúng khung đó vẫn được. Quy tắc này áp dụng cho cả khi sửa buổi tập, hệ thống loại trừ chính buổi đang sửa khỏi kiểm tra trùng lịch.
+
+13
+00:04:27,504 --> 00:04:49,320
+Doanh thu đã thu trên tổng quan cộng từ số tiền của từng hội viên, giúp quản lý đối chiếu nhanh tình hình thu tiền. Cảnh báo sắp hết hạn giúp phòng tập chủ động nhắc hội viên gia hạn trước khi gói tập kết thúc. Việc nhắc gia hạn đúng lúc giúp phòng tập giữ chân hội viên và ổn định doanh thu theo từng tháng vận hành.
+
+14
+00:04:49,320 --> 00:05:10,344
+Phần mềm phân quyền hai vai trò là quản trị và nhân viên. Tài khoản mẫu chỉ dùng nội bộ, khi vận hành thật cần đổi mật khẩu và cấu hình bảo mật theo hướng dẫn kèm mã nguồn. Mật khẩu mẫu không hiển thị trên màn hình đăng nhập, tránh lộ thông tin khi quay video hoặc chụp ảnh giao diện.
+
+15
+00:05:10,344 --> 00:05:37,584
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý phòng gym: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, cảnh báo hết hạn và doanh thu. Cảm ơn các bạn đã theo dõi, hẹn gặp lại trong các video tiếp theo. Toàn bộ mã nguồn, cơ sở dữ liệu, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao đầy đủ.
+
+16
+00:05:37,600 --> 00:05:41,500
+Đã kiểm chứng. Giọng đọc vi-VN-NamMinhNeural. Không nhạc nền.

@@ -1,79 +1,43 @@
 ---
-title: "Source code quản lý phòng gym và PT Java Spring Boot kèm báo cáo Word"
-date: 2026-12-21
+title: "Code quản lý phòng gym và PT Java Spring Boot, lịch buổi tập chống trùng giờ, chỉ số cơ thể và doanh thu"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
 video:
-  src: "/video/W011-demo-phong-gym-pt.mp4"
+  src: "/video/w011-demo.mp4"
   poster: "/video/W011-poster.webp"
-  duration: "6:21"
-  durationSeconds: 381
-  caption: "Quay thao tác thật: đăng nhập, thêm hội viên, đặt lịch PT, chặn trùng giờ và xem tiến độ cân nặng."
+  duration: "5:42"
+  durationSeconds: 342
+  caption: "Video giới thiệu: đăng nhập, tổng quan hội viên và doanh thu, tìm kiếm có dấu không dấu, thêm và sửa hội viên, tiến độ cân nặng, lịch PT, đặt buổi chống trùng khoảng thời gian, sửa và hủy buổi tập."
 thumbnail: "/img/w011-v2/W011-02.webp"
 images:
+  - "/img/w011-v2/W011-01.webp"
   - "/img/w011-v2/W011-02.webp"
   - "/img/w011-v2/W011-03.webp"
   - "/img/w011-v2/W011-04.webp"
   - "/img/w011-v2/W011-05.webp"
   - "/img/w011-v2/W011-06.webp"
-  - "/img/w011-v2/W011-01.webp"
 imageCaptions:
-  - "Tổng quan phòng gym, hội viên, doanh thu và lịch PT"
-  - "Lịch buổi PT kèm khung giờ và tiến độ cân nặng"
-  - "Sửa thông tin hội viên, gói tập và huấn luyện viên"
-  - "Sửa buổi PT với thời gian bắt đầu và kết thúc"
+  - "Đăng nhập quản trị phòng gym"
+  - "Tổng quan hội viên, doanh thu đã thu và gói sắp hết hạn"
+  - "Lịch buổi PT sắp tới theo huấn luyện viên"
+  - "Sửa hồ sơ hội viên và gói tập"
+  - "Sửa buổi PT và kiểm tra trùng lịch"
   - "Đặt lịch tập với huấn luyện viên PT"
-  - "Màn hình đăng nhập quản trị phòng gym"
 gallery:
   - src: "/img/w011-v2/W011-02.webp"
-    caption: "Tổng quan phòng gym, hội viên, doanh thu và lịch PT"
+    caption: "Tổng quan: 8 hội viên, doanh thu đã thu 38.600.000đ, cảnh báo sắp hết hạn và buổi PT đã đặt"
     group: "ui"
     label: "Tổng quan"
   - src: "/img/w011-v2/W011-03.webp"
-    caption: "Lịch buổi PT kèm khung giờ và tiến độ cân nặng"
+    caption: "Lịch PT sắp tới theo khung giờ và huấn luyện viên phụ trách"
     group: "ui"
     label: "Lịch PT"
-  - src: "/img/w011-v2/W011-04.webp"
-    caption: "Sửa thông tin hội viên, gói tập và huấn luyện viên"
-    group: "ui"
-    label: "Sửa hội viên"
-  - src: "/img/w011-v2/W011-05.webp"
-    caption: "Sửa buổi PT với thời gian bắt đầu và kết thúc"
-    group: "ui"
-    label: "Sửa buổi PT"
   - src: "/img/w011-v2/W011-06.webp"
-    caption: "Đặt lịch tập với huấn luyện viên PT"
+    caption: "Đặt lịch PT, hệ thống chặn buổi chồng thời gian của cùng huấn luyện viên"
     group: "ui"
     label: "Đặt lịch PT"
-  - src: "/img/w011-v2/W011-01.webp"
-    caption: "Màn hình đăng nhập quản trị phòng gym"
-    group: "ui"
-    label: "Đăng nhập"
-  - src: "/img/w011-v2/preview-word-content.webp"
-    caption: "Trang nội dung báo cáo Word: bảng danh sách chức năng"
-    group: "word"
-    label: "Nội dung báo cáo"
-  - src: "/img/w011-v2/preview-word-content2.webp"
-    caption: "Trang nội dung báo cáo Word: phân tích và thiết kế"
-    group: "word"
-    label: "Phân tích thiết kế"
-  - src: "/img/w011-v3/preview-slide-1.webp"
-    caption: "Slide giới thiệu đề tài quản lý phòng gym và PT"
-    group: "slide"
-    label: "Slide giới thiệu"
-  - src: "/img/w011-v3/preview-slide-4.webp"
-    caption: "Slide chức năng quản lý hội viên và lịch PT"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w011-v3/preview-slide-7.webp"
-    caption: "Slide thiết kế hệ thống quản lý phòng gym"
-    group: "slide"
-    label: "Slide thiết kế"
-  - src: "/img/w011-v3/preview-slide-10.webp"
-    caption: "Slide kết luận đề tài quản lý phòng gym và PT"
-    group: "slide"
-    label: "Slide kết luận"
   - src: "/img/w011-v2/preview-so-do-use-case.webp"
     caption: "Sơ đồ Use Case quản lý phòng gym và PT"
     group: "diagram"
@@ -84,123 +48,85 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["java", "spring-boot"]
 published: true
-desc: "Source code đồ án quản lý phòng gym Java Spring Boot: hội viên, gói tập, lịch PT chống trùng giờ, chỉ số cơ thể, doanh thu, kèm báo cáo Word 26 trang, slide 10 trang, 10 sơ đồ và 6 ảnh giao diện."
+desc: "Source code đồ án quản lý phòng gym và PT Java Spring Boot: hội viên, gói tập, lịch buổi PT chống trùng theo khoảng thời gian, đo cân nặng và mỡ cơ thể, cảnh báo sắp hết hạn, doanh thu đã thu, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ, 8 ảnh giao diện và video giới thiệu 5:42."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
-keywords: ["phòng gym", "huấn luyện viên PT", "lịch PT", "hội viên", "gói tập", "đồ án Java", "Spring Boot", "báo cáo Word", "slide thuyết trình", "ERD"]
+testStatus: "Đã kiểm chứng"
+keywords: ["quản lý phòng gym", "quản lý PT", "lịch buổi tập chống trùng", "theo dõi chỉ số cơ thể", "đồ án Spring Boot", "quản lý hội viên gym"]
 features:
-  - "Tổng quan hội viên, doanh thu đã thu, gói sắp hết hạn và buổi PT đã đặt"
-  - "Thêm, sửa, xóa, tìm kiếm hội viên theo tên, gói tập và huấn luyện viên"
-  - "Đặt, sửa, hủy buổi PT; chặn trùng lịch cùng huấn luyện viên theo khoảng thời gian"
-  - "Theo dõi cân nặng, mỡ, cơ và tiến độ thay đổi của hội viên"
-  - "Cảnh báo gói sắp hết hạn, gia hạn gói và thống kê doanh thu"
-  - "Đăng nhập quản trị và nhân viên"
+  - "Tổng quan hội viên, doanh thu đã thu, gói sắp hết hạn trong 14 ngày và buổi PT đã đặt"
+  - "Thêm, sửa, xóa, tìm kiếm hội viên theo tên, gói tập và huấn luyện viên, hỗ trợ gõ có dấu và không dấu"
+  - "Đặt, sửa, hủy buổi PT; chặn trùng lịch cùng huấn luyện viên theo khoảng thời gian, buổi sát biên vẫn đặt được"
+  - "Theo dõi cân nặng, tỷ lệ mỡ, khối lượng cơ và tiến độ thay đổi theo từng mốc đo"
+  - "Cảnh báo gói sắp hết hạn, gia hạn gói và thống kê doanh thu đã thu"
+  - "Đăng nhập hai vai trò quản trị và nhân viên"
 documents:
-  - label: "Mã nguồn"
-    format: "Source code trong gói zip"
-    detail: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - label: "Mã nguồn Java Spring Boot"
+    format: "Java 17, Spring Boot, Thymeleaf"
+    detail: "Chạy bằng Maven, dữ liệu vận hành mẫu nạp khi khởi động, kèm schema và seed SQL."
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 26
     diagrams: 10
-    detail: "Phân tích yêu cầu, thiết kế, cơ sở dữ liệu, giao diện, kiểm thử và kết luận."
+    detail: "Mục lục, danh mục hình bảng, phân tích, thiết kế, cơ sở dữ liệu, giao diện và kiểm chứng."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
-    slides: 10
-    detail: "Tóm tắt đề tài, chức năng, thiết kế và chống trùng lịch PT."
+    slides: 14
+    detail: "Giới thiệu đề tài, chức năng, thiết kế, cơ sở dữ liệu và kết quả."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và SVG"
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "6 ảnh giao diện."
+    detail: "8 ảnh giao diện thật 1600x900."
+  - label: "Video giới thiệu"
+    format: "MP4"
+    detail: "5:42 quay thao tác thật kèm phụ đề rời, poster và track giọng đọc."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
-    format: "database/schema.sql và database/seed.sql"
-    detail: "3 bảng: member, training_session, body_metric."
+    format: "schema.sql và seed.sql"
+    detail: "3 bảng hội viên, buổi PT và chỉ số cơ thể; dữ liệu mẫu 8 hội viên, 4 buổi PT, 4 mốc đo."
   - label: "Hướng dẫn cài đặt"
-    format: "README.md"
-    detail: "Tài khoản theo vai trò và lệnh chạy."
+    format: "Markdown"
+    detail: "Yêu cầu JDK và Maven, lệnh chạy, tài khoản theo vai trò."
+setup:
+  - title: "Cài JDK và Maven"
+    description: "Dùng JDK 17 trở lên và Maven."
+  - title: "Giải nén mã nguồn"
+    description: "Giải nén gói và mở thư mục mã nguồn quản lý phòng gym và PT."
+  - title: "Chạy chương trình"
+    description: "Chạy mvn spring-boot:run rồi mở http://localhost:8080."
+require:
+  - "JDK 17 trở lên và Maven"
+  - "Trình duyệt web hiện đại"
 faq:
   - q: "Chương trình có chặn trùng lịch PT không?"
     a: "Có. Buổi mới chồng thời gian với buổi chưa hủy của cùng huấn luyện viên sẽ bị chặn; hai buổi sát biên hoặc khác huấn luyện viên vẫn đặt được."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 26 trang và slide 10 trang dùng đúng chức năng, 3 bảng dữ liệu, 6 ảnh giao diện và 10 sơ đồ của chương trình."
+    a: "Báo cáo Word 26 trang, slide 14 trang và 10 sơ đồ dùng đúng chức năng, 3 bảng dữ liệu và 8 ảnh giao diện của chương trình."
   - q: "Tài khoản đăng nhập là gì?"
     a: "Tài khoản theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
-setup:
-  - title: "Cài JDK 17 và Maven"
-    description: "Chuẩn bị JDK 17 trở lên và Maven để tải thư viện Spring Boot."
-  - title: "Chạy chương trình"
-    description: "Chạy mvn spring-boot:run rồi mở http://localhost:8080 trên trình duyệt."
-  - title: "Đăng nhập quản trị"
-    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói."
-changelog: ["v1.1: hoàn thiện chống trùng lịch PT, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
-require: ["JDK 17 trở lên", "Maven", "Trình duyệt web hiện đại"]
+  - q: "Dữ liệu được lưu thế nào?"
+    a: "Dữ liệu mẫu nạp khi khởi động để demo ngay; gói kèm schema và seed SQL 3 bảng để nối cơ sở dữ liệu bền vững khi triển khai lâu dài."
+changelog:
+  - "Cập nhật slide 14 trang, 8 ảnh giao diện, video giới thiệu 5:42 kèm phụ đề rời và đồng bộ trang bán."
 ---
 
-# Source code quản lý phòng gym và PT Java Spring Boot kèm báo cáo Word
+Phần mềm quản lý phòng gym và PT theo dõi hội viên, gói tập, lịch buổi tập và chỉ số cơ thể trên một màn hình vận hành.
 
-Phòng gym nhỏ thường phải theo dõi cùng lúc gói tập, ngày hết hạn, lịch huấn luyện viên và chỉ số cơ thể của hội viên. Phần mềm này đưa các thông tin đó lên một màn hình vận hành: tổng quan doanh thu và gói sắp hết hạn, danh sách hội viên, lịch PT theo khung giờ, tiến độ cân nặng, mỡ và cơ. Lịch PT được kiểm tra theo khoảng thời gian để tránh hai buổi của cùng huấn luyện viên chồng lên nhau.
+## Mô tả chi tiết
 
-## Chức năng chính
+Phòng gym nhỏ thường phải theo dõi cùng lúc gói tập, ngày hết hạn, lịch huấn luyện viên và chỉ số cơ thể của hội viên. Phần mềm đưa các thông tin đó lên một màn hình: tổng quan doanh thu đã thu và gói sắp hết hạn, danh sách hội viên tìm kiếm có dấu không dấu, lịch PT theo khung giờ, tiến độ cân nặng, mỡ và cơ theo từng mốc đo. Lịch PT được kiểm tra theo khoảng thời gian để tránh hai buổi của cùng huấn luyện viên chồng lên nhau, trong khi buổi nối tiếp sát biên và lịch đã hủy không chặn khung giờ.
 
-- Tổng quan hội viên, doanh thu đã thu, gói sắp hết hạn và buổi PT đã đặt
-- Thêm, sửa, xóa, tìm kiếm hội viên theo tên, gói tập và huấn luyện viên
-- Đặt, sửa, hủy buổi PT; chặn trùng lịch cùng huấn luyện viên theo khoảng thời gian
-- Theo dõi cân nặng, mỡ, cơ và tiến độ thay đổi của hội viên
-- Cảnh báo gói sắp hết hạn, gia hạn gói và thống kê doanh thu
-- Đăng nhập quản trị và nhân viên
+## Công nghệ
 
-## Công nghệ và yêu cầu môi trường
-
-- Java 17, Spring Boot, Thymeleaf
-- Giao diện web quản trị, biểu mẫu thêm và sửa trong hộp thoại
-- Dữ liệu mẫu nạp khi khởi động; gói kèm schema và seed SQL
-- Lệnh chạy: `mvn spring-boot:run`, sau đó mở `http://localhost:8080`
-- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
-
-## Cơ sở dữ liệu
-
-Thiết kế dữ liệu gồm 3 bảng:
-
-- **member:** Hội viên, gói tập, huấn luyện viên, ngày bắt đầu, ngày hết hạn, số tiền đã thu, trạng thái.
-- **training_session:** Buổi PT, hội viên, huấn luyện viên, thời gian bắt đầu, thời gian kết thúc, trạng thái, ghi chú.
-- **body_metric:** Chỉ số cơ thể theo mốc đo: cân nặng, phần trăm mỡ, khối lượng cơ.
-
-## Sơ đồ thiết kế trong gói
-
-Gói bàn giao có 10 sơ đồ PNG và SVG nền trắng, chữ đen: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart kiểm tra trùng lịch và triển khai.
-
-![Sơ đồ Use Case quản lý phòng gym và PT](/img/w011-v2/preview-so-do-use-case.webp)
-
-![Sơ đồ ERD hội viên, buổi PT và chỉ số cơ thể](/img/w011-v2/preview-so-do-erd.webp)
+Java 17, Spring Boot, Thymeleaf, dữ liệu mẫu nạp khi khởi động, kèm schema và seed SQL 3 bảng.
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 2,9 MB gồm:
+- Mã nguồn Java Spring Boot đầy đủ kèm hướng dẫn cài đặt.
+- Báo cáo Word 26 trang: mục lục, danh mục hình bảng, chức năng, kiến trúc, cơ sở dữ liệu, giao diện và kiểm chứng.
+- Slide thuyết trình 14 trang.
+- 10 sơ đồ PNG kèm nguồn SVG.
+- 8 ảnh giao diện thật và video giới thiệu 5:42 kèm phụ đề rời, poster và track giọng đọc.
 
-- Mã nguồn Java Spring Boot đầy đủ.
-- **Báo cáo Word .docx 26 trang** với bảng chức năng, phân tích, thiết kế, cơ sở dữ liệu, giao diện và kiểm thử.
-- **Slide thuyết trình .pptx 10 slide.**
-- **10 sơ đồ PNG và SVG.**
-- **6 ảnh giao diện.**
-- `database/schema.sql`, `database/seed.sql` và README hướng dẫn cài đặt.
-
-## Phạm vi chức năng và lưu ý triển khai
-
-- Chương trình tập trung vận hành nội bộ một cơ sở phòng gym.
-- Chưa có cổng đăng nhập riêng cho hội viên, thanh toán trực tuyến và nhắn tin nhắc hạn tự động.
-- Khi dùng lâu dài, nên nối cơ sở dữ liệu bền vững theo schema đi kèm và đổi mật khẩu mặc định.
-
-## Kiểm thử
-
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
-
-## Hỗ trợ và bàn giao
-
-- Bàn giao file zip chứa mã nguồn, báo cáo Word, slide, sơ đồ, ảnh giao diện và dữ liệu mẫu.
-- Hỗ trợ hướng dẫn cài đặt, chạy chương trình và đổi thông tin trên bìa báo cáo.
-- Nhắn mã **W011** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

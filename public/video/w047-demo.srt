@@ -1,0 +1,119 @@
+1
+00:00:04,000 --> 00:00:09,332
+Chào mừng bạn đến với phần mềm quản lý tiệm giặt ủi và giao nhận tận nơi Sạch Thơm.
+
+2
+00:00:09,332 --> 00:00:20,316
+Hệ thống nhận đồ theo kg và theo món, ghi chú vết bẩn, xếp mẻ máy chống vượt công suất, giao nhận theo tuyến và khung giờ, dành cho chủ tiệm, nhân viên và người giao nhận.
+
+3
+00:00:20,316 --> 00:00:24,813
+Màn đăng nhập chia hai phần với ảnh tiệm giặt thật, biểu mẫu để trống.
+
+4
+00:00:24,813 --> 00:00:27,832
+Chủ tiệm Phạm Ngọc Trâm đăng nhập vào hệ thống.
+
+5
+00:00:32,000 --> 00:00:39,389
+Trang tổng quan cho thấy đơn nhận hôm nay, đơn đang xử lý, đồ sẵn sàng giao và các đơn đã quá hẹn trả cần ưu tiên gọi nhắc khách.
+
+6
+00:00:39,389 --> 00:00:48,440
+Bên dưới là biểu đồ tiền đã thu sáu tháng gần nhất cùng danh sách đơn quá hẹn và sắp đến hẹn trả, giúp chủ tiệm nắm việc của ca giặt ngay khi mở chương trình.
+
+7
+00:00:54,000 --> 00:01:00,134
+Mục đơn giặt liệt kê mọi đơn theo mã, khách hàng, hẹn trả, trạng thái và số tiền còn phải thu.
+
+8
+00:01:00,134 --> 00:01:02,483
+Ô tìm kiếm tra nhanh theo tên khách.
+
+9
+00:01:02,483 --> 00:01:09,792
+Bộ lọc riêng các đơn đã quá hẹn trả để nhân viên xử lý trước, tránh khách phải gọi điện trách tiệm giao đồ chậm.
+
+10
+00:01:26,000 --> 00:01:35,349
+Tạo đơn giặt mới cho khách thân thiết: chọn khách, nhập địa chỉ giao, khoảng cách và yêu cầu riêng như đồ đi làm, mùi thơm nhẹ, treo móc áo sơ mi.
+
+11
+00:01:35,349 --> 00:01:41,432
+Đơn mới được tạo với mã đơn và giờ hẹn trả rõ ràng, sẵn sàng thêm từng món đồ ở trang chi tiết.
+
+12
+00:02:02,000 --> 00:02:08,509
+Thêm món đồ vào đơn: quần áo đi làm giặt thường năm ki lô gam, ghi vết trà sữa và tách đồ trắng riêng.
+
+13
+00:02:08,509 --> 00:02:12,912
+Tiếp theo hai áo sơ mi trắng giặt hấp theo món, treo móc sau khi hấp.
+
+14
+00:02:12,912 --> 00:02:18,464
+Tổng đơn tự tính tiền dịch vụ, giảm giá hạng Vàng và phí giao tận nơi theo khoảng cách.
+
+15
+00:02:46,000 --> 00:02:53,473
+Thử thu vượt số tiền còn phải thu, hệ thống chặn ngay và báo rõ số tiền còn phải thu của đơn, tránh ghi sai tiền của khách.
+
+16
+00:02:53,473 --> 00:02:58,455
+Ghi nhận tiền cọc đúng số khách đã đặt, số còn phải thu hiện rõ trên chi tiết đơn.
+
+17
+00:02:58,455 --> 00:03:03,376
+Sau đó chuyển đơn sang bước tiếp theo đúng quy trình giặt, nhảy bước đều bị chặn.
+
+18
+00:03:32,000 --> 00:03:37,852
+Khu máy giặt liệt kê máy giặt, máy sấy, bàn ủi cùng công suất và các món đồ đang chờ xếp mẻ.
+
+19
+00:03:37,852 --> 00:03:47,138
+Chọn khăn spa mười tám ki lô gam cùng chăn ga chín ki lô gam xếp vào máy mười lăm ki lô gam, mẻ vượt công suất bị chặn ngay kèm hai con số cụ thể.
+
+20
+00:03:47,138 --> 00:03:52,544
+Tách bớt đồ, xếp mẻ chín ki lô gam vừa công suất máy thì thành công và sẵn sàng chạy.
+
+21
+00:04:22,000 --> 00:04:26,020
+Lịch giao nhận xếp theo ngày, khung giờ, tuyến và người phụ trách.
+
+22
+00:04:26,020 --> 00:04:28,823
+Lọc các điểm đang chờ để phân công người giao.
+
+23
+00:04:28,823 --> 00:04:36,376
+Hệ thống chặn hai lịch cùng loại đang chờ cho một đơn và chặn quá năm điểm cho một người giao nhận trong cùng một khung giờ.
+
+24
+00:04:49,000 --> 00:04:57,604
+Khách thân thiết theo hạng và điểm tích lũy: hạng Bạc giảm năm phần trăm, Vàng mười phần trăm, Kim Cương mười lăm phần trăm tiền dịch vụ.
+
+25
+00:04:57,604 --> 00:05:00,305
+Lọc khách hạng Kim Cương để chăm sóc riêng.
+
+26
+00:05:00,305 --> 00:05:06,208
+Bảng giá gồm giặt thường, giặt hấp, giặt khô đồ dạ len lụa và ủi lẻ với ảnh thật từng dịch vụ.
+
+27
+00:05:19,000 --> 00:05:24,915
+Báo cáo doanh thu tổng hợp tiền đã thu, còn phải thu, đơn quá hẹn và doanh thu theo từng dịch vụ.
+
+28
+00:05:24,915 --> 00:05:32,416
+Mục nhân viên quản lý tài khoản chủ tiệm, nhân viên và người giao nhận theo vai trò, giao nhận chỉ xem được tuyến của mình.
+
+29
+00:05:44,000 --> 00:05:49,278
+Quản lý tiệm giặt ủi và giao nhận tận nơi Sạch Thơm đã sẵn sàng vận hành tại tiệm.
+
+30
+00:05:49,278 --> 00:05:53,912
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
