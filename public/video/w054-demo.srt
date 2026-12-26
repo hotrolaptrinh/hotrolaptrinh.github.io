@@ -1,0 +1,192 @@
+1
+00:00:00,100 --> 00:00:02,346
+Xin chào quý vị.
+
+2
+00:00:02,346 --> 00:00:10,403
+Đây là Hoa Sớm Mai, chương trình quản lý tiệm hoa và đặt hoa giao theo giờ, xây dựng bằng Laravel PHP và MySQL.
+
+3
+00:00:10,403 --> 00:00:18,365
+Chương trình dành cho tiệm hoa tươi quy mô vừa và nhỏ, nơi hoa được chuẩn bị theo từng ngày và khách hàng hẹn giao theo khung giờ cụ thể.
+
+4
+00:00:18,365 --> 00:00:27,509
+Trang chủ giới thiệu thương hiệu với ảnh tiệm hoa thật, năm danh mục dịp tặng gồm sinh nhật, khai trương, cưới hỏi, chia buồn và ngày lễ.
+
+5
+00:00:27,509 --> 00:00:36,761
+Ngay trên trang chủ, khách thấy các khung giờ giao hôm nay còn nhận và tổng số bó hoa còn nhận trong ngày, để quyết định đặt hoa ngay hay hẹn sang ngày mai.
+
+6
+00:00:36,761 --> 00:00:46,259
+Mỗi dịp tặng có màu sắc và phong cách riêng, từ bó hồng đỏ cho ngày lễ, hướng dương vàng chúc khai trương, đến lan hồ điệp trắng trang trọng cho chia buồn.
+
+7
+00:00:46,259 --> 00:00:51,123
+Khách chỉ cần chọn đúng dịp là chương trình gợi ý những mẫu hoa phù hợp nhất.
+
+8
+00:00:51,123 --> 00:01:00,674
+Vào danh mục mẫu hoa, khách tìm kiếm theo tên, lọc theo dịp tặng, màu chủ đạo và khoảng giá, đồng thời sắp xếp theo giá tăng dần hoặc giảm dần.
+
+9
+00:01:00,674 --> 00:01:07,645
+Ở đây chúng ta lọc màu đỏ để xem các bó hồng đỏ, rồi tìm tulip để thấy mẫu tulip hồng dịu dàng.
+
+10
+00:01:07,645 --> 00:01:12,794
+Mỗi thẻ mẫu hoa có ảnh thật khớp màu, giá rõ ràng và nút đặt hoa.
+
+11
+00:01:12,794 --> 00:01:21,286
+Giá mẫu hoa hiển thị rõ theo từng bó, từ ba trăm hai mươi nghìn đồng đến bảy trăm hai mươi nghìn đồng, giúp khách cân đối ngân sách trước khi đặt.
+
+12
+00:01:21,286 --> 00:01:26,109
+Mẫu hoa đang ngừng bán sẽ không xuất hiện trong danh mục và không đặt được.
+
+13
+00:01:26,109 --> 00:01:36,123
+Mở chi tiết bó mẫu đơn hồng phấn, khách xem ảnh lớn, giá bốn trăm năm mươi nghìn đồng một bó, mô tả, điểm đánh giá và nhận xét của khách trước.
+
+14
+00:01:36,123 --> 00:01:46,354
+Quan trọng nhất, khách chọn ngày giao để biết ngày đó còn nhận bao nhiêu bó, và xem bảng tồn hoa tươi bảy ngày tới với tình trạng còn nhận, sắp hết hoặc hết tồn của từng ngày.
+
+15
+00:01:46,354 --> 00:01:57,251
+Nếu ngày khách muốn giao đã hết tồn của mẫu hoa này, chương trình thông báo rõ số bó còn nhận để khách chọn ngày khác hoặc mẫu hoa khác, tránh tình trạng tiệm nhận đơn rồi mới báo hết hoa.
+
+16
+00:01:57,251 --> 00:02:01,259
+Để đặt hoa, khách đăng nhập bằng tài khoản của mình.
+
+17
+00:02:01,259 --> 00:02:08,011
+Trang đăng nhập có bố cục chia đôi với ảnh hoa tươi một bên và biểu mẫu một bên, hai ô nhập để trống.
+
+18
+00:02:08,011 --> 00:02:13,949
+Sau khi đăng nhập, khách được chào theo tên và có mục Đơn của tôi để theo dõi các đơn đã đặt.
+
+19
+00:02:13,949 --> 00:02:20,348
+Khách chưa có tài khoản có thể đăng ký nhanh bằng họ tên, email, số điện thoại và mật khẩu.
+
+20
+00:02:20,348 --> 00:02:26,694
+Mọi tài khoản đăng ký mới đều là khách hàng, khu vực quản trị chỉ dành cho quản trị viên của tiệm.
+
+21
+00:02:26,694 --> 00:02:33,704
+Bây giờ chúng ta đặt hai bó mẫu đơn hồng phấn giao ngày mai vào khung giờ chiều, từ mười ba giờ đến mười bảy giờ.
+
+22
+00:02:33,704 --> 00:02:38,963
+Khách viết nội dung thiệp, nhập tên, số điện thoại và địa chỉ người nhận.
+
+23
+00:02:38,963 --> 00:02:45,688
+Tổng giá trị đơn là chín trăm nghìn đồng, mức cọc tối thiểu ba mươi phần trăm là hai trăm bảy mươi nghìn đồng.
+
+24
+00:02:45,688 --> 00:02:51,748
+Nếu nhập cọc một trăm nghìn đồng, hệ thống từ chối và thông báo rõ mức cọc tối thiểu.
+
+25
+00:02:51,748 --> 00:03:00,416
+Nhập lại ba trăm nghìn đồng, phần còn lại khi nhận hoa là sáu trăm nghìn đồng, bấm xác nhận đặt hoa và đơn được tạo thành công với mã đơn riêng.
+
+26
+00:03:00,416 --> 00:03:07,876
+Trong mục Đơn của tôi, khách theo dõi trạng thái đơn, ngày và khung giờ giao, số tiền đã cọc và phần còn lại.
+
+27
+00:03:07,876 --> 00:03:12,903
+Đơn đang chờ xác nhận có thể hủy và tồn hoa của ngày giao sẽ được hoàn lại.
+
+28
+00:03:12,903 --> 00:03:18,270
+Sau khi nhận hoa, khách đánh giá sao và viết nhận xét ngay tại chi tiết đơn.
+
+29
+00:03:18,388 --> 00:03:28,120
+Lịch sử cọc và thanh toán còn lại hiển thị theo từng khoản với hình thức chuyển khoản, tiền mặt, thẻ ngân hàng hoặc ví điện tử, để khách và tiệm đối chiếu minh bạch.
+
+30
+00:03:28,120 --> 00:03:34,166
+Chuyển sang phía quản trị, quản trị viên đăng nhập và được đưa thẳng tới bảng điều khiển tổng quan.
+
+31
+00:03:34,166 --> 00:03:45,552
+Tại đây có doanh thu tháng này, tổng đã thu, số đơn, số mẫu hoa, biểu đồ đơn theo trạng thái, mẫu hoa bán chạy và tồn hoa sắp hết trong ba ngày tới để chuẩn bị hoa kịp thời.
+
+32
+00:03:45,552 --> 00:03:54,710
+Bảng điều khiển cũng liệt kê các đơn gần nhất với mã đơn, khách đặt, mẫu hoa và trạng thái, giúp quản trị viên nắm ngay đơn nào cần xác nhận trước.
+
+33
+00:03:54,710 --> 00:04:02,169
+Trong quản lý đơn hàng, quản trị viên tìm đơn vừa tạo theo mã đơn, xác nhận đơn, rồi gán thợ cắm hoa.
+
+34
+00:04:02,169 --> 00:04:08,582
+Nếu thợ đã có đơn trong cùng ngày và cùng khung giờ, hệ thống sẽ chặn và yêu cầu chọn thợ khác.
+
+35
+00:04:08,582 --> 00:04:15,104
+Tiếp theo, quản trị viên ghi nhận thanh toán phần còn lại sáu trăm nghìn đồng và cập nhật trạng thái giao hàng.
+
+36
+00:04:15,104 --> 00:04:21,218
+Mọi chuyển trạng thái đều đi một chiều theo thứ tự cho phép, kể cả khi gửi yêu cầu trực tiếp.
+
+37
+00:04:21,218 --> 00:04:28,514
+Quản trị viên còn quản lý mẫu hoa, danh mục dịp tặng và thợ cắm hoa, ẩn hoặc hiện từng đánh giá của khách.
+
+38
+00:04:28,514 --> 00:04:34,574
+Trạng thái giao hàng đi một chiều từ chờ giao, đang giao đến đã giao, không quay ngược được.
+
+39
+00:04:34,574 --> 00:04:43,147
+Màn hình tồn hoa tươi theo ngày cho quản trị viên chọn ngày, xem tổng tồn và số còn nhận của từng mẫu hoa, rồi cập nhật tồn trực tiếp.
+
+40
+00:04:43,147 --> 00:04:51,802
+Khi hạ tổng tồn, hệ thống giữ nguyên số bó đã nhận đơn trong ngày và không cho hạ thấp hơn số đã nhận, tránh nhận đơn vượt khả năng chuẩn bị.
+
+41
+00:04:51,802 --> 00:05:01,381
+Vào đầu ngày, quản trị viên cập nhật số hoa tươi chuẩn bị cho từng mẫu, chương trình tự trừ dần theo đơn khách đặt và cảnh báo những mẫu sắp hết trong ba ngày tới.
+
+42
+00:05:01,381 --> 00:05:09,357
+Cuối cùng, báo cáo doanh thu tổng hợp theo tháng từ các khoản cọc và thanh toán còn lại đã ghi nhận, kèm doanh thu theo dịp tặng.
+
+43
+00:05:09,357 --> 00:05:19,248
+Toàn bộ chương trình gồm mười bảng dữ liệu liên kết mười hai khóa ngoại, phân quyền khách hàng và quản trị viên rõ ràng, giao diện hiển thị tốt trên máy tính và điện thoại.
+
+44
+00:05:19,248 --> 00:05:28,813
+Về cài đặt, chương trình chạy trên PHP và MySQL, kèm dữ liệu khởi tạo gồm mười hai mẫu hoa, bốn thợ cắm hoa và tồn hoa bảy ngày tới.
+
+45
+00:05:28,813 --> 00:05:35,579
+Sau khi cài đặt, tiệm đổi mật khẩu tài khoản khởi tạo, cập nhật mẫu hoa và giá thật rồi mở bán ngay.
+
+46
+00:05:35,579 --> 00:05:39,520
+Cảm ơn quý vị đã theo dõi phần giới thiệu Hoa Sớm Mai.
+
+47
+00:05:39,520 --> 00:05:46,789
+Để được tư vấn cài đặt và đưa chương trình vào vận hành cho tiệm hoa của mình, quý vị vui lòng liên hệ qua trang sản phẩm.
+
+48
+00:05:46,789 --> 00:05:51,653
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

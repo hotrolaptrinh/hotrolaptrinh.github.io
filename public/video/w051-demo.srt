@@ -1,0 +1,95 @@
+1
+00:00:05,000 --> 00:00:12,907
+Xin chào, đây là chương trình Quản lý spa làm đẹp và lịch hẹn kỹ thuật viên An Nhiên Spa, xây dựng bằng PHP thuần và PDO.
+
+2
+00:00:12,907 --> 00:00:18,472
+Trang chủ giới thiệu dịch vụ nổi bật, gói liệu trình, mỹ phẩm và đội ngũ kỹ thuật viên.
+
+3
+00:00:18,472 --> 00:00:25,208
+Khách tìm kiếm dịch vụ theo tên, lọc theo nhóm và xem chi tiết thời lượng, giá cùng gói liệu trình kèm theo.
+
+4
+00:00:47,000 --> 00:00:52,795
+Trang gói liệu trình hiển thị số buổi, giá trọn gói, hạn dùng và giá trung bình mỗi buổi.
+
+5
+00:00:52,795 --> 00:00:59,504
+Trang mỹ phẩm cho phép tìm theo tên, xem thương hiệu, giá bán và số lượng tồn kho hiện tại tại spa.
+
+6
+00:01:17,000 --> 00:01:19,573
+Khách hàng đăng nhập bằng tài khoản của mình.
+
+7
+00:01:19,573 --> 00:01:25,004
+Trang đăng nhập chia đôi với ảnh thật của phòng spa, hai ô email và mật khẩu để trống.
+
+8
+00:01:25,004 --> 00:01:33,008
+Sau khi đăng nhập, mục Lịch của tôi hiển thị các lịch hẹn, gói liệu trình đã mua, số buổi còn lại và số tiền còn phải trả.
+
+9
+00:01:53,000 --> 00:01:56,889
+Khi đặt lịch, khách chọn dịch vụ, kỹ thuật viên, phòng và giờ hẹn.
+
+10
+00:01:56,889 --> 00:02:03,555
+Nếu khung giờ trùng với lịch đã có của kỹ thuật viên hoặc phòng, hệ thống chặn ngay và báo rõ lịch bị trùng.
+
+11
+00:02:03,555 --> 00:02:11,332
+Đặt lại vào giờ trống bằng buổi của gói liệu trình thì lịch được tạo, một buổi được trừ và nhắc lịch trước hai giờ được ghi nhận.
+
+12
+00:02:11,332 --> 00:02:13,832
+Hủy lịch sẽ hoàn lại buổi gói cho khách.
+
+13
+00:02:53,000 --> 00:03:01,124
+Quản trị viên đăng nhập vào khu vực quản trị, xem tổng quan lịch hẹn hôm nay, doanh thu đã thu, công nợ gói liệu trình và mỹ phẩm sắp hết.
+
+14
+00:03:01,124 --> 00:03:06,104
+Mục lịch hẹn cho phép tạo lịch cho khách và cập nhật trạng thái theo đúng luồng phục vụ.
+
+15
+00:03:33,000 --> 00:03:38,098
+Quản trị thêm mới một dịch vụ chăm sóc da cổ vai với thời lượng, giá và hình ảnh.
+
+16
+00:03:38,098 --> 00:03:43,464
+Dịch vụ mới xuất hiện ngay trong danh mục quản lý và phía khách hàng sau khi lưu thành công.
+
+17
+00:04:13,000 --> 00:04:16,432
+Thu tiền theo đợt cho gói liệu trình được kiểm tra chặt chẽ.
+
+18
+00:04:16,432 --> 00:04:20,920
+Số tiền vượt quá số còn lại của gói sẽ bị chặn kèm thông báo rõ ràng.
+
+19
+00:04:20,920 --> 00:04:26,992
+Thu đúng số tiền hợp lệ thì hệ thống ghi nhận thanh toán và cập nhật số tiền còn lại ngay lập tức.
+
+20
+00:04:53,000 --> 00:04:55,393
+Kho mỹ phẩm cũng được bảo vệ tương tự.
+
+21
+00:04:55,393 --> 00:05:03,368
+Xuất kho vượt số lượng tồn hiện có sẽ bị chặn, còn nhập kho hợp lệ sẽ cộng tồn và ghi vào sổ biến động kèm lý do nhập hàng.
+
+22
+00:05:27,000 --> 00:05:32,162
+Báo cáo tổng hợp doanh thu theo tháng, lịch hẹn theo dịch vụ và công nợ theo khách hàng.
+
+23
+00:05:32,162 --> 00:05:35,423
+Dịch vụ vừa thêm đã hiển thị phía khách để đặt lịch.
+
+24
+00:05:35,423 --> 00:05:41,400
+Cảm ơn bạn đã theo dõi chương trình Quản lý spa làm đẹp và lịch hẹn kỹ thuật viên An Nhiên Spa.

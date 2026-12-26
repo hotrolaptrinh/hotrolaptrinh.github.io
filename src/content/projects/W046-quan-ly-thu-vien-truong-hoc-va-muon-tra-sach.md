@@ -1,185 +1,163 @@
 ---
-title: "Code quản lý thư viện trường học ASP.NET Core C#, mượn trả mã vạch, đặt trước, phí quá hạn"
-date: 2026-12-23
+title: "Source code quản lý thư viện trường học ASP.NET Core C Sharp mượn trả mã vạch đặt trước phí quá hạn kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w046/03-muc-luc-sach.webp"
 video:
-  src: "/video/W046-demo-thu-vien-truong-hoc.mp4"
+  src: "/video/w046-demo.mp4"
   poster: "/video/W046-poster.webp"
-  duration: "6:24"
-  durationSeconds: 384
-  caption: "Thủ thư đăng nhập, tổng quan quá hạn, mục lục sách, cho mượn tại quầy chặn bạn đọc quá hạn, đặt trước, phí phạt, báo cáo thư viện và học sinh tra cứu mục lục."
+  duration: "6:39"
+  durationSeconds: 399
+  caption: "Video giới thiệu: đăng nhập thủ thư, tổng quan, mục lục tìm sách không dấu, chi tiết đầu sách, cho mượn tại quầy chặn mượn trùng, nhận trả tính phí quá hạn, đặt trước, bạn đọc, báo cáo thư viện và sách của học sinh."
+thumbnail: "/img/w046-v2/01-tong-quan-thu-thu.webp"
 images:
-  - "/img/w046/01-dang-nhap.webp"
-  - "/img/w046/02-tong-quan.webp"
-  - "/img/w046/03-muc-luc-sach.webp"
-  - "/img/w046/04-chi-tiet-sach.webp"
-  - "/img/w046/05-muon-tra.webp"
-  - "/img/w046/06-ban-doc.webp"
-  - "/img/w046/07-bao-cao.webp"
-  - "/img/w046/08-sach-cua-hoc-sinh.webp"
+  - "/img/w046-v2/01-tong-quan-thu-thu.webp"
+  - "/img/w046-v2/02-muc-luc-sach.webp"
+  - "/img/w046-v2/03-chi-tiet-sach.webp"
+  - "/img/w046-v2/04-muon-tra-sach.webp"
+  - "/img/w046-v2/05-ban-doc.webp"
+  - "/img/w046-v2/06-bao-cao-thu-vien.webp"
+  - "/img/w046-v2/07-sach-cua-hoc-sinh.webp"
+  - "/img/w046-v2/08-dang-nhap.webp"
+  - "/img/w046-v2/preview-word.webp"
+  - "/img/w046-v2/preview-slide.webp"
+  - "/img/w046-v2/preview-so-do-erd.webp"
+  - "/img/w046-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Đăng nhập split ảnh phòng đọc thật, hai ô trống"
-  - "Tổng quan thư viện cho thủ thư"
-  - "Mục lục 16 đầu sách với bìa sách gốc khớp tên, lọc thể loại, tác giả và kệ"
-  - "Chi tiết đầu sách, bản sao theo mã vạch và hàng chờ đặt trước"
-  - "Mượn trả tại quầy theo mã thẻ và mã vạch"
-  - "Bạn đọc học sinh theo lớp và giáo viên theo tổ chuyên môn"
-  - "Báo cáo sách mượn nhiều, quá hạn và tồn kho theo kệ"
-  - "Sách đang mượn và đặt trước của học sinh"
-gallery:
-  - src: "/img/w046/03-muc-luc-sach.webp"
-    caption: "Mục lục sách tìm gõ không dấu, bìa gốc khớp từng đầu sách"
-    group: "ui"
-    label: "Mục lục sách"
-  - src: "/img/w046/05-muon-tra.webp"
-    caption: "Cho mượn và nhận trả tại quầy theo mã vạch"
-    group: "ui"
-    label: "Mượn trả"
-  - src: "/img/w046/04-chi-tiet-sach.webp"
-    caption: "Bản sao, tình trạng từng cuốn và hàng chờ đặt trước"
-    group: "ui"
-    label: "Chi tiết sách"
-  - src: "/img/w046/07-bao-cao.webp"
-    caption: "Báo cáo sách mượn nhiều, quá hạn, tồn kệ và phí phạt"
-    group: "ui"
-    label: "Báo cáo"
-  - src: "/img/w046/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của thủ thư và bạn đọc"
-    group: "diagram"
-    label: "Sơ đồ Use Case"
-  - src: "/img/w046/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 12 bảng của hệ thống thư viện trường học"
-    group: "diagram"
-    label: "Sơ đồ ERD"
-  - src: "/img/w046/preview-word-02.webp"
-    caption: "Báo cáo Word trang 2: Nghiệp vụ mượn trả: giới hạn theo học sinh, giáo viên và chặn quá hạn"
-    group: "word"
-    label: "Báo cáo Word trang 2"
-  - src: "/img/w046/preview-word-03.webp"
-    caption: "Báo cáo Word trang 3: Đặt trước, giữ sách tại quầy và phí phạt"
-    group: "word"
-    label: "Báo cáo Word trang 3"
-  - src: "/img/w046/preview-word-04.webp"
-    caption: "Báo cáo Word trang 4: Kiểm chứng chức năng chính và báo cáo thư viện"
-    group: "word"
-    label: "Báo cáo Word trang 4"
-  - src: "/img/w046/preview-slide-01.webp"
-    caption: "Slide thuyết trình 1: Slide bìa thư viện trường học và mục lục sách"
-    group: "slide"
-    label: "Slide 1"
-  - src: "/img/w046/preview-slide-03.webp"
-    caption: "Slide thuyết trình 3: Mục lục sách tra cứu nhanh"
-    group: "slide"
-    label: "Slide 3"
-  - src: "/img/w046/preview-slide-05.webp"
-    caption: "Slide thuyết trình 5: Cho mượn tại quầy theo mã vạch"
-    group: "slide"
-    label: "Slide 5"
-  - src: "/img/w046/preview-slide-14.webp"
-    caption: "Slide thuyết trình 14: Kiểm chứng và kết luận"
-    group: "slide"
-    label: "Slide 14"
-tags: ['aspnet', 'csharp']
+  - "Tổng quan thủ thư với số đầu sách, bản sao và bạn đọc"
+  - "Mục lục sách tìm gõ không dấu, lọc thể loại tác giả kệ"
+  - "Chi tiết đầu sách kèm bản sao theo mã vạch"
+  - "Mượn trả tại quầy chặn bản đang mượn trùng"
+  - "Bạn đọc học sinh theo lớp, giáo viên theo tổ chuyên môn"
+  - "Báo cáo thư viện sách mượn nhiều, quá hạn, tồn kho theo kệ"
+  - "Sách của học sinh theo dõi lượt mượn và phí"
+  - "Màn hình đăng nhập chia đôi kèm ảnh thư viện thật"
+  - "Báo cáo Word 23 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 12 bảng, 12 khóa ngoại"
+  - "Sơ đồ Use Case"
+tags: ["aspnet", "csharp"]
 published: true
-desc: "Source code đồ án quản lý thư viện trường học và mượn trả sách ASP.NET Core 8 C#: mục lục đầu sách và bản sao theo mã vạch, bạn đọc học sinh và giáo viên, cho mượn chặn bản đang mượn, vượt giới hạn, quá hạn và còn phí, đặt trước hàng chờ giữ sách 3 ngày, gia hạn, phí quá hạn đúng số ngày, bồi thường mất và hỏng sách, báo cáo tồn kệ, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý thư viện trường học ASP.NET Core 8 C Sharp SQLite chạy ngay kèm lược đồ SQL Server 12 bảng: mục lục 16 đầu sách 51 bản sao mã vạch, 17 bạn đọc, mượn trả tại quầy chặn vượt giới hạn, phí quá hạn, đặt trước hàng chờ, báo cáo 5 bảng, kèm báo cáo Word 23 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý thư viện trường học", "mượn trả sách mã vạch", "đặt trước sách", "phí quá hạn thư viện", "ASP.NET Core C#", "báo cáo tồn kệ"]
+keywords: ["quản lý thư viện trường học", "mượn trả sách mã vạch", "đặt trước sách", "phí quá hạn thư viện", "ASP.NET Core C Sharp", "báo cáo tồn kho theo kệ", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
-  - "Mục lục 16 đầu sách, 51 bản sao theo mã vạch, bìa sách gốc khớp tên, tìm gõ không dấu, lọc thể loại, tác giả, kệ và sách còn bản"
-  - "Cho mượn tại quầy chặn bản đang mượn, bản giữ cho người đặt trước, vượt giới hạn 3 cuốn học sinh và 5 cuốn giáo viên, bạn đọc quá hạn hoặc còn phí chưa nộp"
-  - "Nhận trả tính phí quá hạn 2.000đ mỗi ngày đúng số ngày chậm, mất sách bồi thường giá bìa, hỏng sách 50% giá bìa"
-  - "Đặt trước theo hàng chờ khi hết bản sẵn sàng, sách về giữ 3 ngày cho người đặt, gia hạn chặn khi có đặt trước"
-  - "Phân quyền thủ thư, giáo viên và học sinh kiểm tra ở máy chủ"
+  - "Mục lục 16 đầu sách kèm ảnh bìa thật, 51 bản sao theo mã vạch, thể loại, tác giả, nhà xuất bản, kệ sách"
+  - "Bạn đọc học sinh theo lớp và giáo viên theo tổ chuyên môn, 17 bạn đọc khởi tạo"
+  - "Cho mượn tại quầy chặn bản đang mượn, vượt giới hạn 3 cuốn học sinh và 5 cuốn giáo viên, bạn đọc quá hạn hoặc còn phí chưa nộp"
+  - "Nhận trả tính phí quá hạn đúng số ngày, bồi thường mất sách bằng giá bìa và hỏng sách 50 phần trăm giá bìa"
+  - "Đặt trước theo hàng chờ giữ sách 3 ngày, gia hạn tối đa 2 lần và chặn khi có người đặt"
+  - "Tìm sách gõ không dấu, lọc theo thể loại, tác giả, kệ"
   - "Báo cáo sách mượn nhiều, danh sách quá hạn, tồn kho theo kệ, lượt mượn theo lớp và tổng hợp phí phạt"
+  - "Phân quyền thủ thư, giáo viên, học sinh kiểm tra ở máy chủ, bạn đọc chỉ xem dữ liệu của mình"
 documents:
-  - label: "Mã nguồn ASP.NET Core"
-    format: "ASP.NET Core 8, C#"
-    detail: "Mã nguồn kèm database.sql 12 bảng, bản SQLite cùng schema và ảnh bìa sách trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 23
     diagrams: 10
-    detail: "Báo cáo gồm chức năng, nghiệp vụ mượn trả, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Giới thiệu, khảo sát, phân tích thiết kế, cơ sở dữ liệu 12 bảng, cài đặt, chức năng kèm ảnh giao diện thật, kiểm chứng, kết luận và tài liệu tham khảo."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG, SVG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD 12 bảng, flowchart phí phạt và triển khai."
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "database.sql"
-    detail: "12 bảng thể loại, tác giả, nhà xuất bản, kệ, đầu sách, bản sao, bạn đọc, người dùng, lượt mượn, đặt trước, phí phạt và cấu hình"
+    detail: "8 ảnh giao diện thật kèm ảnh bìa."
+  - label: "Cơ sở dữ liệu và dữ liệu khởi tạo"
+    format: "SQLite chạy ngay và database.sql SQL Server"
+    detail: "12 bảng, 12 khóa ngoại, 16 đầu sách, 51 bản sao, 17 bạn đọc khởi tạo."
   - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Chạy bằng dotnet run, cơ sở dữ liệu SQLite tự tạo dữ liệu ban đầu ở lần chạy đầu"
+    format: "README.md và hướng dẫn cài đặt"
+    detail: "Chạy ngay bằng SQLite với .NET SDK 8, tài khoản ban đầu trong hướng dẫn kèm gói."
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 6:24"
-    detail: "Thủ thư đăng nhập, tổng quan quá hạn, mục lục sách, cho mượn tại quầy chặn bạn đọc quá hạn, đặt trước, phí phạt, báo cáo thư viện và học sinh tra cứu mục lục. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
+    format: "MP4, 6:39"
+    detail: "Đăng nhập, mục lục, mượn trả chặn trùng, phí quá hạn, đặt trước, bạn đọc và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao."
 faq:
-  - q: "Hệ thống chặn cho mượn sai quy định ra sao?"
-    a: "Bản đang mượn, bản đang giữ cho người đặt trước, bạn đọc vượt giới hạn số cuốn, đang quá hạn hoặc còn phí chưa nộp đều bị chặn khi cho mượn tại quầy."
-  - q: "Phí quá hạn và bồi thường tính thế nào?"
-    a: "Phí quá hạn 2.000đ mỗi ngày trả chậm. Mất sách bồi thường bằng giá bìa, trả hỏng sách bồi thường 50% giá bìa."
-  - q: "Đặt trước và gia hạn hoạt động ra sao?"
-    a: "Đặt trước khi hết bản sẵn sàng, sách về quầy được giữ 3 ngày cho người đặt đầu hàng chờ. Gia hạn bị chặn khi sách đã quá hạn hoặc đang có bạn đọc đặt trước."
-  - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 6:24 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
+  - q: "Chạy chương trình có cần cài SQL Server không?"
+    a: "Không. Bản chạy ngay dùng SQLite tự tạo lần đầu; database.sql dành cho triển khai SQL Server khi nhà trường cần."
+  - q: "Học sinh mượn tối đa bao nhiêu cuốn?"
+    a: "Học sinh tối đa 3 cuốn trong 14 ngày, giáo viên tối đa 5 cuốn trong 30 ngày. Các ngưỡng nằm trong bảng settings, chỉnh được theo quy chế thư viện."
+  - q: "Sách quá hạn tính phí thế nào?"
+    a: "Phí 2.000đ mỗi ngày, tính đúng số ngày trả chậm. Mất sách bồi thường bằng giá bìa, hỏng sách bồi thường 50 phần trăm giá bìa."
+  - q: "Đặt trước hoạt động ra sao?"
+    a: "Khi đầu sách hết bản sẵn sàng, bạn đọc đặt trước theo hàng chờ. Sách về quầy được giữ 3 ngày cho người đặt sớm nhất, gia hạn bị chặn khi đang có hàng chờ."
   - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài .NET SDK 8"
-    description: "Dùng .NET SDK 8 trên Windows, macOS hoặc Linux."
-  - title: "Giải nén mã nguồn"
-    description: "Giải nén gói và mở thư mục mã nguồn thư viện trường học."
+    description: "Cài .NET SDK bản 8 trở lên trên máy chạy chương trình."
   - title: "Chạy chương trình"
-    description: "Chạy dotnet run theo hướng dẫn kèm gói; lần đầu chương trình tự tạo cơ sở dữ liệu SQLite và dữ liệu ban đầu."
-changelog: ["v1.1: bổ sung video quay thao tác thật 6:24", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core, báo cáo Word, slide 14 trang và 10 sơ đồ"]
-require: [".NET SDK 8", "Trình duyệt web hiện đại"]
+    description: "Giải nén gói, mở thư mục mã nguồn và chạy theo README, cơ sở dữ liệu SQLite tự tạo lần đầu."
+  - title: "Mở trình duyệt"
+    description: "Mở địa chỉ máy chủ cục bộ ghi trong README."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Đăng nhập bằng tài khoản thủ thư, giáo viên hoặc học sinh trong hướng dẫn cài đặt kèm gói."
+changelog: ["v1.1: Word 23 trang, video 6:39 thuyết minh phụ đề riêng, 10 sơ đồ PNG và SVG, ERD 12 bảng 12 khóa ngoại", "v1.0: thư viện trường học mượn trả mã vạch, đặt trước, phí quá hạn"]
+require: [".NET SDK 8 trở lên", "SQLite tự tạo hoặc SQL Server với database.sql kèm theo", "Trình duyệt web hiện đại"]
 ---
 
-# Code quản lý thư viện trường học và mượn trả sách ASP.NET Core C#
+# Source code quản lý thư viện trường học ASP.NET Core C Sharp mượn trả mã vạch đặt trước phí quá hạn kèm báo cáo Word
 
-Phần mềm quản lý thư viện trường học và mượn trả sách bằng ASP.NET Core 8 C#: mục lục đầu sách và bản sao theo mã vạch, bạn đọc học sinh và giáo viên, mượn trả tại quầy, đặt trước hàng chờ, gia hạn, phí quá hạn và báo cáo tồn kệ. Giá HTLT: 69.000đ. Phù hợp làm đồ án, bài tập lớn môn lập trình web ASP.NET hoặc nền tảng vận hành thư viện trường học quy mô nhỏ.
+Website quản lý thư viện trường học và mượn trả sách viết bằng ASP.NET Core 8 C Sharp với SQLite chạy ngay và lược đồ SQL Server khớp cùng mô hình 12 bảng. Mục lục đầu sách và bản sao theo mã vạch, thể loại, tác giả, nhà xuất bản, kệ sách. Bạn đọc học sinh theo lớp và giáo viên theo tổ chuyên môn.
 
-![Mục lục sách thư viện trường học](/img/w046/03-muc-luc-sach.webp)
+## Chức năng chính
 
-*Mục lục: 16 đầu sách bìa gốc khớp tên, tìm gõ không dấu, lọc thể loại, tác giả và kệ.*
+- Mục lục 16 đầu sách kèm ảnh bìa thật, 51 bản sao theo mã vạch, 17 bạn đọc khởi tạo.
+- Cho mượn tại quầy chặn bản đang mượn, vượt giới hạn 3 cuốn học sinh và 5 cuốn giáo viên, bạn đọc quá hạn hoặc còn phí chưa nộp.
+- Nhận trả tính phí quá hạn đúng số ngày, bồi thường mất sách bằng giá bìa và hỏng sách 50 phần trăm giá bìa.
+- Đặt trước theo hàng chờ giữ sách 3 ngày, gia hạn tối đa 2 lần và chặn khi có người đặt.
+- Tìm sách gõ không dấu, lọc theo thể loại, tác giả, kệ.
+- Báo cáo sách mượn nhiều, danh sách quá hạn, tồn kho theo kệ, lượt mượn theo lớp và tổng hợp phí phạt.
+- Phân quyền thủ thư, giáo viên, học sinh; bạn đọc chỉ xem dữ liệu của mình.
 
-![Mượn trả sách tại quầy](/img/w046/05-muon-tra.webp)
+## Công nghệ và yêu cầu môi trường
 
-*Mượn trả: cho mượn theo mã thẻ và mã vạch, chặn bản đang mượn và bạn đọc còn phí.*
-
-![Báo cáo thư viện](/img/w046/07-bao-cao.webp)
-
-*Báo cáo: sách mượn nhiều, danh sách quá hạn, tồn kho theo kệ và phí phạt.*
-
-## Chức năng nổi bật
-
-- Chặn mượn trùng bản, vượt giới hạn, quá hạn và còn phí chưa nộp.
-- Đặt trước hàng chờ, giữ sách 3 ngày, gia hạn chặn khi có đặt trước.
-- Phí quá hạn đúng số ngày, bồi thường mất và hỏng sách.
-- Phân quyền thủ thư, giáo viên và học sinh.
-- Báo cáo sách mượn nhiều, quá hạn và tồn kệ.
-
-Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+- ASP.NET Core 8, ngôn ngữ C Sharp, Minimal API. Cơ sở dữ liệu SQLite chạy ngay sau khi giải nén, kèm database.sql cho SQL Server cùng mô hình. Yêu cầu .NET SDK 8 và trình duyệt web.
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
-| Nhóm bảng | Nội dung |
-|---|---|
-| Danh mục | Thể loại, tác giả, nhà xuất bản và kệ sách |
-| Sách | Đầu sách và bản sao theo mã vạch |
-| Bạn đọc | Học sinh, giáo viên và tài khoản người dùng |
-| Nghiệp vụ | Lượt mượn, đặt trước, phí phạt và cấu hình ngưỡng |
+Thiết kế dữ liệu gồm 12 bảng, 12 khóa ngoại: categories, authors, publishers, shelves, titles, copies, loans, fines, reservations, readers, users, settings.
 
-![Sơ đồ ERD cơ sở dữ liệu thư viện trường học](/img/w046/preview-so-do-erd.webp)
+## Sơ đồ thiết kế trong gói
 
-*Sơ đồ ERD: 12 bảng dữ liệu của hệ thống thư viện trường học.*
+Gói bàn giao có 10 sơ đồ PNG kèm tệp nguồn SVG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart phí phạt và triển khai.
+
+![Sơ đồ Use Case quản lý thư viện trường học](/img/w046-v2/preview-so-do-use-case.webp)
+
+![Sơ đồ ERD 12 bảng cơ sở dữ liệu thư viện trường học](/img/w046-v2/preview-so-do-erd.webp)
+
+## Bạn nhận được gì
+
+- Mã nguồn ASP.NET Core đầy đủ kèm database.sql, dữ liệu khởi tạo và hướng dẫn cài đặt.
+- **Báo cáo Word .docx 23 trang**: giới thiệu, khảo sát, phân tích thiết kế, cơ sở dữ liệu, cài đặt, chức năng kèm ảnh giao diện thật, kiểm chứng, kết luận và tài liệu tham khảo.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
+- **10 sơ đồ PNG kèm tệp nguồn SVG.**
+- **8 ảnh giao diện thật**, dữ liệu khởi tạo 16 đầu sách, 51 bản sao, 17 bạn đọc.
+
+## Phạm vi chức năng và lưu ý triển khai
+
+- Lược đồ SQL Server trong database.sql chưa nạp trên máy chủ SQL Server thật; bản chạy thật đã kiểm chứng dùng SQLite cùng mô hình 12 bảng.
+- Thiết bị di động thật chưa kiểm chứng; giao diện đã kiểm tra trên trình duyệt máy tính và bố cục màn hình hẹp theo mã CSS.
+- Vận hành thật cần đổi mật khẩu ban đầu, đặt sau HTTPS và sao lưu dữ liệu.
+
+## Kiểm chứng
+
+Đã kiểm chứng.
+
+## Hỗ trợ và bàn giao
+
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh, video và dữ liệu khởi tạo như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo hướng dẫn kèm gói, giải đáp cách đổi dữ liệu khởi tạo và thông tin trên bìa báo cáo.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+
+Nhạc nền video: "Carefree" — Kevin MacLeod (incompetech.com), giấy phép CC BY 4.0.

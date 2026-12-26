@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý phòng khám nha khoa. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:36,408
+Xin chào các bạn. Đây là phần mềm quản lý phòng khám nha khoa theo ghế và kế hoạch điều trị của Nha Khoa An Tâm, giúp phòng khám quản lý hồ sơ bệnh nhân, sơ đồ răng, lịch hẹn theo từng ghế, kế hoạch điều trị nhiều buổi, thu tiền theo đợt, vật tư, nhắc tái khám và báo cáo trên cùng một hệ thống. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập để trống hai ô, không hiển thị tài khoản mẫu, và có ảnh quầy lễ tân thật.
+
+3
+00:00:36,408 --> 00:01:07,200
+Sau khi đăng nhập, màn hình tổng quan cho thấy ngay tình hình vận hành hôm nay: tổng số bệnh nhân, số lịch hẹn trong ngày, số kế hoạch đang điều trị, số tiền đã thu trong tháng, vật tư sắp hết và các nhắc tái khám trong bảy ngày tới. Bên dưới, lịch hẹn được xếp riêng theo từng ghế nha khoa kèm phòng khám, khung giờ, bệnh nhân, dịch vụ và bác sĩ phụ trách. Nhìn một màn hình, lễ tân biết ghế nào đang bận, ghế nào còn trống và bệnh nhân nào sắp đến giờ khám.
+
+4
+00:01:07,200 --> 00:01:40,080
+Trang bệnh nhân lưu hồ sơ với mã duy nhất, họ tên, giới tính, ngày sinh, số điện thoại, địa chỉ, dị ứng và ghi chú điều trị. Ô tìm kiếm hỗ trợ gõ không dấu, ví dụ gõ ho thanh an vẫn tìm ra đúng bệnh nhân Hồ Thanh An, ngoài ra còn tìm theo số điện thoại và mã hồ sơ. Bộ lọc giới tính giúp thu hẹp danh sách. Ngay phía trên là biểu mẫu tiếp nhận bệnh nhân mới, hệ thống kiểm tra số điện thoại mười số bắt đầu bằng số không và ngày sinh phải trước ngày hiện tại.
+
+5
+00:01:40,080 --> 00:02:11,904
+Mở một hồ sơ bệnh nhân, chúng ta thấy đầy đủ thông tin liên hệ, dị ứng cần lưu ý và sơ đồ răng đánh số theo chuẩn FDI với đủ ba mươi hai răng. Mỗi răng được tô màu theo sáu tình trạng: khỏe, sâu răng, đã trám, bọc sứ, điều trị tủy và mất răng. Cách trình bày này giúp bác sĩ nắm nhanh tình trạng toàn hàm, tránh nhầm lẫn giữa các răng và trao đổi rõ ràng với bệnh nhân về hướng điều trị, đặc biệt trong các ca cấy ghép, bọc sứ hoặc điều trị tủy nhiều buổi.
+
+6
+00:02:11,904 --> 00:02:40,560
+Ngay dưới sơ đồ răng là biểu mẫu cập nhật tình trạng từng răng kèm ghi chú, chỉ quản trị và bác sĩ mới sửa được, lễ tân sẽ bị chặn ở phía máy chủ. Cùng trang hồ sơ còn có lịch sử lịch hẹn của bệnh nhân và các kế hoạch điều trị với tổng chi phí, số tiền đã thu và trạng thái. Nhờ vậy, khi bệnh nhân quay lại tái khám, nhân viên mở đúng một hồ sơ là thấy toàn bộ quá trình, không phải tra lại sổ giấy hay hỏi lại đồng nghiệp phụ trách trước đó.
+
+7
+00:02:40,560 --> 00:03:10,224
+Trang lịch hẹn theo ghế cho phép lọc theo ngày, ghế, bác sĩ và trạng thái đã đặt, đã xác nhận, đã khám hoặc đã hủy. Bảng lịch hiển thị khung giờ, bệnh nhân kèm số điện thoại, dịch vụ, bác sĩ và ghế phụ trách, đồng thời cập nhật trạng thái ngay trên từng dòng. Đây là màn hình lễ tân dùng nhiều nhất trong ngày để trả lời bệnh nhân còn giờ trống hay không, đồng thời điều phối ghế và bác sĩ sao cho phòng khám không bị dồn lịch vào cùng một khung giờ cao điểm.
+
+8
+00:03:10,224 --> 00:03:41,808
+Bây giờ chúng ta đặt một lịch hẹn mới. Chọn bệnh nhân, bác sĩ, ghế nha khoa, dịch vụ trong danh mục mười dịch vụ từ khám tổng quát, cạo vôi, trám răng đến cấy ghép và niềng răng, rồi nhập ngày hẹn, giờ bắt đầu, giờ kết thúc và ghi chú. Hệ thống kiểm tra giờ kết thúc phải sau giờ bắt đầu. Khi lưu thành công, lịch mới xuất hiện trong bảng của ngày đã chọn với trạng thái đã đặt, và tổng quan theo ghế cũng cập nhật tương ứng để cả phòng khám cùng theo dõi.
+
+9
+00:03:41,808 --> 00:04:13,632
+Điểm quan trọng nhất của lịch hẹn là chống trùng ở phía máy chủ. Nếu ghế đã có lịch chồng khung giờ, hệ thống chặn lại và báo rõ ghế đã có lịch, yêu cầu chọn ghế hoặc giờ khác. Tương tự, một bác sĩ không thể nhận hai bệnh nhân cùng lúc dù ở hai ghế khác nhau. Lịch kề nhau, ví dụ lịch trước kết thúc lúc mười giờ và lịch sau bắt đầu đúng mười giờ, vẫn đặt được. Lịch đã hủy không còn giữ ghế, giúp lễ tân xếp lại lịch linh hoạt khi bệnh nhân đổi hẹn.
+
+10
+00:04:13,632 --> 00:04:44,544
+Trang kế hoạch điều trị quản lý các ca nhiều buổi như cấy ghép trọn gói, bọc răng sứ, niềng răng trả góp hay điều trị tủy. Mỗi kế hoạch gắn với bệnh nhân và bác sĩ phụ trách, có tổng chi phí cố định, trạng thái đang điều trị, hoàn thành hoặc tạm dừng, kèm thanh tiến độ số tiền đã thu trên tổng số. Tìm kiếm gõ không dấu theo tên bệnh nhân hoặc tên kế hoạch, ví dụ gõ implant sẽ ra đúng các kế hoạch cấy ghép, và bộ lọc trạng thái giúp xem riêng nhóm đang điều trị.
+
+11
+00:04:44,544 --> 00:05:14,016
+Trong từng kế hoạch, danh sách các buổi điều trị ghi rõ nội dung buổi, ngày hẹn và chi phí dự kiến, nhân viên đánh dấu hoàn thành khi buổi khám kết thúc hoặc mở lại nếu cần điều chỉnh. Biểu mẫu thêm buổi mới giúp bác sĩ chia nhỏ lộ trình, ví dụ đặt trụ, cắt chỉ, gắn abutment rồi gắn mão sứ hoàn thiện. Cách chia buổi rõ ràng giúp bệnh nhân hiểu mình đang ở giai đoạn nào, còn bao nhiêu buổi nữa và cần chuẩn bị thời gian ra sao cho các lần hẹn tiếp theo.
+
+12
+00:05:14,016 --> 00:05:44,784
+Cột bên phải của kế hoạch là lịch sử thu tiền theo đợt với ngày thu, số tiền, hình thức tiền mặt, chuyển khoản hoặc thẻ và ghi chú từng đợt. Khi thu thêm, hệ thống tính phần còn lại và chặn ngay nếu số tiền nhập vượt quá phần còn phải thu, đồng thời báo số tối đa được thu. Thu đủ tổng kế hoạch, trạng thái tự chuyển sang hoàn thành và không thu thêm được nữa. Quy tắc này giữ cho số tiền bệnh nhân đã đóng luôn khớp với cam kết ban đầu, tránh thu thừa gây tranh cãi.
+
+13
+00:05:44,784 --> 00:06:16,104
+Trang vật tư theo dõi tồn kho, ngưỡng cảnh báo, đơn giá và nhà cung cấp cho các vật tư như composite trám răng, chất lấy dấu, mũi khoan, găng tay, thuốc tê hay trụ cấy ghép. Vật tư tồn bằng hoặc dưới ngưỡng được gắn nhãn sắp hết, và bộ lọc chỉ xem sắp hết giúp nhân viên lập danh sách nhập hàng trong vài giây. Tìm kiếm cũng gõ không dấu theo tên vật tư và nhà cung cấp. Tồn kho và ngưỡng cảnh báo cập nhật ngay trên từng dòng sau mỗi lần nhập hoặc xuất dùng.
+
+14
+00:06:16,104 --> 00:06:46,512
+Trang nhắc tái khám tổng hợp bệnh nhân cần gọi nhắc theo ngày, nội dung và kênh nhắc qua điện thoại, tin nhắn hoặc Zalo, dùng cho tái khám sau điều trị, cạo vôi định kỳ hay thay dây cung niềng răng. Nhân viên tạo nhắc mới ngay trên trang, lọc theo chưa nhắc hoặc đã nhắc, và đánh dấu đã nhắc xong sau khi liên hệ với bệnh nhân. Tổng quan cũng đếm số nhắc trong bảy ngày tới, giúp lễ tân chủ động gọi điện, giảm tình trạng bệnh nhân quên hẹn hoặc bỏ dở lộ trình điều trị dài hạn.
+
+15
+00:06:46,512 --> 00:07:20,640
+Cuối cùng, trang báo cáo tổng hợp theo tháng doanh thu đã thu, công nợ còn phải thu từ các kế hoạch đang điều trị, doanh thu theo hình thức thu, số lịch theo dịch vụ, theo bác sĩ và theo ghế, cùng danh sách vật tư cần nhập thêm. Hệ thống phân quyền ba vai trò quản trị, bác sĩ và lễ tân, kiểm tra ngay ở máy chủ: chỉ quản trị mới xóa hồ sơ, kế hoạch và vật tư; chỉ quản trị và bác sĩ mới tạo kế hoạch, thêm buổi và cập nhật sơ đồ răng. Cảm ơn các bạn đã theo dõi. Đã kiểm chứng.
+
+16
+00:07:20,640 --> 00:07:24,640
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.

@@ -1,186 +1,172 @@
 ---
-title: "Code quản lý spa làm đẹp và lịch hẹn kỹ thuật viên PHP MySQL, gói liệu trình và mỹ phẩm"
-date: 2026-12-24
+title: "Source code quản lý spa làm đẹp và lịch hẹn kỹ thuật viên PHP MySQL An Nhiên Spa kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w051/01-trang-chu.webp"
 video:
-  src: "/video/W051-demo-quan-ly-spa-lam-dep.mp4"
+  src: "/video/w051-demo.mp4"
   poster: "/video/W051-poster.webp"
-  duration: "7:47"
-  durationSeconds: 467
-  caption: "Trang chủ, tìm và lọc dịch vụ, chi tiết dịch vụ, gói liệu trình, mỹ phẩm, đăng nhập khách, lịch của tôi, đặt trùng kỹ thuật viên bị chặn, đặt bằng gói trừ buổi, hủy hoàn buổi, đăng nhập quản trị, tổng quan, quản lý lịch hẹn, thêm và sửa dịch vụ, thêm kỹ thuật viên và khách hàng, thu tiền gói, nhập xuất kho mỹ phẩm và báo cáo."
+  duration: "6:12"
+  durationSeconds: 372
+  caption: "Video giới thiệu: trang chủ, dịch vụ, gói liệu trình, mỹ phẩm, đăng nhập, đặt lịch chống trùng kỹ thuật viên và phòng, lịch của tôi, quản trị, thu tiền gói và báo cáo doanh thu."
+thumbnail: "/img/w051-v2/01-trang-chu.webp"
 images:
-  - "/img/w051/01-trang-chu.webp"
-  - "/img/w051/02-dich-vu.webp"
-  - "/img/w051/03-chi-tiet-dich-vu.webp"
-  - "/img/w051/04-dat-lich.webp"
-  - "/img/w051/05-dang-nhap.webp"
-  - "/img/w051/06-lich-cua-toi.webp"
-  - "/img/w051/07-admin-dashboard.webp"
-  - "/img/w051/08-admin-lich-hen.webp"
+  - "/img/w051-v2/01-trang-chu.webp"
+  - "/img/w051-v2/02-dich-vu.webp"
+  - "/img/w051-v2/04-goi-lieu-trinh.webp"
+  - "/img/w051-v2/05-my-pham.webp"
+  - "/img/w051-v2/08-dat-lich.webp"
+  - "/img/w051-v2/09-quan-tri-tong-quan.webp"
+  - "/img/w051-v2/13-bao-cao-doanh-thu.webp"
+  - "/img/w051-v2/06-dang-nhap.webp"
+  - "/img/w051-v2/preview-word.webp"
+  - "/img/w051-v2/preview-slide.webp"
+  - "/img/w051-v2/preview-so-do-erd.webp"
+  - "/img/w051-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Trang chủ An Nhiên Spa với dịch vụ nổi bật, gói liệu trình và mỹ phẩm"
-  - "Danh sách dịch vụ spa ảnh thật, tìm kiếm và lọc theo nhóm"
-  - "Chi tiết dịch vụ chăm sóc da mặt với thời lượng, giá và gói liệu trình"
-  - "Đặt lịch chọn dịch vụ, kỹ thuật viên, phòng và giờ hẹn"
-  - "Đăng nhập split ảnh phòng spa thật, hai ô trống"
-  - "Lịch hẹn của tôi, hủy lịch và theo dõi gói liệu trình đã mua"
-  - "Bảng điều khiển quản trị lịch hôm nay, doanh thu và công nợ"
-  - "Quản lý lịch hẹn theo khách, dịch vụ, kỹ thuật viên và phòng"
+  - "Trang chủ An Nhiên Spa, dịch vụ nổi bật và đội ngũ kỹ thuật viên"
+  - "Danh sách dịch vụ tìm kiếm, lọc theo nhóm"
+  - "Gói liệu trình theo dịch vụ, số buổi và hạn dùng"
+  - "Mỹ phẩm bán kèm, giá và tồn kho"
+  - "Đặt lịch chọn kỹ thuật viên, phòng và giờ hẹn"
+  - "Quản trị tổng quan lịch hôm nay, doanh thu, công nợ"
+  - "Báo cáo doanh thu"
+  - "Màn hình đăng nhập chia đôi ảnh thật"
+  - "Báo cáo Word 21 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 13 bảng, 14 khóa ngoại"
+  - "Sơ đồ Use Case"
 gallery:
-  - src: "/img/w051/01-trang-chu.webp"
-    caption: "Trang chủ giới thiệu thương hiệu, dịch vụ nổi bật, gói liệu trình và mỹ phẩm"
+  - src: "/img/w051-v2/01-trang-chu.webp"
+    caption: "Trang chủ An Nhiên Spa, dịch vụ nổi bật và đội ngũ kỹ thuật viên"
     group: "ui"
     label: "Trang chủ"
-  - src: "/img/w051/02-dich-vu.webp"
-    caption: "Danh sách 8 dịch vụ spa ảnh thật theo 4 nhóm chăm sóc"
+  - src: "/img/w051-v2/02-dich-vu.webp"
+    caption: "Danh sách dịch vụ tìm kiếm, lọc theo nhóm"
     group: "ui"
-    label: "Dịch vụ"
-  - src: "/img/w051/04-dat-lich.webp"
-    caption: "Đặt lịch chống trùng kỹ thuật viên và phòng, kiểm tra giờ làm việc"
+    label: "Danh sách dịch vụ"
+  - src: "/img/w051-v2/04-goi-lieu-trinh.webp"
+    caption: "Gói liệu trình theo dịch vụ, số buổi và hạn dùng"
+    group: "ui"
+    label: "Gói liệu trình"
+  - src: "/img/w051-v2/05-my-pham.webp"
+    caption: "Mỹ phẩm bán kèm, giá và tồn kho"
+    group: "ui"
+    label: "Mỹ phẩm"
+  - src: "/img/w051-v2/08-dat-lich.webp"
+    caption: "Đặt lịch chọn kỹ thuật viên, phòng và giờ hẹn"
     group: "ui"
     label: "Đặt lịch"
-  - src: "/img/w051/08-admin-lich-hen.webp"
-    caption: "Quản trị lịch hẹn với trạng thái và cập nhật nhanh"
+  - src: "/img/w051-v2/09-quan-tri-tong-quan.webp"
+    caption: "Quản trị tổng quan lịch hôm nay, doanh thu, công nợ"
     group: "ui"
-    label: "Quản trị lịch hẹn"
-  - src: "/img/w051/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của khách hàng và quản trị viên spa"
+    label: "Quản trị tổng quan"
+  - src: "/img/w051-v2/13-bao-cao-doanh-thu.webp"
+    caption: "Báo cáo doanh thu"
+    group: "ui"
+    label: "Báo cáo doanh thu"
+  - src: "/img/w051-v2/06-dang-nhap.webp"
+    caption: "Màn hình đăng nhập chia đôi ảnh thật"
+    group: "ui"
+    label: "Đăng nhập"
+  - src: "/img/w051-v2/preview-word.webp"
+    caption: "Ảnh xem trước báo cáo Word 21 trang"
+    group: "word"
+    label: "Nội dung báo cáo"
+  - src: "/img/w051-v2/preview-slide.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang"
+    group: "slide"
+    label: "Slide thuyết trình"
+  - src: "/img/w051-v2/preview-so-do-use-case.webp"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
-  - src: "/img/w051/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 13 bảng của hệ thống quản lý spa"
+  - src: "/img/w051-v2/preview-so-do-erd.webp"
+    caption: "Sơ đồ ERD 13 bảng, 14 khóa ngoại"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w051/preview-word-3.webp"
-    caption: "Trang báo cáo Word: phân tích yêu cầu phía khách hàng và quản trị spa"
-    group: "word"
-    label: "Phân tích yêu cầu"
-  - src: "/img/w051/preview-word-8.webp"
-    caption: "Trang báo cáo Word: thiết kế chức năng module khách hàng và quản trị"
-    group: "word"
-    label: "Thiết kế chức năng"
-  - src: "/img/w051/preview-word-10.webp"
-    caption: "Trang báo cáo Word: luồng đặt lịch chống trùng, thanh toán gói và phân quyền"
-    group: "word"
-    label: "Luồng nghiệp vụ"
-  - src: "/img/w051/preview-word-18.webp"
-    caption: "Trang báo cáo Word: ảnh giao diện danh sách dịch vụ và chi tiết dịch vụ spa"
-    group: "word"
-    label: "Giao diện trong báo cáo"
-  - src: "/img/w051/preview-slide-2.webp"
-    caption: "Slide giới thiệu: An Nhiên Spa - đặt lịch gọn, vận hành rõ"
-    group: "slide"
-    label: "Slide giới thiệu"
-  - src: "/img/w051/preview-slide-4.webp"
-    caption: "Slide chức năng trải nghiệm đặt lịch trọn vẹn cho khách"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w051/preview-slide-11.webp"
-    caption: "Slide giao diện xanh ngọc đậm và vàng nhạt trên nền kem"
-    group: "slide"
-    label: "Slide giao diện"
-  - src: "/img/w051/preview-slide-12.webp"
-    caption: "Slide kiểm chứng các tình huống nghiệp vụ quan trọng của spa"
-    group: "slide"
-    label: "Slide kiểm chứng"
-tags: ['php', 'mysql', 'spa']
+tags: ["php", "mysql"]
 published: true
-desc: "Source code đồ án quản lý spa làm đẹp và lịch hẹn kỹ thuật viên PHP MySQL: đặt lịch trực tuyến chống trùng kỹ thuật viên và phòng theo khoảng thời gian, kiểm tra giờ làm việc, tự tính giờ kết thúc, nhắc lịch trước 2 giờ, gói liệu trình theo buổi, hủy lịch hoàn buổi, thu tiền theo đợt không vượt công nợ, mỹ phẩm nhập xuất kho không vượt tồn, phân quyền quản trị, lễ tân và khách hàng, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý spa làm đẹp và lịch hẹn kỹ thuật viên PHP thuần PDO MySQL: đặt lịch chống trùng kỹ thuật viên và phòng, gói liệu trình, thu tiền theo đợt, mỹ phẩm tồn kho, nhắc lịch, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 10 sơ đồ và ảnh giao diện thật."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý spa", "đặt lịch spa trực tuyến", "lịch hẹn kỹ thuật viên", "gói liệu trình spa", "PHP MySQL quản lý lịch hẹn", "phần mềm spa"]
+keywords: ["quản lý spa", "đặt lịch spa trực tuyến", "lịch hẹn kỹ thuật viên", "gói liệu trình spa", "PHP MySQL", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
-  - "Trang chủ giới thiệu thương hiệu An Nhiên Spa, dịch vụ nổi bật, gói liệu trình, mỹ phẩm và đội ngũ kỹ thuật viên"
-  - "Danh sách dịch vụ có tìm kiếm, lọc theo nhóm; chi tiết dịch vụ hiển thị thời lượng, giá và mô tả"
-  - "Đặt lịch trực tuyến chọn dịch vụ, kỹ thuật viên, phòng và giờ hẹn, chống trùng lịch cho cả kỹ thuật viên lẫn phòng và kiểm tra khung giờ làm việc 08:00 đến 20:00"
-  - "Tự tính giờ kết thúc theo thời lượng dịch vụ và tạo nhắc lịch trước giờ hẹn 2 giờ"
-  - "Lịch của tôi giúp khách xem lịch sắp tới, hủy lịch đang chờ và được hoàn buổi gói, theo dõi số buổi còn lại và công nợ"
-  - "Gói liệu trình theo dịch vụ với số buổi, giá trọn gói và hạn dùng; thu tiền theo đợt không cho thu vượt số tiền còn lại"
-  - "Quản trị bảng điều khiển lịch hôm nay, doanh thu, công nợ, mỹ phẩm sắp hết; quản lý dịch vụ, gói, kỹ thuật viên, phòng, mỹ phẩm, khách hàng và trạng thái lịch hẹn"
-  - "Nhập và xuất kho mỹ phẩm có ghi sổ biến động, không xuất vượt tồn kho"
+  - "Đặt lịch trực tuyến chọn dịch vụ, kỹ thuật viên, phòng và giờ hẹn, chống trùng lịch và kiểm tra khung giờ làm việc"
+  - "Gói liệu trình theo dịch vụ với số buổi, hạn dùng, thu tiền theo đợt không vượt số còn lại"
+  - "Lịch của tôi: xem lịch sắp tới, hủy lịch hoàn buổi gói, theo dõi buổi còn lại và công nợ"
+  - "Quản trị dịch vụ, gói, kỹ thuật viên, phòng, mỹ phẩm, khách hàng và trạng thái lịch hẹn"
+  - "Nhập xuất kho mỹ phẩm có sổ biến động, không xuất vượt tồn"
+  - "Nhắc lịch trong hệ thống trước giờ hẹn 2 giờ, phân quyền quản trị, lễ tân, khách hàng"
 documents:
-  - label: "Mã nguồn PHP"
-    format: "PHP, PDO, MySQL"
-    detail: "Mã nguồn kèm schema, dữ liệu khởi tạo 8 dịch vụ, 5 kỹ thuật viên, 4 phòng, 6 gói liệu trình, 8 mỹ phẩm và ảnh thật trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 21
     diagrams: 10
-    detail: "Báo cáo gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Mục lục, phân tích thiết kế, cơ sở dữ liệu 13 bảng, giao diện, kiểm chứng, kết luận và tài liệu tham khảo."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và quản trị"
-  - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "MySQL"
-    detail: "13 bảng users, service_categories, services, technicians, rooms, customers, packages, customer_packages, appointments, payments, products, stock_movements và reminders"
-  - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Chạy ngay với SQLite hoặc cấu hình MySQL qua biến môi trường"
-faq:
-  - q: "Đặt lịch có chống trùng kỹ thuật viên và phòng không?"
-    a: "Hệ thống kiểm tra khoảng thời gian hẹn của cả kỹ thuật viên và phòng, đặt chồng giờ bị từ chối kèm thông báo rõ ràng, đồng thời kiểm tra khung giờ làm việc 08:00 đến 20:00."
-  - q: "Hủy lịch có được hoàn buổi gói không?"
-    a: "Khách hủy lịch đang chờ sẽ được hoàn buổi vào gói liệu trình đã dùng để đặt lịch đó, số buổi còn lại cập nhật ngay."
-  - q: "Thu tiền gói liệu trình và kho mỹ phẩm được kiểm soát thế nào?"
-    a: "Thu tiền theo đợt không được vượt số tiền còn lại của gói. Nhập và xuất kho mỹ phẩm ghi sổ biến động và không cho xuất vượt tồn kho."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
-setup:
-  - title: "Cài PHP và MySQL"
-    description: "Dùng PHP 8.1 trở lên kèm PDO và MySQL 8 hoặc MariaDB, giải nén mã nguồn vào thư mục máy chủ web."
-  - title: "Chạy thử hoặc nạp dữ liệu MySQL"
-    description: "Chạy ngay với SQLite, dữ liệu khởi tạo tự tạo ở lần chạy đầu. Dùng MySQL thì tạo cơ sở dữ liệu trống, nhập database/schema.sql rồi database/seed.sql và đặt biến môi trường DB_DSN, DB_USER, DB_PASS."
-  - title: "Đăng nhập và đổi mật khẩu"
-    description: "Đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu quản trị sau lần đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
-require: ["PHP 8.1 trở lên", "PDO", "MySQL 8 hoặc MariaDB", "Trình duyệt web hiện đại"]
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
 ---
 
-# Code quản lý spa làm đẹp và lịch hẹn kỹ thuật viên PHP MySQL
+# Phần mềm quản lý spa làm đẹp và lịch hẹn kỹ thuật viên An Nhiên Spa (PHP MySQL)
 
-An Nhiên Spa là chương trình quản lý spa làm đẹp và lịch hẹn kỹ thuật viên xây dựng bằng PHP và MySQL, phù hợp cho spa quy mô vừa và nhỏ muốn số hóa việc đặt lịch, bán gói liệu trình và theo dõi mỹ phẩm bán kèm. Khách hàng xem dịch vụ theo nhóm, chọn kỹ thuật viên, phòng và giờ hẹn; hệ thống tự tính giờ kết thúc, kiểm tra giờ làm việc và chống trùng lịch cho cả kỹ thuật viên lẫn phòng. Giá HTLT: 69.000đ.
+**Công nghệ:** PHP thuần, PDO, MySQL kèm SQLite chạy ngay, giao diện web tiếng Việt · **Giá: 69.000đ**
 
-![Trang chủ An Nhiên Spa](/img/w051/01-trang-chu.webp)
+**Từ khóa:** phần mềm quản lý spa, code đặt lịch spa trực tuyến, lịch hẹn kỹ thuật viên, gói liệu trình spa, PHP MySQL.
 
-*Trang chủ: thương hiệu, dịch vụ nổi bật, gói liệu trình và mỹ phẩm.*
+## Giới thiệu
 
-![Danh sách dịch vụ spa](/img/w051/02-dich-vu.webp)
+Chương trình quản lý spa làm đẹp và lịch hẹn kỹ thuật viên mang thương hiệu An Nhiên Spa, phù hợp spa quy mô vừa và nhỏ muốn số hóa đặt lịch, bán gói liệu trình và theo dõi mỹ phẩm bán kèm. Khách xem dịch vụ theo nhóm, chọn kỹ thuật viên, phòng và giờ hẹn; hệ thống tự tính giờ kết thúc, kiểm tra giờ làm việc và chống trùng lịch cho cả kỹ thuật viên lẫn phòng.
 
-*Dịch vụ: 8 dịch vụ ảnh thật theo 4 nhóm chăm sóc, tìm kiếm và lọc theo nhóm.*
+Đã kiểm chứng.
 
-![Đặt lịch hẹn spa](/img/w051/04-dat-lich.webp)
+## Tính năng nổi bật
 
-*Đặt lịch: chọn dịch vụ, kỹ thuật viên, phòng và giờ hẹn, chống trùng lịch.*
+- **Đặt lịch chống trùng:** chọn dịch vụ, kỹ thuật viên, phòng và giờ hẹn; máy chủ đối chiếu khoảng thời gian, chặn trùng kỹ thuật viên hoặc phòng, lịch ngoài giờ làm việc và lịch trong quá khứ.
+- **Gói liệu trình:** số buổi, giá trọn gói, hạn dùng, giá trung bình mỗi buổi; hủy lịch được hoàn buổi, thu tiền theo đợt không vượt số còn lại.
+- **Lịch của tôi:** khách xem lịch sắp tới, hủy lịch, theo dõi buổi còn lại và công nợ.
+- **Quản trị:** tổng quan lịch hôm nay, doanh thu, công nợ, mỹ phẩm sắp hết; quản lý dịch vụ, gói, kỹ thuật viên, phòng, mỹ phẩm, khách hàng, trạng thái lịch hẹn theo đúng luồng.
+- **Kho mỹ phẩm:** nhập và xuất kho có sổ biến động, không xuất vượt tồn.
+- **Nhắc lịch và phân quyền:** bản ghi nhắc trước giờ hẹn 2 giờ trong hệ thống; phân quyền quản trị viên, lễ tân, khách hàng kiểm tra ở máy chủ, mã CSRF cho biểu mẫu.
 
-## Chức năng nổi bật
+Dữ liệu ban đầu gồm 4 nhóm dịch vụ, 8 dịch vụ, 5 kỹ thuật viên, 4 phòng, 6 gói liệu trình, 10 lịch hẹn nhiều trạng thái và 8 mỹ phẩm có tồn kho, kèm ảnh thật có ghi nguồn.
 
-- Đặt lịch chống trùng kỹ thuật viên và phòng theo khoảng thời gian, kiểm tra giờ làm 08:00 đến 20:00.
-- Gói liệu trình theo buổi, hủy lịch hoàn buổi, thu tiền theo đợt không vượt công nợ.
-- Nhắc lịch tự động trước giờ hẹn 2 giờ, tự hủy nhắc khi khách hủy lịch.
-- Mỹ phẩm nhập xuất kho có sổ biến động, không xuất vượt tồn.
-- Quản trị lịch hôm nay, doanh thu, công nợ và mỹ phẩm sắp hết.
+## Công nghệ và cài đặt
 
-Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+- PHP thuần với PDO, tổ chức trong `index.php`, `app/db.php`, `app/logic.php`, biểu tượng SVG màu, giao diện tông xanh ngọc đậm kết hợp vàng nhạt trên nền kem.
+- MySQL 13 bảng liên kết 14 khóa ngoại: users, service_categories, services, technicians, rooms, customers, packages, customer_packages, appointments, payments, products, stock_movements, reminders.
+- Cài đặt: PHP 8.1 trở lên; chạy ngay với SQLite để xem chương trình, dữ liệu ban đầu tạo tự động. Dùng MySQL: nhập `database/schema.sql` rồi `database/seed.sql`, đặt biến môi trường `DB_DSN`, `DB_USER`, `DB_PASS`. Tài khoản ban đầu trong README kèm mã nguồn, đổi mật khẩu sau lần đầu.
 
-## Cơ sở dữ liệu
+## Tài liệu đi kèm
 
-| Nhóm bảng | Nội dung |
-|---|---|
-| Người dùng và dịch vụ | Tài khoản, nhóm dịch vụ, 8 dịch vụ, kỹ thuật viên và phòng |
-| Gói liệu trình | Gói theo dịch vụ, gói khách đã mua, buổi còn lại và công nợ |
-| Lịch hẹn và thanh toán | Lịch hẹn, nhắc lịch và thu tiền theo đợt |
-| Mỹ phẩm | Sản phẩm, tồn kho và sổ nhập xuất |
+- Báo cáo Word 21 trang: mục lục, phân tích thiết kế, cơ sở dữ liệu 13 bảng, giao diện thật, kiểm chứng, kết luận, tài liệu tham khảo.
+- Slide thuyết trình 14 trang dùng ảnh giao diện thật và sơ đồ.
+- 10 sơ đồ PNG kèm SVG nguồn: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart, triển khai.
+- Video giới thiệu thao tác thật 6:12 kèm phụ đề rời và poster.
 
-![Sơ đồ ERD cơ sở dữ liệu quản lý spa](/img/w051/preview-so-do-erd.webp)
+## Ghi chú trung thực
 
-*Sơ đồ ERD: 13 bảng dữ liệu của hệ thống quản lý spa.*
+- Nhắc lịch được tạo và quản lý trong hệ thống; gửi tin nhắn nhắc thật cần nối thêm dịch vụ nhắn tin.
+- Thu tiền ghi nhận tiền mặt, chuyển khoản và thẻ tại spa; chưa tích hợp cổng thanh toán trực tuyến.
+
+## Giá bán
+
+**Giá: 69.000đ**, phù hợp làm đồ án, bài tập lớn môn lập trình web PHP hoặc nền tảng vận hành cho spa quy mô nhỏ.
+
+## Câu hỏi thường gặp
+
+**Chương trình có cần MySQL không?**
+Không bắt buộc khi xem thử: SQLite chạy ngay, dữ liệu ban đầu tạo tự động. Triển khai thật dùng MySQL cùng schema và seed đi kèm.
+
+**Hệ thống chống đặt trùng lịch như thế nào?**
+Máy chủ tính giờ kết thúc theo thời lượng dịch vụ rồi đối chiếu với lịch chưa hủy của cùng kỹ thuật viên và cùng phòng; chồng khung giờ ở một trong hai đều bị chặn kèm thông báo rõ ràng.

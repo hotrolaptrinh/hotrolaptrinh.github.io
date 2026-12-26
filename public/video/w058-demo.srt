@@ -1,0 +1,171 @@
+1
+00:00:06,000 --> 00:00:07,286
+Xin chào các bạn.
+
+2
+00:00:07,286 --> 00:00:16,934
+Đây là hệ thống quản lý phòng tập yoga Pilates và gói buổi Yoga Sáng Mai, viết bằng Laravel PHP, cơ sở dữ liệu MySQL kèm bản SQLite chạy ngay.
+
+3
+00:00:16,934 --> 00:00:23,045
+Phòng tập có ba phòng Sen, Tre và Mây, bốn huấn luyện viên và sáu loại lớp yoga, Pilates.
+
+4
+00:00:23,045 --> 00:00:29,477
+Trang đăng nhập chia đôi với ảnh thật của lớp tập, hai ô email và mật khẩu luôn để trống.
+
+5
+00:00:29,477 --> 00:00:33,336
+Chủ phòng tập đăng nhập để vận hành toàn bộ hệ thống.
+
+6
+00:00:38,000 --> 00:00:47,839
+Màn hình tổng quan cho thấy số buổi học hôm nay, chỗ đã đặt, tổng số học viên, gói buổi còn lượt, gói hết hạn trong bảy ngày, doanh thu tháng này và nhắc lịch đang chờ.
+
+7
+00:00:47,839 --> 00:00:56,349
+Bên dưới là các buổi học sắp tới với ảnh thật của từng loại lớp, giờ học, phòng, huấn luyện viên và thanh tỷ lệ số thảm đã đặt trên sức chứa.
+
+8
+00:00:56,349 --> 00:01:01,136
+Bảng gói buổi sắp hết hạn giúp lễ tân chủ động mời học viên gia hạn đúng lúc.
+
+9
+00:01:16,000 --> 00:01:21,965
+Trang lịch lớp lọc theo từ khóa lớp hoặc huấn luyện viên, nhóm yoga hoặc Pilates, phòng tập và ngày học.
+
+10
+00:01:21,965 --> 00:01:29,634
+Mỗi thẻ lớp hiện rõ giờ bắt đầu, giờ kết thúc, phòng, huấn luyện viên, số thảm đã đặt và nhãn còn chỗ hay đã đủ thảm.
+
+11
+00:01:29,634 --> 00:01:38,440
+Học viên và lễ tân nhìn vào đây là biết ngay buổi nào còn đặt được, buổi nào đã kín chỗ, tránh tình trạng đến phòng tập mới biết hết thảm.
+
+12
+00:01:52,000 --> 00:01:56,196
+Bây giờ lễ tân xếp một buổi giãn cơ mới vào ngày mai tại phòng Mây.
+
+13
+00:01:56,196 --> 00:01:59,606
+Hệ thống tự tính giờ kết thúc theo thời lượng của loại lớp.
+
+14
+00:01:59,606 --> 00:02:07,474
+Khi thử xếp thêm một buổi khác trùng phòng trong cùng khoảng giờ, hệ thống chặn ngay và báo rõ phòng đã có lớp từ mấy giờ đến mấy giờ.
+
+15
+00:02:07,474 --> 00:02:13,768
+Tương tự, xếp trùng lịch dạy của huấn luyện viên hoặc mở số thảm vượt sức chứa phòng cũng bị chặn tại máy chủ.
+
+16
+00:02:32,000 --> 00:02:37,423
+Trang học viên tìm nhanh theo tên hoặc số điện thoại, hiện số buổi còn lại của từng người.
+
+17
+00:02:37,423 --> 00:02:43,701
+Lễ tân thêm học viên mới với họ tên, số điện thoại, email, năm sinh và ghi chú mục tiêu tập luyện.
+
+18
+00:02:43,701 --> 00:02:49,980
+Số điện thoại phải đúng mười số và không trùng với học viên đã có, nếu trùng hệ thống báo lỗi ngay.
+
+19
+00:02:49,980 --> 00:02:55,688
+Mỗi hồ sơ gắn với lịch đặt chỗ, gói buổi và lịch sử thanh toán của chính học viên đó.
+
+20
+00:03:12,000 --> 00:03:17,451
+Trong trang chi tiết học viên, lễ tân bán gói bốn buổi trải nghiệm và thu trước một phần tiền.
+
+21
+00:03:17,451 --> 00:03:23,720
+Gói hiện số buổi còn lại trên tổng số, hạn dùng, số tiền đã thu trên giá gói và trạng thái đang dùng.
+
+22
+00:03:23,720 --> 00:03:30,261
+Sau đó lễ tân thu tiếp đúng số còn thiếu, hệ thống ghi thêm một khoản thanh toán và cập nhật tổng đã thu.
+
+23
+00:03:30,261 --> 00:03:35,712
+Thu vượt giá gói hoặc vượt số còn thiếu đều bị chặn, tiền gói luôn khớp với lịch sử thu.
+
+24
+00:03:54,000 --> 00:03:59,604
+Quay lại lịch lớp, lễ tân đặt chỗ cho học viên vừa mua gói vào buổi giãn cơ ngày mai.
+
+25
+00:03:59,604 --> 00:04:09,971
+Hệ thống kiểm tra buổi còn mở, còn thảm, học viên chưa đặt trùng và gói còn lượt, còn hạn, đúng nhóm lớp, rồi trừ đúng một lượt trong cùng một giao dịch và tạo nhắc lịch.
+
+26
+00:04:09,971 --> 00:04:13,333
+Khi thử đặt trùng buổi đó lần nữa, hệ thống chặn ngay.
+
+27
+00:04:13,333 --> 00:04:17,256
+Hủy đặt trước giờ học hai tiếng sẽ được hoàn lại một lượt gói.
+
+28
+00:04:38,000 --> 00:04:48,360
+Trang gói buổi giới thiệu bốn gói: tám buổi yoga, mười hai buổi Pilates, hai mươi buổi linh hoạt và bốn buổi trải nghiệm, mỗi gói ghi rõ số buổi, hạn dùng và nhóm lớp áp dụng.
+
+29
+00:04:48,360 --> 00:04:55,640
+Chủ phòng tập và lễ tân thấy thêm danh sách gói đã bán gần đây với số buổi còn lại, hạn dùng và tiền đã thu.
+
+30
+00:04:55,640 --> 00:04:59,000
+Học viên chỉ thấy bảng gói, không thấy gói của người khác.
+
+31
+00:05:14,000 --> 00:05:25,635
+Trang nhắc lịch gom ba việc lễ tân cần làm mỗi ngày: học viên có lớp trong hai mươi bốn giờ tới kèm số điện thoại, gói buổi hết hạn trong bảy ngày cần mời gia hạn và hàng đợi nhắc lịch đang chờ gửi.
+
+32
+00:05:25,635 --> 00:05:30,548
+Lễ tân gửi nhắc xong thì đánh dấu đã gửi, hệ thống không cho đánh dấu lại lần hai.
+
+33
+00:05:30,548 --> 00:05:33,392
+Nhắc lịch tự sinh khi học viên đặt chỗ thành công.
+
+34
+00:05:50,000 --> 00:05:59,340
+Báo cáo phòng tập tổng hợp doanh thu đã thu, số tiền còn phải thu từ gói buổi, tổng số buổi còn lại của học viên và lượt điểm danh có mặt, vắng mặt, hủy đặt.
+
+35
+00:05:59,340 --> 00:06:06,864
+Bảng theo lớp cho thấy buổi học và lượt đặt chỗ của từng loại lớp, bảng theo huấn luyện viên cho thấy buổi đã dạy và buổi sắp tới.
+
+36
+00:06:06,864 --> 00:06:10,496
+Chủ phòng tập nắm được lớp nào đông học viên để xếp thêm buổi.
+
+37
+00:06:26,000 --> 00:06:29,051
+Cuối cùng, học viên đăng nhập bằng tài khoản của mình.
+
+38
+00:06:29,051 --> 00:06:36,540
+Hệ thống chuyển thẳng tới lịch của tôi, nơi học viên xem gói buổi còn lại, hạn dùng, lịch đặt chỗ và thanh toán của chính mình.
+
+39
+00:06:36,540 --> 00:06:44,584
+Học viên tự đặt và hủy chỗ trên lịch lớp, nhưng không xem được hồ sơ của người khác, không vào được nhắc lịch và báo cáo doanh thu.
+
+40
+00:06:44,584 --> 00:06:47,912
+Phân quyền được kiểm tra ở máy chủ cho mọi yêu cầu.
+
+41
+00:07:04,000 --> 00:07:14,224
+Hệ thống quản lý phòng tập yoga Pilates và gói buổi Yoga Sáng Mai giúp xếp lịch không trùng, đặt chỗ trừ đúng lượt gói, thu tiền gói minh bạch và nhắc lịch không sót việc.
+
+42
+00:07:14,224 --> 00:07:18,484
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+43
+00:07:18,484 --> 00:07:24,448
+Cảm ơn các bạn đã theo dõi, hẹn gặp lại trong buổi tập sáng mai tại phòng Sen, Tre và Mây.

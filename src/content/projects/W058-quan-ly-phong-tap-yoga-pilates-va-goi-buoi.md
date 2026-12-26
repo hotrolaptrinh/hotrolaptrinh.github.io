@@ -1,173 +1,170 @@
 ---
-title: "Code quản lý phòng tập yoga Pilates và gói buổi Laravel PHP MySQL, lịch lớp chống trùng và đặt chỗ trừ lượt"
-date: 2026-12-24
+title: "Source code quản lý phòng tập yoga Pilates và gói buổi Laravel PHP MySQL lịch lớp chống trùng đặt chỗ trừ lượt kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w058/02-tong-quan.webp"
 video:
-  src: "/video/W058-demo-yoga-pilates-goi-buoi.mp4"
+  src: "/video/w058-demo.mp4"
   poster: "/video/W058-poster.webp"
-  duration: "6:25"
-  durationSeconds: 385
-  caption: "Đăng nhập, tổng quan buổi học hôm nay, lịch lớp chống trùng phòng và huấn luyện viên, học viên, đặt chỗ trừ lượt gói buổi, hủy hoàn lượt, bán gói và thanh toán, nhắc lịch, điểm danh và báo cáo doanh thu."
+  duration: "7:42"
+  durationSeconds: 462
+  caption: "Video giới thiệu: đăng nhập chủ phòng tập, tổng quan, lọc lịch Pilates, xếp buổi mới, thử xếp trùng phòng bị chặn, tìm và thêm học viên, bán gói thu một phần và thu tiếp, đặt chỗ trừ lượt, gói buổi, nhắc lịch, báo cáo và lịch của học viên."
+thumbnail: "/img/w058-v2/02-tong-quan.webp"
 images:
-  - "/img/w058/02-tong-quan.webp"
-  - "/img/w058/03-lich-lop.webp"
-  - "/img/w058/06-goi-buoi.webp"
-  - "/img/w058/04-hoc-vien.webp"
-  - "/img/w058/05-chi-tiet-hoc-vien.webp"
-  - "/img/w058/01-dang-nhap.webp"
-  - "/img/w058/07-nhac-lich.webp"
-  - "/img/w058/08-bao-cao.webp"
+  - "/img/w058-v2/02-tong-quan.webp"
+  - "/img/w058-v2/03-lich-lop.webp"
+  - "/img/w058-v2/04-hoc-vien.webp"
+  - "/img/w058-v2/05-chi-tiet-hoc-vien.webp"
+  - "/img/w058-v2/06-goi-buoi.webp"
+  - "/img/w058-v2/07-nhac-lich.webp"
+  - "/img/w058-v2/08-bao-cao.webp"
+  - "/img/w058-v2/01-dang-nhap.webp"
+  - "/img/w058-v2/preview-word.webp"
+  - "/img/w058-v2/preview-slide.webp"
+  - "/img/w058-v2/preview-so-do-erd.webp"
+  - "/img/w058-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Tổng quan Yoga Sáng Mai với buổi học hôm nay, gói sắp hết hạn và doanh thu"
-  - "Lịch lớp yoga Pilates theo ngày, phòng và huấn luyện viên"
-  - "Gói buổi yoga và Pilates với số buổi, hạn dùng và giá bán"
-  - "Danh sách học viên, tìm kiếm và buổi còn lại"
-  - "Chi tiết học viên gồm gói buổi, lịch đặt và thanh toán"
-  - "Đăng nhập split ảnh phòng tập thật, hai ô trống"
-  - "Nhắc lịch lớp sắp diễn ra và gói buổi sắp hết hạn"
-  - "Báo cáo doanh thu, công nợ, điểm danh và tỷ lệ lấp đầy"
-gallery:
-  - src: "/img/w058/02-tong-quan.webp"
-    caption: "Tổng quan Yoga Sáng Mai với ảnh lớp tập thật và số liệu vận hành"
-    group: "ui"
-    label: "Tổng quan"
-  - src: "/img/w058/03-lich-lop.webp"
-    caption: "Lịch lớp Hatha, Vinyasa, Pilates thảm, dây và vòng chống trùng phòng"
-    group: "ui"
-    label: "Lịch lớp"
-  - src: "/img/w058/06-goi-buoi.webp"
-    caption: "Gói buổi theo nhóm lớp, số buổi còn lại và hạn dùng"
-    group: "ui"
-    label: "Gói buổi"
-  - src: "/img/w058/08-bao-cao.webp"
-    caption: "Báo cáo doanh thu, công nợ, điểm danh và tỷ lệ lấp đầy"
-    group: "ui"
-    label: "Báo cáo"
-  - src: "/img/w058/preview-word.webp"
-    caption: "Trang nội dung báo cáo Word với bảng cơ sở dữ liệu 11 bảng"
-    group: "word"
-    label: "Báo cáo Word"
-  - src: "/img/w058/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của học viên, lễ tân, huấn luyện viên và chủ phòng tập"
-    group: "diagram"
-    label: "Sơ đồ Use Case"
-  - src: "/img/w058/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 11 bảng của hệ thống phòng tập yoga Pilates"
-    group: "diagram"
-    label: "Sơ đồ ERD"
-  - src: "/img/w058/preview-slide-2.webp"
-    caption: "Slide giới thiệu: Bài toán của phòng tập nhỏ"
-    group: "slide"
-    label: "Slide giới thiệu"
-  - src: "/img/w058/preview-slide-7.webp"
-    caption: "Slide chức năng đặt chỗ trừ lượt gói buổi"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w058/preview-slide-4.webp"
-    caption: "Slide giao diện tổng quan phòng tập Yoga Sáng Mai"
-    group: "slide"
-    label: "Slide giao diện"
-  - src: "/img/w058/preview-slide-13.webp"
-    caption: "Slide cơ sở dữ liệu 11 bảng của phòng tập yoga Pilates"
-    group: "slide"
-    label: "Slide cơ sở dữ liệu"
-tags: ['laravel', 'php', 'mysql']
+  - "Tổng quan phòng tập Yoga Sáng Mai"
+  - "Lịch lớp yoga và Pilates chống trùng phòng, trùng huấn luyện viên"
+  - "Học viên, số buổi còn lại và lịch sử đặt chỗ"
+  - "Chi tiết học viên, gói buổi và thanh toán"
+  - "Gói buổi trừ lượt khi đặt chỗ"
+  - "Nhắc lịch lớp và gói sắp hết hạn"
+  - "Báo cáo doanh thu, công nợ và tỷ lệ lấp đầy"
+  - "Màn hình đăng nhập chia đôi kèm ảnh phòng tập thật"
+  - "Báo cáo Word 23 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 11 bảng, 12 khóa ngoại"
+  - "Sơ đồ Use Case"
+tags: ["laravel", "php", "mysql"]
 published: true
-desc: "Source code đồ án quản lý phòng tập yoga Pilates và gói buổi Laravel PHP và MySQL: lịch lớp Hatha, Vinyasa, Pilates thảm, dây và vòng chống trùng phòng và huấn luyện viên, học viên, gói buổi trừ lượt khi đặt chỗ, hủy hoàn lượt, bán gói và thanh toán, nhắc lịch lớp và gói sắp hết hạn, điểm danh, báo cáo doanh thu, công nợ và tỷ lệ lấp đầy, kèm báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý phòng tập yoga Pilates và gói buổi Laravel PHP MySQL kèm SQLite chạy ngay cùng cấu trúc 11 bảng: ba phòng Sen Tre Mây, bốn huấn luyện viên, sáu loại lớp, lịch chống trùng, đặt chỗ trừ lượt, bán gói thu một phần và thu tiếp, nhắc lịch, báo cáo doanh thu, kèm báo cáo Word 23 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý phòng tập yoga", "quản lý Pilates gói buổi", "lịch lớp yoga chống trùng", "đặt chỗ lớp yoga", "nhắc lịch phòng tập", "phần mềm phòng tập Laravel"]
+keywords: ["quản lý phòng tập yoga", "quản lý Pilates", "gói buổi trừ lượt", "lịch lớp chống trùng", "Laravel PHP MySQL", "nhắc lịch học viên", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
-  - "Lịch lớp Hatha, Vinyasa, Pilates thảm, dây và vòng tại ba phòng Sen, Tre và Mây, chống trùng phòng và huấn luyện viên theo khoảng thời gian"
-  - "Đặt chỗ theo sức chứa thảm, trừ một lượt gói còn hạn và đúng nhóm lớp; chặn lớp đủ thảm, đặt trùng buổi, gói hết lượt hoặc hết hạn"
-  - "Hủy đặt chỗ trước giờ học hai tiếng được hoàn lượt, hủy buổi học hoàn lượt cho mọi học viên đã đặt"
-  - "Học viên, chi tiết gói buổi, lịch đặt và thanh toán; tìm kiếm theo tên và số điện thoại, kiểm tra trùng số điện thoại"
-  - "Bán gói thu một phần hoặc đủ, thu tiếp không vượt số còn thiếu và theo dõi công nợ từng học viên"
-  - "Nhắc lịch lớp trong 24 giờ tới và gói hết hạn trong 7 ngày, điểm danh có mặt hoặc vắng mặt và chặn điểm danh hai lần"
-  - "Đăng nhập split ảnh phòng tập thật hai ô trống, phân quyền chủ phòng tập, lễ tân, huấn luyện viên và học viên"
-  - "Báo cáo doanh thu, công nợ, điểm danh và tỷ lệ lấp đầy theo lớp"
+  - "Lịch lớp lọc theo nhóm yoga hoặc Pilates, phòng, ngày và từ khóa; xếp buổi chống trùng phòng, trùng huấn luyện viên, không vượt sức chứa thảm"
+  - "Đặt chỗ trừ đúng một lượt gói còn hạn, còn lượt, đúng nhóm lớp; chặn đủ thảm, đặt trùng, gói hết lượt hoặc hết hạn"
+  - "Hủy đặt trước giờ học hai tiếng được hoàn lượt; hủy buổi học hoàn lượt cho mọi học viên đã đặt"
+  - "Học viên chống trùng số điện thoại, hồ sơ gói buổi, lịch đặt và lịch sử thanh toán"
+  - "Bán gói thu một phần hoặc đủ, thu tiếp không vượt số còn thiếu"
+  - "Điểm danh có mặt và vắng mặt, huấn luyện viên chỉ điểm danh lớp mình dạy"
+  - "Nhắc lịch lớp trong 24 giờ, gói hết hạn trong 7 ngày, hàng đợi đánh dấu đã gửi"
+  - "Báo cáo doanh thu, công nợ, buổi còn lại, điểm danh, theo lớp và huấn luyện viên"
+  - "Phân quyền chủ phòng tập, lễ tân, huấn luyện viên và học viên kiểm tra ở máy chủ"
 documents:
-  - label: "Mã nguồn Laravel"
-    format: "PHP, Laravel"
-    detail: "Mã nguồn kèm database.sql, dữ liệu khởi đầu 3 phòng, 4 huấn luyện viên, 6 loại lớp, 12 buổi học, 8 học viên, 4 gói buổi và ảnh thật trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 23
     diagrams: 10
-    detail: "Báo cáo 19 trang gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Giới thiệu, khảo sát, phân tích thiết kế, cơ sở dữ liệu 11 bảng, cài đặt, chức năng kèm ảnh giao diện thật, kiểm chứng, kết luận và tài liệu tham khảo."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD 11 bảng, flowchart và triển khai."
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "MySQL"
-    detail: "11 bảng users, rooms, trainers, class_types, class_sessions, members, packages, member_packages, bookings, payments và reminders"
+    detail: "8 ảnh giao diện thật kèm ảnh bìa và ảnh đăng nhập di động."
+  - label: "Cơ sở dữ liệu và dữ liệu khởi tạo"
+    format: "SQLite chạy ngay và database.sql MySQL 8"
+    detail: "11 bảng, 12 khóa ngoại, ba phòng, bốn huấn luyện viên, sáu loại lớp khởi tạo."
   - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Cài bằng Composer, chạy ngay bằng SQLite hoặc kết nối MySQL 8 cùng cấu trúc"
+    format: "README.md và hướng dẫn cài đặt"
+    detail: "Chạy ngay bằng SQLite với PHP 8.2 và Composer 2, tài khoản ban đầu trong hướng dẫn kèm gói."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4, 7:42"
+    detail: "Đăng nhập, lịch lớp chống trùng, học viên, bán gói thu tiếp, đặt chỗ trừ lượt, nhắc lịch và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao."
 faq:
-  - q: "Lịch lớp chống trùng như thế nào?"
-    a: "Khi xếp buổi mới, hệ thống kiểm tra phòng và huấn luyện viên có buổi nào giao nhau về thời gian không, đồng thời số thảm mở đặt không vượt sức chứa phòng."
-  - q: "Đặt chỗ và hủy đặt xử lý lượt gói ra sao?"
-    a: "Đặt chỗ thành công trừ một lượt của gói còn hạn và đúng nhóm lớp. Hủy trước giờ học hai tiếng được hoàn lượt, hủy cả buổi học hoàn lượt cho mọi học viên đã đặt."
-  - q: "Thu tiền gói buổi có thu từng phần được không?"
-    a: "Có. Bán gói có thể thu một phần, thu tiếp theo số còn thiếu và hệ thống chặn thu vượt giá gói hoặc vượt phần còn lại."
+  - q: "Học viên tự đặt chỗ được không?"
+    a: "Được, học viên đăng nhập xem lịch lớp, đặt và hủy chỗ của mình, xem gói buổi còn lại. Lễ tân cũng đặt hộ được cho học viên tại quầy."
+  - q: "Gói buổi áp dụng cho lớp nào?"
+    a: "Mỗi gói gắn nhóm yoga, Pilates hoặc linh hoạt cả hai. Đặt chỗ chỉ trừ lượt gói đúng nhóm lớp, còn hạn và còn lượt, ưu tiên gói hết hạn sớm nhất."
+  - q: "Hủy đặt có hoàn lượt không?"
+    a: "Hủy trước giờ học hai tiếng được hoàn một lượt. Hủy sát giờ học không hoàn lượt. Hủy cả buổi học thì hoàn lượt cho mọi học viên đã đặt."
+  - q: "Chạy thử không có MySQL được không?"
+    a: "Được, bản SQLite chạy ngay với cùng cấu trúc và dữ liệu khởi đầu. Khi đưa vào sử dụng thật có thể chuyển sang MySQL 8 bằng database.sql."
+  - q: "Nhắc lịch gửi qua đâu?"
+    a: "Hệ thống lập danh sách lớp sắp diễn ra, gói sắp hết hạn và hàng đợi nhắc kèm số điện thoại để lễ tân gửi và đánh dấu đã gửi."
   - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài PHP và Composer"
-    description: "Dùng PHP 8.2 trở lên và Composer 2, giải nén mã nguồn vào thư mục làm việc rồi chạy composer install."
-  - title: "Tạo cơ sở dữ liệu và dữ liệu khởi đầu"
-    description: "Chạy ngay bằng SQLite theo hướng dẫn kèm theo, hoặc tạo MySQL 8 bằng database.sql rồi sửa thông tin kết nối trong tệp .env."
-  - title: "Chạy chương trình và đăng nhập"
-    description: "Chạy php artisan migrate:fresh --seed và php artisan serve, đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu sau lần đầu."
-changelog: ["v1.1: bổ sung video demo thao tác thật 6:25", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel, báo cáo Word 19 trang, slide 14 trang và 10 sơ đồ"]
-require: ["PHP 8.2 trở lên", "Composer 2", "MySQL 8 hoặc SQLite chạy ngay", "Trình duyệt web hiện đại"]
+    description: "Cài PHP 8.2 trở lên và Composer 2 trên máy chạy chương trình."
+  - title: "Cài thư viện và khởi tạo dữ liệu"
+    description: "Giải nén gói, mở thư mục mã nguồn, cài thư viện và chạy migration kèm dữ liệu khởi đầu theo hướng dẫn, dùng SQLite chạy ngay hoặc MySQL 8."
+  - title: "Chạy máy chủ cục bộ"
+    description: "Chạy máy chủ theo README và mở địa chỉ cục bộ trong trình duyệt."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Đăng nhập bằng tài khoản chủ phòng tập, lễ tân, huấn luyện viên hoặc học viên trong hướng dẫn cài đặt kèm gói."
+changelog: ["v1.1: Word 23 trang, video 7:42 thuyết minh phụ đề riêng, 10 sơ đồ PNG và SVG, ERD 11 bảng 12 khóa ngoại", "v1.0: phòng tập yoga Pilates, lịch chống trùng, gói buổi trừ lượt, nhắc lịch"]
+require: ["PHP 8.2 trở lên", "Composer 2", "SQLite chạy ngay hoặc MySQL 8 với database.sql kèm theo", "Trình duyệt web hiện đại"]
 ---
 
-# Code quản lý phòng tập yoga Pilates và gói buổi Laravel PHP MySQL
+# Source code quản lý phòng tập yoga Pilates và gói buổi Laravel PHP MySQL lịch lớp chống trùng đặt chỗ trừ lượt kèm báo cáo Word
 
-Yoga Sáng Mai là chương trình quản lý phòng tập yoga và Pilates xây dựng bằng Laravel PHP và MySQL, phù hợp cho phòng tập nhỏ vận hành lớp Hatha, Vinyasa, Pilates thảm, dây và vòng. Lễ tân xếp lịch chống trùng phòng và huấn luyện viên, học viên đặt chỗ trừ lượt gói, hủy đúng hạn được hoàn lượt, phòng tập bán gói thu từng phần, nhắc lịch, điểm danh và xem báo cáo doanh thu. Giá HTLT: 69.000đ.
+Website quản lý phòng tập Yoga Sáng Mai viết bằng Laravel PHP với MySQL 8 và bản SQLite cùng cấu trúc 11 bảng để chạy ngay. Ba phòng Sen, Tre, Mây, bốn huấn luyện viên, sáu loại lớp yoga và Pilates, gói buổi trừ lượt khi đặt chỗ, bán gói thu một phần và thu tiếp, điểm danh, nhắc lịch lớp và gói sắp hết hạn, báo cáo doanh thu và tỷ lệ lấp đầy.
 
-![Tổng quan phòng tập Yoga Sáng Mai](/img/w058/02-tong-quan.webp)
+## Chức năng chính
 
-*Tổng quan: buổi học hôm nay, gói sắp hết hạn và doanh thu của phòng tập.*
+- Lịch lớp lọc theo nhóm yoga hoặc Pilates, phòng, ngày và từ khóa; xếp buổi chống trùng phòng, trùng huấn luyện viên, không vượt sức chứa thảm.
+- Đặt chỗ trừ đúng một lượt gói còn hạn, còn lượt, đúng nhóm lớp; chặn đủ thảm, đặt trùng, gói hết lượt hoặc hết hạn.
+- Hủy đặt trước giờ học hai tiếng được hoàn lượt; hủy buổi học hoàn lượt cho mọi học viên đã đặt.
+- Học viên chống trùng số điện thoại, hồ sơ gói buổi, lịch đặt và lịch sử thanh toán.
+- Bán gói thu một phần hoặc đủ, thu tiếp không vượt số còn thiếu.
+- Điểm danh có mặt và vắng mặt, huấn luyện viên chỉ điểm danh lớp mình dạy.
+- Nhắc lịch lớp trong 24 giờ, gói hết hạn trong 7 ngày, hàng đợi đánh dấu đã gửi.
+- Báo cáo doanh thu, công nợ, buổi còn lại, điểm danh, theo lớp và huấn luyện viên.
+- Phân quyền chủ phòng tập, lễ tân, huấn luyện viên và học viên kiểm tra ở máy chủ.
 
-![Lịch lớp yoga Pilates](/img/w058/03-lich-lop.webp)
+## Công nghệ và yêu cầu môi trường
 
-*Lịch lớp: lọc theo ngày và loại lớp, xếp buổi mới chống trùng phòng và huấn luyện viên.*
-
-![Gói buổi yoga Pilates](/img/w058/06-goi-buoi.webp)
-
-*Gói buổi: số buổi, hạn dùng, giá bán và danh sách gói đã bán cho học viên.*
-
-## Chức năng nổi bật
-
-- Lịch lớp chống trùng phòng, trùng huấn luyện viên và vượt sức chứa thảm.
-- Đặt chỗ trừ lượt gói đúng nhóm lớp, hủy trước hai tiếng hoặc hủy buổi được hoàn lượt.
-- Bán gói thu từng phần, nhắc lịch lớp và gói sắp hết hạn, điểm danh từng buổi.
-- Phân quyền chủ phòng tập, lễ tân, huấn luyện viên và học viên, báo cáo doanh thu và lấp đầy.
-
-Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+- Laravel PHP, Blade, MySQL 8 kèm bản SQLite cùng cấu trúc 11 bảng để chạy ngay, migration và dữ liệu khởi đầu, giao dịch cơ sở dữ liệu cho đặt chỗ và thu tiền.
+- Yêu cầu PHP 8.2 trở lên, Composer 2, MySQL 8 hoặc SQLite và trình duyệt web.
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
-| Nhóm bảng | Nội dung |
-|---|---|
-| Tài khoản và cơ sở | Người dùng 4 vai trò, phòng tập và huấn luyện viên |
-| Lớp học | Loại lớp và buổi học theo phòng, huấn luyện viên, sức chứa |
-| Học viên và gói buổi | Học viên, gói mẫu, gói đã bán và lượt còn lại |
-| Vận hành | Đặt chỗ, thanh toán và nhắc lịch |
+Thiết kế dữ liệu gồm 11 bảng, 12 khóa ngoại: users, rooms, trainers, class_types, class_sessions, members, packages, member_packages, bookings, payments, reminders.
 
-![Sơ đồ ERD cơ sở dữ liệu phòng tập yoga Pilates](/img/w058/preview-so-do-erd.webp)
+## Sơ đồ thiết kế trong gói
 
-*Sơ đồ ERD: 11 bảng dữ liệu của hệ thống quản lý phòng tập yoga Pilates và gói buổi.*
+Gói bàn giao có 10 sơ đồ PNG kèm tệp nguồn SVG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
+
+![Sơ đồ Use Case quản lý phòng tập yoga Pilates](/img/w058-v2/preview-so-do-use-case.webp)
+
+![Sơ đồ ERD 11 bảng cơ sở dữ liệu phòng tập yoga Pilates](/img/w058-v2/preview-so-do-erd.webp)
+
+## Bạn nhận được gì
+
+- Mã nguồn Laravel đầy đủ kèm database.sql, dữ liệu khởi tạo và hướng dẫn cài đặt.
+- **Báo cáo Word .docx 23 trang**: giới thiệu, khảo sát, phân tích thiết kế, cơ sở dữ liệu, cài đặt, chức năng kèm ảnh giao diện thật, kiểm chứng, kết luận và tài liệu tham khảo.
+- **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
+- **10 sơ đồ PNG kèm tệp nguồn SVG.**
+- **8 ảnh giao diện thật**, dữ liệu khởi tạo ba phòng, bốn huấn luyện viên, sáu loại lớp.
+
+## Phạm vi chức năng và lưu ý triển khai
+
+- File database.sql cho MySQL 8 chưa chạy trên máy chủ MySQL thật; bản chạy kèm kiểm chứng trên SQLite cùng cấu trúc 11 bảng.
+- Chưa kiểm chứng cổng thanh toán trực tuyến thật; thu tiền ghi nhận tiền mặt, chuyển khoản và thẻ tại quầy.
+- Chưa gửi nhắc lịch qua SMS hoặc Zalo thật; hệ thống lập hàng đợi để lễ tân gửi và đánh dấu.
+- Vận hành thật cần đổi mật khẩu ban đầu, đặt sau HTTPS và sao lưu dữ liệu.
+
+## Kiểm chứng
+
+Đã kiểm chứng.
+
+## Hỗ trợ và bàn giao
+
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh, video và dữ liệu khởi tạo như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo hướng dẫn kèm gói, giải đáp cách đổi dữ liệu khởi tạo và thông tin trên bìa báo cáo.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+
+Nhạc nền video: "Carefree" — Kevin MacLeod (incompetech.com), giấy phép CC BY 4.0.

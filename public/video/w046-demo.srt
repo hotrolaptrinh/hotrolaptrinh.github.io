@@ -1,0 +1,231 @@
+1
+00:00:01,000 --> 00:00:02,060
+Xin chào các bạn.
+
+2
+00:00:02,060 --> 00:00:13,408
+Đây là phần mềm Quản lý thư viện trường học và mượn trả sách, viết bằng ASP.NET Core tám, ngôn ngữ C Sharp, chạy ngay với cơ sở dữ liệu SQLite và kèm lược đồ SQL Server cùng mô hình.
+
+3
+00:00:13,408 --> 00:00:23,883
+Bài toán của thư viện trường học là quản lý đầu sách, từng bản sao theo mã vạch, bạn đọc học sinh và giáo viên, cùng các lượt mượn, trả, gia hạn, đặt trước và phí phạt.
+
+4
+00:00:23,883 --> 00:00:25,816
+Thủ thư đăng nhập vào hệ thống.
+
+5
+00:00:25,816 --> 00:00:36,541
+Trang tổng quan cho thấy ngay số đầu sách, số bản sao sẵn sàng trên kệ, số lượt đang mượn, các lượt quá hạn cần nhắc trả, hàng đặt trước đang chờ và tổng phí phạt chưa nộp.
+
+6
+00:00:36,541 --> 00:00:44,584
+Bên dưới là danh sách sách quá hạn kèm phí dự kiến, sách đặt trước sẵn sàng nhận tại quầy và những đầu sách được mượn nhiều nhất.
+
+7
+00:00:49,500 --> 00:00:51,071
+Tiếp theo là mục lục sách.
+
+8
+00:00:51,071 --> 00:00:58,022
+Mỗi đầu sách hiển thị ảnh bìa thật, tác giả, nhà xuất bản, năm xuất bản, giá bìa, vị trí kệ và số bản còn sẵn sàng.
+
+9
+00:00:58,022 --> 00:01:04,006
+Bạn đọc có thể tìm sách gõ không dấu, ví dụ gõ Sherlock là ra đúng đầu sách của Arthur Conan Doyle.
+
+10
+00:01:04,006 --> 00:01:14,643
+Mở chi tiết một đầu sách, chương trình liệt kê từng bản sao theo mã vạch, kệ chứa và tình trạng hiện tại, đồng thời hiển thị hàng chờ đặt trước để bạn đọc biết vị trí của mình.
+
+11
+00:01:14,643 --> 00:01:22,863
+Mục lục còn lọc theo thể loại, tác giả, kệ sách và chỉ hiện những sách còn bản sẵn sàng, giúp học sinh tra cứu nhanh trước khi đến quầy.
+
+12
+00:01:22,863 --> 00:01:29,451
+Cách trình bày này giữ cho việc tìm sách trong giờ ra chơi diễn ra gọn gàng, không cần hỏi thủ thư từng cuốn.
+
+13
+00:01:29,451 --> 00:01:36,704
+Mỗi thẻ sách cho biết số bản còn sẵn sàng ngay trên mục lục, học sinh nhìn là biết cuốn mình cần còn trên kệ hay đã hết.
+
+14
+00:01:36,704 --> 00:01:43,413
+Khi lọc theo thể loại thiếu nhi và chỉ hiện sách còn bản, danh sách rút gọn đúng nhu cầu của học sinh nhỏ tuổi.
+
+15
+00:01:43,413 --> 00:01:51,028
+Ảnh bìa thật giúp bạn đọc nhận diện cuốn sách trên kệ nhanh hơn, nhất là với các tác phẩm kinh điển có nhiều ấn bản khác nhau.
+
+16
+00:01:51,028 --> 00:01:55,380
+Thủ thư cũng dùng chính mục lục này để tư vấn sách cho bạn đọc tại quầy.
+
+17
+00:01:57,500 --> 00:02:02,186
+Phần quan trọng nhất là cho mượn tại quầy bằng mã thẻ bạn đọc và mã vạch bản sao.
+
+18
+00:02:02,186 --> 00:02:04,847
+Chương trình kiểm tra chặt chẽ từng điều kiện.
+
+19
+00:02:04,847 --> 00:02:08,839
+Bản sao đang được bạn đọc khác mượn sẽ bị chặn, không cho mượn trùng.
+
+20
+00:02:08,839 --> 00:02:17,864
+Học sinh mượn tối đa ba cuốn trong mười bốn ngày, giáo viên mượn tối đa năm cuốn trong ba mươi ngày, mượn vượt giới hạn sẽ bị từ chối kèm thông báo rõ ràng.
+
+21
+00:02:17,864 --> 00:02:24,691
+Bạn đọc đang có sách quá hạn hoặc còn phí phạt chưa nộp cũng không mượn thêm được, cho đến khi trả sách cũ và nộp phí.
+
+22
+00:02:24,691 --> 00:02:28,567
+Bản sao đang giữ cho bạn đọc đặt trước chỉ người đặt mới nhận được.
+
+23
+00:02:28,567 --> 00:02:34,063
+Nhờ các kiểm tra này, kho sách và sổ mượn luôn khớp nhau, thủ thư không phải ghi chép thủ công.
+
+24
+00:02:34,063 --> 00:02:47,774
+Trong hình, thủ thư lần lượt thử các trường hợp thường gặp giờ cao điểm: cho mượn bản đang có người mượn, cho mượn tới cuốn thứ ba của học sinh rồi thử cuốn thứ tư vượt giới hạn, bạn đọc quá hạn xin mượn thêm và bạn đọc còn phí chưa nộp.
+
+25
+00:02:47,774 --> 00:02:53,154
+Mọi trường hợp đều bị chặn kèm thông báo tiếng Việt rõ nguyên nhân, dữ liệu không bị ghi sai.
+
+26
+00:02:53,154 --> 00:03:01,196
+Khi điều kiện hợp lệ, lượt mượn được ghi ngay, hạn trả tự tính theo loại bạn đọc và bản sao chuyển trạng thái đang mượn trên toàn hệ thống.
+
+27
+00:03:03,500 --> 00:03:07,459
+Khi nhận trả, thủ thư chọn tình trạng sách tốt, hỏng hoặc báo mất.
+
+28
+00:03:07,459 --> 00:03:12,197
+Sách trả chậm được tính phí quá hạn hai nghìn đồng mỗi ngày, đúng số ngày chậm.
+
+29
+00:03:12,197 --> 00:03:19,574
+Ví dụ cuốn Frankenstein quá hạn năm ngày phát sinh phí mười nghìn đồng và khoản phí xuất hiện ngay trong danh sách thu phí.
+
+30
+00:03:19,574 --> 00:03:24,493
+Sách hỏng bồi thường năm mươi phần trăm giá bìa, mất sách bồi thường bằng giá bìa.
+
+31
+00:03:24,493 --> 00:03:29,951
+Nếu đầu sách đang có hàng chờ, bản vừa trả được giữ tại quầy ba ngày cho bạn đọc đặt trước.
+
+32
+00:03:29,951 --> 00:03:33,969
+Về gia hạn, mỗi lượt được gia hạn tối đa hai lần, mỗi lần bảy ngày.
+
+33
+00:03:33,969 --> 00:03:40,267
+Sách đang có bạn đọc đặt trước, như cuốn Jane Eyre trong hình, sẽ bị chặn gia hạn để nhường cho hàng chờ.
+
+34
+00:03:40,267 --> 00:03:44,466
+Cuốn Moby Dick không có hàng chờ nên gia hạn thành công thêm bảy ngày.
+
+35
+00:03:44,466 --> 00:03:52,263
+Danh sách lượt mượn lọc được theo tình trạng đang mượn, quá hạn, đã trả và mất sách, giúp thủ thư xử lý đúng nhóm việc trong ngày.
+
+36
+00:03:52,263 --> 00:04:00,840
+Khoản phí vừa phát sinh nằm ngay trong trang phí phạt để thu tại quầy, thu xong trạng thái chuyển đã nộp kèm ngày thu, không thu trùng lần hai.
+
+37
+00:04:00,840 --> 00:04:12,236
+Với đặt trước, khi sách về quầy, người đặt sớm nhất được giữ sách ba ngày; quá hạn giữ mà chưa nhận, thủ thư hủy lượt để chuyển cho bạn đọc chờ tiếp theo, kho sách không bị treo vô thời hạn.
+
+38
+00:04:14,500 --> 00:04:19,508
+Quản lý bạn đọc gồm cấp thẻ cho học sinh theo lớp và giáo viên theo tổ chuyên môn.
+
+39
+00:04:19,508 --> 00:04:25,614
+Mã thẻ trùng bị chặn, mỗi bạn đọc chỉ có một thẻ duy nhất, kèm số điện thoại và thư điện tử liên hệ.
+
+40
+00:04:25,614 --> 00:04:30,378
+Thủ thư có thể khóa thẻ khi bạn đọc vi phạm, thẻ đã khóa không mượn sách được.
+
+41
+00:04:30,378 --> 00:04:34,836
+Với kho sách, mỗi bản sao nhập vào có mã vạch riêng và vị trí kệ rõ ràng.
+
+42
+00:04:34,836 --> 00:04:38,011
+Nhập trùng mã vạch bị chặn để kho không bị nhân đôi.
+
+43
+00:04:38,011 --> 00:04:47,354
+Danh mục phụ gồm thể loại, tác giả, nhà xuất bản và kệ sách được quản lý tập trung, mục đang được sử dụng sẽ không xóa được, tránh mất dữ liệu liên quan.
+
+44
+00:04:47,354 --> 00:04:53,400
+Toàn bộ dữ liệu khởi tạo gồm mười sáu đầu sách kinh điển, năm mươi mốt bản sao và mười bảy bạn đọc.
+
+45
+00:04:53,400 --> 00:05:01,522
+Trang bạn đọc hiển thị số sách đang mượn trên giới hạn của từng người và phí chưa nộp, thủ thư nhìn một lượt là biết ai cần nhắc trả.
+
+46
+00:05:01,522 --> 00:05:08,728
+Nhập bản sao mới chỉ cần chọn đầu sách, nhập mã vạch và kệ chứa; bản sao lên kệ với trạng thái sẵn sàng cho mượn ngay.
+
+47
+00:05:08,728 --> 00:05:18,316
+Danh mục thể loại, tác giả, nhà xuất bản và kệ sách thêm mới tại một trang, mục đang gắn với sách hoặc bản sao sẽ không xóa được, tránh gãy liên kết dữ liệu.
+
+48
+00:05:18,316 --> 00:05:23,812
+Cách tổ chức này giúp thư viện mở rộng kho sách theo từng năm học mà vẫn giữ dữ liệu sạch.
+
+49
+00:05:26,500 --> 00:05:35,909
+Trang báo cáo thư viện tổng hợp sách được mượn nhiều nhất, danh sách quá hạn, tồn kho theo từng kệ, lượt mượn theo lớp và tổ chuyên môn, cùng tổng hợp phí phạt theo loại.
+
+50
+00:05:35,909 --> 00:05:40,780
+Đây là căn cứ để nhà trường bổ sung sách, nhắc trả và đánh giá hiệu quả phục vụ bạn đọc.
+
+51
+00:05:40,780 --> 00:05:53,510
+Ở vai trò học sinh, sau khi đăng nhập, bạn đọc chỉ thấy sách của chính mình, hạn trả và phí phạt của mình, có thể gia hạn trực tuyến khi không có hàng chờ, đặt trước khi sách hết bản sẵn sàng và tra cứu mục lục trước khi đến quầy.
+
+52
+00:05:53,510 --> 00:06:02,421
+Phân quyền theo vai trò giúp dữ liệu của từng bạn đọc được tách bạch, thủ thư giữ toàn quyền quản trị, giáo viên và học sinh chỉ thao tác trong phạm vi của mình.
+
+53
+00:06:02,421 --> 00:06:10,613
+Học sinh đăng nhập thấy ngay số sách đang mượn trên giới hạn ba cuốn và phí chưa nộp của mình, tránh tình trạng đến quầy mới biết mình đang quá hạn.
+
+54
+00:06:10,613 --> 00:06:17,476
+Tra cứu mục lục trước giúp học sinh chọn sẵn cuốn sách, ghi nhớ mã vạch rồi đến quầy mượn nhanh trong giờ ra chơi ngắn ngủi.
+
+55
+00:06:19,500 --> 00:06:24,128
+Quản lý thư viện trường học và mượn trả sách, ASP.NET Core C Sharp.
+
+56
+00:06:24,128 --> 00:06:29,101
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+57
+00:06:29,101 --> 00:06:35,179
+Nhạc nền Carefree của Kevin MacLeod, giấy phép Creative Commons ghi công bốn chấm không.
+
+58
+00:06:35,179 --> 00:06:37,044
+Cảm ơn các bạn đã theo dõi.
