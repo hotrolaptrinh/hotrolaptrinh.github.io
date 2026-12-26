@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý trang trại thủy sản. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:33,768
+Xin chào các bạn. Đây là phần mềm quản lý trang trại thủy sản và chất lượng nước ao nuôi, giúp chủ trại và kỹ thuật viên theo dõi từng ao, thả giống, cho ăn, ghi chỉ số nước, thu hoạch và báo cáo chi phí doanh thu trên một hệ thống duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập dùng ảnh thật ao nuôi tôm có quạt khí tạo oxy.
+
+3
+00:00:33,768 --> 00:01:05,160
+Sau khi đăng nhập, trang thẻ ao hiển thị tám ao khởi tạo, gồm năm ao đang nuôi, một ao trống, một ao đã thu hoạch và một ao bảo trì. Mỗi thẻ ghi loài nuôi, diện tích, trạng thái, số lượng đã thả, thức ăn đã dùng, sản lượng thu hoạch, chi phí, doanh thu và chỉ số nước mới nhất. Phía trên là tổng số ao, ao đang nuôi, diện tích, cảnh báo nước và doanh thu thu hoạch toàn trại.
+
+4
+00:01:05,160 --> 00:01:30,096
+Ô tìm kiếm hỗ trợ gõ không dấu, ví dụ gõ chữ tom vẫn tìm ra các ao tôm thẻ và tôm sú. Bộ lọc trạng thái giúp xem riêng nhóm ao đang nuôi, ao trống, ao bảo trì hoặc ao đã thu hoạch. Cách tìm này rất tiện khi trại có nhiều ao, kỹ thuật viên không cần gõ đúng dấu tiếng Việt mà vẫn tới đúng ao cần kiểm tra trong vài giây.
+
+5
+00:01:30,096 --> 00:01:56,904
+Khi mở chi tiết ao tôm số bốn, chương trình hiện rõ ba cảnh báo của chỉ số nước mới nhất: oxy hòa tan ba phẩy bốn miligam trên lít, pH tám phẩy sáu và amoniac không phẩy bốn mươi lăm miligam trên lít. Nhiệt độ ba mươi phẩy năm độ vẫn trong ngưỡng. Cộng thêm hai ao chưa có số liệu nước ở mức thông tin, toàn trại có năm cảnh báo trên trang tổng quan.
+
+6
+00:01:56,904 --> 00:02:21,720
+Để mở vụ nuôi mới, chúng ta thêm ao tôm số chín với diện tích ba nghìn hai trăm mét vuông và trạng thái trống. Hệ thống kiểm tra mã ao không được trùng, tên ao không được để trống và diện tích phải lớn hơn không. Sau khi lưu, ao mới xuất hiện ngay trong danh sách thẻ ao, sẵn sàng cho bước thả giống tiếp theo mà không cần tải lại dữ liệu thủ công.
+
+7
+00:02:21,720 --> 00:02:47,112
+Tại trang nghiệp vụ, chúng ta thả sáu mươi nghìn con tôm thẻ chân trắng vào ao mới, ghi trọng lượng giống trung bình, ngày thả và chi phí giống mười tám triệu đồng. Ao đang bảo trì sẽ bị chặn thả giống, số lượng phải lớn hơn không và ngày thả không được ở tương lai. Thả giống thành công, trạng thái ao tự chuyển sang đang nuôi và loài nuôi được cập nhật trên thẻ ao.
+
+8
+00:02:47,112 --> 00:03:12,288
+Tiếp theo là ghi cho ăn ba mươi tám kilôgam thức ăn tôm thẻ bốn mươi hai phần trăm đạm, kèm ngày cho ăn và chi phí một triệu năm trăm hai mươi nghìn đồng. Ao trống chưa thả giống và ao bảo trì đều bị chặn cho ăn để tránh ghi nhầm chi phí. Lượng thức ăn và chi phí được cộng dồn vào thẻ ao, đồng thời đưa vào báo cáo hiệu quả từng ao ở cuối vụ.
+
+9
+00:03:12,288 --> 00:03:38,376
+Trang chất lượng nước cho chọn từng ao để xem biểu đồ oxy hòa tan và pH trong bảy ngày, vẽ trực tiếp bằng canvas từ dữ liệu đã ghi. Đường biểu đồ giúp nhìn nhanh xu hướng nước xấu đi hay ổn định theo ngày, thay vì chỉ xem một con số tại thời điểm đo. Bảng số liệu phía dưới liệt kê nhiệt độ, pH, oxy, amoniac và ghi chú của từng ngày đo.
+
+10
+00:03:38,376 --> 00:04:04,728
+Bây giờ chúng ta ghi một lần đo mới với nhiệt độ, pH, oxy hòa tan và amoniac. Chương trình kiểm tra pH phải từ không đến mười bốn, các chỉ số không được âm và ngày đo không ở tương lai. Nếu chỉ số vượt ngưỡng tham khảo, cảnh báo hiện ngay trên thẻ ao và trong báo cáo, nhắc kỹ thuật viên chạy quạt nước, thay nước hoặc giảm cho ăn kịp thời.
+
+11
+00:04:04,728 --> 00:04:28,896
+Ngưỡng cảnh báo tham khảo gồm oxy hòa tan dưới bốn miligam trên lít, pH ngoài khoảng bảy đến tám phẩy năm, amoniac trên không phẩy ba miligam trên lít và nhiệt độ ngoài hai mươi bốn đến ba mươi hai độ C. Đây là ngưỡng dùng chung để học và vận hành thử, khi triển khai thật cần hiệu chỉnh theo loài nuôi, mật độ thả và điều kiện nguồn nước của từng trại cụ thể.
+
+12
+00:04:28,896 --> 00:04:55,464
+Thu hoạch là nghiệp vụ chỉ tài khoản quản trị mới ghi được. Chúng ta ghi sản lượng tám trăm năm mươi kilôgam và doanh thu bảy mươi sáu triệu năm trăm nghìn đồng cho ao mới, kèm tên đơn vị thu mua. Ao trống sẽ bị chặn thu hoạch, sản lượng phải lớn hơn không. Ghi thành công, trạng thái ao chuyển sang đã thu hoạch và doanh thu được cộng vào báo cáo toàn trại.
+
+13
+00:04:55,464 --> 00:05:21,720
+Trang báo cáo tổng hợp chi phí giống và thức ăn, doanh thu thu hoạch, chênh lệch và hiệu quả của từng ao, kèm danh sách cảnh báo hiện tại. Với dữ liệu khởi tạo ban đầu, tổng chi phí là một trăm hai mươi tám triệu năm trăm mười nghìn đồng, doanh thu một trăm bảy mươi ba triệu bốn trăm nghìn đồng. Sau các thao tác vừa rồi, số trên hình đã cập nhật cao hơn tương ứng.
+
+14
+00:05:21,720 --> 00:05:50,088
+Phần mềm phân quyền hai vai trò là quản trị và kỹ thuật viên. Kỹ thuật viên đăng nhập vẫn xem thẻ ao, thả giống, cho ăn và ghi chỉ số nước được, nhưng xóa ao và ghi thu hoạch sẽ bị máy chủ chặn. Chưa đăng nhập mà gọi dữ liệu cũng bị từ chối. Tài khoản mẫu chỉ dùng nội bộ, khi vận hành thật cần đổi và băm mật khẩu, dùng kết nối an toàn và sao lưu dữ liệu.
+
+15
+00:05:50,088 --> 00:06:21,792
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý trang trại thủy sản: thẻ ao trực quan, tìm kiếm không dấu, thả giống, cho ăn, biểu đồ chất lượng nước bảy ngày, cảnh báo ngưỡng tự động, thu hoạch theo phân quyền và báo cáo chi phí doanh thu từng ao. Cảm ơn các bạn đã theo dõi. Toàn bộ mã nguồn, dữ liệu khởi tạo, tài liệu và video hướng dẫn nằm trong cùng một gói bàn giao. Đã kiểm chứng.
+
+16
+00:06:21,792 --> 00:06:25,792
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.

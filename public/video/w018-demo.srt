@@ -1,0 +1,36 @@
+1
+00:00:05,300 --> 00:00:34,028
+Xin chào các bạn. Đây là phần mềm Quản lý phòng lab xét nghiệm mẫu, viết bằng Python ba thư viện chuẩn và cơ sở dữ liệu SQLite. Màn hình đăng nhập bố cục chia đôi với ảnh phòng chờ cơ sở y tế nhẹ nhàng, dành cho ba vai trò quản trị viên, kỹ thuật viên và bác sĩ. Hệ thống thử đăng nhập với mật khẩu chưa đúng và báo lỗi rõ ràng, sau đó quản trị viên đăng nhập đúng để vào bảng workflow. Thông tin đăng nhập không in trên màn hình, chỉ ghi trong tài liệu hướng dẫn kèm gói.
+
+2
+00:00:43,000 --> 00:01:10,480
+Đây là bảng workflow điều hành ca trực với mười tám mẫu phân bố đủ sáu cột trạng thái: đã tiếp nhận, đang xét nghiệm, chờ kiểm soát chất lượng, đã duyệt, đã trả kết quả và từ chối mẫu. Mỗi thẻ mẫu kèm mã vạch, họ tên bệnh nhân, bác sĩ chỉ định và tiến độ xét nghiệm. Nhân viên tìm nhanh mẫu của bệnh nhân Nguyễn Thu Hằng, rồi lọc riêng các mẫu đã duyệt đang chờ bác sĩ trả kết quả. Phía dưới là bảng kết quả xét nghiệm gần nhất có phân trang tiếng Việt.
+
+3
+00:01:25,000 --> 00:01:50,272
+Tiếp theo là tiếp nhận mẫu mới. Bệnh nhân Phạm Ngọc Trâm, ba mươi tám tuổi, được gán mã vạch truy vết và bác sĩ chỉ định là bác sĩ Lê Thị Hoa. Kỹ thuật viên chọn hai chỉ định là Glucose máu và Hemoglobin ngay khi nhận mẫu. Hệ thống kiểm tra họ tên, mã vạch không trùng, tuổi hợp lệ và bắt buộc chọn ít nhất một xét nghiệm, kiểm tra ở cả biểu mẫu lẫn phía máy chủ trước khi đưa mẫu vào bước đầu workflow.
+
+4
+00:02:25,000 --> 00:02:50,920
+Trong trang chi tiết, mẫu được chuyển sang đang xét nghiệm. Khi thử chuyển tiếp sang chờ kiểm soát chất lượng trong lúc chưa nhập kết quả nào, hệ thống chặn lại và báo rõ còn hai xét nghiệm chưa nhập, tránh duyệt mẫu thiếu kết quả. Quay lại chi tiết mẫu, kỹ thuật viên nhập Glucose là bảy phẩy chín, hệ thống tự đánh dấu Cao vì vượt khoảng tham chiếu ba phẩy chín đến sáu phẩy bốn. Hemoglobin một trăm ba mươi tám nằm trong khoảng nên được đánh dấu Bình thường.
+
+5
+00:03:25,000 --> 00:03:48,904
+Đủ kết quả, mẫu chuyển sang chờ kiểm soát chất lượng rồi được duyệt sau rà soát. Khu vực kiểm soát chất lượng ghi lại từng bản ghi QC theo xét nghiệm, mức kiểm soát, giá trị kỳ vọng và giá trị đo được. Ở đây Glucose kỳ vọng năm, đo được năm phẩy chín, độ lệch mười tám phần trăm vượt ngưỡng mười phần trăm nên hệ thống tự kết luận Không đạt, nhắc ca trực hiệu chuẩn lại máy phân tích trước khi duyệt các kết quả liên quan.
+
+6
+00:04:27,000 --> 00:04:50,088
+Danh mục xét nghiệm do quản trị viên duy trì gồm mã, tên, đơn vị, khoảng tham chiếu và giá từng xét nghiệm. Quản trị viên thêm mới Bilirubin toàn phần với khoảng tham chiếu ba đến mười bảy; mã xét nghiệm trùng sẽ bị chặn với thông báo rõ ràng. Khoảng tham chiếu trong danh mục chính là căn cứ để hệ thống tự đánh dấu kết quả cao, thấp hoặc bình thường ở mọi mẫu, không phải tra cứu tài liệu riêng.
+
+7
+00:05:05,000 --> 00:05:23,768
+Trang thống kê tổng quan vận hành của phòng lab: tổng số mẫu đã tiếp nhận, số mẫu đã trả kết quả, doanh thu chỉ định, số bản ghi QC không đạt, mẫu theo từng trạng thái và các xét nghiệm được chỉ định nhiều nhất như Glucose máu. Số liệu cập nhật theo dữ liệu thật vừa thao tác, giúp quản trị nắm nhanh tải công việc của ca trực.
+
+8
+00:05:35,000 --> 00:06:00,056
+Cuối cùng, bác sĩ Trần Quang Minh đăng nhập bằng vai trò bác sĩ. Bác sĩ chỉ xem mẫu và kết quả, thực hiện đúng một thao tác là chuyển mẫu đã duyệt của bệnh nhân Phạm Ngọc Trâm sang đã trả kết quả. Các thao tác tiếp nhận, nhập kết quả, ghi QC, sửa hay xóa mẫu đều bị chặn ở phía máy chủ theo vai trò, kể cả khi gửi yêu cầu trực tiếp. Mẫu hoàn tất workflow và xuất hiện ở cột đã trả kết quả.
+
+9
+00:06:20,000 --> 00:06:24,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

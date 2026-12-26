@@ -1,0 +1,56 @@
+1
+00:00:05,000 --> 00:00:20,624
+Xin chào các bạn. Đây là phần mềm Quản lý trường mầm non của Trường Mầm Non Nắng Mai, gồm thẻ lớp, điểm danh, thực đơn, học phí, đón trả và thông báo phụ huynh. Quản trị đăng nhập bằng tài khoản nhà trường cấp để bắt đầu ngày vận hành.
+
+2
+00:00:33,000 --> 00:00:49,104
+Màn hình thẻ lớp hiển thị mười tám bé thuộc ba lớp Mầm, Chồi và Lá. Mười sáu bé có mặt gồm hai bé đi muộn, hai bé vắng, học phí chưa thu tháng mười hai là mười tám triệu năm trăm mười lăm nghìn đồng. Lưu ý dị ứng của từng bé hiện ngay trên thẻ.
+
+3
+00:01:01,000 --> 00:01:16,960
+Trang hồ sơ trẻ hỗ trợ tìm kiếm gõ không dấu. Gõ an nhien, hệ thống tìm ngay bé Nguyễn An Nhiên cùng phụ huynh và lưu ý không ăn đậu phộng. Người dùng lọc được theo từng lớp và xem danh sách theo trang, mười bé mỗi trang, rất dễ đối chiếu hồ sơ.
+
+4
+00:01:29,000 --> 00:01:43,640
+Bảng điểm danh liệt kê toàn bộ bé theo lớp với bốn trạng thái có mặt, đi muộn, vắng phép và vắng không phép. Giáo viên đổi trạng thái cho bé Vũ Đức Anh từ vắng phép sang có mặt rồi lưu một lần, thống kê đầu trang cập nhật ngay và không tạo bản ghi trùng.
+
+5
+00:01:57,000 --> 00:02:14,376
+Ghi danh bé mới thực hiện ngay trên trang hồ sơ trẻ. Điền họ tên, ngày sinh, giới tính, lớp học, phụ huynh và số điện thoại. Dữ liệu được kiểm tra ở máy chủ, lớp đủ sĩ số sẽ bị chặn, bé ghi danh thành công xuất hiện ngay trên thẻ lớp và bảng điểm danh.
+
+6
+00:02:25,000 --> 00:02:38,440
+Trang lớp học và giáo viên cho thấy sĩ số hiện tại, chỗ còn trống, học phí tháng và giáo viên phụ trách từng lớp. Danh sách đội ngũ giáo viên kèm số điện thoại và chuyên môn giúp văn phòng liên hệ nhanh khi cần trao đổi về tình hình của lớp.
+
+7
+00:02:53,000 --> 00:03:07,112
+Thực đơn theo ngày gồm bữa sáng, bữa trưa, bữa xế và ghi chú của bếp, trong đó món thay thế cho bé dị ứng được ghi rõ. Thêm thực đơn cho ngày mới chỉ cần điền ngày và ba bữa ăn, ngày đã có thực đơn sẽ bị chặn để tránh ghi trùng.
+
+8
+00:03:21,000 --> 00:03:35,664
+Học phí tháng được tính tự động từ phí lớp cộng tiền ăn ba mươi lăm nghìn đồng cho mỗi ngày bé ăn tại trường, trừ giảm trừ nếu có. Quản trị tạo hóa đơn cho tháng mới, hệ thống bỏ qua bé đã có hóa đơn, rồi ghi nhận thu từng hóa đơn kèm thời gian.
+
+9
+00:03:49,000 --> 00:04:02,488
+Trang đón trả ghi rõ người đón, quan hệ với bé và ghi chú bàn giao. Lượt đón chỉ hoàn tất khi giáo viên xác nhận đã bàn giao bé cho người đón, tạo dấu vết rõ ràng để nhà trường tra cứu khi phụ huynh cần đối chiếu lại cuối ngày.
+
+10
+00:04:17,000 --> 00:04:31,544
+Thông báo phụ huynh đăng theo phạm vi toàn trường hoặc riêng từng lớp, ví dụ lịch nghỉ lễ, họp phụ huynh hay khám sức khỏe định kỳ. Phụ huynh đăng nhập xem trực tiếp trong hệ thống, giảm việc truyền đạt qua nhiều kênh rời rạc và tránh bỏ sót thông tin quan trọng.
+
+11
+00:04:45,000 --> 00:04:58,344
+Quay lại thẻ lớp, mọi thay đổi trong buổi vận hành đều phản ánh ngay: sĩ số, số bé có mặt, thực đơn của ngày và thông báo mới nhất. Giáo viên chỉ cần mở một màn hình vào đầu buổi sáng là nắm được toàn cảnh của cả ba lớp.
+
+12
+00:05:13,000 --> 00:05:28,792
+Hệ thống phân quyền rõ ràng ở máy chủ. Quản trị toàn quyền, giáo viên vận hành lớp, phụ huynh chỉ xem. Yêu cầu ghi dữ liệu gửi trực tiếp bằng tài khoản phụ huynh đều bị từ chối, mật khẩu lưu dạng băm và mọi biểu mẫu đều kiểm tra mã chống giả mạo.
+
+13
+00:05:41,000 --> 00:05:53,600
+Phần mềm chạy ngay bằng PHP thuần và SQLite, không cần cài thư viện ngoài, kèm lược đồ cơ sở dữ liệu để chuyển sang MySQL khi nhà trường mở rộng. Cảm ơn các bạn đã theo dõi phần giới thiệu quản lý trường mầm non.
+
+14
+00:06:07,000 --> 00:06:11,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

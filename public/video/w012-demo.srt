@@ -1,0 +1,231 @@
+1
+00:00:00,004 --> 00:00:06,598
+Xin chào các bạn.
+
+2
+00:00:06,598 --> 00:00:13,192
+Trong video này, chúng ta cùng tìm hiểu phần mềm Quản lý bán vé xe khách, một chương trình phục vụ quầy vé hằng ngày với tuyến xe, chuyến xe, sơ đồ ghế, bán vé và hủy vé.
+
+3
+00:00:13,192 --> 00:00:19,786
+Điểm nổi bật của phần mềm là sơ đồ ghế trực quan cho từng chuyến, ghế đã bán bị khóa để không bán trùng, tìm hành khách không dấu và doanh thu theo chuyến cập nhật ngay sau mỗi thao tác.
+
+4
+00:00:19,786 --> 00:00:26,380
+Mời các bạn theo dõi toàn bộ luồng làm việc thật trên màn hình.
+
+5
+00:00:28,594 --> 00:00:34,876
+Trước hết là màn hình đăng nhập.
+
+6
+00:00:34,876 --> 00:00:41,158
+Bố cục chia đôi rõ ràng: panel form phía trái, ảnh thật xe khách phủ kín phía phải kèm tên sản phẩm, mô tả ngắn và ba điểm nổi bật là sơ đồ ghế bốn mươi chỗ, chặn bán trùng ghế và doanh thu theo chuyến.
+
+7
+00:00:41,158 --> 00:00:47,440
+Trường tên đăng nhập và mật khẩu được để trống, không hiển thị gợi ý tài khoản, đúng nguyên tắc bảo mật cho quầy vé.
+
+8
+00:00:47,440 --> 00:00:53,722
+Chỉ nhân viên được cấp tài khoản mới đăng nhập được vào hệ thống.
+
+9
+00:00:54,798 --> 00:01:00,420
+Bây giờ chúng ta thử đăng nhập với mật khẩu chưa đúng để xem cách hệ thống phản hồi.
+
+10
+00:01:00,420 --> 00:01:06,042
+Nhân viên nhập tên đăng nhập, nhập mật khẩu, rồi bấm nút Đăng nhập.
+
+11
+00:01:06,042 --> 00:01:11,664
+Hệ thống báo lỗi rõ ràng ngay trên form, yêu cầu kiểm tra lại, đồng thời không gợi ý tài khoản hay mật khẩu đúng.
+
+12
+00:01:11,664 --> 00:01:17,286
+Đây là cách xử lý an toàn, giúp quầy vé biết mình nhập sai mà không lộ thông tin đăng nhập cho người xung quanh.
+
+13
+00:01:22,312 --> 00:01:28,102
+Tiếp theo, nhân viên nhập đúng mật khẩu của tài khoản quản trị và bấm Đăng nhập.
+
+14
+00:01:28,102 --> 00:01:33,892
+Hệ thống kiểm tra thành công và chuyển vào màn hình bán vé chính.
+
+15
+00:01:33,892 --> 00:01:39,682
+Ở phía trên là thanh tiêu đề với tên quầy vé, đường dẫn trang chủ, bán vé, sơ đồ ghế và thông tin nhân viên đang trực.
+
+16
+00:01:39,682 --> 00:01:45,472
+Thông báo đăng nhập thành công hiện lên ngắn gọn, chúc quầy vé bán tốt, rồi tự ẩn đi để không che nội dung làm việc.
+
+17
+00:01:47,409 --> 00:01:52,780
+Trên màn hình chính, ô chọn chuyến xe nằm ở phía trên bên trái.
+
+18
+00:01:52,780 --> 00:01:58,151
+Mỗi chuyến hiển thị tuyến, ngày giờ khởi hành, biển số xe và giá vé.
+
+19
+00:01:58,151 --> 00:02:03,523
+Chuyến đang xem là Hà Nội đi Hải Phòng lúc bảy giờ, xe hai chín B một tám bốn chấm hai bảy, giá vé một trăm tám mươi nghìn đồng.
+
+20
+00:02:03,523 --> 00:02:08,894
+Góc phải cho biết chuyến đã bán bảy trên bốn mươi ghế, doanh thu một triệu hai trăm sáu mươi nghìn đồng.
+
+21
+00:02:08,894 --> 00:02:14,265
+Nhân viên chỉ cần nhìn một chỗ là nắm được tình hình chuyến.
+
+22
+00:02:17,492 --> 00:02:24,332
+Bên trái là sơ đồ ghế của xe.
+
+23
+00:02:24,332 --> 00:02:31,172
+Ghế xanh là ghế trống, ghế đỏ là ghế đã bán, ghế màu teal đậm là ghế đang chọn, ở giữa có lối đi.
+
+24
+00:02:31,172 --> 00:02:38,012
+Các ghế năm, sáu, chín, mười, mười bốn, mười lăm và hai mươi mốt đã có hành khách nên hiển thị màu đỏ và bị khóa, không bấm chọn lại được.
+
+25
+00:02:38,012 --> 00:02:44,852
+Nếu nhân viên bấm Bán vé khi chưa chọn ghế, hệ thống nhắc chọn một ghế trống trên sơ đồ trước khi bán, tránh bán vé thiếu thông tin ghế.
+
+26
+00:02:45,609 --> 00:02:51,387
+Bây giờ chúng ta bán một vé thật.
+
+27
+00:02:51,387 --> 00:02:57,165
+Nhân viên chọn ghế số bảy đang còn trống, ghế chuyển sang màu teal đậm để đánh dấu đang chọn.
+
+28
+00:02:57,165 --> 00:03:02,943
+Tiếp theo nhập tên hành khách Nguyễn Văn Hùng và số điện thoại không chín chín chín chín chín chín chín chín chín vào hai ô bên phải, rồi bấm nút Bán vé.
+
+29
+00:03:02,943 --> 00:03:08,721
+Hệ thống kiểm tra tên hành khách, định dạng số điện thoại và tình trạng ghế trước khi lưu vé vào danh sách của chuyến.
+
+30
+00:03:10,214 --> 00:03:18,094
+Vé đã bán thành công với mã vé một trăm lẻ một, ghế bảy, giá một trăm tám mươi nghìn đồng.
+
+31
+00:03:18,094 --> 00:03:25,974
+Ghế bảy trên sơ đồ chuyển sang màu đỏ, số ghế đã bán tăng lên tám trên bốn mươi và doanh thu chuyến tăng lên một triệu bốn trăm bốn mươi nghìn đồng.
+
+32
+00:03:25,974 --> 00:03:33,854
+Để kiểm tra lại, nhân viên gõ tìm kiếm không dấu nguyen van hung, hệ thống tìm đúng vé của Nguyễn Văn Hùng ở ghế bảy, rất tiện khi hành khách hỏi lại thông tin vé tại quầy.
+
+33
+00:03:36,003 --> 00:03:42,303
+Ngoài tìm theo tên, nhân viên còn tìm được theo số ghế.
+
+34
+00:03:42,303 --> 00:03:48,603
+Gõ số hai mươi mốt, hệ thống hiển thị vé của hành khách Ngô Phương Linh.
+
+35
+00:03:48,603 --> 00:03:54,903
+Xóa từ khóa và chuyển sang trang hai của danh sách, chúng ta thấy vé ghế mười tám của hành khách Mai Thu Uyên đã ở trạng thái đã hủy, vẫn được lưu lại để đối chiếu.
+
+36
+00:03:54,903 --> 00:04:01,203
+Danh sách phân trang sáu vé mỗi trang, hiển thị tổng số vé và khoảng đang xem, giúp quầy vé rà soát nhanh mà không bị rối màn hình.
+
+37
+00:04:02,723 --> 00:04:08,277
+Tiếp theo là luồng hủy vé khi khách đổi chuyến.
+
+38
+00:04:08,277 --> 00:04:13,830
+Nhân viên tìm lại vé của Nguyễn Văn Hùng, chọn vé trong danh sách và bấm Hủy vé đang chọn.
+
+39
+00:04:13,830 --> 00:04:19,384
+Hộp xác nhận hiện lên nêu rõ mã vé, số ghế và tên hành khách.
+
+40
+00:04:19,384 --> 00:04:24,937
+Lần đầu chúng ta bấm Giữ lại vé để tránh hủy nhầm, hộp thoại đóng và vé vẫn nguyên.
+
+41
+00:04:24,937 --> 00:04:30,491
+Sau đó mở lại hộp xác nhận và bấm Hủy vé, hệ thống chuyển vé sang trạng thái đã hủy, ghế bảy trống lại và doanh thu chuyến giảm về một triệu hai trăm sáu mươi nghìn đồng.
+
+42
+00:04:43,187 --> 00:04:49,547
+Ghế bảy vừa trống lại có thể bán ngay cho hành khách khác.
+
+43
+00:04:49,547 --> 00:04:55,907
+Nhân viên chọn lại ghế bảy, nhập tên Trần Chí Cường và số điện thoại không chín tám tám tám tám tám tám tám tám, rồi bấm Bán vé.
+
+44
+00:04:55,907 --> 00:05:02,267
+Vé mới mang mã một trăm lẻ hai, ghế bảy chuyển đỏ trở lại, chuyến quay về tám ghế đã bán và doanh thu một triệu bốn trăm bốn mươi nghìn đồng.
+
+45
+00:05:02,267 --> 00:05:08,627
+Luồng hủy và bán lại diễn ra trọn vẹn trên cùng một màn hình, không cần ghi chép sổ tay.
+
+46
+00:05:11,122 --> 00:05:17,189
+Phần mềm quản lý nhiều chuyến trong ngày.
+
+47
+00:05:17,189 --> 00:05:23,256
+Chuyển sang chuyến Hà Nội đi Ninh Bình lúc chín giờ ba mươi, xe ba mươi sáu ghế đã bán hai ghế, doanh thu ba trăm nghìn đồng.
+
+48
+00:05:23,256 --> 00:05:29,324
+Nhân viên bán ghế một cho hành khách Hồ Thanh An, doanh thu tăng lên bốn trăm năm mươi nghìn đồng.
+
+49
+00:05:29,324 --> 00:05:35,391
+Chuyến Hà Nội đi Quảng Ninh lúc mười ba giờ mười lăm đã bán hai trên bốn mươi ghế, doanh thu bốn trăm bốn mươi nghìn đồng.
+
+50
+00:05:35,391 --> 00:05:41,458
+Chuyến Hải Phòng đi Hà Nội lúc mười sáu giờ bốn mươi lăm chưa có vé nào, chúng ta bán vé đầu tiên ở ghế hai cho hành khách Nguyễn Văn Bé.
+
+51
+00:05:59,509 --> 00:06:05,797
+Quay lại chuyến đầu tiên Hà Nội đi Hải Phòng để tổng kết ca làm việc.
+
+52
+00:06:05,797 --> 00:06:12,085
+Chuyến đã bán tám trên bốn mươi ghế, doanh thu một triệu bốn trăm bốn mươi nghìn đồng, danh sách vé gồm cả vé đang bán và vé đã hủy để đối chiếu.
+
+53
+00:06:12,085 --> 00:06:18,373
+Nhân viên có thể chuyển qua từng chuyến xem số ghế và doanh thu riêng, tìm hành khách không dấu, hủy vé và bán lại ghế trống ngay trên một màn hình.
+
+54
+00:06:18,373 --> 00:06:24,661
+Mọi thao tác đều có thông báo rõ ràng và số liệu cập nhật tức thì.
+
+55
+00:06:25,703 --> 00:06:30,815
+Quản lý bán vé xe khách giúp quầy vé bán đúng ghế, không bán trùng, tra cứu nhanh và đối chiếu doanh thu theo chuyến rõ ràng.
+
+56
+00:06:30,815 --> 00:06:35,927
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+57
+00:06:35,927 --> 00:06:41,039
+Nhạc nền Carefree của Kevin MacLeod, giấy phép Creative Commons Attribution bốn chấm không.
+
+58
+00:06:41,039 --> 00:06:46,151
+Cảm ơn các bạn đã theo dõi.

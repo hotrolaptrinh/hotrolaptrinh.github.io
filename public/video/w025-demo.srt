@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Website cổng việc làm Vieclam. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:29,664
+Xin chào các bạn. Đây là cổng việc làm Vieclam, website tìm việc và tuyển dụng viết bằng PHP thuần với cơ sở dữ liệu MySQL. Hệ thống kết nối ứng viên, nhà tuyển dụng và quản trị viên trong một vòng tuyển dụng khép kín. Ngay trang chủ, thanh tìm việc nổi bật trên ảnh văn phòng thật, kèm số liệu tính trực tiếp từ dữ liệu đang vận hành.
+
+3
+00:00:29,664 --> 00:00:54,936
+Ứng viên tìm việc theo từ khóa, địa điểm, ngành nghề, loại hình và cấp bậc. Kết quả lọc bằng AJAX không cần tải lại trang, mỗi thẻ việc hiển thị công ty, mức lương, địa điểm, kỹ năng, hạn nộp và trạng thái đang tuyển. Trang danh sách việc còn lọc thêm theo khoảng lương mong muốn, giúp ứng viên thu hẹp lựa chọn rất nhanh.
+
+4
+00:00:54,936 --> 00:01:19,224
+Phần công ty nổi bật giới thiệu các nhà tuyển dụng kèm số vị trí đang tuyển. Mở hồ sơ một công ty, ứng viên xem được lĩnh vực, quy mô, địa chỉ trụ sở, dấu xác minh và toàn bộ tin đang mở của công ty đó. Nhờ vậy, trước khi nộp hồ sơ, ứng viên đã nắm được bức tranh rõ ràng về nơi mình muốn ứng tuyển.
+
+5
+00:01:19,224 --> 00:01:37,968
+Để ứng tuyển, người dùng đăng nhập bằng tài khoản ứng viên được ghi trong hướng dẫn cài đặt kèm mã nguồn. Trang đăng nhập và đăng ký đều có ảnh thật đội ngũ làm việc, mật khẩu được băm an toàn khi lưu trữ, và hệ thống phân quyền rõ ràng theo từng vai trò ngay từ đầu.
+
+6
+00:01:37,968 --> 00:01:58,488
+Bảng điều khiển ứng viên gồm hồ sơ cá nhân, danh sách CV đã tải lên và các đơn đã nộp. Ứng viên cập nhật vị trí mong muốn, thành phố, mức lương kỳ vọng và tóm tắt kinh nghiệm, tải nhiều CV ở định dạng phổ biến rồi đặt một CV mặc định để nộp nhanh cho các vị trí phù hợp.
+
+7
+00:01:58,488 --> 00:02:21,960
+Mở chi tiết một tin tuyển dụng, ứng viên đọc mô tả công việc, yêu cầu, quyền lợi, thông tin công ty và các vị trí liên quan. Viết lời nhắn gửi nhà tuyển dụng rồi bấm ứng tuyển ngay. Hệ thống chặn nộp trùng vào cùng một vị trí, chặn tin đã đóng hoặc hết hạn, và xác nhận thành công ngay trên màn hình.
+
+8
+00:02:21,960 --> 00:02:43,608
+Sau khi nộp, đơn xuất hiện trong bảng điều khiển với trạng thái xử lý cập nhật theo từng bước của nhà tuyển dụng. Ứng viên cũng lưu lại những tin quan tâm để xem sau, và có thể rút đơn khi không còn nhu cầu. Mọi thay đổi đều ghi thẳng vào cơ sở dữ liệu để hai phía cùng nhìn thấy một trạng thái thống nhất.
+
+9
+00:02:43,608 --> 00:03:03,288
+Chuyển sang vai trò nhà tuyển dụng. Sau khi đăng nhập, bảng điều khiển hiển thị hồ sơ công ty, các tin đã đăng và danh sách ứng viên đã nộp vào từng vị trí. Đây là nơi đội nhân sự vận hành toàn bộ quá trình tuyển dụng hằng ngày mà không cần bảng tính rời bên ngoài.
+
+10
+00:03:03,288 --> 00:03:26,448
+Nhà tuyển dụng đăng tin mới bằng biểu mẫu gồm chức danh, ngành nghề, địa điểm, loại hình, cấp bậc, mức lương, kỹ năng, mô tả, yêu cầu, quyền lợi và hạn nộp. Tin mới tạo hoặc vừa sửa sẽ ở trạng thái chờ duyệt, chỉ khi quản trị viên duyệt mở thì ứng viên mới nhìn thấy và nộp hồ sơ được.
+
+11
+00:03:26,448 --> 00:03:48,000
+Với mỗi ứng viên, nhà tuyển dụng chuyển trạng thái hồ sơ qua các bước đã nhận, sàng lọc, phỏng vấn, mời nhận việc hoặc từ chối, kèm ghi chú nhân sự cho từng người. Ứng viên nhìn thấy trạng thái mới nhất trên bảng điều khiển của mình, giúp quá trình trao đổi minh bạch và giảm hẳn các cuộc gọi hỏi tiến độ.
+
+12
+00:03:48,000 --> 00:04:10,920
+Hồ sơ công ty cũng được cập nhật ngay tại đây: tên, trang web, lĩnh vực, mô tả, địa chỉ, thành phố, quy mô, tọa độ trụ sở, logo và ảnh bìa. Thông tin này hiển thị công khai trên trang công ty và trong từng tin tuyển dụng, tạo niềm tin cho ứng viên trước khi quyết định nộp hồ sơ.
+
+13
+00:04:10,920 --> 00:04:31,632
+Cuối cùng là vai trò quản trị viên. Bảng điều khiển quản trị tổng hợp số người dùng, số công ty, số tin đang mở, vai trò và thành phố nổi bật, kèm biểu đồ theo trạng thái người dùng, xác minh công ty, trạng thái tin, địa điểm, ngành nghề và tăng trưởng theo thời gian.
+
+14
+00:04:31,632 --> 00:04:51,960
+Quản trị viên duyệt mở hoặc ẩn từng tin tuyển dụng, xác minh công ty, khóa hoặc mở khóa tài khoản ngay trong các bảng quản lý phía dưới. Khi một tài khoản bị khóa, tin của tài khoản đó được ẩn và các đơn đang chờ cũng được rút lại, giữ cho cổng việc làm luôn sạch và đáng tin cậy.
+
+15
+00:04:51,960 --> 00:05:20,520
+Như vậy, cổng việc làm Vieclam đã đáp ứng trọn vẹn nghiệp vụ tuyển dụng: tìm việc nhiều tiêu chí, ứng tuyển kèm CV, đăng tin chờ duyệt, xử lý ứng viên theo trạng thái và quản trị hệ thống bằng biểu đồ trực quan. Toàn bộ mã nguồn, dữ liệu mẫu, tài liệu và video hướng dẫn nằm trong cùng một gói bàn giao. Cảm ơn các bạn đã theo dõi. Đã kiểm chứng.
+
+16
+00:05:20,520 --> 00:05:24,520
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.
