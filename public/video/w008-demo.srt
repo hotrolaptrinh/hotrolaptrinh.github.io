@@ -1,0 +1,56 @@
+1
+00:00:05,000 --> 00:00:17,504
+Xin chào các bạn. Đây là phần mềm Quản lý kho lạnh thực phẩm, xếp lô hàng theo nguyên tắc FEFO và cảnh báo nhiệt độ từng khu. Quản trị đăng nhập để bắt đầu ca vận hành kho.
+
+2
+00:00:32,000 --> 00:00:43,952
+Màn hình tổng quan cho thấy bốn khu nhiệt độ, mười lô hàng tồn, tổng tồn một nghìn năm trăm mười sáu đơn vị và bốn cảnh báo cần xử lý. Mọi con số quan trọng đều nằm ngay ở hàng đầu tiên.
+
+3
+00:01:00,000 --> 00:01:12,720
+Bản đồ khu nhiệt độ hiển thị ngưỡng cho phép và nhiệt độ hiện tại của từng khu. Khu mát B đang ở sáu phẩy năm độ, vượt ngưỡng tối đa bốn độ, nên hệ thống cảnh báo đỏ và yêu cầu kiểm tra dàn lạnh ngay.
+
+4
+00:01:28,000 --> 00:01:41,320
+Bên cạnh đó là cảnh báo hạn dùng. Sữa tươi tiệt trùng còn một ngày, cá hồi phi lê còn hai ngày và thịt gà đông lạnh còn ba ngày. Ba lô này được ưu tiên xuất trước theo đúng nguyên tắc hết hạn trước, xuất trước.
+
+5
+00:01:56,000 --> 00:02:09,944
+Danh sách tồn kho FEFO xếp toàn bộ lô hàng theo hạn dùng tăng dần, lô sắp hết hạn đứng đầu. Bảng hiển thị mã lô, sản phẩm, khu kho, tồn kho, hạn dùng và tình trạng hạn kèm nhãn chữ rõ ràng.
+
+6
+00:02:24,000 --> 00:02:37,176
+Tìm kiếm hỗ trợ gõ không dấu. Gõ sua tuoi, hệ thống tìm ngay lô sữa tươi tiệt trùng. Người dùng cũng lọc được theo từng khu kho và xem danh sách theo trang, sáu lô mỗi trang, rất dễ đối chiếu.
+
+7
+00:02:52,000 --> 00:03:05,320
+Khi hàng mới về, thủ kho mở ngăn nhập lô, điền tên sản phẩm, số lượng, khu kho, đơn vị tính và hạn dùng. Dữ liệu được kiểm tra ở máy chủ, sai trường nào hệ thống báo lỗi ngay cạnh trường đó.
+
+8
+00:03:20,000 --> 00:03:30,704
+Nhập thành công hai mươi lăm hộp kem sô cô la vào khu đông D. Hệ thống tự cấp mã lô tiếp theo, ghi giao dịch nhập và cập nhật tồn kho, chỉ số tổng quan ngay lập tức mà không cần tải lại trang.
+
+9
+00:03:48,000 --> 00:03:59,712
+Xuất kho thực hiện ngay trên dòng lô hàng. Xuất bốn mươi hộp sữa tươi cho đại lý, tồn của lô giảm từ ba trăm xuống hai trăm sáu mươi hộp, lịch sử giao dịch ghi nhận đầy đủ số lượng và ghi chú.
+
+10
+00:04:16,000 --> 00:04:26,944
+Hệ thống chặn chặt xuất vượt tồn. Khi nhập số lượng lớn hơn tồn hiện tại, giao dịch bị từ chối kèm thông báo rõ ràng, tồn kho không bị trừ và sổ sách không phát sinh tồn âm.
+
+11
+00:04:44,000 --> 00:04:55,064
+Hàng hư hỏng được ghi riêng dưới dạng hao hụt kèm nguyên nhân, ví dụ vỡ hộp khi xếp kho. Nhờ tách bạch xuất bán và hao hụt, báo cáo cuối kỳ phản ánh đúng lượng thất thoát của kho.
+
+12
+00:05:12,000 --> 00:05:24,528
+Trang lịch sử liệt kê mọi giao dịch nhập, xuất và hao hụt theo thời gian. Trang báo cáo tổng hợp tổng tồn, lượng đã xuất, lượng hao hụt và số cảnh báo, giúp quản trị đối soát và bàn giao ca rõ ràng.
+
+13
+00:05:40,000 --> 00:05:50,800
+Phần mềm chạy ngay bằng Node.js, không cần cài thư viện ngoài, kèm schema cơ sở dữ liệu để phát triển tiếp khi triển khai thật. Cảm ơn các bạn đã theo dõi phần giới thiệu.
+
+14
+00:06:06,000 --> 00:06:10,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

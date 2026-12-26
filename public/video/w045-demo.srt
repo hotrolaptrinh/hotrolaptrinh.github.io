@@ -1,0 +1,83 @@
+1
+00:00:02,000 --> 00:00:03,230
+Xin chào các bạn.
+
+2
+00:00:03,230 --> 00:00:11,533
+Đây là website bán đồng hồ đeo tay Kim Thịnh Watch, viết bằng PHP thuần và PDO, cơ sở dữ liệu MySQL kèm bản SQLite chạy ngay.
+
+3
+00:00:11,533 --> 00:00:20,144
+Cửa hàng có mười tám mẫu thuộc mười ba thương hiệu, mỗi mẫu hiển thị rõ giá, tồn kho từng màu dây, bộ máy và mức chống nước.
+
+4
+00:00:30,000 --> 00:00:39,176
+Khách hàng tìm kiếm theo từ khóa, hoặc lọc sâu theo danh mục, thương hiệu, bộ máy quartz hay cơ tự động, chất liệu dây, mặt kính, chống nước và đường kính.
+
+5
+00:00:39,176 --> 00:00:46,344
+Trang chi tiết trình bày thông số kỹ thuật đầy đủ, biến thể màu dây kèm tồn kho và đánh giá của khách đã mua.
+
+6
+00:01:18,000 --> 00:01:22,689
+Khi thêm vào giỏ, hệ thống chặn số lượng vượt tồn kho của từng biến thể.
+
+7
+00:01:22,689 --> 00:01:30,308
+Mã khuyến mãi được kiểm tra hạn áp dụng, lượt dùng, đơn tối thiểu và mức giảm tối đa, mã hết hạn sẽ bị chặn ngay.
+
+8
+00:01:30,308 --> 00:01:34,704
+Mã hợp lệ giảm đúng số tiền và tổng thanh toán cập nhật minh bạch.
+
+9
+00:02:12,000 --> 00:02:20,058
+Khi đặt hàng, hệ thống gán số serial cụ thể cho từng chiếc đồng hồ và trừ tồn kho trong cùng một giao dịch, tránh bán vượt số chiếc thật.
+
+10
+00:02:20,058 --> 00:02:25,968
+Khách theo dõi đơn bằng mã đơn và số điện thoại, xem trạng thái cùng số serial của chiếc mình đã mua.
+
+11
+00:03:10,000 --> 00:03:13,603
+Bảo hành điện tử đăng ký bằng số serial in trên thẻ.
+
+12
+00:03:13,603 --> 00:03:18,106
+Mỗi serial chỉ có một hồ sơ bảo hành, đăng ký trùng sẽ bị chặn.
+
+13
+00:03:18,106 --> 00:03:25,312
+Khách tra cứu thời hạn và gửi yêu cầu sửa chữa trực tuyến, cửa hàng tiếp nhận và cập nhật trạng thái xử lý.
+
+14
+00:03:58,000 --> 00:04:04,852
+Tính năng so sánh đặt tối đa ba mẫu cạnh nhau theo giá, bộ máy, mặt kính, chống nước, cỡ mặt và bảo hành.
+
+15
+00:04:04,852 --> 00:04:11,704
+Khách thành viên đánh giá mỗi mẫu một lần, đánh giá trùng bị chặn để giữ nhận xét trung thực cho người mua sau.
+
+16
+00:05:00,000 --> 00:05:04,679
+Khu quản trị dành riêng cho quản trị viên, phân quyền kiểm tra ở máy chủ.
+
+17
+00:05:04,679 --> 00:05:15,792
+Nhân viên xem tổng quan doanh thu, xử lý đơn theo luồng trạng thái, nhập kho theo serial với kiểm tra chống trùng, quản lý khuyến mãi, bảo hành và báo cáo doanh thu theo tháng, thương hiệu.
+
+18
+00:06:08,000 --> 00:06:12,883
+Quản trị viên thêm mẫu đồng hồ mới, thêm biến thể màu dây và nhập serial đầu tiên.
+
+19
+00:06:12,883 --> 00:06:20,480
+Mẫu mới xuất hiện ngay ở cửa hàng với tồn kho đúng một chiếc, sẵn sàng để khách tìm kiếm và đặt hàng như các mẫu còn lại.
+
+20
+00:07:32,000 --> 00:07:36,193
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+21
+00:07:36,193 --> 00:07:41,504
+Cảm ơn các bạn đã theo dõi phần giới thiệu website bán đồng hồ đeo tay Kim Thịnh Watch.

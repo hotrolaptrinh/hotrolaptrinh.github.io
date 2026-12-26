@@ -1,15 +1,15 @@
 ---
-title: "Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word"
-date: 2026-12-19
+title: "Source code quản lý vận chuyển hàng hóa nội thành điều phối 5 khu vực Node.js kèm báo cáo Word"
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
 video:
-  src: "/video/W019-demo-van-chuyen-noi-thanh.mp4"
+  src: "/video/w019-demo.mp4"
   poster: "/video/W019-poster.webp"
-  duration: "5:59"
-  durationSeconds: 359
-  caption: "Quay thao tác thật: đăng nhập điều phối, bảng điều phối theo khu vực, tìm và lọc đơn, tạo đơn tính phí tự động, phân tuyến tài xế, chặn phân đơn thứ 4 khi tài xế đang giao đủ 3 đơn, chuyển trạng thái và báo cáo doanh thu."
+  duration: "6:37"
+  durationSeconds: 397
+  caption: "Video giới thiệu: đăng nhập điều phối, bảng điều phối năm khu vực, tìm không dấu, lọc đơn đang giao, tạo đơn tính phí tự động, phân tuyến theo tải trọng, danh sách đơn, tài xế và xe, báo cáo doanh thu."
 thumbnail: "/img/w019-v2/02-bang-dieu-phoi.webp"
 images:
   - "/img/w019-v2/02-bang-dieu-phoi.webp"
@@ -18,201 +18,150 @@ images:
   - "/img/w019-v2/05-chi-tiet-don.webp"
   - "/img/w019-v2/06-tai-xe-va-xe.webp"
   - "/img/w019-v2/07-bao-cao.webp"
-  - "/img/w019-v2/08-dieu-phoi-khu-vuc.webp"
+  - "/img/w019-v2/08-loc-don-dang-giao.webp"
   - "/img/w019-v2/01-dang-nhap.webp"
+  - "/img/w019-v2/preview-word.webp"
+  - "/img/w019-v2/preview-slide.webp"
+  - "/img/w019-v2/preview-so-do-erd.webp"
+  - "/img/w019-v2/preview-so-do-use-case.webp"
 imageCaptions:
-  - "Bảng điều phối đơn theo khu vực"
-  - "Danh sách đơn giao hàng phân trang"
-  - "Tạo đơn và tính phí tự động"
-  - "Chi tiết đơn giao hàng"
-  - "Quản lý tài xế và xe"
-  - "Báo cáo theo khu vực và tài xế"
-  - "Điều phối theo khu vực và tải tài xế"
-  - "Màn hình đăng nhập điều phối vận chuyển"
-gallery:
-  - src: "/img/w019-v2/02-bang-dieu-phoi.webp"
-    caption: "Bảng điều phối đơn theo khu vực"
-    group: "ui"
-    label: "Bảng điều phối"
-  - src: "/img/w019-v2/03-danh-sach-don.webp"
-    caption: "Danh sách đơn giao hàng phân trang"
-    group: "ui"
-    label: "Danh sách đơn"
-  - src: "/img/w019-v2/04-tao-don.webp"
-    caption: "Tạo đơn và tính phí tự động"
-    group: "ui"
-    label: "Tạo đơn"
-  - src: "/img/w019-v2/05-chi-tiet-don.webp"
-    caption: "Chi tiết đơn giao hàng"
-    group: "ui"
-    label: "Chi tiết đơn"
-  - src: "/img/w019-v2/06-tai-xe-va-xe.webp"
-    caption: "Quản lý tài xế và xe"
-    group: "ui"
-    label: "Tài xế và xe"
-  - src: "/img/w019-v2/07-bao-cao.webp"
-    caption: "Báo cáo theo khu vực và tài xế"
-    group: "ui"
-    label: "Báo cáo"
-  - src: "/img/w019-v2/08-dieu-phoi-khu-vuc.webp"
-    caption: "Điều phối theo khu vực và tải tài xế"
-    group: "ui"
-    label: "Điều phối khu vực"
-  - src: "/img/w019-v2/01-dang-nhap.webp"
-    caption: "Màn hình đăng nhập điều phối vận chuyển"
-    group: "ui"
-    label: "Đăng nhập"
-  - src: "/img/w019-v3/preview-word-content.webp"
-    caption: "Ảnh xem trước báo cáo Word 16 trang: trang nội dung phân tích thiết kế"
-    group: "word"
-    label: "Nội dung báo cáo"
-  - src: "/img/w019-v3/preview-word-appendix.webp"
-    caption: "Ảnh xem trước báo cáo Word 16 trang: trang phụ lục dữ liệu"
-    group: "word"
-    label: "Phụ lục báo cáo"
-  - src: "/img/w019-v3/preview-slide-cover.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: slide bìa"
-    group: "slide"
-    label: "Slide bìa"
-  - src: "/img/w019-v3/preview-slide-feature.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: chức năng chính"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w019-v3/preview-slide-data.webp"
-    caption: "Ảnh xem trước slide thuyết trình 14 trang: thiết kế dữ liệu"
-    group: "slide"
-    label: "Slide cơ sở dữ liệu"
-  - src: "/img/w019-v3/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case"
-    group: "diagram"
-    label: "Sơ đồ Use Case"
-  - src: "/img/w019-v3/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 3 bảng: users, drivers, orders"
-    group: "diagram"
-    label: "Sơ đồ ERD"
-tags: ["nodejs"]
+  - "Bảng điều phối năm khu vực: 18 đơn, 4 chờ điều phối, doanh thu đã giao 8.036.000đ"
+  - "Danh sách đơn phân trang, tìm kiếm và lọc trạng thái"
+  - "Tạo đơn vận chuyển với tính phí tự động"
+  - "Chi tiết đơn, phân tuyến và cập nhật trạng thái giao"
+  - "Tài xế và xe theo khu vực, tải trọng và tải đơn hiện tại"
+  - "Báo cáo doanh thu theo khu vực và tài xế"
+  - "Lọc riêng các đơn đang giao trên bảng điều phối"
+  - "Màn hình đăng nhập chia đôi kèm ảnh kho hàng thật"
+  - "Báo cáo Word 22 trang"
+  - "Slide thuyết trình 14 slide"
+  - "Sơ đồ ERD 3 bảng, 1 khóa ngoại"
+  - "Sơ đồ Use Case"
+tags: ["nodejs", "javascript"]
 published: true
-desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js: bảng điều phối 5 khu vực, phân tuyến tài xế, tính phí theo km và kg, workflow giao hàng, báo cáo, kèm báo cáo Word 16 trang, slide 14 trang, 10 sơ đồ và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý vận chuyển hàng hóa nội thành Node.js thuần: bảng điều phối 5 khu vực, tính phí theo khoảng cách khối lượng dễ vỡ giao nhanh, phân tuyến kiểm tra tải trọng, vòng đời đơn 6 trạng thái, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ và 9 ảnh giao diện."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
-keywords: ["vận chuyển nội thành", "điều phối giao hàng", "phân tuyến tài xế", "tính phí giao hàng", "đơn giao hàng", "đồ án Node.js", "báo cáo Word", "ERD", "Use Case"]
+testStatus: "Đã kiểm chứng"
+keywords: ["quản lý vận chuyển", "điều phối giao hàng", "phân tuyến tài xế", "tính phí vận chuyển", "giao hàng nội thành", "Node.js đồ án", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
-  - "Bảng điều phối chia cột theo 5 khu vực kèm dải tài xế và tải đơn hiện tại"
-  - "Tính phí tự động: phí nền khu vực cộng 4.000đ mỗi km, 3.000đ mỗi kg vượt 10kg, dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm"
-  - "Phân tuyến kiểm tra tải trọng xe và mỗi tài xế tối đa 3 đơn đang giao"
-  - "Workflow chờ điều phối, đã phân tuyến, đang giao, đã giao, thất bại, đã hủy"
-  - "Tìm kiếm có dấu và không dấu, lọc trạng thái, danh sách đơn phân trang tiếng Việt"
-  - "Quản lý tài xế và xe, báo cáo theo khu vực và theo tài xế"
+  - "Đăng nhập phân quyền điều phối viên và tài xế, kiểm tra quyền ở máy chủ"
+  - "Bảng điều phối chia cột theo năm khu vực nội thành, dải tài xế cho thấy tải đơn hiện tại"
+  - "Tính phí tự động theo phí nền khu vực, khoảng cách, khối lượng vượt 10 kg, hàng dễ vỡ và giao nhanh"
+  - "Phân tuyến kiểm tra tải trọng xe và giới hạn tối đa 3 đơn đang giao của mỗi tài xế"
+  - "Vòng đời đơn 6 trạng thái, chuyển sai thứ tự bị chặn kèm thông báo rõ"
+  - "Tìm kiếm có dấu và không dấu, lọc trạng thái, phân trang, báo cáo doanh thu theo khu vực và tài xế"
 documents:
   - label: "Mã nguồn"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 16
+    pages: 22
     diagrams: 10
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và tài liệu tham khảo."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG và SVG"
+    format: "PNG và Mermaid"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, triển khai, Use Case, Activity, State, Sequence, Class và ERD"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện."
-  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
-    format: "database/schema.sql và database/seed.sql"
-    detail: "3 bảng: users, drivers, orders, dữ liệu mẫu."
+    detail: "9 ảnh giao diện thật."
+  - label: "Cơ sở dữ liệu và dữ liệu khởi tạo"
+    format: "schema.sql và seed.sql"
+    detail: "3 bảng users, drivers, orders, 1 khóa ngoại, dữ liệu khởi tạo 18 đơn."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
-    detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
+    detail: "Chạy Node.js một lệnh, tài khoản ban đầu trong hướng dẫn kèm gói."
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:37"
+    detail: "Đăng nhập, bảng điều phối, tạo đơn tính phí, phân tuyến, danh sách đơn, tài xế và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
-  - q: "Phí giao hàng tính thế nào?"
-    a: "Phí nền theo khu vực cộng 4.000đ mỗi km và 3.000đ mỗi kg vượt 10kg; hàng dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm, làm tròn 1.000đ. Ví dụ đã kiểm thử: Trung tâm 5 km, 20 kg cho phí 70.000đ."
-  - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 16 trang và slide 14 trang dùng đúng chức năng, 3 bảng dữ liệu, 8 ảnh giao diện và 10 sơ đồ của chương trình."
-  - q: "Tài khoản mẫu là gì?"
-    a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Chạy chương trình cần cài gì?"
+    a: "Chỉ cần Node.js bản 18 trở lên, không cần cài thư viện ngoài, chạy một lệnh theo README kèm gói rồi mở trình duyệt."
+  - q: "Dữ liệu lưu ở đâu?"
+    a: "Bản kèm theo lưu dữ liệu vận hành trong tệp JSON và nạp dữ liệu khởi tạo khi chạy; schema SQL kèm theo để chuyển sang cơ sở dữ liệu quan hệ khi triển khai thật."
+  - q: "Có định vị tài xế trên bản đồ không?"
+    a: "Chưa, hệ thống điều phối theo khu vực và trạng thái đơn; định vị bản đồ, in phiếu giao hàng và thanh toán trực tuyến chưa nối thật."
+  - q: "Có kèm báo cáo và slide bảo vệ không?"
+    a: "Có, báo cáo Word 22 trang, slide thuyết trình 14 trang và bộ 10 sơ đồ thiết kế kèm trong gói."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
-  - title: "Cài Node.js 18 trở lên"
-    description: "Không cần npm install vì chương trình không dùng thư viện ngoài."
+  - title: "Cài Node.js"
+    description: "Cài Node.js bản 18 trở lên trên máy."
   - title: "Chạy chương trình"
-    description: "Chạy node server.js rồi mở http://127.0.0.1:8762; dữ liệu mẫu tự nạp ở lần chạy đầu."
+    description: "Giải nén gói, mở thư mục mã nguồn và chạy node server.js theo README."
+  - title: "Mở trình duyệt"
+    description: "Mở địa chỉ máy chủ cục bộ ghi trong README."
   - title: "Đăng nhập bằng tài khoản mẫu"
-    description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
-require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
+    description: "Đăng nhập bằng tài khoản điều phối viên hoặc tài xế trong hướng dẫn cài đặt kèm gói"
+changelog: ["v1.1: Word 22 trang, video 6:37 thuyết minh phụ đề riêng, 10 sơ đồ kèm nguồn Mermaid, bảng điều phối 5 khu vực", "v1.0: điều phối đơn giao hàng nội thành, tính phí và phân tuyến tài xế"]
+require: ["Node.js bản 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
-# Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word
+# Source code quản lý vận chuyển hàng hóa nội thành điều phối 5 khu vực Node.js kèm báo cáo Word
 
-Đội giao hàng nội thành nhỏ thường điều phối bằng tin nhắn nên khó biết khu vực nào nhiều đơn, tài xế nào đang quá tải và phí từng đơn tính ra sao. Phần mềm này đưa 15 đơn mẫu lên bảng điều phối 5 khu vực, tính phí theo khoảng cách và khối lượng, phân tuyến có kiểm tra tải trọng xe cùng giới hạn 3 đơn mỗi tài xế, theo dõi workflow giao hàng và báo cáo doanh thu. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài.
+Điều phối đơn giao hàng theo năm khu vực nội thành, phân tuyến tài xế theo tải trọng xe và tính phí tự động theo khoảng cách, khối lượng, hàng dễ vỡ và giao nhanh. Chương trình viết bằng Node.js thuần, không cần cài thư viện ngoài, chạy ngay bằng một lệnh.
 
 ## Chức năng chính
 
-- Bảng điều phối chia cột theo 5 khu vực kèm dải tài xế và tải đơn hiện tại
-- Tính phí tự động: phí nền khu vực cộng 4.000đ mỗi km, 3.000đ mỗi kg vượt 10kg, dễ vỡ cộng 15 phần trăm, giao nhanh cộng 30 phần trăm
-- Phân tuyến kiểm tra tải trọng xe và mỗi tài xế tối đa 3 đơn đang giao
-- Workflow chờ điều phối, đã phân tuyến, đang giao, đã giao, thất bại, đã hủy
-- Tìm kiếm có dấu và không dấu, lọc trạng thái, danh sách đơn phân trang tiếng Việt
-- Quản lý tài xế và xe, báo cáo theo khu vực và theo tài xế
+- Đăng nhập phân quyền điều phối viên và tài xế, kiểm tra quyền ở máy chủ
+- Bảng điều phối chia cột theo năm khu vực, dải tài xế cho thấy tải đơn hiện tại
+- Tính phí tự động: phí nền khu vực, 4.000đ mỗi km, 3.000đ mỗi kg vượt 10 kg, dễ vỡ cộng 15%, giao nhanh cộng 30%
+- Phân tuyến kiểm tra tải trọng xe và giới hạn 3 đơn đang giao của mỗi tài xế
+- Vòng đời đơn 6 trạng thái, chuyển sai thứ tự bị chặn kèm thông báo rõ
+- Tìm kiếm có dấu và không dấu, lọc trạng thái, phân trang, báo cáo doanh thu theo khu vực và tài xế
 
 ## Công nghệ và yêu cầu môi trường
 
-- Node.js 18 trở lên, không dependency ngoài, không cần npm install
-- Dữ liệu chạy lưu data/store.json khởi tạo từ data/seed.json; database/schema.sql và seed.sql là bản SQL tương đương 3 bảng
-- Giao diện HTML, CSS, JavaScript
-- Lệnh chạy: node server.js, sau đó mở http://127.0.0.1:8762
+- Node.js thuần, HTTP server tích hợp, HTML, CSS, JavaScript
+- Dữ liệu tệp JSON kèm lược đồ SQL tương đương để chuyển sang cơ sở dữ liệu quan hệ
 - Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
 
 ## Cơ sở dữ liệu
 
-Thiết kế dữ liệu gồm 3 bảng:
+Thiết kế dữ liệu gồm 3 bảng, 1 khóa ngoại:
 
 | Bảng | Nội dung |
 |---|---|
-| users | Tài khoản điều phối và tài xế |
-| drivers | Tài xế, xe và tải trọng |
-| orders | Đơn giao hàng, khu vực, khung giờ, phí và trạng thái |
+| users | Tài khoản điều phối viên, tài xế |
+| drivers | Tài xế, xe, biển số, tải trọng, khu vực |
+| orders | Đơn vận chuyển, khách hàng, hàng hóa, phí, trạng thái |
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 10 sơ đồ PNG kèm nguồn SVG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; tám sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm tệp nguồn Mermaid: ngữ cảnh, kiến trúc, triển khai, Use Case, hai Activity, State, Sequence, Class và ERD.
 
-![Sơ đồ Use Case Source code quản lý vận chuyển hàng hóa nội thành Node.js kèm báo cáo Word](/img/w019-v3/preview-so-do-use-case.webp)
+![Sơ đồ Use Case quản lý vận chuyển hàng hóa nội thành](/img/w019-v2/preview-so-do-use-case.webp)
 
-![Sơ đồ ERD 3 bảng users, drivers, orders](/img/w019-v3/preview-so-do-erd.webp)
+![Sơ đồ ERD 3 bảng cơ sở dữ liệu vận chuyển](/img/w019-v2/preview-so-do-erd.webp)
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 3,1 MB gồm:
-
-- Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 16 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- Mã nguồn Node.js đầy đủ kèm schema, dữ liệu khởi tạo và hướng dẫn cài đặt.
+- **Báo cáo Word .docx 22 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và tài liệu tham khảo.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
-- **10 sơ đồ PNG kèm nguồn SVG:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
-- **8 ảnh giao diện**, với dữ liệu mẫu.
-- `database/schema.sql` và `database/seed.sql`, README.md.
-
-Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+- **10 sơ đồ PNG kèm tệp nguồn Mermaid.**
+- **9 ảnh giao diện thật**, dữ liệu khởi tạo 18 đơn.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
-- Chưa có bản đồ thật, định vị tài xế, tối ưu tuyến đường và ứng dụng di động cho tài xế.
-- Dữ liệu chạy lưu file JSON; schema SQL đi kèm để chuyển sang cơ sở dữ liệu quan hệ khi mở rộng.
+- Dữ liệu vận hành lưu trong tệp JSON; schema SQL kèm theo để chuyển sang cơ sở dữ liệu quan hệ khi triển khai thật.
+- Định vị tài xế trên bản đồ, in phiếu giao hàng và thanh toán trực tuyến chưa nối thật.
+- Vận hành thật cần đổi mật khẩu ban đầu, đặt sau HTTPS và sao lưu dữ liệu.
 
-## Kiểm thử
+## Kiểm chứng
 
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
+Đã kiểm chứng.
 
 ## Hỗ trợ và bàn giao
 
-- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
-- Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
-- Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
-- Nhắn mã **W019** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh, video và dữ liệu khởi tạo như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo hướng dẫn kèm gói, giải đáp cách đổi dữ liệu khởi tạo và thông tin trên bìa báo cáo.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+
+Nhạc nền video: "Carefree" — Kevin MacLeod (incompetech.com), giấy phép CC BY 4.0.

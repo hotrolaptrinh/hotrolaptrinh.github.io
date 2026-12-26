@@ -1,0 +1,36 @@
+1
+00:00:05,300 --> 00:00:32,540
+Xin chào các bạn. Đây là phần mềm Quản lý vận chuyển hàng hóa nội thành, Nội Thành Express, viết bằng Node.js thuần và chạy ngay trên máy nội bộ. Màn hình đăng nhập bố cục chia đôi với ảnh kho hàng thật, dành cho điều phối viên và tài xế. Hệ thống thử đăng nhập với mật khẩu chưa đúng và báo lỗi rõ ràng, sau đó điều phối viên đăng nhập đúng để vào bảng điều phối. Thông tin đăng nhập không in trên màn hình, chỉ ghi trong tài liệu hướng dẫn kèm gói.
+
+2
+00:00:43,000 --> 00:01:13,504
+Đây là bảng điều phối theo năm khu vực: Trung tâm, Phía Bắc, Phía Nam, Phía Đông và Phía Tây. Hàng chỉ số phía trên cho thấy mười tám đơn, bốn đơn chờ điều phối, ba xe đang giao, bảy đơn đã giao và doanh thu đã giao hơn tám triệu đồng. Dải tài xế cho biết tải đơn hiện tại của từng người, mỗi thẻ đơn kèm khách hàng, hàng hóa, tuyến lấy và giao, khung giờ, phí và trạng thái. Điều phối viên tìm nhanh đơn của cửa hàng Hoa Sen bằng từ khóa không dấu, rồi lọc riêng các đơn đang giao trên đường.
+
+3
+00:01:40,000 --> 00:02:08,104
+Tiếp theo là tạo đơn vận chuyển mới cho cửa hàng tạp hóa Lan Anh. Điều phối viên nhập hàng hóa là đồ khô đóng thùng, điểm lấy tại kho An Phú, điểm giao tại cửa hàng, chọn khu vực Trung tâm và khung giờ chín đến mười một giờ. Quãng đường sáu kilômét, khối lượng bốn mươi kilôgam và đánh dấu hàng dễ vỡ. Hệ thống kiểm tra từng trường ngay tại biểu mẫu lẫn phía máy chủ, rồi tự tính phí theo phí nền khu vực, quãng đường, khối lượng vượt mười kilôgam và phụ phí dễ vỡ.
+
+4
+00:02:40,000 --> 00:03:08,200
+Đơn mới nằm ở trạng thái chờ điều phối với mã đơn và phí đã tính sẵn. Điều phối viên phân tuyến cho tài xế Nguyễn Văn Hùng, người phụ trách khu vực Trung tâm với xe tải nhỏ một tấn rưỡi. Hệ thống kiểm tra tải trọng xe và giới hạn ba đơn đang giao trước khi gán. Sau khi phân tuyến, đơn chuyển sang đã phân tuyến, rồi tài xế bắt đầu giao. Mọi chuyển đổi trạng thái sai thứ tự đều bị chặn kèm thông báo rõ ràng, kể cả khi gửi yêu cầu trực tiếp bỏ qua giao diện.
+
+5
+00:03:45,000 --> 00:04:07,080
+Danh sách đơn giúp tra cứu toàn bộ đơn theo mã, khách hàng và trạng thái, với phân trang tiếng Việt tám đơn mỗi trang. Phí vận chuyển hiển thị theo định dạng tiền Việt Nam, trạng thái có nhãn màu dễ nhận biết, đơn chưa phân tuyến được đánh dấu nổi bật để điều phối viên xử lý ngay. Từ danh sách này có thể mở chi tiết từng đơn để phân tuyến, sửa thông tin hoặc cập nhật trạng thái giao.
+
+6
+00:04:32,000 --> 00:04:54,152
+Trang tài xế và xe quản lý đội xe theo khu vực: họ tên, loại xe, biển số, tải trọng và tải đơn hiện tại của từng tài xế. Điều phối viên thêm tài xế Đỗ Văn Nam với xe tải nhỏ biển số năm mươi mốt C, phụ trách khu vực Phía Đông. Dữ liệu thiếu hoặc tải trọng không hợp lệ sẽ bị chặn với lỗi hiển thị ngay tại trường nhập, tránh đưa thông tin sai vào bảng điều phối.
+
+7
+00:05:22,000 --> 00:05:40,336
+Trang báo cáo tổng quan vận hành: tổng số đơn, doanh thu đã giao, tỉ lệ giao thành công, đơn theo từng trạng thái, doanh thu theo khu vực và theo tài xế. Số liệu cập nhật theo dữ liệu thật vừa thao tác, giúp quản lý đội xe nắm nhanh khu vực nào đang nhiều đơn, tài xế nào hiệu quả và doanh thu trong ngày đạt bao nhiêu.
+
+8
+00:06:02,000 --> 00:06:14,816
+Quay lại bảng điều phối, đơn của cửa hàng Lan Anh đã nằm trên tuyến Trung tâm với tài xế phụ trách rõ ràng. Toàn bộ quy trình từ tiếp nhận, tính phí, phân tuyến đến giao hàng được theo dõi tại một màn hình duy nhất.
+
+9
+00:06:28,000 --> 00:06:32,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

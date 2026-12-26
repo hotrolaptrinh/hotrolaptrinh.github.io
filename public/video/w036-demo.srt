@@ -1,0 +1,103 @@
+1
+00:00:04,000 --> 00:00:08,439
+Chào mừng bạn đến với website thương mại điện tử bán điện thoại Phone Xanh.
+
+2
+00:00:08,439 --> 00:00:18,085
+Cửa hàng có mười hai mẫu điện thoại của sáu hãng, hai mươi bảy biến thể màu và dung lượng, cùng một trăm hai mươi bảy máy trong kho được quản lý theo từng số IMEI.
+
+3
+00:00:18,085 --> 00:00:25,720
+Khách lọc theo hãng Samsung, hệ thống còn đúng các mẫu Galaxy, mỗi thẻ máy hiển thị ảnh chụp thật, giá bán và số máy còn tại kho.
+
+4
+00:00:40,000 --> 00:00:44,443
+Ô tìm kiếm giúp khách tìm nhanh dòng Redmi Note trong toàn bộ cửa hàng.
+
+5
+00:00:44,443 --> 00:00:59,586
+Mở chi tiết iPhone mười sáu Pro Max, khách chọn biến thể Titan Sa Mạc hai trăm năm mươi sáu ghi, xem giá ba mươi bốn triệu chín trăm chín mươi nghìn đồng, tồn kho năm máy, thông số màn hình, chip, camera, pin và thời gian bảo hành chính hãng.
+
+6
+00:00:59,586 --> 00:01:02,152
+Ảnh máy khớp đúng màu biến thể đang chọn.
+
+7
+00:01:16,000 --> 00:01:20,485
+Khi phân vân giữa nhiều mẫu, khách tích chọn tối đa ba máy để so sánh.
+
+8
+00:01:20,485 --> 00:01:36,184
+Bảng so sánh đặt iPhone mười sáu Pro Max, Samsung Galaxy S hai mươi lăm Ultra và Xiaomi mười lăm cạnh nhau theo giá, màn hình, chip xử lý, bộ nhớ, camera và pin, giúp khách chốt máy theo nhu cầu và ngân sách mà không phải mở nhiều trang rời rạc.
+
+9
+00:01:48,000 --> 00:01:52,236
+Màn đăng nhập chia hai phần với ảnh điện thoại thật và biểu mẫu để trống.
+
+10
+00:01:52,236 --> 00:01:56,297
+Khách hàng Hồ Thanh An đăng nhập để đặt hàng và theo dõi đơn của mình.
+
+11
+00:01:56,297 --> 00:02:03,840
+Tài khoản khách chỉ mua sắm, khu quản trị được bảo vệ riêng theo vai trò, khách hàng thường không vào được trang quản lý cửa hàng.
+
+12
+00:02:20,000 --> 00:02:23,955
+Khách thử đặt chín máy cho biến thể chỉ còn năm máy trong kho.
+
+13
+00:02:23,955 --> 00:02:29,249
+Hệ thống chặn ngay và báo rõ kho chỉ còn năm máy, không cho đặt vượt tồn IMEI thật.
+
+14
+00:02:29,249 --> 00:02:38,816
+Sau khi thêm đúng một máy vào giỏ, khách áp mã Phone năm trăm, mã giảm năm phần trăm nhưng chặn ở mức tối đa năm trăm nghìn đồng cho đơn từ năm triệu.
+
+15
+00:03:00,000 --> 00:03:10,057
+Tại phần đặt hàng, khách điền địa chỉ giao hàng, chọn trả góp qua công ty tài chính kỳ hạn mười hai tháng, trả trước ba mươi phần trăm, đồng thời khai máy cũ cao cấp còn đẹp như mới để thu cũ đổi mới.
+
+16
+00:03:10,057 --> 00:03:24,840
+Hệ thống định giá máy cũ mười một triệu bốn trăm nghìn đồng, tổng đơn còn hai mươi ba triệu không trăm chín mươi nghìn, trả trước sáu triệu chín trăm hai mươi bảy nghìn và góp mỗi tháng một triệu năm trăm bốn mươi nghìn tám trăm bảy mươi ba đồng theo lãi phẳng một phẩy hai phần trăm mỗi tháng.
+
+17
+00:03:38,000 --> 00:03:41,554
+Đơn vừa đặt ở trạng thái chờ xác nhận và chưa trừ kho.
+
+18
+00:03:41,554 --> 00:03:46,819
+Trang theo dõi đơn hiển thị mã đơn, chi tiết tiền, khoản trả góp và tiền thu cũ.
+
+19
+00:03:46,819 --> 00:03:54,848
+Khách tra cứu bằng mã đơn kèm số điện thoại, sai số điện thoại sẽ không xem được thông tin đơn, bảo vệ riêng tư người mua.
+
+20
+00:04:12,000 --> 00:04:18,958
+Quản trị viên đăng nhập vào khu quản trị, xem doanh thu đã xác nhận, đơn chờ xử lý và số máy còn trong kho.
+
+21
+00:04:18,958 --> 00:04:29,232
+Tại tab đơn hàng, quản trị xác nhận đơn vừa đặt; lúc này hệ thống mới kiểm tra tồn IMEI và gán một máy cụ thể cho đơn, tồn biến thể giảm từ năm xuống bốn máy.
+
+22
+00:04:29,232 --> 00:04:34,824
+Chuyển trạng thái ngược quy trình sẽ bị chặn, hủy đơn đã xác nhận sẽ hoàn IMEI về kho.
+
+23
+00:04:42,000 --> 00:04:51,517
+Tab biến thể và IMEI liệt kê từng màu, dung lượng, giá bán, số máy khả dụng và số máy đã bán; quản trị nhập kho thêm IMEI mười lăm số khi hàng về.
+
+24
+00:04:51,517 --> 00:04:59,208
+Báo cáo doanh thu tổng hợp máy bán chạy và đơn theo trạng thái, giúp cửa hàng quyết định nhập hàng và chạy khuyến mãi.
+
+25
+00:05:04,000 --> 00:05:08,342
+Web thương mại điện tử bán điện thoại Phone Xanh đã sẵn sàng vận hành.
+
+26
+00:05:08,342 --> 00:05:12,808
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

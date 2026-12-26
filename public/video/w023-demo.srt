@@ -1,0 +1,188 @@
+1
+00:00:00,600 --> 00:00:08,304
+Thi Trắc Nghiệm Online. Soạn đề, tổ chức kỳ thi, làm bài trực tuyến và chấm điểm tự động thang điểm mười.
+
+2
+00:00:10,500 --> 00:00:20,964
+Chào mừng bạn đến với hệ thống Thi Trắc Nghiệm Online, nơi giáo viên soạn đề, tổ chức kỳ thi và học viên làm bài trực tuyến. Trước hết, chúng ta đăng nhập vào hệ thống.
+
+3
+00:00:21,264 --> 00:00:25,176
+Thử đăng nhập với mật khẩu chưa đúng để kiểm tra thông báo lỗi.
+
+4
+00:00:25,476 --> 00:00:30,852
+Hệ thống báo rõ sai email hoặc mật khẩu, không cho truy cập khi thông tin chưa đúng.
+
+5
+00:00:40,430 --> 00:00:46,214
+Bây giờ giáo viên Phạm Thu Hằng đăng nhập đúng tài khoản để vào khu vực soạn đề dành riêng cho giáo viên.
+
+6
+00:00:47,040 --> 00:00:53,496
+Trang tổng quan giáo viên hiển thị số kỳ thi, bài thi và ngân hàng câu hỏi đang được quản lý trong hệ thống.
+
+7
+00:01:01,100 --> 00:01:07,796
+Hiện có bốn kỳ thi đang được quản lý, gồm kiểm tra giữa kỳ, thi cuối kỳ, kiểm tra chương và ôn tập.
+
+8
+00:01:08,096 --> 00:01:13,352
+Vào trang quản lý kỳ thi để xem danh sách và trạng thái mở đăng ký của từng kỳ thi.
+
+9
+00:01:13,652 --> 00:01:19,460
+Bốn kỳ thi hiển thị đầy đủ tên, thời gian, số câu dự kiến và trạng thái đăng ký.
+
+10
+00:01:25,600 --> 00:01:32,560
+Tạo kỳ thi mới: kiểm tra mười lăm phút môn Mạng máy tính, nhập tên kỳ thi, số câu và mô tả nội dung.
+
+11
+00:01:46,040 --> 00:01:50,120
+Đặt thời gian bắt đầu và thời gian kết thúc cho kỳ thi vừa tạo.
+
+12
+00:01:55,440 --> 00:01:59,568
+Bật tùy chọn cho phép học viên tự đăng ký tham gia kỳ thi này.
+
+13
+00:02:04,150 --> 00:02:08,926
+Tạo kỳ thi thành công, danh sách đã cập nhật thêm kỳ thi Mạng máy tính.
+
+14
+00:02:11,710 --> 00:02:16,990
+Chuyển sang trang quản lý bài thi, nơi mỗi bài thi thuộc về một kỳ thi cụ thể.
+
+15
+00:02:17,840 --> 00:02:22,712
+Năm bài thi hiện có thuộc các kỳ thi đang mở đăng ký hoặc được phân công theo lớp.
+
+16
+00:02:24,010 --> 00:02:30,298
+Thêm bài thi mới cho kỳ thi Mạng máy tính vừa tạo, chọn kỳ thi, nhập tên bài và mô tả.
+
+17
+00:02:58,330 --> 00:03:02,026
+Đặt thời lượng làm bài mười lăm phút rồi lưu bài thi.
+
+18
+00:03:07,420 --> 00:03:13,132
+Bài thi mới xuất hiện trong danh sách. Mở trang soạn câu hỏi cho bài thi này.
+
+19
+00:03:17,530 --> 00:03:21,514
+Soạn câu hỏi 1 kèm bốn đáp án cho học viên lựa chọn.
+
+20
+00:03:41,740 --> 00:03:45,316
+Đánh dấu đáp án đúng cho câu hỏi rồi lưu lại.
+
+21
+00:03:53,920 --> 00:03:57,904
+Soạn câu hỏi 2 kèm bốn đáp án cho học viên lựa chọn.
+
+22
+00:04:15,310 --> 00:04:18,886
+Đánh dấu đáp án đúng cho câu hỏi rồi lưu lại.
+
+23
+00:04:29,610 --> 00:04:33,618
+Soạn câu hỏi 3 kèm bốn đáp án cho học viên lựa chọn.
+
+24
+00:04:53,600 --> 00:04:57,176
+Đánh dấu đáp án đúng cho câu hỏi rồi lưu lại.
+
+25
+00:05:07,100 --> 00:05:11,156
+Soạn câu hỏi 4 kèm bốn đáp án cho học viên lựa chọn.
+
+26
+00:05:35,310 --> 00:05:38,886
+Đánh dấu đáp án đúng cho câu hỏi rồi lưu lại.
+
+27
+00:05:48,410 --> 00:05:54,506
+Bốn câu hỏi đã được tạo, mỗi câu có bốn đáp án và đáp án đúng được đánh dấu rõ cho giáo viên.
+
+28
+00:06:03,320 --> 00:06:08,120
+Đăng xuất giáo viên, chuyển sang học viên Hồ Thanh An đăng nhập để làm bài.
+
+29
+00:06:25,240 --> 00:06:30,304
+Trang chủ học viên hiển thị các kỳ thi có thể tham gia và những kỳ thi đã đăng ký.
+
+30
+00:06:37,810 --> 00:06:42,154
+Đăng ký thi cuối kỳ Cơ sở dữ liệu đang mở đăng ký cho học viên.
+
+31
+00:06:44,230 --> 00:06:48,046
+Hệ thống xác nhận đã gửi yêu cầu đăng ký thi thành công.
+
+32
+00:06:52,310 --> 00:06:57,926
+Vào danh sách bài thi được phép làm, chỉ gồm bài thuộc kỳ thi mở đăng ký hoặc đã ghi danh.
+
+33
+00:06:59,940 --> 00:07:04,068
+Tìm bài kiểm tra Mạng máy tính vừa được giáo viên soạn trong danh sách.
+
+34
+00:07:16,100 --> 00:07:23,012
+Mở bài thi. Bốn câu hỏi hiển thị đầy đủ, đáp án đúng chưa được hiển thị trước khi nộp bài.
+
+35
+00:07:23,312 --> 00:07:27,296
+Chọn đáp án câu 1, đáp án chọn là Tầng mạng.
+
+36
+00:07:27,596 --> 00:07:31,748
+Chọn đáp án câu 2, đáp án chọn là TCP.
+
+37
+00:07:32,048 --> 00:07:36,200
+Chọn đáp án câu 3, đáp án chọn là 32 bit.
+
+38
+00:07:36,500 --> 00:07:41,204
+Chọn đáp án câu 4, đáp án chọn là Cấp phát địa chỉ IP.
+
+39
+00:07:41,740 --> 00:07:46,204
+Đã trả lời đủ bốn câu, bây giờ nộp bài để hệ thống chấm điểm.
+
+40
+00:07:47,620 --> 00:07:51,868
+Nộp bài thành công, hệ thống chấm điểm tự động ngay lập tức.
+
+41
+00:07:54,620 --> 00:08:00,284
+Kết quả đạt bảy phẩy năm mươi điểm, đúng ba trên bốn câu, hiển thị ngay sau khi nộp.
+
+42
+00:08:01,820 --> 00:08:07,340
+Sau khi nộp, đáp án đúng và đáp án đã chọn hiển thị để học viên xem lại từng câu.
+
+43
+00:08:07,640 --> 00:08:12,536
+Xem lịch sử kết quả các bài đã nộp của học viên, kèm điểm và thời gian nộp.
+
+44
+00:08:28,410 --> 00:08:33,114
+Giáo viên đăng nhập lại để xem bảng điểm toàn lớp sau lượt làm bài vừa rồi.
+
+45
+00:09:04,740 --> 00:09:12,108
+Bảng điểm đã cập nhật: Hồ Thanh An đạt bảy phẩy năm mươi điểm bài Mạng máy tính, điểm trung bình toàn lớp cũng được tính tự động.
+
+46
+00:09:12,410 --> 00:09:19,994
+Hệ thống khép kín trọn luồng từ soạn kỳ thi, bài thi, câu hỏi đến làm bài, chấm điểm tự động và bảng điểm toàn lớp.
+
+47
+00:09:24,042 --> 00:09:28,626
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
