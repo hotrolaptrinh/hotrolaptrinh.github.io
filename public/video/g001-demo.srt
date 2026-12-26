@@ -1,0 +1,189 @@
+1
+00:00:00,800 --> 00:00:05,282
+Xin chào các bạn.
+
+2
+00:00:05,282 --> 00:00:09,764
+Đây là Game Xếp Hình Khối Rơi, một trò chơi xếp hình chạy ngay trên trình duyệt.
+
+3
+00:00:09,764 --> 00:00:14,246
+Màn hình bắt đầu giới thiệu ngắn gọn luật chơi, có ô nhập tên người chơi và nút bắt đầu.
+
+4
+00:00:14,246 --> 00:00:18,728
+Trò chơi không cần cài đặt thêm, không cần tài khoản, mở trang lên là vào ván được ngay.
+
+5
+00:00:20,130 --> 00:00:25,104
+Mình nhập tên người chơi rồi bấm bắt đầu.
+
+6
+00:00:25,104 --> 00:00:30,078
+Bàn chơi mười cột, hai mươi hàng nằm ở giữa.
+
+7
+00:00:30,078 --> 00:00:35,052
+Cột trái hiện khối đang giữ, điểm số, cấp độ, số hàng đã xóa, combo và số khối đã thả.
+
+8
+00:00:35,052 --> 00:00:40,026
+Cột phải hiện bốn khối tiếp theo cùng bảng điểm cao trên máy, để người chơi xếp trước chỗ đặt cho từng khối.
+
+9
+00:00:41,430 --> 00:00:47,182
+Khối đầu tiên đang rơi xuống.
+
+10
+00:00:47,182 --> 00:00:52,934
+Mình dùng phím mũi tên trái và phải để trượt khối sang hai bên, phím mũi tên lên để xoay khối.
+
+11
+00:00:52,934 --> 00:00:58,686
+Khi xoay sát tường, trò chơi tự đẩy khối vào trong một chút, nên khối thanh dài dựng dọc sát biên vẫn xoay ngang được, không bị kẹt cứng như cách xoay đơn giản.
+
+12
+00:01:00,090 --> 00:01:05,610
+Bóng khối mờ ở đáy bàn cho biết đúng vị trí khối sẽ khóa.
+
+13
+00:01:05,610 --> 00:01:11,130
+Mình nhấn mũi tên xuống để khối rơi nhanh hơn và được cộng một điểm cho mỗi ô.
+
+14
+00:01:11,130 --> 00:01:16,650
+Khi đã chắc chắn vị trí, mình nhấn phím cách để thả nhanh khối xuống đáy, mỗi ô rơi được cộng hai điểm, rồi khối tiếp theo xuất hiện ngay ở đỉnh bàn.
+
+15
+00:01:18,050 --> 00:01:27,602
+Bảy loại khối gồm thanh dài, vuông, chữ T, chữ S, chữ Z, chữ J và chữ L được phát theo túi bảy khối, nên mỗi lượt bảy khối đều đủ cả bảy loại.
+
+16
+00:01:27,602 --> 00:01:37,154
+Hàng đợi bốn khối tiếp theo ở cột phải giúp mình tính trước: khối nào sắp tới, nên chừa cột trống ở đâu, và khi nào nên giữ lại một khối đẹp.
+
+17
+00:01:38,550 --> 00:01:44,134
+Bây giờ mình nhấn phím C để giữ khối đang rơi vào ô giữ ở cột trái.
+
+18
+00:01:44,134 --> 00:01:49,718
+Mỗi lượt rơi chỉ giữ được một lần, ô giữ sẽ mờ đi sau khi đã giữ, và chỉ khi khối đang rơi khóa xong mình mới giữ tiếp được.
+
+19
+00:01:49,718 --> 00:01:55,302
+Đây là công cụ rất hữu ích để dành khối thanh dài cho cột trống bốn hàng.
+
+20
+00:01:56,700 --> 00:02:02,500
+Tiếp theo là tình huống bốn hàng đáy chỉ còn thiếu một cột trống, khối thanh dài đang dựng dọc ngay phía trên cột đó.
+
+21
+00:02:02,500 --> 00:02:08,300
+Mình trượt khối vào đúng cột trống rồi thả nhanh.
+
+22
+00:02:08,300 --> 00:02:14,100
+Bốn hàng đầy bị xóa cùng một lúc, điểm số nhảy lên rõ rệt, và bàn chơi thấp xuống, mở thêm khoảng trống cho các khối sau.
+
+23
+00:02:15,500 --> 00:02:24,548
+Điểm xóa hàng tăng theo số hàng xóa cùng lúc: một hàng một trăm điểm, hai hàng ba trăm, ba hàng năm trăm, bốn hàng tám trăm điểm, tất cả nhân với cấp độ hiện tại.
+
+24
+00:02:24,548 --> 00:02:33,596
+Nếu các lượt khóa liên tiếp đều xóa được hàng, combo sẽ cộng thêm điểm thưởng, nên giữ nhịp xóa hàng liên tục là cách leo điểm nhanh nhất.
+
+25
+00:02:35,000 --> 00:02:41,216
+Cứ xóa đủ mười hàng, cấp độ tăng một bậc và khối rơi nhanh hơn.
+
+26
+00:02:41,216 --> 00:02:47,432
+Thanh tiến trình ở cột trái luôn báo còn thiếu bao nhiêu hàng nữa thì lên cấp.
+
+27
+00:02:47,432 --> 00:02:53,648
+Ở cấp độ cao, chu kỳ rơi rút ngắn nhiều so với đầu ván, người chơi phải quyết định nhanh hơn, nhưng vẫn có khoảng chờ ngắn khi khối chạm đáy để trượt và xoay lần cuối.
+
+28
+00:02:55,050 --> 00:02:59,694
+Khi cần nghỉ tay, mình nhấn phím P để tạm dừng.
+
+29
+00:02:59,694 --> 00:03:04,338
+Màn hình tạm dừng hiện điểm, cấp độ và số hàng đã xóa, đồng thời mọi thao tác điều khiển khối đều bị chặn.
+
+30
+00:03:04,338 --> 00:03:08,982
+Bấm tiếp tục thì ván chơi chạy lại đúng chỗ đã dừng.
+
+31
+00:03:08,982 --> 00:03:13,626
+Nút tạm dừng trên thanh trên cũng làm được việc này bằng chuột hoặc cảm ứng.
+
+32
+00:03:15,030 --> 00:03:22,102
+Âm thanh được phát cho từng thao tác: trượt khối, xoay, khóa khối, giữ khối, xóa hàng, lên cấp và kết thúc ván.
+
+33
+00:03:22,102 --> 00:03:29,174
+Mình bấm nút âm thanh trên thanh trên để tắt, rồi bấm lại để bật, lựa chọn này được nhớ trên máy.
+
+34
+00:03:29,174 --> 00:03:36,246
+Ngoài bàn phím, sáu nút cảm ứng ở cột trái cũng điều khiển được đầy đủ, bố cục tự co theo màn hình điện thoại.
+
+35
+00:03:37,650 --> 00:03:43,586
+Bảng điểm cao lưu ngay trên máy đang chơi, xếp hạng theo điểm kèm cấp độ và số hàng đã xóa của từng ván.
+
+36
+00:03:43,586 --> 00:03:49,522
+Mình mở bảng đầy đủ bằng nút xem toàn bộ bảng điểm ở cột phải.
+
+37
+00:03:49,522 --> 00:03:55,458
+Tên người chơi, bảng điểm và lựa chọn âm thanh đều nằm trên chính máy này, trò chơi không gửi dữ liệu đi đâu cả.
+
+38
+00:03:56,860 --> 00:04:03,268
+Khi khối mới không còn chỗ xuất hiện ở đỉnh bàn, ván chơi kết thúc.
+
+39
+00:04:03,268 --> 00:04:09,676
+Màn hình kết thúc hiện điểm cuối, cấp độ, số hàng đã xóa và số khối đã thả, kèm ô nhập tên để lưu điểm vào bảng điểm cao.
+
+40
+00:04:09,676 --> 00:04:16,084
+Sau khi lưu, mình bấm chơi lại để bắt đầu một ván mới ngay lập tức, tên người chơi vẫn được nhớ cho ván sau.
+
+41
+00:04:17,480 --> 00:04:24,128
+Về kỹ thuật, trò chơi viết bằng HTML năm Canvas và JavaScript thuần, không dùng thư viện ngoài.
+
+42
+00:04:24,128 --> 00:04:30,776
+Lõi game tách riêng khỏi phần vẽ nên cùng một logic vừa chạy trên trình duyệt để chơi, vừa kiểm chứng được độc lập.
+
+43
+00:04:30,776 --> 00:04:37,424
+Cài đặt rất đơn giản: giải nén gói, mở thư mục mã nguồn, mở file trang chính bằng trình duyệt là chơi.
+
+44
+00:04:38,820 --> 00:04:45,876
+Vừa rồi là toàn bộ vòng chơi của Game Xếp Hình Khối Rơi: bắt đầu ván, trượt xoay và thả khối, giữ khối, xóa hàng ăn combo, lên cấp, tạm dừng, bảng điểm cao và chơi lại.
+
+45
+00:04:45,876 --> 00:04:52,932
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+46
+00:04:52,932 --> 00:04:59,988
+Nhạc nền Carefree của Kevin MacLeod, giấy phép CC BY bốn chấm không.
+
+47
+00:05:01,390 --> 00:05:05,590
+Game Xếp Hình Khối Rơi
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+Nhạc nền: Carefree - Kevin MacLeod, CC BY 4.0

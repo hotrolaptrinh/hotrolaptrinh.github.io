@@ -4,6 +4,12 @@ date: 2026-12-25
 category: "web"
 price: 69000
 sale: 0
+video:
+  src: "/video/g001-demo.mp4"
+  poster: "/video/G001-poster.webp"
+  duration: "5:06"
+  durationSeconds: 306
+  caption: "Video giới thiệu game xếp hình khối rơi trên trình duyệt: giữ khối, combo, cấp độ và bảng điểm cao. Phụ đề rời kèm trong gói."
 thumbnail: "/img/g001/02.webp"
 images:
   - "/img/g001/01.webp"
@@ -56,6 +62,22 @@ gallery:
     caption: "Slide thuyết trình game xếp hình khối rơi"
     group: "slide"
     label: "Slide thuyết trình"
+  - src: "/img/g001/05.webp"
+    caption: "Tạm dừng ván chơi"
+    group: "ui"
+    label: "Tạm dừng ván chơi"
+  - src: "/img/g001/06.webp"
+    caption: "Cấp độ cao, tốc độ rơi tăng dần"
+    group: "ui"
+    label: "Cấp độ cao"
+  - src: "/img/g001/07.webp"
+    caption: "Bảng điểm cao lưu trên máy"
+    group: "ui"
+    label: "Bảng điểm cao lưu trên máy"
+  - src: "/img/g001/08.webp"
+    caption: "Kết thúc ván và lưu điểm theo tên"
+    group: "ui"
+    label: "Kết thúc ván và lưu điểm theo tên"
 tags: ['html5-canvas','javascript','game']
 published: true
 desc: "Source code game xếp hình khối rơi trên trình duyệt bằng HTML5 Canvas và JavaScript thuần: bảy loại khối màu phát theo túi bảy khối, xoay có đẩy tường, bóng khối, thả nhanh, giữ khối, hàng đợi bốn khối tiếp theo, combo và cấp độ tăng tốc độ rơi, bảng điểm cao lưu trên máy, chơi bằng bàn phím và nút cảm ứng, kèm báo cáo Word 29 trang, slide 14 trang và 10 sơ đồ."

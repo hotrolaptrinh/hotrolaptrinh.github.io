@@ -1,0 +1,96 @@
+1
+00:00:00,000 --> 00:00:16,056
+Xin chào các bạn. Đây là phần mềm chấm công và tính lương nhân viên, ứng dụng desktop viết bằng C Sharp WinForms trên nền tảng chấm nét tám, dữ liệu lưu ở SQL Server. Chương trình phục vụ phòng nhân sự từ chấm công hằng ngày đến bảng lương cuối tháng.
+
+2
+00:00:16,656 --> 00:00:30,168
+Màn hình đăng nhập gồm ảnh văn phòng bên trái và biểu mẫu bên phải với hai ô trống. Mình nhập tên đăng nhập, nhập mật khẩu được che bằng dấu chấm, rồi bấm nút Đăng nhập để vào cửa sổ chính của Công ty trách nhiệm hữu hạn Minh Phát.
+
+3
+00:00:30,768 --> 00:00:43,368
+Màn hình tổng quan chuyên cần tháng mười hai năm hai nghìn hai mươi sáu hiện các thẻ số liệu: mười hai nhân viên đang làm việc, tổng lượt chấm công trong tháng, số lượt đi muộn, số giờ tăng ca đã ghi nhận và số đơn nghỉ phép đang chờ duyệt.
+
+4
+00:00:43,968 --> 00:00:58,080
+Bảng bên dưới tổng hợp theo từng nhân viên gồm phòng ban, ngày công, số lượt đi muộn và giờ tăng ca. Nhờ vậy, trước khi chốt lương, phòng nhân sự nhìn ngay được ai đi muộn nhiều, ai tăng ca nhiều để đối chiếu lại với bảng chấm công chi tiết.
+
+5
+00:00:58,680 --> 00:01:14,784
+Mục Nhân viên liệt kê mười hai nhân viên thuộc năm phòng ban, gồm mã nhân viên, họ tên, phòng ban, chức vụ, điện thoại, ngày vào làm và lương cơ bản. Mình bấm chọn một dòng, ví dụ chị Bùi Ngọc Trâm ở Phòng Kế toán, để xem hồ sơ chi tiết.
+
+6
+00:01:15,384 --> 00:01:28,800
+Khung bên phải hiện ảnh nhân viên, chức vụ, phòng ban, địa chỉ thư điện tử, số điện thoại và số ngày phép còn lại. Số ngày phép còn lại này chính là căn cứ để chương trình chặn những đơn nghỉ xin vượt quá số ngày được hưởng.
+
+7
+00:01:29,400 --> 00:01:45,384
+Mục Ca làm có bốn ca chuẩn: ca hành chính từ tám giờ đến mười bảy giờ ba mươi, ca sáng, ca chiều và ca đêm, kèm thời gian nghỉ giữa ca. Khung ca là mốc để tính đi muộn, về sớm và tăng ca, với hệ số một phẩy năm ngày thường và hai phẩy không ngày nghỉ.
+
+8
+00:01:45,984 --> 00:02:00,696
+Mục Chấm công trình bày dạng lịch tháng với ba mươi mốt cột ngày theo từng nhân viên. Ô màu vàng là ngày đi muộn, ô màu tím là ngày tăng ca từ một phẩy năm giờ trở lên. Nhìn một lượt trên lịch là rà soát được toàn bộ tháng của cả công ty.
+
+9
+00:02:01,296 --> 00:02:15,600
+Bây giờ mình chấm công thật cho ngày hai mươi ba tháng mười hai. Chọn nhân viên Ngô Phương Thảo, nhập giờ vào tám giờ mười bảy rồi bấm Chấm công vào. Chương trình ghi nhận ngay và báo rõ: đi muộn mười bảy phút so với ca tám giờ.
+
+10
+00:02:16,200 --> 00:02:29,112
+Tiếp theo nhập giờ ra mười chín giờ và bấm Chấm công ra. Ca hành chính kết thúc lúc mười bảy giờ ba mươi, nên chương trình tự tính phần vượt khung ca thành một phẩy năm giờ tăng ca, đúng quy tắc trong lõi tính toán của chương trình.
+
+11
+00:02:29,712 --> 00:02:41,808
+Mình thử chấm công vào lần nữa cho cùng nhân viên trong cùng một ngày. Chương trình chặn ngay và thông báo nhân viên đã có bản ghi chấm công trong ngày này, tránh trùng dữ liệu khiến ngày công và lương bị tính sai ở cuối tháng.
+
+12
+00:02:42,408 --> 00:02:57,168
+Một trường hợp nữa: nếu giờ ra sớm hơn giờ vào, ví dụ vào tám giờ mà ra lúc bảy giờ ba mươi, chương trình cũng chặn và báo giờ ra phải sau giờ vào. Hai quy tắc chặn này nằm trong lõi logic và đồng thời có ràng buộc tương ứng ở cơ sở dữ liệu.
+
+13
+00:02:57,768 --> 00:03:11,208
+Mục Nghỉ phép liệt kê các đơn với trạng thái chờ duyệt, đã duyệt hoặc từ chối, kèm lý do và người duyệt. Đơn của anh Đặng Quốc Huy xin nghỉ một ngày để khám sức khỏe định kỳ đang chờ duyệt, mình sẽ xử lý đơn này ngay bây giờ.
+
+14
+00:03:11,808 --> 00:03:25,656
+Chọn đơn của anh Đặng Quốc Huy rồi bấm Duyệt đơn. Trạng thái chuyển thành đã duyệt và người duyệt được ghi là Võ Ngọc Mai. Đơn đã xử lý thì không đổi trạng thái lần nữa, bảo đảm lịch sử duyệt phép rõ ràng và không bị sửa chồng.
+
+15
+00:03:26,256 --> 00:03:41,376
+Ngược lại, nếu tạo đơn xin nghỉ vượt số ngày phép còn lại, chương trình sẽ chặn. Chị Phạm Thu Dung còn sáu ngày phép, mình thử xin tám ngày và bấm Tạo đơn. Thông báo hiện rõ: vượt số ngày phép còn lại, đơn không được tạo.
+
+16
+00:03:41,976 --> 00:03:57,672
+Mục Bảng lương tháng mười hai tính cho từng nhân viên: lương theo ngày công, phụ cấp, tiền tăng ca, bảo hiểm xã hội mười phẩy năm phần trăm lương cơ bản, thuế thu nhập cá nhân lũy tiến bảy bậc, khấu trừ khác và thực lĩnh. Dòng cuối là tổng quỹ lương thực lĩnh.
+
+17
+00:03:58,272 --> 00:04:11,880
+Để thấy rõ công thức, mình tính thử cho anh Dương Minh Tuấn: lương cơ bản mười lăm triệu sáu trăm nghìn đồng, ngày công hai mươi bốn trên hai mươi sáu, phụ cấp một triệu hai trăm nghìn, tăng ca mười giờ hệ số một phẩy năm, khấu trừ khác hai trăm nghìn đồng.
+
+18
+00:04:12,480 --> 00:04:28,824
+Bấm Tính lương, chương trình cho lương theo ngày công mười bốn triệu bốn trăm nghìn, tiền tăng ca một triệu một trăm hai mươi lăm nghìn, tổng thu nhập mười sáu triệu bảy trăm hai mươi lăm nghìn. Trừ bảo hiểm, thuế và khấu trừ, thực lĩnh là mười bốn triệu sáu trăm tám mươi hai nghìn sáu trăm năm mươi đồng.
+
+19
+00:04:29,424 --> 00:04:43,272
+Nếu mười giờ tăng ca đó rơi vào ngày nghỉ, chỉ cần đổi hệ số từ một phẩy năm sang hai phẩy không rồi tính lại. Tiền tăng ca tăng lên và thực lĩnh thay đổi tương ứng, vì lương giờ được tính bằng lương cơ bản chia cho ngày công chuẩn nhân tám giờ.
+
+20
+00:04:43,872 --> 00:04:57,960
+Mục Phiếu lương cho chọn nhân viên để xem nội dung phiếu của tháng: ngày công, giờ tăng ca, từng khoản thu, từng khoản trừ và số tiền thực lĩnh. Nội dung phiếu lấy thẳng từ cùng công thức bảng lương nên hai màn hình luôn khớp nhau.
+
+21
+00:04:58,560 --> 00:05:12,024
+Bấm Xem trước in, phiếu lương hiện trong hộp thoại xem trước để kiểm tra trước khi in ra giấy phát cho nhân viên. Phiếu ghi đủ tên công ty, tháng lương, phòng ban, chức vụ và mọi khoản thu trừ một cách minh bạch, dễ đối chiếu.
+
+22
+00:05:12,624 --> 00:05:26,832
+Mục Báo cáo chuyên cần tổng hợp theo từng nhân viên: tổng ngày, số ngày đúng giờ, đi muộn, về sớm, giờ tăng ca và ngày nghỉ phép đã duyệt. Đây là căn cứ để Ban Giám đốc và phòng nhân sự rà soát trước khi chốt bảng lương cuối tháng.
+
+23
+00:05:27,432 --> 00:05:41,832
+Như vậy toàn bộ quy trình khép kín trong một cửa sổ: hồ sơ nhân viên và phòng ban, ca làm, chấm công lịch tháng, duyệt nghỉ phép, tính lương có phụ cấp và khấu trừ, in phiếu lương và báo cáo chuyên cần, với dữ liệu lưu ở SQL Server.
+
+24
+00:05:42,432 --> 00:05:55,056
+Cảm ơn các bạn đã theo dõi phần mềm chấm công và tính lương nhân viên. Nhạc nền Carefree của Kevin MacLeod, giấy phép Creative Commons ghi nguồn ở khung kết thúc. Đã kiểm chứng các chức năng chính.
+

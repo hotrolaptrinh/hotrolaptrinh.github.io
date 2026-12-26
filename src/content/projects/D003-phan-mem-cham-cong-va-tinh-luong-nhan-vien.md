@@ -4,6 +4,12 @@ date: 2026-12-25
 category: "app"
 price: 69000
 sale: 0
+video:
+  src: "/video/d003-demo.mp4"
+  poster: "/video/D003-poster.webp"
+  duration: "5:59"
+  durationSeconds: 359
+  caption: "Video giới thiệu phần mềm chấm công và tính lương nhân viên: chấm công lịch tháng, tăng ca, nghỉ phép, bảng lương và phiếu lương. Phụ đề rời kèm trong gói."
 thumbnail: "/img/d003/02.webp"
 images:
   - "/img/d003/01.webp"
@@ -52,6 +58,22 @@ gallery:
     caption: "Sơ đồ ERD bảy bảng của phần mềm chấm công và tính lương"
     group: "diagram"
     label: "Sơ đồ ERD"
+  - src: "/img/d003/05.webp"
+    caption: "Bảng chấm công dạng lịch tháng"
+    group: "ui"
+    label: "Bảng chấm công dạng lịch tháng"
+  - src: "/img/d003/06.webp"
+    caption: "Đơn nghỉ phép chờ duyệt"
+    group: "ui"
+    label: "Đơn nghỉ phép chờ duyệt"
+  - src: "/img/d003/07.webp"
+    caption: "Bảng lương theo tháng"
+    group: "ui"
+    label: "Bảng lương theo tháng"
+  - src: "/img/d003/08.webp"
+    caption: "Phiếu lương và báo cáo chuyên cần"
+    group: "ui"
+    label: "Phiếu lương và báo cáo chuyên cần"
 tags: ['csharp','winforms','sql-server']
 published: true
 desc: "Source code đồ án phần mềm chấm công và tính lương nhân viên C# WinForms và SQL Server: nhân viên, phòng ban và ca làm, chấm công vào ra dạng lịch tháng, đi muộn về sớm theo phút, tăng ca hệ số 1,5 và 2,0, duyệt nghỉ phép, bảng lương tháng có phụ cấp, bảo hiểm xã hội, thuế thu nhập cá nhân và thực lĩnh, phiếu lương in, báo cáo chuyên cần, kèm báo cáo Word 27 trang, slide 14 trang và 10 sơ đồ."

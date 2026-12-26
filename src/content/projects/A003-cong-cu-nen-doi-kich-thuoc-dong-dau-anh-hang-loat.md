@@ -80,6 +80,22 @@ gallery:
     caption: "Slide 13: kiểm chứng và giới hạn của chương trình"
     group: "slide"
     label: "Kiểm chứng"
+  - src: "/img/a003/01.webp"
+    caption: "Đăng nhập chia đôi ảnh sản phẩm thật, hai ô trống"
+    group: "ui"
+    label: "Đăng nhập chia đôi ảnh sản phẩm thật"
+  - src: "/img/a003/06.webp"
+    caption: "Lịch sử từng đợt xử lý ảnh"
+    group: "ui"
+    label: "Lịch sử từng đợt xử lý ảnh"
+  - src: "/img/a003/07.webp"
+    caption: "Cài đặt mặc định cho các đợt xử lý"
+    group: "ui"
+    label: "Cài đặt mặc định cho các đợt xử lý"
+  - src: "/img/a003/08.webp"
+    caption: "Tổng quan ở khung điện thoại"
+    group: "ui"
+    label: "Tổng quan ở khung điện thoại"
 tags: ['go','ban-hang','xu-ly-anh']
 published: true
 desc: "Source code công cụ nén, đổi kích thước và đóng dấu ảnh hàng loạt ẢnhGọn Pro lõi Go chỉ dùng thư viện chuẩn: chuẩn kích thước sẵn cho sàn thương mại điện tử và mạng xã hội, nén JPG theo chất lượng chọn, đóng dấu chữ tên shop bốn vị trí, đổi tên hàng loạt theo mẫu, xem trước trước và sau, tải kết quả dạng ZIP, lịch sử đợt xử lý, kèm 11 ảnh mẫu thật, báo cáo Word 31 trang, slide 14 trang và 10 sơ đồ."
@@ -121,7 +137,7 @@ faq:
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 video:
   src: "/video/a003-demo.mp4"
-  poster: "/img/a003/01.webp"
+  poster: "/video/A003-poster.webp"
   duration: "5:55"
   durationSeconds: 355
   caption: "Video demo ẢnhGọn Pro: nén, đổi kích thước và đóng dấu ảnh hàng loạt. Phụ đề rời kèm trong gói."

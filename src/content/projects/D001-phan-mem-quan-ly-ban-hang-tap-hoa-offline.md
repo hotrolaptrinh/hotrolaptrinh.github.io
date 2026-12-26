@@ -4,6 +4,12 @@ date: 2026-12-25
 category: "app"
 price: 69000
 sale: 0
+video:
+  src: "/video/d001-demo.mp4"
+  poster: "/video/D001-poster.webp"
+  duration: "5:39"
+  durationSeconds: 339
+  caption: "Video giới thiệu phần mềm quản lý bán hàng tạp hóa offline: đăng nhập, POS bán hàng tại quầy, danh mục hàng hóa, tồn kho, phiếu nhập, hóa đơn, khách nợ và báo cáo doanh thu. Phụ đề rời kèm trong gói."
 thumbnail: "/img/d001/02.webp"
 images:
   - "/img/d001/01.webp"
@@ -60,6 +66,22 @@ gallery:
     caption: "Slide thuyết trình bán hàng tạp hóa"
     group: "slide"
     label: "Slide thuyết trình"
+  - src: "/img/d001/05.webp"
+    caption: "Phiếu nhập hàng từ nhà cung cấp"
+    group: "ui"
+    label: "Phiếu nhập hàng từ nhà cung cấp"
+  - src: "/img/d001/06.webp"
+    caption: "Hóa đơn bán hàng xem trước bản in"
+    group: "ui"
+    label: "Hóa đơn bán hàng xem trước bản in"
+  - src: "/img/d001/07.webp"
+    caption: "Khách nợ theo hạn mức và ghi nhận trả nợ"
+    group: "ui"
+    label: "Khách nợ theo hạn mức và ghi nhận trả nợ"
+  - src: "/img/d001/08.webp"
+    caption: "Báo cáo doanh thu ngày và tháng"
+    group: "ui"
+    label: "Báo cáo doanh thu ngày và tháng"
 tags: ['csharp','winforms','sql-server']
 published: true
 desc: "Source code đồ án phần mềm quản lý bán hàng tạp hóa offline C# WinForms và SQL Server: màn hình POS lưới hàng có ảnh thật, quét mã vạch, khuyến mãi, tính tiền thối, chặn bán vượt tồn, cảnh báo sắp hết, nhập hàng nhà cung cấp, hóa đơn in, khách nợ theo hạn mức, báo cáo doanh thu, phân quyền chủ tiệm và thu ngân, kèm báo cáo Word 25 trang, slide 14 trang và 10 sơ đồ."

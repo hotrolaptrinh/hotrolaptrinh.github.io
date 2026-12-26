@@ -80,6 +80,22 @@ gallery:
     caption: "Slide 13: kiểm chứng logic tự động và giới hạn của chương trình"
     group: "slide"
     label: "Kiểm chứng"
+  - src: "/img/a002/05.webp"
+    caption: "Xem trước trả lời hàng loạt trước khi xác nhận"
+    group: "ui"
+    label: "Xem trước trả lời hàng loạt trước khi xá"
+  - src: "/img/a002/06.webp"
+    caption: "Sau trả lời hàng loạt, nhãn và số chưa trả lời cập nhật"
+    group: "ui"
+    label: "Sau trả lời hàng loạt"
+  - src: "/img/a002/07.webp"
+    caption: "Kịch bản nhận diện ý theo từ khóa"
+    group: "ui"
+    label: "Kịch bản nhận diện ý theo từ khóa"
+  - src: "/img/a002/08.webp"
+    caption: "Thống kê bình luận theo ý, nhãn và kênh"
+    group: "ui"
+    label: "Thống kê bình luận theo ý"
 tags: ['html','css','javascript','ban-hang']
 published: true
 desc: "Source code công cụ tự động trả lời bình luận khách hàng Trả Lời Nhanh chạy ngay trên trình duyệt: hộp thư bình luận kèm ảnh sản phẩm thật, nhận diện ý hỏi giá, giao hàng, đổi trả theo từ khóa, mẫu trả lời sửa được tự điền tên khách, sản phẩm và giá, trả lời hàng loạt có xem trước, gắn nhãn trạng thái, thống kê bình luận, kèm báo cáo Word 26 trang, slide 14 trang và 10 sơ đồ."
@@ -121,7 +137,7 @@ faq:
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 video:
   src: "/video/a002-demo.mp4"
-  poster: "/img/a002/01.webp"
+  poster: "/video/A002-poster.webp"
   duration: "5:06"
   durationSeconds: 306
   caption: "Video demo Trả Lời Nhanh: hộp thư bình luận, nhận diện ý, mẫu trả lời và trả lời hàng loạt. Phụ đề rời kèm trong gói."

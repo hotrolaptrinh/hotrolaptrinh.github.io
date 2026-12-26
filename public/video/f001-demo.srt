@@ -1,0 +1,219 @@
+1
+00:00:00,000 --> 00:00:00,768
+Xin chào bạn.
+
+2
+00:00:00,768 --> 00:00:08,690
+Đây là Việc Của Tôi, web quản lý công việc cá nhân giúp bạn sắp xếp mọi việc trong ngày và trong tuần lên một bảng trực quan duy nhất.
+
+3
+00:00:08,690 --> 00:00:19,685
+Thay vì ghi việc rải rác trong sổ tay, tin nhắn hay trí nhớ, bạn đăng nhập vào bảng việc của riêng mình và nhìn thấy ngay việc nào đang chờ, việc nào đang làm dở, việc nào đã hoàn thành.
+
+4
+00:00:19,685 --> 00:00:26,306
+Mỗi việc có hạn chót, nhãn màu, mức ưu tiên và ghi chú chi tiết, để bạn quyết định nhanh việc nào cần làm trước.
+
+5
+00:00:26,306 --> 00:00:34,700
+Trong video này, tôi sẽ thao tác trực tiếp trên chương trình đang chạy, từ đăng nhập, thêm việc, kéo thả đổi trạng thái cho tới thống kê tuần.
+
+6
+00:00:35,400 --> 00:00:37,094
+Trước hết là trang đăng nhập.
+
+7
+00:00:37,094 --> 00:00:43,872
+Bên trái là hình ảnh sổ kế hoạch tuần cùng giới thiệu ngắn về chương trình, bên phải là biểu mẫu với hai ô để trống.
+
+8
+00:00:43,872 --> 00:00:49,832
+Bạn nhập tên đăng nhập và mật khẩu của mình, mật khẩu luôn được che khi gõ, rồi bấm nút Vào bảng việc.
+
+9
+00:00:49,832 --> 00:00:55,792
+Nếu nhập sai, chương trình báo rõ tên đăng nhập hoặc mật khẩu chưa đúng và giữ nguyên trang đăng nhập.
+
+10
+00:00:55,792 --> 00:01:04,030
+Mỗi tài khoản có bảng việc riêng, người này không nhìn thấy việc của người kia, lát nữa tôi sẽ đăng nhập tài khoản thứ hai để bạn kiểm chứng.
+
+11
+00:01:04,730 --> 00:01:06,785
+Đây là bảng việc của Hồ Thanh An.
+
+12
+00:01:06,785 --> 00:01:13,760
+Phần tổng quan ở đầu trang cho biết tổng số việc, số việc quá hạn, số việc sắp đến hạn và số việc đã hoàn thành.
+
+13
+00:01:13,760 --> 00:01:18,991
+Ngay bên dưới là thanh cảnh báo việc quá hạn để bạn xử lý những việc gấp nhất trước.
+
+14
+00:01:18,991 --> 00:01:26,215
+Ba cột Cần làm, Đang làm và Hoàn thành liệt kê từng thẻ việc kèm nhãn màu, mức ưu tiên, hạn chót và ghi chú rút gọn.
+
+15
+00:01:26,215 --> 00:01:33,750
+Số việc ở đầu mỗi cột giúp bạn thấy ngay khối lượng việc đang dồn ở giai đoạn nào, từ đó cân đối lại kế hoạch trong ngày.
+
+16
+00:01:34,450 --> 00:01:36,551
+Bạn để ý các huy hiệu trên thẻ việc.
+
+17
+00:01:36,551 --> 00:01:43,556
+Việc đã qua hạn mà chưa hoàn thành hiện huy hiệu đỏ kèm số ngày quá hạn, ví dụ thanh toán tiền điện đã quá hạn hai ngày.
+
+18
+00:01:43,556 --> 00:01:50,910
+Việc đến hạn hôm nay hoặc trong hai ngày tới hiện huy hiệu cam nhắc sắp đến hạn, như mua quà sinh nhật cho mẹ đến hạn hôm nay.
+
+19
+00:01:50,910 --> 00:01:58,148
+Nhờ vậy, chỉ cần liếc qua bảng việc là bạn biết ngay việc nào cần làm trước, không phải mở từng việc để kiểm tra ngày tháng.
+
+20
+00:01:58,148 --> 00:02:04,160
+Việc đã Hoàn thành thì không còn bị nhắc quá hạn nữa, bảng việc luôn phản ánh đúng tình trạng hiện tại.
+
+21
+00:02:04,860 --> 00:02:07,897
+Khi số việc nhiều, bạn dùng thanh lọc ở đầu bảng.
+
+22
+00:02:07,897 --> 00:02:14,962
+Tôi lọc theo nhãn Công việc để chỉ xem các việc thuộc nhóm công việc như chuẩn bị báo cáo tuần hay họp nhóm dự án.
+
+23
+00:02:14,962 --> 00:02:19,300
+Chương trình báo rõ đang lọc theo nhãn nào và tìm thấy bao nhiêu việc.
+
+24
+00:02:19,300 --> 00:02:24,258
+Sau đó tôi xóa lọc và tìm kiếm theo từ khóa báo cáo trong tên việc hoặc ghi chú.
+
+25
+00:02:24,258 --> 00:02:29,092
+Kết quả hiện đúng việc cần tìm, các cột còn lại trống và có dòng nhắc rõ ràng.
+
+26
+00:02:29,092 --> 00:02:34,980
+Bạn cũng lọc được theo trạng thái, chẳng hạn chỉ xem cột Cần làm để lên kế hoạch cho buổi sáng.
+
+27
+00:02:35,680 --> 00:02:37,509
+Bây giờ tôi thêm một việc mới.
+
+28
+00:02:37,509 --> 00:02:45,374
+Bấm nút Thêm việc ở thanh trên cùng, biểu mẫu hiện ra với các ô tên việc, trạng thái, mức ưu tiên, hạn chót, nhãn màu và ghi chú.
+
+29
+00:02:45,374 --> 00:02:58,848
+Tôi nhập tên việc là Chuẩn bị slide báo cáo tháng, chọn trạng thái Cần làm, mức ưu tiên cao, đặt hạn chót trong vài ngày tới, gắn nhãn Công việc và ghi thêm ghi chú chi tiết về biểu đồ doanh thu cùng phần câu hỏi dự kiến.
+
+30
+00:02:58,848 --> 00:03:07,140
+Bấm Thêm vào bảng, việc mới lập tức xuất hiện ở cột Cần làm, kèm nhãn màu và huy hiệu ưu tiên cao để bạn nhận ra ngay giữa các thẻ khác.
+
+31
+00:03:07,840 --> 00:03:15,366
+Bấm vào tên việc để xem chi tiết đầy đủ: trạng thái, mức ưu tiên, nhãn, hạn chót, huy hiệu nhắc hạn và toàn bộ ghi chú.
+
+32
+00:03:15,366 --> 00:03:22,196
+Từ đây tôi bấm Sửa việc, bổ sung ghi chú rằng cần gửi bản nháp cho quản lý trước buổi họp, rồi lưu thay đổi.
+
+33
+00:03:22,196 --> 00:03:32,061
+Chương trình kiểm tra tên việc tối đa hai trăm ký tự và hạn chót phải là ngày hợp lệ, nếu nhập chưa đúng sẽ nhắc rõ để bạn sửa lại thay vì báo lỗi khó hiểu.
+
+34
+00:03:32,061 --> 00:03:37,500
+Mọi thay đổi đều lưu vào cơ sở dữ liệu, tải lại trang vẫn giữ nguyên nội dung vừa sửa.
+
+35
+00:03:38,200 --> 00:03:40,714
+Phần tiện nhất là kéo thả đổi trạng thái.
+
+36
+00:03:40,714 --> 00:03:44,270
+Tôi kéo thẻ việc vừa tạo từ cột Cần làm sang cột Đang làm.
+
+37
+00:03:44,270 --> 00:03:53,284
+Ngay khi thả, thay đổi được gửi lên máy chủ và ghi vào cơ sở dữ liệu, trang tải lại và thẻ nằm đúng ở cột mới, số việc từng cột cũng cập nhật theo.
+
+38
+00:03:53,284 --> 00:04:00,397
+Khi làm xong, tôi kéo tiếp thẻ sang cột Hoàn thành, chương trình ghi thời điểm hoàn thành để tính vào thống kê tuần.
+
+39
+00:04:00,397 --> 00:04:08,920
+Nếu cần mở lại việc, bạn kéo ngược thẻ về cột Đang làm, thời điểm hoàn thành sẽ được xóa để số liệu tuần không còn tính việc đó là đã xong.
+
+40
+00:04:09,620 --> 00:04:13,378
+Cuộn xuống cuối bảng là thống kê tuần này, từ thứ Hai đến Chủ Nhật.
+
+41
+00:04:13,378 --> 00:04:17,977
+Cột xanh dương là số việc đến hạn từng ngày, cột xanh lá là số việc đã hoàn thành.
+
+42
+00:04:17,977 --> 00:04:27,736
+Bảng số liệu bên dưới ghi đúng từng con số theo ngày để bạn đối chiếu và nhìn lại nhịp làm việc của cả tuần, ngày nào nhiều việc đến hạn, ngày nào hoàn thành được nhiều việc.
+
+43
+00:04:27,736 --> 00:04:34,410
+Số liệu tính trực tiếp từ dữ liệu thật của tài khoản, thêm việc hay hoàn thành việc xong là biểu đồ thay đổi theo ngay.
+
+44
+00:04:35,110 --> 00:04:38,868
+Khi một việc không còn cần nữa, bạn mở chi tiết và bấm Xóa việc.
+
+45
+00:04:38,868 --> 00:04:46,970
+Chương trình luôn hỏi xác nhận trước khi xóa để tránh bấm nhầm, đây là thao tác không khôi phục được nên bước xác nhận này rất quan trọng.
+
+46
+00:04:46,970 --> 00:04:50,493
+Xác nhận xong, việc được gỡ khỏi bảng và khỏi cơ sở dữ liệu.
+
+47
+00:04:50,493 --> 00:04:59,300
+Các con số tổng quan ở đầu trang và thống kê tuần cũng cập nhật theo ở lần tải trang kế tiếp, bảo đảm mọi con số bạn nhìn thấy luôn khớp dữ liệu thật.
+
+48
+00:05:00,000 --> 00:05:04,570
+Cuối cùng, tôi đăng xuất và đăng nhập bằng tài khoản thứ hai của Trần Chí Cường.
+
+49
+00:05:04,570 --> 00:05:14,452
+Bảng việc hiện đúng các việc của anh Cường như bảo dưỡng xe máy, hoàn thiện bài thuyết trình quý hay đăng ký lớp bơi buổi sáng, hoàn toàn không lẫn việc của tài khoản trước.
+
+50
+00:05:14,452 --> 00:05:23,535
+Dữ liệu tách riêng theo từng người dùng: không xem được chi tiết, không sửa và không xóa được việc của người khác, kể cả khi gửi yêu cầu trực tiếp tới máy chủ.
+
+51
+00:05:23,535 --> 00:05:28,390
+Mật khẩu được băm an toàn, biểu mẫu và thao tác kéo thả đều có chống giả mạo yêu cầu.
+
+52
+00:05:29,090 --> 00:05:38,255
+Việc Của Tôi chạy bằng PHP, cài nhanh trong vài phút trên máy cá nhân hoặc hosting phổ thông, dùng cơ sở dữ liệu MySQL hoặc chạy ngay bằng SQLite.
+
+53
+00:05:38,255 --> 00:05:44,846
+Giao diện thích ứng cả điện thoại, bạn mở bảng việc ở bất cứ đâu để xem việc quá hạn và việc sắp đến hạn.
+
+54
+00:05:44,846 --> 00:05:49,366
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+55
+00:05:49,366 --> 00:05:50,810
+Cảm ơn bạn đã theo dõi.

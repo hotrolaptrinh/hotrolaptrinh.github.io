@@ -80,6 +80,22 @@ gallery:
     caption: "Slide 14: cài đặt và kiểm chứng logic lõi"
     group: "slide"
     label: "Cài đặt và kiểm chứng"
+  - src: "/img/d002/05.webp"
+    caption: "Phiếu xuất hàng, chặn xuất vượt tồn tại kệ"
+    group: "ui"
+    label: "Phiếu xuất hàng"
+  - src: "/img/d002/06.webp"
+    caption: "Tồn kho theo kho và vị trí kệ"
+    group: "ui"
+    label: "Tồn kho theo kho và vị trí kệ"
+  - src: "/img/d002/07.webp"
+    caption: "Kiểm kê chênh lệch và cảnh báo"
+    group: "ui"
+    label: "Kiểm kê chênh lệch và cảnh báo"
+  - src: "/img/d002/08.webp"
+    caption: "Báo cáo nhập xuất tồn và đối tác"
+    group: "ui"
+    label: "Báo cáo nhập xuất tồn và đối tác"
 tags: ['csharp','winforms','sql-server']
 published: true
 desc: "Source code đồ án phần mềm quản lý kho hàng và xuất nhập tồn C# WinForms và SQL Server: hàng hóa kèm ảnh thật, phiếu nhập và phiếu xuất, tồn theo kho và vị trí kệ, kiểm kê chênh lệch, cảnh báo tồn thấp và sắp hết hạn, chặn xuất vượt tồn, báo cáo nhập xuất tồn, phân quyền quản trị, thủ kho và kế toán, kèm báo cáo Word 34 trang, slide 14 trang và 10 sơ đồ."
@@ -124,7 +140,7 @@ faq:
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 video:
   src: "/video/d002-demo.mp4"
-  poster: "/img/d002/02.webp"
+  poster: "/video/D002-poster.webp"
   duration: "6:01"
   durationSeconds: 361
   caption: "Video demo KhoViet: phiếu nhập xuất, chặn xuất vượt tồn, kiểm kê và báo cáo. Phụ đề rời kèm trong gói."

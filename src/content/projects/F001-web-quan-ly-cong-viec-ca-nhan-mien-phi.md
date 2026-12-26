@@ -4,6 +4,12 @@ date: 2026-12-25
 category: "web"
 price: 0
 sale: 0
+video:
+  src: "/video/f001-demo.mp4"
+  poster: "/video/F001-poster.webp"
+  duration: "5:56"
+  durationSeconds: 356
+  caption: "Video giới thiệu web quản lý công việc cá nhân: bảng việc kéo thả ba cột, nhắc hạn chót, nhãn màu và thống kê tuần. Phụ đề rời kèm trong gói."
 thumbnail: "/img/f001/02.webp"
 images:
   - "/img/f001/01.webp"
@@ -56,6 +62,22 @@ gallery:
     caption: "Slide thuyết trình quản lý công việc cá nhân"
     group: "slide"
     label: "Slide thuyết trình"
+  - src: "/img/f001/05.webp"
+    caption: "Lọc trạng thái và cảnh báo việc quá hạn"
+    group: "ui"
+    label: "Lọc trạng thái và cảnh báo việc quá hạn"
+  - src: "/img/f001/06.webp"
+    caption: "Lọc việc theo nhãn màu"
+    group: "ui"
+    label: "Lọc việc theo nhãn màu"
+  - src: "/img/f001/07.webp"
+    caption: "Thống kê tuần theo ngày đến hạn và hoàn thành"
+    group: "ui"
+    label: "Thống kê tuần theo ngày đến hạn và hoàn "
+  - src: "/img/f001/08.webp"
+    caption: "Tìm kiếm việc theo tên và ghi chú"
+    group: "ui"
+    label: "Tìm kiếm việc theo tên và ghi chú"
 tags: ['php','mysql','mien-phi']
 published: true
 desc: "Source code web quản lý công việc cá nhân miễn phí 0đ bằng PHP và MySQL: bảng việc ba cột kéo thả lưu trên máy chủ, hạn chót kèm cảnh báo quá hạn và sắp đến hạn, nhãn màu, ghi chú, mức ưu tiên, tìm kiếm và lọc, thống kê tuần, đăng nhập riêng tách dữ liệu từng tài khoản, kèm báo cáo Word 31 trang, slide 14 trang và 10 sơ đồ."

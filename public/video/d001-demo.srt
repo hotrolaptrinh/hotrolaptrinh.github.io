@@ -1,0 +1,88 @@
+1
+00:00:00,000 --> 00:00:11,136
+Xin chào, đây là phần mềm quản lý bán hàng tạp hóa offline, dành cho cửa hàng tạp hóa bán hàng ngay tại quầy, chạy trên máy tính Windows trong cửa hàng và lưu dữ liệu trong SQL Server.
+
+2
+00:00:11,136 --> 00:00:24,600
+Phần mềm gồm bán hàng tại quầy với quét mã vạch, quản lý hàng hóa và nhóm hàng, theo dõi tồn kho, nhập hàng từ nhà cung cấp, quản lý khách nợ và báo cáo doanh thu. Trước hết là màn hình đăng nhập của tạp hóa Minh Anh.
+
+3
+00:00:24,600 --> 00:00:37,800
+Bên trái màn hình đăng nhập là hình ảnh cửa hàng, bên phải là ô tên đăng nhập và mật khẩu. Mỗi người dùng có tài khoản riêng, mật khẩu được lưu dưới dạng băm. Bây giờ mình nhập tên đăng nhập của chủ tiệm.
+
+4
+00:00:37,800 --> 00:00:53,760
+Bây giờ mình đăng nhập bằng tài khoản chủ tiệm. Chủ tiệm dùng được mọi chức năng, còn thu ngân chỉ bán hàng, xem hàng hóa, tồn kho và khách nợ, không vào được nhập hàng và báo cáo doanh thu. Cách phân quyền này giúp cửa hàng kiểm soát tốt việc bán hàng theo ca.
+
+5
+00:00:53,760 --> 00:01:09,960
+Đây là màn hình bán hàng tại quầy, màn hình được dùng nhiều nhất trong ngày. Phía trên là ô quét mã vạch, bên trái là lưới hàng hóa có hình ảnh thật, bên phải là giỏ hóa đơn. Bố cục này giúp thu ngân nhìn rõ hàng, giá bán và số lượng còn lại cùng một lúc.
+
+6
+00:01:09,960 --> 00:01:25,848
+Khi khách mua hàng, thu ngân chỉ cần đưa sản phẩm qua đầu đọc mã vạch. Đầu đọc sẽ gõ mã vào ô quét rồi nhấn Enter, chương trình tự tìm đúng mặt hàng và thêm vào giỏ. Nếu mã bị mờ, thu ngân cũng có thể nhập mã bằng tay rồi bấm nút Quét mã.
+
+7
+00:01:25,848 --> 00:01:40,368
+Mình vừa quét một gói mì gói tôm chua cay, mặt hàng đã vào giỏ với đơn giá bốn nghìn năm trăm đồng. Với những mặt hàng quen thuộc, thu ngân cũng có thể bấm trực tiếp nút Thêm vào giỏ ngay dưới hình ảnh sản phẩm, chẳng hạn như gạo thơm hay dầu ăn ở đây.
+
+8
+00:01:40,368 --> 00:01:56,088
+Tiếp theo mình thêm trứng gà và nước ngọt vào giỏ. Mỗi dòng trong giỏ hiển thị tên hàng, số lượng, đơn giá và thành tiền. Tổng tiền hàng được tính lại ngay lập tức sau mỗi lần thêm, nên khách và thu ngân đều nhìn thấy số tiền phải trả một cách rõ ràng.
+
+9
+00:01:56,088 --> 00:02:12,792
+Số lượng trong giỏ có thể tăng hoặc giảm bằng hai nút cộng và trừ. Chương trình luôn kiểm tra tồn kho, không cho bán vượt số lượng hiện có, kể cả khi đổi số lượng trong giỏ hay ngay trong giao dịch lưu hóa đơn. Nhờ vậy tồn kho không bị âm và số liệu luôn khớp với hàng thật trên kệ.
+
+10
+00:02:12,792 --> 00:02:26,136
+Khi cửa hàng có chương trình khuyến mãi, thu ngân nhập phần trăm giảm giá, chương trình tự tính tiền khuyến mãi và tổng thanh toán cuối cùng. Mình nhập khuyến mãi năm phần trăm, tổng tiền đã giảm tương ứng và hiển thị ngay bên dưới giỏ hàng.
+
+11
+00:02:26,136 --> 00:02:40,488
+Sau đó mình nhập số tiền khách đưa, chương trình tính sẵn tiền thối để thu ngân trả lại cho khách nhanh và chính xác. Nếu khách đưa chưa đủ, phần còn thiếu có thể ghi nợ cho khách quen, nhưng chương trình sẽ chặn nếu khoản ghi nợ vượt hạn mức đã thỏa thuận.
+
+12
+00:02:40,488 --> 00:02:57,816
+Mình bấm Thanh toán và in hóa đơn. Hóa đơn được lưu, tồn kho của các mặt hàng vừa bán được trừ đi, và cửa sổ xem trước bản in hiện ra với đầy đủ tên hàng, số lượng, khuyến mãi, tiền khách đưa và tiền thối. Thu ngân kiểm tra lại rồi bấm In hóa đơn để in tại quầy.
+
+13
+00:02:57,816 --> 00:03:15,480
+Chuyển sang mục Hàng hóa, đây là danh sách toàn bộ mặt hàng đang bán kèm hình ảnh, mã vạch, nhóm hàng, giá bán và tồn kho. Hàng hóa được chia theo nhóm như lương thực, đồ uống, gia vị, đồ dùng gia đình, bánh kẹo và sữa, giúp việc tìm kiếm và quản lý trở nên gọn gàng.
+
+14
+00:03:15,480 --> 00:03:31,464
+Mục Tồn kho và cảnh báo cho biết mặt hàng nào đang sắp hết so với mức tối thiểu đã đặt. Đường cát trắng và sữa tươi đang ở dưới mức tối thiểu nên được tô đỏ cảnh báo. Nhờ cảnh báo này, chủ tiệm chủ động đặt hàng sớm, tránh tình trạng khách hỏi mua mà kệ đã trống.
+
+15
+00:03:31,464 --> 00:03:45,912
+Khi hàng về, chủ tiệm vào mục Nhập hàng, chọn nhà cung cấp, chọn mặt hàng, nhập số lượng và giá nhập. Mình nhập thêm hai mươi ký đường cát trắng từ nhà cung cấp, chương trình cộng thẳng vào tồn kho và cập nhật giá nhập mới nhất cho mặt hàng này.
+
+16
+00:03:45,912 --> 00:03:59,712
+Sau khi lưu, phiếu nhập xuất hiện trong danh sách phiếu gần đây kèm nhà cung cấp và tổng tiền. Toàn bộ lịch sử nhập hàng được lưu lại, giúp chủ tiệm đối chiếu với hóa đơn của nhà cung cấp và theo dõi chi phí nhập hàng theo thời gian một cách minh bạch.
+
+17
+00:03:59,712 --> 00:04:16,056
+Mục Khách nợ quản lý những khách quen mua chịu tại cửa hàng. Mỗi khách có hạn mức nợ riêng, số điện thoại, địa chỉ và dư nợ hiện tại. Khách có dư nợ gần chạm hạn mức sẽ được cảnh báo màu đỏ, và chương trình không cho ghi nợ thêm vượt quá hạn mức đã đặt.
+
+18
+00:04:16,056 --> 00:04:32,016
+Khi khách đến trả tiền, mình chọn đúng tên khách, nhập số tiền trả rồi bấm Ghi nhận trả nợ. Dư nợ của khách giảm ngay lập tức và lần thanh toán này được lưu lại. Cách làm này thay cho cuốn sổ ghi nợ giấy, tra cứu nhanh và không sợ thất lạc hay nhầm lẫn.
+
+19
+00:04:32,016 --> 00:04:48,240
+Cuối cùng là Báo cáo doanh thu dành cho chủ tiệm. Màn hình này cho biết doanh thu hôm nay, doanh thu trong tháng, số hóa đơn đã bán và những mặt hàng bán chạy nhất kèm doanh thu của từng mặt hàng. Chủ tiệm dựa vào đó để quyết định nhập thêm mặt hàng nào, giảm mặt hàng nào.
+
+20
+00:04:48,240 --> 00:05:04,896
+Về kỹ thuật, chương trình được viết bằng C Sharp WinForms trên nền tảng .NET 8, kết nối cơ sở dữ liệu SQL Server. Lõi logic bán hàng, kho, khách nợ và báo cáo được tách riêng khỏi giao diện, nên dễ bảo trì và mở rộng thêm chức năng khi cửa hàng phát triển.
+
+21
+00:05:04,896 --> 00:05:21,480
+Việc cài đặt gồm tạo cơ sở dữ liệu bằng các tập tin kịch bản đi kèm, nạp dữ liệu ban đầu, chỉnh chuỗi kết nối cho đúng máy chủ SQL Server của cửa hàng, rồi biên dịch và chạy chương trình. Hướng dẫn cài đặt chi tiết và tài khoản đăng nhập ban đầu nằm trong tài liệu đi kèm gói phần mềm.
+
+22
+00:05:21,480 --> 00:05:36,240
+Như vậy, phần mềm quản lý bán hàng tạp hóa offline đã hỗ trợ trọn vẹn việc bán hàng tại quầy, quét mã vạch, kiểm soát tồn kho, nhập hàng, quản lý khách nợ và báo cáo doanh thu cho cửa hàng tạp hóa. Đã kiểm chứng các chức năng chính.
+
