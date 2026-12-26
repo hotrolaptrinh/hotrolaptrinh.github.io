@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý dịch vụ chăm sóc người cao tuổi. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:35,616
+Xin chào các bạn. Đây là phần mềm quản lý dịch vụ chăm sóc người cao tuổi tại nhà, giúp điều phối lịch thăm của điều dưỡng, theo dõi chỉ số sức khỏe, nhắc thuốc đúng giờ và gửi báo cáo cho gia đình trên một màn hình duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập chia đôi với ảnh thật điều dưỡng chăm sóc cụ bà, form đăng nhập nằm phía trái, rõ ràng và dễ thao tác.
+
+3
+00:00:35,616 --> 00:01:05,016
+Sau khi đăng nhập, màn hình chính là lịch kế hoạch chăm sóc bảy ngày với thẻ ngày lớn, chữ to, dễ đọc cho nhân viên chăm sóc và người nhà. Bốn chỉ số phía trên cho biết số khách đang chăm, số điều dưỡng sẵn sàng, số lịch thăm sắp tới và số nhắc thuốc đang bật. Ngày hôm nay được đánh dấu riêng, mỗi thẻ lịch ghi giờ thăm, tên khách, điều dưỡng phụ trách, nội dung chăm sóc và trạng thái kèm nhãn chữ.
+
+4
+00:01:05,016 --> 00:01:28,056
+Ngay bên dưới lịch bảy ngày là ba khối thông tin nhanh: nhắc uống thuốc theo giờ, chỉ số sức khỏe gần đây với nhãn ổn định hoặc cần theo dõi, và danh sách khách cùng gói chăm sóc đang dùng kèm giá mỗi tháng và số buổi mỗi tuần. Nhờ vậy, người điều phối nhìn một lượt là nắm được việc quan trọng trong ngày mà không phải mở nhiều màn hình khác nhau.
+
+5
+00:01:28,056 --> 00:01:53,472
+Phần khách hàng liệt kê hồ sơ người cao tuổi với năm sinh, địa chỉ, người liên hệ trong gia đình, ghi chú chăm sóc và trạng thái đang chăm hay tạm nghỉ. Ô tìm kiếm hỗ trợ gõ có dấu hoặc không dấu, ví dụ gõ tên khách không dấu vẫn tìm ra đúng hồ sơ. Danh sách có phân trang tiếng Việt và trạng thái trống rõ ràng khi không có kết quả phù hợp.
+
+6
+00:01:53,472 --> 00:02:24,216
+Để thêm khách hàng mới, điền họ tên, năm sinh, địa chỉ, liên hệ gia đình và ghi chú chăm sóc rồi lưu lại. Hệ thống kiểm tra trường bắt buộc và năm sinh hợp lệ, lỗi hiện ngay cạnh từng ô nhập kèm hướng dẫn sửa, dữ liệu đã nhập được giữ nguyên để không phải gõ lại. Khi cần cập nhật, bấm nút sửa ở dòng của khách, biểu mẫu điền sẵn thông tin hiện tại; xóa khách hàng luôn có hộp xác nhận trước khi thực hiện.
+
+7
+00:02:24,216 --> 00:02:50,472
+Phần gói chăm sóc gồm bốn gói theo tháng: gói cơ bản tại nhà, gói chăm sóc toàn diện, gói phục hồi sau viện và gói thăm hỏi cuối tuần, mỗi gói ghi rõ giá mỗi tháng, số buổi mỗi tuần và nội dung dịch vụ. Quản trị có thể thêm gói mới với kiểm tra giá lớn hơn không, đồng thời gán gói cho khách hàng kèm ngày bắt đầu, danh sách gán gói hiển thị ngay bên dưới để đối chiếu.
+
+8
+00:02:50,472 --> 00:03:11,760
+Phần điều dưỡng quản lý đội ngũ chăm sóc với kỹ năng chuyên môn, số điện thoại liên hệ và trạng thái sẵn sàng hay nghỉ phép. Khi điều dưỡng nghỉ, quản trị đổi trạng thái ngay trên bảng để tránh xếp lịch nhầm. Thêm điều dưỡng mới cũng có kiểm tra họ tên bắt buộc và thông báo xác nhận sau khi lưu thành công.
+
+9
+00:03:11,760 --> 00:03:40,392
+Phần lịch thăm là nghiệp vụ cốt lõi của hệ thống. Mỗi lịch ghi khách hàng, điều dưỡng phụ trách, ngày thăm, giờ bắt đầu, giờ kết thúc, nội dung chăm sóc và trạng thái đã lên lịch, đã thăm hay đã hủy. Khi lên lịch mới, hệ thống tự động chặn trùng khung giờ của cùng một điều dưỡng trong cùng một ngày, đồng thời kiểm tra giờ kết thúc phải sau giờ bắt đầu và nội dung chăm sóc không được để trống.
+
+10
+00:03:40,392 --> 00:04:04,896
+Sau mỗi buổi thăm, điều dưỡng cập nhật trạng thái thành đã thăm và ghi nội dung báo cáo như sức khỏe ổn định, ăn uống tốt hay đi bộ được bao nhiêu phút. Lịch đã hủy không còn chặn khung giờ, nên điều phối có thể xếp lại lịch khác vào đúng khoảng trống đó. Mọi thay đổi đều có thông báo xác nhận để người dùng biết thao tác đã ghi nhận thành công.
+
+11
+00:04:04,896 --> 00:04:32,136
+Phần chỉ số sức khỏe ghi lại huyết áp tâm thu, tâm trương, nhịp tim, nhiệt độ và đường huyết theo từng lần đo của mỗi khách. Hệ thống kiểm tra khoảng giá trị hợp lệ, tâm trương phải nhỏ hơn tâm thu, và tự động cảnh báo cần theo dõi huyết áp khi chỉ số vượt ngưỡng một trăm bốn mươi trên chín mươi. Nhờ đó, dấu hiệu bất thường được phát hiện sớm để báo cho gia đình kịp thời.
+
+12
+00:04:32,136 --> 00:04:56,064
+Phần nhắc thuốc quản lý thuốc theo giờ và tần suất hằng ngày, cách ngày hoặc hằng tuần, kèm liều dùng cụ thể như một viên sau ăn sáng. Quản trị thêm nhắc thuốc mới với kiểm tra tên thuốc và giờ nhắc, hoặc bật tắt từng nhắc thuốc ngay trên bảng khi bác sĩ thay đổi đơn. Các nhắc thuốc đang bật cũng hiện ở màn hình chính theo thứ tự giờ trong ngày.
+
+13
+00:04:56,064 --> 00:05:19,536
+Phần báo cáo gia đình tổng hợp cho từng khách hàng: gói đang dùng, các lịch thăm gần đây kèm nội dung báo cáo, chỉ số sức khỏe mới nhất và danh sách nhắc thuốc đang bật. Người nhà chỉ cần mở một trang là biết hôm nay điều dưỡng đã thăm chưa, chỉ số có ổn định không và thuốc uống vào lúc nào, giảm hẳn các cuộc gọi hỏi thăm lặp lại mỗi ngày.
+
+14
+00:05:19,536 --> 00:05:44,136
+Phần mềm phân quyền hai vai trò là quản trị và người xem. Người xem đăng nhập chỉ đọc được dữ liệu, mọi thao tác thay đổi đều bị chặn ngay ở phía máy chủ kèm thông báo rõ ràng. Tài khoản mẫu chỉ dùng nội bộ, khi vận hành thật cần đổi mật khẩu theo hướng dẫn kèm mã nguồn, và mật khẩu mẫu không hiển thị trên màn hình đăng nhập hay trong video này.
+
+15
+00:05:44,136 --> 00:06:15,192
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý dịch vụ chăm sóc người cao tuổi tại nhà: lịch chăm sóc bảy ngày chữ to, khách hàng và gói chăm sóc, điều dưỡng, lịch thăm chặn trùng giờ, chỉ số sức khỏe có cảnh báo, nhắc thuốc và báo cáo gia đình. Cảm ơn các bạn đã theo dõi. Toàn bộ mã nguồn, dữ liệu, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao. Đã kiểm chứng.
+
+16
+00:06:15,192 --> 00:06:19,192
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,44 @@
+1
+00:00:00,300 --> 00:00:09,396
+Xin chào các bạn. Đây là phần mềm Quản lý khách sạn mini theo sơ đồ phòng, viết bằng ASP.NET Core tám, ngôn ngữ C Sharp.
+
+2
+00:00:10,500 --> 00:00:30,204
+Màn hình đăng nhập dành cho ba vai trò: quản trị, lễ tân và buồng phòng. Trước tiên, hệ thống thử đăng nhập với mật khẩu chưa đúng và báo lỗi rõ ràng bằng tiếng Việt. Sau đó lễ tân đăng nhập đúng tài khoản để vào màn hình vận hành chính. Thông tin đăng nhập không in trên màn hình, chỉ ghi trong tài liệu hướng dẫn kèm theo.
+
+3
+00:00:48,000 --> 00:01:11,808
+Đây là sơ đồ phòng theo tầng, màn hình trung tâm của hệ thống. Hai mươi phòng trên bốn tầng hiển thị bằng năm trạng thái màu: Trống, Đang ở, Đã đặt, Đang dọn và Bảo trì. Mỗi thẻ phòng cho biết hạng phòng, giá mỗi đêm, tên khách đang ở hoặc lượt đặt kế tiếp. Phía trên là số phòng theo từng trạng thái và công suất hôm nay, giúp lễ tân nắm toàn cảnh chỉ trong một màn hình.
+
+4
+00:01:34,000 --> 00:01:56,560
+Từ sơ đồ, lễ tân chọn phòng hai lẻ năm đang trống để đặt cho khách. Trang chi tiết phòng hiển thị hạng cao cấp, giá mỗi đêm và tiện nghi. Form đặt phòng gồm chọn khách, ngày nhận, ngày trả, số khách, tiền đặt cọc và ghi chú. Xác nhận xong, hệ thống cấp mã đặt, tính tiền phòng theo số đêm và thẻ phòng trên sơ đồ chuyển sang trạng thái Đã đặt.
+
+5
+00:02:26,000 --> 00:02:45,032
+Điểm nổi bật nhất là đặt phòng chống trùng ngày. Khi thử đặt tiếp chính phòng hai lẻ năm trùng khoảng ngày vừa đặt cho một khách khác, hệ thống chặn ngay, không lưu lượt mới, và báo rõ mã đặt, tên khách cùng khoảng ngày bị trùng. Nhờ vậy khách sạn tránh được tình trạng hai khách cùng giữ một phòng, bảo vệ uy tín và doanh thu.
+
+6
+00:03:22,000 --> 00:03:47,056
+Tiếp theo là danh sách đặt phòng với tìm kiếm và lọc theo trạng thái. Mở lượt lưu trú đang ở của phòng một lẻ hai, lễ tân xem chi tiết tiền phòng, tiền cọc và dịch vụ phát sinh. Thêm hai suất ăn sáng tại nhà hàng, dịch vụ được cộng ngay vào hóa đơn phòng. Khi khách trả phòng, hệ thống lập hóa đơn gồm tiền phòng theo số đêm, cộng dịch vụ phát sinh, trừ tiền đặt cọc, và phòng tự chuyển sang trạng thái Đang dọn.
+
+7
+00:04:28,000 --> 00:04:42,784
+Phòng vừa trả tự động vào danh sách dọn phòng. Nhân viên buồng phòng nhận việc theo từng phòng, dọn xong bấm hoàn thành để đưa phòng về trạng thái Trống trên sơ đồ, sẵn sàng đón khách mới. Quy trình khép kín này giúp lễ tân không phải nhắc việc thủ công.
+
+8
+00:05:06,000 --> 00:05:18,024
+Báo cáo công suất phòng mười bốn ngày cho thấy số phòng có khách theo từng ngày, thống kê theo hạng phòng, dịch vụ bán chạy và doanh thu hóa đơn. Quản trị dựa vào đây để điều chỉnh giá và nhân sự theo mùa vụ.
+
+9
+00:05:38,000 --> 00:05:58,448
+Sổ khách lưu trú cho phép thêm khách mới với họ tên, số điện thoại, căn cước và địa chỉ, rồi tìm kiếm nhanh theo tên. Danh sách phòng lọc được theo số phòng, trạng thái và tầng. Bảng giá dịch vụ phát sinh gồm ăn sáng, giặt ủi, thuê xe máy, đưa đón sân bay và nhiều dịch vụ khác, quản trị cập nhật trực tiếp trên hệ thống.
+
+10
+00:06:38,000 --> 00:06:52,352
+Cuối cùng là phân quyền. Đăng xuất lễ tân, đăng nhập vai buồng phòng, hệ thống chỉ hiển thị sơ đồ phòng và dọn phòng. Buồng phòng nhận việc dọn và báo hoàn thành ngay trên hệ thống, không vào được đặt phòng, hóa đơn hay báo cáo.
+
+11
+00:07:05,000 --> 00:07:09,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

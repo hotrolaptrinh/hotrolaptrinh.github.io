@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Quản lý kho vật liệu xây dựng. Báo giá, giao công trình và công nợ. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:36,432
+Xin chào. Đây là phần mềm quản lý kho vật liệu xây dựng và giao công trình, xây dựng bằng Java Spring Boot với giao diện web tiếng Việt. Chương trình phục vụ cửa hàng vật liệu: quản lý tồn kho, nhập hàng, báo giá theo công trình, phiếu giao, lịch giao và công nợ hai phía. Màn hình đăng nhập có ảnh công trình thật, hai ô trống, không hiển thị tài khoản mẫu. Tôi đăng nhập bằng tài khoản quản trị để xem toàn bộ chức năng.
+
+3
+00:00:36,432 --> 00:01:07,488
+Trang tổng quan cho thấy ngay tình hình vận hành: số mặt hàng, giá trị tồn kho, công trình đang thi công, chuyến giao hôm nay, doanh thu xuất kho trong tháng, báo giá đang mở và công nợ còn phải thu, còn phải trả. Bên dưới là cảnh báo hàng sắp hết, lịch giao sắp tới, biểu đồ tồn kho theo danh mục và doanh thu sáu tháng. Mọi con số tính trực tiếp từ dữ liệu phiếu nhập, phiếu giao và thanh toán trong cơ sở dữ liệu.
+
+4
+00:01:07,488 --> 00:01:40,416
+Trang vật liệu và tồn kho có thẻ danh mục kèm ảnh thật của xi măng, thép, gạch, cát đá và sơn. Bảng dữ liệu hiển thị mã, tên, danh mục, đơn vị, giá bán, tồn kho, tồn tối thiểu và nhà cung cấp. Tôi gõ tìm kiếm không dấu chữ xi mang, hệ thống vẫn tìm đúng các mặt hàng xi măng. Bật lọc chỉ hiện hàng sắp hết sẽ thấy ngay mặt hàng có tồn nhỏ hơn hoặc bằng tồn tối thiểu để kịp nhập bổ sung.
+
+5
+00:01:40,416 --> 00:02:12,768
+Tôi thêm một vật liệu mới: nhập mã, danh mục, tên, đơn vị tính, giá bán, tồn kho ban đầu, tồn tối thiểu cảnh báo và nhà cung cấp. Dữ liệu nhập được kiểm tra ở máy chủ: thiếu trường bắt buộc hoặc trùng mã sẽ bị chặn kèm thông báo tiếng Việt rõ nguyên nhân. Sau khi lưu, vật liệu xuất hiện ngay trong bảng. Lưu ý tồn kho sau này chỉ thay đổi qua phiếu nhập và phiếu giao, để số liệu luôn khớp chứng từ.
+
+6
+00:02:12,768 --> 00:02:43,896
+Trang nhà cung cấp lưu thông tin liên hệ, số mặt hàng đang cung cấp và tổng tiền đã nhập từ từng đối tác. Chuyển sang trang công trình, mỗi hồ sơ gồm tên công trình, khách hàng, số điện thoại, địa chỉ, trạng thái thi công, số phiếu giao và tổng tiền đã xuất cho công trình đó. Đây là hai danh mục nền để lập phiếu nhập, báo giá, phiếu giao và theo dõi công nợ theo đúng đối tượng, tránh ghi nhầm khách hoặc nhầm nhà cung cấp.
+
+7
+00:02:43,896 --> 00:03:13,464
+Trang nhập kho liệt kê các phiếu nhập theo nhà cung cấp kèm tổng tiền. Tôi lập phiếu nhập mới: chọn nhà cung cấp, ngày nhập, rồi thêm các dòng vật liệu với số lượng và đơn giá, tổng tiền phiếu tự cộng ở cuối biểu mẫu. Khi lưu, hệ thống cộng ngay số lượng vào tồn kho và ghi tổng tiền phải trả cho nhà cung cấp. Xóa phiếu nhập sẽ trừ lại tồn, nhưng bị chặn nếu hàng đã xuất đi một phần.
+
+8
+00:03:13,464 --> 00:03:43,488
+Trang báo giá quản lý báo giá vật liệu theo từng công trình và khách hàng, với ngày báo giá, ngày hết hiệu lực và trạng thái nháp, đã gửi khách, đã chốt hoặc đã hủy. Tôi mở chi tiết một báo giá để xem từng dòng vật liệu, số lượng, đơn giá và thành tiền do máy chủ tính. Báo giá chưa trừ tồn kho; chỉ khi đã chốt mới chuyển thành phiếu giao, và mỗi báo giá chỉ chuyển đúng một lần để tránh xuất trùng.
+
+9
+00:03:43,488 --> 00:04:14,520
+Tôi lập báo giá mới cho một công trình: chọn công trình, khách hàng tự điền theo hồ sơ, thêm dòng vật liệu với số lượng và đơn giá đã thỏa thuận. Thành tiền từng dòng và tổng báo giá tính ở máy chủ, không phụ thuộc số liệu trình duyệt gửi lên. Lưu xong, báo giá ở trạng thái nháp; gửi khách rồi chốt giá theo đúng vòng đời. Báo giá đã chốt không sửa, không xóa được, giữ nguyên giá đã cam kết với khách hàng.
+
+10
+00:04:14,520 --> 00:04:45,408
+Trang phiếu giao hàng là nơi xuất kho theo công trình, kèm ngày giờ giao, địa điểm, tài xe và biển số. Tôi mở chi tiết một phiếu để xem các dòng vật liệu và tổng tiền. Điểm quan trọng nhất: hệ thống gom số lượng theo từng vật liệu, kể cả khi một mặt hàng nằm ở nhiều dòng, rồi kiểm tra toàn bộ phiếu trước khi trừ kho. Vượt tồn sẽ bị chặn kèm thông báo mặt hàng thiếu, tồn còn lại và số lượng yêu cầu.
+
+11
+00:04:45,408 --> 00:05:17,256
+Tôi lập phiếu giao mới: chọn công trình nhận hàng, ngày và giờ giao dự kiến, tài xe, biển số, rồi thêm dòng vật liệu. Ngay khi nhập số lượng, gợi ý dưới dòng hàng cho biết tồn kho hiện tại và cảnh báo nếu vượt tồn. Lưu phiếu thành công, tồn kho trừ đúng số lượng đã xuất và phiếu ở trạng thái chờ giao, chuyển tiếp sang đang giao rồi đã giao đúng thứ tự. Hủy phiếu đang chờ giao sẽ hoàn lại toàn bộ tồn kho.
+
+12
+00:05:17,256 --> 00:05:46,824
+Trang lịch giao hàng gom các chuyến chờ giao và đang giao theo từng ngày, sắp xếp theo giờ giao dự kiến, kèm công trình, địa điểm, tài xe và biển số. Điều phối nhìn vào đây để xếp xe, tránh trùng giờ và gọi khách trước khi tới. Từ lịch giao cũng lập nhanh phiếu giao mới. Khi chuyến hàng hoàn thành và phiếu chuyển sang đã giao, số tiền của phiếu mới được tính vào công nợ phải thu của khách hàng theo công trình.
+
+13
+00:05:46,824 --> 00:06:19,680
+Trang công nợ có hai phía rõ ràng. Phía khách hàng tính phải thu theo công trình từ các phiếu giao đã giao xong, đối chiếu số đã thu và còn lại. Tôi ghi một khoản thu từng phần: nhập số tiền, ngày, hình thức chuyển khoản hoặc tiền mặt và ghi chú. Máy chủ chặn thu vượt số còn lại, chặn số tiền không dương, và cập nhật còn lại ngay sau khi ghi. Lịch sử thanh toán của từng công trình xem lại được bất cứ lúc nào.
+
+14
+00:06:19,680 --> 00:06:48,240
+Chuyển sang tab nhà cung cấp, phải trả tính từ tổng tiền các phiếu nhập kho, đã trả và còn lại cập nhật theo từng khoản thanh toán. Cách ghi trả từng phần giống phía khách hàng, có lịch sử riêng cho từng nhà cung cấp và bộ lọc chỉ hiện đối tượng còn nợ. Phân quyền cũng rõ: thủ kho ghi trả tiền nhà cung cấp, điều phối ghi thu tiền khách, quản trị xóa được khoản ghi nhầm; vượt quyền bị máy chủ chặn.
+
+15
+00:06:48,240 --> 00:07:24,792
+Cuối cùng là trang báo cáo: tồn kho chi tiết kèm cảnh báo sắp hết, doanh thu xuất theo công trình, doanh thu sáu tháng, vật liệu xuất nhiều nhất và công nợ hai phía. Hệ thống xuất sáu file CSV gồm tồn kho, phiếu giao, doanh thu, báo giá, công nợ và lịch sử thanh toán, mở đúng dấu tiếng Việt trong Excel. Phần mềm chạy một lệnh, tự tạo mười một bảng và dữ liệu mẫu, phù hợp làm đồ án Java Spring Boot hoặc vận hành cửa hàng nhỏ. Cảm ơn bạn đã theo dõi.
+
+16
+00:07:26,400 --> 00:07:30,400
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.

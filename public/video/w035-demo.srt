@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý cho thuê xe tự lái. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:38,400
+Xin chào các bạn. Đây là phần mềm quản lý cho thuê xe tự lái và hợp đồng đặt cọc của Hải Đăng Car, giúp cơ sở cho thuê xe quản lý đội xe, lịch thuê chống trùng, đặt cọc và thế chấp, giao nhận xe, quyết toán hoàn cọc, bảo dưỡng và báo cáo doanh thu trên cùng một hệ thống. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập để trống hai ô, không hiển thị tài khoản mẫu, và có ảnh bãi xe thật.
+
+3
+00:00:38,400 --> 00:01:09,576
+Sau khi đăng nhập, màn hình tổng quan cho thấy ngay tình hình vận hành: số xe sẵn sàng, xe đang cho thuê, xe đang bảo dưỡng, hợp đồng quá hạn trả, tổng tiền cọc đang giữ và doanh thu tháng này. Bên dưới là biểu đồ doanh thu sáu tháng gần nhất, lịch giao và trả xe sắp tới, cùng danh sách xe sắp đến hạn bảo dưỡng. Nhìn một màn hình, điều phối biết hôm nay phải giao xe nào, nhận xe nào và xe nào cần đưa đi gara.
+
+4
+00:01:09,576 --> 00:01:46,080
+Trang đội xe hiển thị từng chiếc xe kèm ảnh thật theo dòng xe, biển số, loại xe, số chỗ, hộp số, nhiên liệu, giá thuê theo ngày, tiền đặt cọc, số ki lô mét hiện tại và trạng thái. Ô tìm kiếm hỗ trợ gõ không dấu, ví dụ gõ trang ngoc vẫn tìm ra xe màu trắng ngọc trai. Bộ lọc theo loại xe và trạng thái giúp chọn nhanh xe sẵn sàng cho khách. Quản trị và điều phối có thể thêm, sửa, xóa xe, hệ thống chặn trùng mã xe và trùng biển số.
+
+5
+00:01:46,080 --> 00:02:13,296
+Trang lịch thuê xếp các hợp đồng đã đặt và đang thuê theo thời gian nhận xe, ghi rõ xe, biển số, khách thuê, thời điểm nhận và trả, cùng trạng thái. Hợp đồng quá hạn trả được đánh dấu nổi bật để điều phối gọi khách nhắc trả xe. Nhờ lịch này, khi khách hỏi còn xe trống cuối tuần hay không, nhân viên trả lời được ngay mà không cần tra sổ tay hay hỏi lại đồng nghiệp.
+
+6
+00:02:13,296 --> 00:02:43,800
+Trang hợp đồng liệt kê toàn bộ hợp đồng thuê với xe, khách, khoảng thời gian thuê, số ngày nhân giá thuê, tiền thuê, tiền đặt cọc, hình thức thế chấp và trạng thái đã đặt, đang thuê, đã trả hoặc đã hủy. Ô tìm kiếm tìm theo mã hợp đồng, biển số, tên xe, tên khách hoặc số điện thoại, gõ không dấu cũng được. Bộ lọc trạng thái giúp xem riêng nhóm hợp đồng đang thuê hoặc đã trả để đối chiếu.
+
+7
+00:02:43,800 --> 00:03:18,888
+Bây giờ chúng ta lập một hợp đồng thuê mới. Chọn xe, chọn khách, nhập thời điểm nhận và trả xe, giá thuê theo ngày và tiền đặt cọc được tự điền theo xe đã chọn. Hình thức đặt cọc có bốn lựa chọn: tiền mặt, chuyển khoản, giữ xe máy hoặc giữ giấy tờ, kèm mô tả tài sản thế chấp. Hệ thống tự tính số ngày thuê làm tròn lên và tiền thuê. Quan trọng nhất, nếu xe đã có hợp đồng chồng thời gian, hệ thống chặn lại và báo rõ hợp đồng đang giữ lịch.
+
+8
+00:03:18,888 --> 00:03:49,488
+Sau khi lưu, hợp đồng mới xuất hiện trong danh sách với trạng thái đã đặt, và khoản đặt cọc được ghi nhận ngay vào lịch sử thu chi của hợp đồng. Bấm chi tiết để xem đầy đủ thông tin xe, khách, thời gian thuê, tiền thuê, tiền cọc, tài sản thế chấp, nơi giao xe và các biên bản giao nhận, khoản thu chi liên quan. Từ đây điều phối có thể sửa hợp đồng, hủy và hoàn cọc, hoặc giao xe cho khách khi đến giờ nhận.
+
+9
+00:03:49,488 --> 00:04:18,840
+Trang đặt cọc và tài sản thế chấp tổng hợp số tiền cọc đang giữ, số hợp đồng đang giữ xe máy hoặc giấy tờ, tổng cọc đã hoàn sau quyết toán và tổng số hợp đồng đã lập. Bảng phía trên liệt kê các khoản cọc đang giữ theo từng hợp đồng, bảng phía dưới là các hợp đồng đã quyết toán hoặc đã hủy kèm số tiền đã hoàn. Cách trình bày này giúp chủ cơ sở đối chiếu tiền cọc với khách bất cứ lúc nào, tránh thất thoát và tranh cãi.
+
+10
+00:04:18,840 --> 00:04:48,720
+Khi khách đến nhận xe, điều phối mở hợp đồng đã đặt và bấm giao xe cho khách. Biên bản giao xe ghi thời điểm giao, số ki lô mét, mức nhiên liệu phần trăm, tình trạng xe và hình thức thu tiền thuê. Sau khi xác nhận, hợp đồng chuyển sang đang thuê, xe chuyển trạng thái đang cho thuê, và tiền thuê được thu đúng một lần duy nhất. Các số liệu lúc giao này chính là căn cứ để quyết toán khi khách trả xe.
+
+11
+00:04:48,720 --> 00:05:21,408
+Khi khách trả xe, bấm nhận xe trả và quyết toán, nhập số ki lô mét, mức nhiên liệu lúc nhận và phí hư hỏng nếu có. Hệ thống tự tính phí trả muộn theo giờ làm tròn lên, phí nhiên liệu thiếu mười hai nghìn đồng cho mỗi phần trăm thiếu so với lúc giao, cộng phí hư hỏng, rồi lấy tiền đặt cọc trừ đi. Còn dư thì hoàn lại cho khách, thiếu thì khách nộp thêm. Toàn bộ quyết toán hiển thị rõ trong chi tiết hợp đồng và ghi vào lịch sử thu chi.
+
+12
+00:05:21,408 --> 00:05:50,304
+Trang khách thuê lưu họ tên, số điện thoại, căn cước công dân hiển thị che một phần để bảo mật, số và hạng giấy phép lái xe, địa chỉ, lịch sử hợp đồng và tổng số tiền đã chi thuê. Tìm kiếm không dấu theo tên, số điện thoại hoặc số giấy phép lái xe giúp tìm khách quen trong vài giây. Khi lập hợp đồng mới cho khách cũ, điều phối chỉ cần chọn đúng khách trong danh sách, không phải nhập lại thông tin.
+
+13
+00:05:50,304 --> 00:06:23,232
+Trang bảo dưỡng quản lý phiếu bảo dưỡng theo từng xe: hạng mục, gara thực hiện, chi phí, số ki lô mét, ngày bảo dưỡng tiếp theo và mốc ki lô mét tiếp theo. Khi lập phiếu đang làm, xe tự chuyển sang trạng thái bảo dưỡng và bị khóa khỏi lịch thuê, tránh cho thuê nhầm xe đang ở gara. Khi hoàn thành phiếu, xe sẵn sàng trở lại. Hệ thống cũng nhắc các xe sắp đến hạn bảo dưỡng theo ngày hoặc theo ki lô mét để chủ động sắp xếp.
+
+14
+00:06:23,232 --> 00:06:54,168
+Trang báo cáo tổng hợp doanh thu theo tháng, doanh thu và chi phí bảo dưỡng còn lại theo từng xe, khách thuê chi nhiều nhất và số hợp đồng theo trạng thái. Nhờ đó chủ cơ sở biết chiếc xe nào sinh lời tốt, xe nào tốn chi phí bảo dưỡng, và mùa nào khách thuê đông nhất. Ngoài ra, hệ thống xuất được ba file CSV gồm đội xe, hợp đồng và doanh thu theo xe, mở đúng dấu tiếng Việt trong Excel để lưu trữ hoặc gửi kế toán.
+
+15
+00:06:54,168 --> 00:07:30,600
+Cuối cùng, hệ thống phân quyền ba vai trò: quản trị toàn quyền gồm quản lý nhân viên, điều phối phụ trách đội xe, khách, hợp đồng và giao nhận, kỹ thuật phụ trách bảo dưỡng. Quyền được kiểm tra ngay ở máy chủ, vượt quyền sẽ bị chặn. Như vậy phần mềm đã đáp ứng đầy đủ nghiệp vụ cho thuê xe tự lái: lịch thuê chống trùng, hợp đồng đặt cọc và thế chấp, giao nhận có căn cứ, quyết toán tự động và báo cáo rõ ràng. Cảm ơn các bạn đã theo dõi. Đã kiểm chứng.
+
+16
+00:07:30,600 --> 00:07:34,600
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.

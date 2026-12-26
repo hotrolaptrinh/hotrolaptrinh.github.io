@@ -1,0 +1,159 @@
+1
+00:00:04,000 --> 00:00:05,039
+Xin chào quý vị.
+
+2
+00:00:05,039 --> 00:00:16,213
+Đây là phần giới thiệu Quản lý sân bóng mini và đặt sân theo khung giờ, ứng dụng web giúp cụm sân bán khung giờ trực tuyến, giữ sân bằng tiền cọc và theo dõi doanh thu trong một hệ thống duy nhất.
+
+3
+00:00:16,213 --> 00:00:22,969
+Trang chủ giới thiệu sáu sân cỏ nhân tạo, gồm sân năm và sân bảy, mở cửa từ năm giờ sáng đến mười một giờ đêm.
+
+4
+00:00:22,969 --> 00:00:32,584
+Khung giờ vàng buổi tối từ mười bảy giờ đến hai mươi hai giờ được đánh dấu rõ, cùng giá giờ thường và giá giờ vàng của từng sân để đội trưởng cân nhắc trước khi đặt.
+
+5
+00:00:40,000 --> 00:00:41,750
+Tiếp theo là danh sách sân.
+
+6
+00:00:41,750 --> 00:00:47,291
+Đội trưởng lọc riêng sân năm cho trận đá ít người, hoặc lọc theo khu vực và mức giá.
+
+7
+00:00:47,291 --> 00:00:53,706
+Kết quả chỉ còn các sân phù hợp, mỗi sân có ảnh thật, kích thước, mặt cỏ và giá từng khung giờ.
+
+8
+00:00:53,706 --> 00:00:56,914
+Sau đó, chúng ta tìm nhanh sân Đèn Vàng theo tên.
+
+9
+00:00:56,914 --> 00:00:59,247
+Hệ thống tìm thấy đúng sân cần tìm.
+
+10
+00:00:59,247 --> 00:01:10,912
+Mở trang chi tiết, đội trưởng xem lịch trống ba ngày tới, khung nào đã có đội giữ và khung nào thuộc giờ vàng đều hiển thị rõ ràng, giúp chọn giờ đá không phải gọi điện hỏi qua lại.
+
+11
+00:01:30,000 --> 00:01:33,684
+Lịch sân theo ngày cho cái nhìn toàn cảnh của cả cụm sân.
+
+12
+00:01:33,684 --> 00:01:36,235
+Mỗi ô là một giờ đá của một sân.
+
+13
+00:01:36,235 --> 00:01:39,069
+Ô trống bấm vào là đặt ngay đúng khung đó.
+
+14
+00:01:39,069 --> 00:01:41,052
+Ô đã đặt không thể chọn trùng.
+
+15
+00:01:41,052 --> 00:01:50,688
+Cách trình bày theo bảng giờ giúp nhân viên trực sân và đội trưởng cùng nhìn một lịch chung, giảm hẳn việc ghi sổ tay rồi trùng hai đội vào một khung giờ vàng.
+
+16
+00:01:56,000 --> 00:01:58,693
+Bây giờ chúng ta đặt sân thật trên chương trình.
+
+17
+00:01:58,693 --> 00:02:04,887
+Chọn sân Bình Minh, đá hai giờ từ mười sáu giờ, tức là lượt đặt bắc cầu qua giờ thường và giờ vàng.
+
+18
+00:02:04,887 --> 00:02:09,734
+Nhập tên đội trưởng và số điện thoại để giữ sân, đội bóng không cần tạo tài khoản.
+
+19
+00:02:09,734 --> 00:02:18,890
+Thêm dịch vụ kèm gồm thuê bóng thi đấu và nước điện giải cho cả đội, ngoài ra còn có áo bib phân đội, nước suối thùng, giày đinh và trọng tài giao hữu.
+
+20
+00:02:18,890 --> 00:02:29,124
+Khi gửi yêu cầu, hệ thống kiểm tra trùng khung, kiểm tra tồn kho dịch vụ, tính tiền sân theo từng giờ, cộng tiền dịch vụ và tính cọc giữ sân bằng ba mươi phần trăm tổng tiền.
+
+21
+00:02:29,124 --> 00:02:37,472
+Kết quả giữ sân thành công với tổng tiền sáu trăm chín mươi nghìn đồng và tiền cọc hai trăm lẻ bảy nghìn đồng, kèm mã đặt sân để tra cứu.
+
+22
+00:02:52,000 --> 00:02:59,007
+Để kiểm tra cơ chế chống trùng, chúng ta thử đặt lệch một giờ vào cùng sân, cùng ngày, khung giờ giao nhau với lượt vừa giữ.
+
+23
+00:02:59,007 --> 00:03:07,313
+Hệ thống từ chối ngay và báo rõ khung mười sáu giờ đến mười tám giờ đã có đội, thay vì chỉ so giờ bắt đầu như cách ghi sổ thông thường.
+
+24
+00:03:07,313 --> 00:03:14,320
+Nhờ kiểm tra giao nhau của hai khoảng giờ, đặt lệch giờ vẫn bị chặn, còn khung kề nhau không giao nhau vẫn đặt được bình thường.
+
+25
+00:03:32,000 --> 00:03:36,097
+Sau khi đặt, khách tự tra cứu lượt đặt bằng mã và số điện thoại.
+
+26
+00:03:36,097 --> 00:03:42,925
+Trang tra cứu hiện chi tiết sân, ngày giờ đá, tiền cọc, số tiền còn lại và các lựa chọn hủy sân hoặc đổi lịch.
+
+27
+00:03:42,925 --> 00:03:54,123
+Quy định hoàn cọc minh bạch theo mốc giờ: hủy trước hai mươi bốn giờ hoàn toàn bộ tiền đã đóng, hủy trước sáu đến hai mươi bốn giờ hoàn một nửa, hủy sát giờ dưới sáu giờ không hoàn cọc.
+
+28
+00:03:54,123 --> 00:03:59,312
+Đổi lịch cần báo trước và khung mới còn trống, tiền sân được tính lại theo giá giờ mới.
+
+29
+00:04:04,000 --> 00:04:07,443
+Chủ sân đăng nhập khu quản trị để điều hành hằng ngày.
+
+30
+00:04:07,443 --> 00:04:11,747
+Màn hình đăng nhập chia đôi với ảnh sân thật, hai ô nhập để trống.
+
+31
+00:04:11,747 --> 00:04:22,076
+Hệ thống phân quyền chủ sân và nhân viên trực sân: nhân viên xử lý lượt đặt, sân, dịch vụ và đội bóng; chỉ quản trị mới xóa sân, xóa đội và đổi khung giờ vàng.
+
+32
+00:04:22,076 --> 00:04:29,536
+Tổng quan cho thấy lượt đặt hôm nay, công suất sân và doanh thu, giúp chủ sân nắm tình hình vận hành ngay khi mở trang.
+
+33
+00:04:40,000 --> 00:04:45,611
+Trong danh sách lượt đặt, nhân viên lọc các lượt đang chờ cọc để nhắc đội trưởng chuyển tiền giữ sân.
+
+34
+00:04:45,611 --> 00:04:51,222
+Khi tiền đã về, bấm nhận cọc, trạng thái lượt đặt chuyển sang đã cọc và sân được giữ chắc chắn.
+
+35
+00:04:51,222 --> 00:05:00,040
+Các bước tiếp theo gồm thu phần tiền còn lại, nhận sân khi đội đến và kết thúc trận, mọi khoản tiền đều ghi vào sổ đóng tiền để đối soát cuối ngày.
+
+36
+00:05:20,000 --> 00:05:22,834
+Cuối cùng là báo cáo công suất và doanh thu.
+
+37
+00:05:22,834 --> 00:05:31,054
+Doanh thu tách theo từng sân và theo ca sáng, ca chiều, ca tối chứa giờ vàng, kèm tiền sân, tiền dịch vụ kèm và tiền thu thực tế.
+
+38
+00:05:31,054 --> 00:05:37,856
+Chủ sân nhìn rõ sân nào, ca nào đang kín lịch để cân đối giá giờ vàng và lấp khung giờ trống buổi sáng.
+
+39
+00:05:52,000 --> 00:06:03,265
+Quản lý sân bóng mini và đặt sân theo khung giờ giúp đội trưởng đặt sân nhanh, chủ sân chống trùng khung, thu cọc và hoàn cọc minh bạch, quản lý dịch vụ kèm và xem doanh thu theo sân, theo ca.
+
+40
+00:06:03,265 --> 00:06:07,288
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
