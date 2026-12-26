@@ -1,16 +1,16 @@
 ---
 title: "Code web bán nước hoa và quà tặng Laravel PHP MySQL, gói quà thiệp viết tay và mã giảm giá"
-date: 2026-12-24
+date: 2026-12-26
 category: "web"
 price: 69000
 sale: 0
-thumbnail: "/img/w050/01-trang-chu.webp"
 video:
-  src: "/video/W050-demo-nuoc-hoa-qua-tang.mp4"
+  src: "/video/w050-demo.mp4"
   poster: "/video/W050-poster.webp"
-  duration: "7:07"
-  durationSeconds: 427
-  caption: "Khách xem nước hoa, lọc danh mục, chọn dung tích và gói quà, mã giảm giá, đăng nhập đặt hàng, quản trị xác nhận đơn, sản phẩm, mã giảm giá, khách hàng và báo cáo doanh thu."
+  duration: "7:11"
+  durationSeconds: 431
+  caption: "Video giới thiệu: xem trang chủ Hương Ngọc, lọc nước hoa theo nhóm hương và dung tích, xem chi tiết nốt hương, thêm giỏ kèm hộp quà và thiệp viết tay, áp mã giảm giá, đặt hàng và quản trị doanh thu."
+thumbnail: "/img/w050/01-trang-chu.webp"
 images:
   - "/img/w050/01-trang-chu.webp"
   - "/img/w050/02-danh-muc.webp"
@@ -21,45 +21,61 @@ images:
   - "/img/w050/07-admin-dashboard.webp"
   - "/img/w050/08-admin-san-pham.webp"
 imageCaptions:
-  - "Trang chủ Hương Ngọc với nước hoa nổi bật và khu vực quà tặng"
-  - "Danh mục nước hoa lọc theo nhóm hương, giới tính, dung tích và giá"
-  - "Chi tiết chai nước hoa với nốt hương và chọn dung tích"
-  - "Giỏ hàng chọn gói quà, thiệp viết tay và mã giảm giá"
-  - "Đăng nhập split ảnh nước hoa thật, hai ô trống"
-  - "Đơn của tôi và hủy đơn chờ xác nhận hoàn tồn kho"
-  - "Bảng điều khiển quản trị doanh thu và đơn hàng"
-  - "Quản lý sản phẩm nước hoa, giá, tồn kho và thao tác sửa xóa"
+  - "Trang chủ Hương Ngọc, nhóm hương và sản phẩm nổi bật"
+  - "Danh mục nước hoa lọc theo nhóm hương, giới tính, dung tích và khoảng giá"
+  - "Chi tiết chai nước hoa, nốt hương đầu giữa cuối và chọn dung tích"
+  - "Giỏ hàng chọn hộp quà, thiệp viết tay và áp mã giảm giá"
+  - "Màn hình đăng nhập khách hàng"
+  - "Đơn hàng của tôi"
+  - "Bảng điều khiển quản trị doanh thu"
+  - "Quản trị sản phẩm nước hoa"
 gallery:
   - src: "/img/w050/01-trang-chu.webp"
-    caption: "Trang chủ giới thiệu thương hiệu, nhóm hương, sản phẩm nổi bật và quà tặng"
+    caption: "Trang chủ Hương Ngọc, nhóm hương và sản phẩm nổi bật"
     group: "ui"
     label: "Trang chủ"
   - src: "/img/w050/02-danh-muc.webp"
-    caption: "Danh mục 12 chai nước hoa ảnh thật, lọc và sắp xếp theo giá"
+    caption: "Danh mục nước hoa lọc theo nhóm hương, giới tính, dung tích và khoảng giá"
     group: "ui"
     label: "Danh mục"
+  - src: "/img/w050/03-chi-tiet-san-pham.webp"
+    caption: "Chi tiết chai nước hoa, nốt hương đầu giữa cuối và chọn dung tích"
+    group: "ui"
+    label: "Chi tiết sản phẩm"
   - src: "/img/w050/04-gio-hang.webp"
-    caption: "Giỏ hàng mua kèm hộp quà, túi quà, thiệp viết tay và áp mã giảm giá"
+    caption: "Giỏ hàng chọn hộp quà, thiệp viết tay và áp mã giảm giá"
     group: "ui"
     label: "Giỏ hàng"
+  - src: "/img/w050/05-dang-nhap.webp"
+    caption: "Màn hình đăng nhập khách hàng"
+    group: "ui"
+    label: "Đăng nhập"
+  - src: "/img/w050/06-don-cua-toi.webp"
+    caption: "Đơn hàng của tôi"
+    group: "ui"
+    label: "Đơn của tôi"
+  - src: "/img/w050/07-admin-dashboard.webp"
+    caption: "Bảng điều khiển quản trị doanh thu"
+    group: "ui"
+    label: "Quản trị"
   - src: "/img/w050/08-admin-san-pham.webp"
-    caption: "Quản trị sản phẩm nước hoa với giá, tồn kho và thao tác sửa xóa"
+    caption: "Quản trị sản phẩm nước hoa"
     group: "ui"
     label: "Quản trị sản phẩm"
   - src: "/img/w050/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của khách hàng và quản trị viên"
+    caption: "Sơ đồ Use Case"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w050/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 8 bảng của hệ thống bán nước hoa và quà tặng"
+    caption: "Sơ đồ ERD 8 bảng: users, scent_groups, products, gift_options, coupons, orders, order_items, order_gifts"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ['laravel', 'php', 'mysql']
+tags: ["laravel", "php", "mysql"]
 published: true
-desc: "Source code đồ án web bán nước hoa và quà tặng Laravel PHP MySQL: 12 chai nước hoa ảnh thật theo 6 nhóm hương, chọn dung tích 30, 50, 100 ml, mua kèm hộp quà, túi quà, thiệp viết tay, mã giảm giá kiểm tra thời hạn và lượt dùng, đặt hàng trừ tồn kho chống đặt vượt, hủy đơn hoàn tồn, quản trị sản phẩm, nhóm hương, mã giảm giá, gói quà, đơn hàng, khách hàng và báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án web bán nước hoa và quà tặng Laravel PHP MySQL: chọn chai theo nhóm hương, nốt hương và dung tích, mua kèm hộp quà, túi quà, thiệp viết tay, áp mã giảm giá, trừ tồn kho trong giao dịch, kèm báo cáo Word 26 trang, slide 15 trang, 10 sơ đồ và video giới thiệu 7:11."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["web bán nước hoa", "website quà tặng", "Laravel bán hàng", "quản lý tồn kho", "mã giảm giá", "gói quà thiệp viết tay"]
+keywords: ["web bán nước hoa", "quà tặng", "thiệp viết tay", "mã giảm giá", "Laravel", "PHP", "MySQL", "đồ án web", "ERD", "Use Case"]
 features:
   - "Trang chủ giới thiệu thương hiệu Hương Ngọc, nhóm hương, sản phẩm nổi bật, khu vực quà tặng và mã giảm giá đang chạy"
   - "Danh mục nước hoa có tìm kiếm, lọc theo nhóm hương, giới tính, dung tích, khoảng giá và sắp xếp theo giá"
@@ -69,33 +85,34 @@ features:
   - "Đặt hàng trừ tồn kho trong giao dịch cơ sở dữ liệu, chống đặt vượt tồn, hủy đơn chờ xác nhận được hoàn tồn kho"
   - "Quản trị bảng điều khiển doanh thu, sản phẩm, nhóm hương, mã giảm giá, gói quà, đơn hàng, khách hàng và báo cáo doanh thu theo tháng"
 documents:
-  - label: "Mã nguồn Laravel"
-    format: "Laravel PHP, Blade, MySQL"
-    detail: "Mã nguồn kèm migration, seeder 6 nhóm hương, 12 nước hoa, 4 gói quà, 4 mã giảm giá và ảnh thật trong source"
+  - label: "Mã nguồn"
+    format: "Source code trong gói zip"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
+    pages: 26
     diagrams: 10
-    detail: "Báo cáo gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
-    slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    slides: 15
+    detail: "Nền trắng chữ đen, dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và quản trị"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart triển khai và quản trị"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "Migration Laravel"
-    detail: "8 bảng users, scent_groups, products, gift_options, coupons, orders, order_items và order_gifts"
-  - label: "Video giới thiệu thao tác"
-    format: "MP4 1280x720, 7:07"
-    detail: "Khách xem nước hoa, lọc danh mục, chọn dung tích và gói quà, mã giảm giá, đăng nhập đặt hàng, quản trị xác nhận đơn, sản phẩm, mã giảm giá, khách hàng và báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
+    detail: "11 ảnh giao diện máy tính và điện thoại."
+  - label: "Video giới thiệu"
+    format: "MP4"
+    detail: "7:11, giới thiệu trang chủ, danh mục, chi tiết sản phẩm, giỏ hàng kèm quà và thiệp, mã giảm giá, đặt hàng và quản trị."
+  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
+    format: "schema.sql và seed.sql"
+    detail: "8 bảng: users, scent_groups, products, gift_options, coupons, orders, order_items, order_gifts; 6 nhóm hương, 12 nước hoa, 4 gói quà, 4 mã giảm giá."
   - label: "Hướng dẫn cài đặt"
-    format: "Markdown"
-    detail: "Composer install, cấu hình .env, migrate --seed và chạy php artisan serve"
+    format: "README.md"
+    detail: "Composer install, cấu hình .env, migrate --seed và chạy php artisan serve."
 faq:
   - q: "Giỏ hàng có chống đặt vượt tồn kho không?"
     a: "Số lượng trong giỏ không vượt tồn kho hiện có. Khi đặt hàng, hệ thống trừ tồn trong giao dịch cơ sở dữ liệu và chặn đơn vượt tồn."
@@ -103,56 +120,92 @@ faq:
     a: "Hệ thống kiểm tra thời hạn, giá trị đơn tối thiểu và số lượt sử dụng còn lại; mã hết hạn, hết lượt hoặc chưa đạt điều kiện đều bị từ chối kèm thông báo rõ ràng."
   - q: "Khách có mua kèm quà và thiệp không?"
     a: "Trong giỏ hàng khách chọn hộp quà, túi quà, thiệp viết tay hoặc combo, nhập nội dung thiệp và lưu cùng đơn hàng."
-  - q: "Có video giới thiệu không?"
-    a: "Có video giới thiệu thao tác 7:07 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
-  - title: "Cài PHP, Composer và MySQL"
-    description: "Dùng PHP 8.2 trở lên, Composer và MySQL 8 hoặc MariaDB, giải nén mã nguồn rồi chạy composer install."
-  - title: "Cấu hình và nạp dữ liệu"
-    description: "Sao chép .env.example thành .env, điền thông tin MySQL, chạy php artisan key:generate rồi php artisan migrate --seed."
+  - title: "Cài PHP 8.2 trở lên, Composer và MySQL 8 hoặc MariaDB"
+    description: "Chuẩn bị môi trường PHP, Composer và máy chủ cơ sở dữ liệu MySQL 8 hoặc MariaDB."
+  - title: "Cài đặt và khởi tạo dữ liệu"
+    description: "Chạy Composer install, cấu hình .env, rồi php artisan migrate --seed để tạo 8 bảng và dữ liệu mẫu."
   - title: "Chạy chương trình"
-    description: "Chạy php artisan serve để dùng thử; khi triển khai thật, trỏ thư mục gốc của máy chủ web vào thư mục public."
-changelog: ["v1.1: bổ sung video quay thao tác thật 7:07", "v1.0: hoàn thiện gói đồ án gồm mã nguồn Laravel PHP MySQL, báo cáo Word, slide 14 trang và 10 sơ đồ"]
+    description: "Chạy php artisan serve rồi mở địa chỉ máy chủ hiển thị trên trình duyệt; đăng nhập bằng tài khoản mẫu trong hướng dẫn cài đặt kèm gói."
+changelog: ["v1.1: kiểm chứng lại 26/12/2026, video giới thiệu 7:11 đạt chuẩn giọng NamMinh phụ đề riêng, đồng bộ báo cáo Word 26 trang, slide 15 trang và trang bán"]
 require: ["PHP 8.2 trở lên", "Composer", "MySQL 8 hoặc MariaDB", "Trình duyệt web hiện đại"]
 ---
 
-# Code web bán nước hoa và quà tặng Laravel PHP MySQL
+# Code web bán nước hoa và quà tặng Laravel PHP MySQL, gói quà thiệp viết tay và mã giảm giá
 
-Hương Ngọc là website bán nước hoa và quà tặng xây dựng bằng Laravel (PHP) và MySQL, phù hợp cho cửa hàng nước hoa quy mô vừa và nhỏ muốn bán hàng trực tuyến gọn nhẹ, chuyên nghiệp. Khách hàng chọn chai nước hoa theo nhóm hương, nốt hương và dung tích, mua kèm hộp quà, túi quà hoặc thiệp viết tay ngay trong giỏ hàng, áp mã giảm giá và đặt hàng với tồn kho được kiểm soát chặt chẽ. Giá HTLT: 69.000đ.
+Hương Ngọc là website bán nước hoa và quà tặng xây dựng bằng Laravel (PHP) và MySQL, phù hợp cho cửa hàng nước hoa quy mô vừa và nhỏ muốn bán hàng trực tuyến gọn nhẹ, chuyên nghiệp. Khách hàng chọn chai nước hoa theo nhóm hương, nốt hương và dung tích, mua kèm hộp quà, túi quà hoặc thiệp viết tay ngay trong giỏ hàng, áp mã giảm giá và đặt hàng với tồn kho được kiểm soát chặt chẽ.
 
-![Trang chủ Hương Ngọc](/img/w050/01-trang-chu.webp)
+Đã kiểm chứng
 
-*Trang chủ: thương hiệu, nhóm hương, sản phẩm nổi bật và khu vực quà tặng.*
+## Chức năng chính
 
-![Danh mục nước hoa](/img/w050/02-danh-muc.webp)
-
-*Danh mục: 12 chai nước hoa ảnh thật, lọc theo nhóm hương, giới tính, dung tích và giá.*
-
-![Giỏ hàng và gói quà](/img/w050/04-gio-hang.webp)
-
-*Giỏ hàng: chọn gói quà, thiệp viết tay và áp mã giảm giá.*
-
-## Chức năng nổi bật
-
-- Chọn dung tích 30, 50, 100 ml, xem nốt hương đầu, giữa, cuối và độ lưu hương.
-- Mua kèm hộp quà xanh trắng, túi quà giấy mỹ thuật, thiệp viết tay hoặc combo hộp quà đỏ vàng.
-- Mã giảm giá kiểm tra thời hạn, đơn tối thiểu và lượt sử dụng còn lại.
-- Đặt hàng trừ tồn kho, chống đặt vượt tồn, hủy đơn chờ xác nhận hoàn tồn kho.
-- Quản trị sản phẩm, nhóm hương, mã giảm giá, gói quà, đơn hàng, khách hàng và báo cáo doanh thu.
+- Trang chủ giới thiệu thương hiệu Hương Ngọc, nhóm hương, sản phẩm nổi bật, khu vực quà tặng và mã giảm giá đang chạy.
+- Danh mục nước hoa có tìm kiếm, lọc theo nhóm hương, giới tính, dung tích, khoảng giá và sắp xếp theo giá.
+- Trang chi tiết hiển thị ảnh chai thật, nốt hương đầu, giữa, cuối, độ lưu hương và chọn dung tích 30, 50, 100 ml.
+- Giỏ hàng sửa số lượng không vượt tồn kho, chọn hộp quà xanh trắng, túi quà giấy mỹ thuật, thiệp viết tay hoặc combo hộp quà đỏ vàng, nhập nội dung thiệp.
+- Mã giảm giá kiểm tra thời hạn, điều kiện giá trị đơn tối thiểu và số lượt sử dụng còn lại.
+- Đặt hàng trừ tồn kho trong giao dịch cơ sở dữ liệu, chống đặt vượt tồn, hủy đơn chờ xác nhận được hoàn tồn kho.
+- Quản trị bảng điều khiển doanh thu, sản phẩm, nhóm hương, mã giảm giá, gói quà, đơn hàng, khách hàng và báo cáo doanh thu theo tháng.
 
 Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
+## Công nghệ và yêu cầu môi trường
+
+- PHP 8.2 trở lên, Laravel, Blade.
+- MySQL 8 hoặc MariaDB; kèm migration, schema.sql và seed.sql.
+- Cài đặt: Composer install, cấu hình .env, php artisan migrate --seed, php artisan serve.
+- Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
+
 ## Cơ sở dữ liệu
 
-| Nhóm bảng | Nội dung |
+Thiết kế dữ liệu gồm 8 bảng:
+
+| Bảng | Nội dung |
 |---|---|
-| Người dùng và nhóm hương | Tài khoản khách hàng, quản trị viên và 6 nhóm hương |
-| Sản phẩm và quà tặng | 12 chai nước hoa, tồn kho, giá và 4 lựa chọn gói quà |
-| Mã giảm giá | Điều kiện giảm, thời hạn, đơn tối thiểu và lượt dùng |
-| Đơn hàng | Đơn, chi tiết đơn và quà tặng kèm đơn |
+| users | Tài khoản khách hàng và quản trị |
+| scent_groups | Nhóm hương |
+| products | Nước hoa, dung tích, giá và tồn kho |
+| gift_options | Hộp quà, túi quà, thiệp viết tay và combo |
+| coupons | Mã giảm giá, thời hạn và lượt sử dụng |
+| orders | Đơn hàng và trạng thái |
+| order_items | Chi tiết sản phẩm trong đơn |
+| order_gifts | Quà và nội dung thiệp kèm đơn |
 
-![Sơ đồ ERD cơ sở dữ liệu bán nước hoa](/img/w050/preview-so-do-erd.webp)
+## Sơ đồ thiết kế trong gói
 
-*Sơ đồ ERD: 8 bảng dữ liệu của hệ thống bán nước hoa và quà tặng.*
+Gói bàn giao có 10 sơ đồ PNG kèm SVG: ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart triển khai và quản trị. Hai sơ đồ quan trọng nhất xem trước dưới đây; các sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+
+![Sơ đồ Use Case Code web bán nước hoa và quà tặng Laravel PHP MySQL](/img/w050/preview-so-do-use-case.webp)
+
+![Sơ đồ ERD 8 bảng users, scent_groups, products, gift_options, coupons, orders, order_items, order_gifts](/img/w050/preview-so-do-erd.webp)
+
+## Bạn nhận được gì
+
+Gói bàn giao gồm:
+
+- Mã nguồn Laravel PHP, Blade, MySQL kèm migration, dữ liệu khởi tạo 6 nhóm hương, 12 nước hoa, 4 gói quà, 4 mã giảm giá và ảnh thật trong source.
+- **Báo cáo Word .docx 26 trang** kèm 10 sơ đồ thiết kế và ảnh giao diện.
+- **Slide thuyết trình .pptx 15 slide** nền trắng chữ đen, ảnh giao diện thật.
+- **10 sơ đồ PNG kèm SVG:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart triển khai và quản trị.
+- **Ảnh giao diện thật** và ảnh bìa sản phẩm.
+- `schema.sql`, `seed.sql` và hướng dẫn cài đặt.
+
+Trang này có video giới thiệu 7:11, ảnh giao diện và sơ đồ xem trước để bạn đánh giá trước khi mua.
+
+## Phạm vi chức năng và lưu ý triển khai
+
+- Quy mô cửa hàng vừa và nhỏ, bán hàng trực tuyến trên web; chưa có ứng dụng di động riêng.
+- Thanh toán trực tuyến qua cổng thanh toán cần tích hợp thêm theo nhà cung cấp bạn chọn.
+
+## Kiểm thử
+
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+## Hỗ trợ và bàn giao
+
+- Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
+- Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
+- Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
+- Nhắn mã **W050** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

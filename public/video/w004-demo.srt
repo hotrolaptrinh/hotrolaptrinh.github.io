@@ -1,0 +1,56 @@
+1
+00:00:01,000 --> 00:00:04,744
+Phần mềm quản lý phòng khám thú y và lịch tiêm phòng.
+
+2
+00:00:09,000 --> 00:00:39,120
+Xin chào các bạn. Đây là phần mềm quản lý phòng khám thú y và lịch tiêm phòng, chạy trên trình duyệt với Node.js thuần, không cần cài thêm thư viện. Màn hình đăng nhập chia đôi với ảnh thật của phòng khám, ô nhập để trống và không hiển thị mật khẩu mẫu. Trước hết, chúng ta thử đăng nhập với mật khẩu chưa đúng để xem cách hệ thống phản hồi. Hệ thống báo rõ sai tên đăng nhập hoặc mật khẩu, đồng thời gợi ý thử lại. Sau đó đăng nhập bằng tài khoản quản trị để vào lịch tuần của phòng khám.
+
+3
+00:00:41,000 --> 00:01:15,032
+Ngay khi đăng nhập, bốn thẻ chỉ số ở đầu trang cho thấy bức tranh tổng quan: tám thú cưng đang quản lý, hai lịch hẹn trong hôm nay, bốn mũi tiêm đến hạn nhắc trong ba mươi ngày tới và hai loại vắc xin sắp hết, còn từ mười liều trở xuống. Bên dưới là lịch tuần bảy ngày, ngày hôm nay được làm nổi bật. Mỗi lịch hẹn hiển thị rõ giờ, loại lịch khám, tiêm phòng hay tái khám, tên thú cưng, chủ nuôi, bác sĩ phụ trách và trạng thái. Cuối trang là danh sách nhắc tiêm đến hạn, trong đó bé Miu đã quá hạn mũi bốn bệnh mèo, kèm số điện thoại chủ nuôi để nhân viên gọi nhắc.
+
+4
+00:01:21,000 --> 00:01:42,864
+Tiếp theo là màn hình thú cưng và chủ nuôi. Danh sách hiện tám thú cưng kèm loài, giống, năm sinh, cân nặng và chủ nuôi. Để tiếp nhận một khách hàng mới, chúng ta thêm chủ nuôi Hồ Thanh An với số điện thoại và địa chỉ, rồi bấm Thêm chủ nuôi. Hệ thống báo đã thêm thành công và chủ nuôi mới xuất hiện ngay trong danh sách chọn khi tạo hồ sơ thú cưng.
+
+5
+00:01:56,000 --> 00:02:18,152
+Bây giờ thêm thú cưng Mochi, giống Poodle, cân nặng năm phẩy sáu ki lô gam, thuộc về chủ nuôi vừa tạo, kèm ghi chú thân thiện, thích được vuốt ve. Sau khi lưu, hệ thống báo đã thêm thú cưng Mochi và tổng số thú cưng tăng lên chín. Mọi thao tác đều có thông báo thành công hoặc lỗi rõ ràng bằng tiếng Việt, giúp nhân viên tại quầy biết chắc dữ liệu đã được ghi nhận.
+
+6
+00:02:33,000 --> 00:02:56,088
+Khi cần tra cứu nhanh, ô tìm kiếm hỗ trợ gõ không dấu. Gõ ho thanh an, hệ thống tìm đúng Mochi của Hồ Thanh An. Bộ lọc theo loài cũng rất tiện: chọn mèo để xem ba bé Miu, Mun và Kem, rồi quay lại toàn bộ danh sách. Tìm kiếm theo tên thú cưng, chủ nuôi hoặc giống đều cho kết quả ngay, phù hợp khi phòng khám đông khách và cần mở hồ sơ trong vài giây.
+
+7
+00:03:09,000 --> 00:03:29,976
+Quay lại lịch tuần để đặt lịch khám cho Mochi vào mười lăm giờ chiều nay, loại lịch khám tổng quát với bác sĩ Nguyễn Hoàng Nam, kèm ghi chú khám tổng quát lần đầu. Bấm Đặt lịch, hệ thống báo đã đặt lịch lúc mười lăm giờ hôm nay. Lịch mới lập tức xuất hiện trong cột ngày hôm nay của lịch tuần, giúp cả đội ngũ cùng nhìn thấy và chuẩn bị phòng khám, dụng cụ trước giờ hẹn.
+
+8
+00:03:46,000 --> 00:04:07,432
+Một nghiệp vụ quan trọng là chặn trùng lịch của cùng một bác sĩ. Chúng ta thử đặt thêm một lịch nữa cũng vào mười lăm giờ hôm nay cho cùng bác sĩ Nguyễn Hoàng Nam. Hệ thống lập tức chặn lại và báo bác sĩ đã có lịch vào giờ này, vui lòng chọn giờ khác. Nhờ vậy phòng khám tránh được cảnh hai khách cùng đến một giờ, còn lịch của Mochi vẫn hiện rõ trên lịch tuần hôm nay.
+
+9
+00:04:21,000 --> 00:04:42,792
+Sang màn hình vắc xin để kiểm tra tồn kho. Vắc xin năm bệnh cho chó chỉ còn tám liều và vắc xin Parvo cho chó con còn sáu liều, cả hai đều được đánh dấu sắp hết khi còn từ mười liều trở xuống. Chúng ta nhập kho thêm hai mươi liều vắc xin năm bệnh cho chó. Hệ thống báo đã nhập kho và số liều hiện có tăng lên hai mươi tám, sẵn sàng cho các mũi tiêm sắp tới.
+
+10
+00:04:48,000 --> 00:05:09,600
+Ngay sau đó, ghi nhận mũi tiêm vắc xin năm bệnh cho Mochi trong hôm nay, kèm ghi chú mũi năm bệnh định kỳ và ngày nhắc lại. Khi lưu, hệ thống tự trừ một liều khỏi tồn kho, còn hai mươi bảy liều, đồng thời tạo lịch sử tiêm để lần sau tra cứu và nhắc chủ nuôi đúng hạn. Nếu vắc xin đã hết kho, hệ thống cũng chặn ghi tiêm để tránh số liệu tồn kho bị âm.
+
+11
+00:05:23,000 --> 00:05:44,456
+Màn hình thống kê tổng hợp lại toàn bộ hoạt động của phòng khám sau các thao tác vừa rồi: bảy chủ nuôi, chín thú cưng, lịch hẹn hôm nay và nhắc tiêm trong ba mươi ngày. Thú cưng theo loài gồm sáu bé chó và ba bé mèo. Giá trị tồn kho vắc xin hiện tại là hai mươi ba triệu bốn trăm bảy mươi nghìn đồng, và chỉ còn vắc xin Parvo nằm trong danh sách sắp hết cần nhập bổ sung.
+
+12
+00:05:51,000 --> 00:06:16,056
+Cuối cùng là phân quyền. Đăng xuất tài khoản quản trị và đăng nhập bằng tài khoản bác sĩ Nguyễn Hoàng Nam. Bác sĩ vẫn xem lịch tuần, đặt lịch, thêm chủ nuôi, ghi nhận tiêm và nhập kho như công việc hằng ngày. Nhưng khi bác sĩ thử xóa thú cưng Mochi khỏi danh sách, hệ thống chặn lại và báo chỉ quản trị viên mới được xóa thú cưng. Hồ sơ của Mochi vẫn nguyên vẹn, tránh mất lịch sử khám và tiêm phòng.
+
+13
+00:06:38,000 --> 00:06:47,864
+Quay lại lịch tuần để tổng kết cuối buổi: chín thú cưng đang quản lý, lịch hẹn hôm nay, nhắc tiêm và tồn kho vắc xin đều đã cập nhật khớp với các thao tác vừa thực hiện.
+
+14
+00:06:53,000 --> 00:06:57,584
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

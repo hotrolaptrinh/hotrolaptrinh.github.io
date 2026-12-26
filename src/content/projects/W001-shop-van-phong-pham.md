@@ -5,7 +5,7 @@ category: "web"
 price: 69000
 sale: 0
 video:
-  src: "/video/W001-demo-van-phong-pham.mp4"
+  src: "/video/w001-demo.mp4"
   poster: "/video/W001-poster.webp"
   duration: "6:10"
   durationSeconds: 370
@@ -82,7 +82,7 @@ tags: ["php", "laravel"]
 published: true
 desc: "Source code đồ án website bán văn phòng phẩm PHP Laravel: danh mục, tìm kiếm, giỏ hàng theo tồn kho, đặt hàng, bình luận, đánh giá, báo giá doanh nghiệp và quản trị, kèm báo cáo Word 42 trang, slide 18 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+testStatus: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định"
 keywords: ["website bán văn phòng phẩm", "code Laravel bán hàng", "giỏ hàng tồn kho", "báo giá doanh nghiệp", "đồ án PHP", "báo cáo Word"]
 features:
   - "Danh mục văn phòng phẩm nhiều cấp, thương hiệu, tìm kiếm và lọc sản phẩm"
@@ -94,7 +94,7 @@ features:
 documents:
   - label: "Mã nguồn"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định"
+    detail: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định"
   - label: "Báo cáo đồ án"
     format: "Word (.docx) và PDF"
     pages: 42
@@ -121,8 +121,8 @@ faq:
     a: "Cài PHP 8.1 trở lên và Composer, chạy composer install để cài đúng phiên bản trong composer.lock, cấu hình .env rồi chạy php artisan migrate --seed và php artisan serve."
   - q: "Tài khoản quản trị là gì?"
     a: "Tài khoản quản trị ban đầu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài PHP và Composer"
     description: "Chuẩn bị PHP 8.1 trở lên, Composer và MySQL hoặc SQLite theo hướng dẫn kèm gói."

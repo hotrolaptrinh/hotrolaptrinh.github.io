@@ -1,0 +1,83 @@
+1
+00:00:04,000 --> 00:00:07,474
+Chào mừng bạn đến với website bán văn phòng phẩm An Phát.
+
+2
+00:00:07,474 --> 00:00:19,360
+Đây là hệ thống bán giấy in, bút viết, bìa hồ sơ và dụng cụ bàn làm việc cho văn phòng, trường học và doanh nghiệp, với danh mục rõ ràng, giá sau giảm và tồn kho hiển thị ngay trên từng sản phẩm.
+
+3
+00:00:26,000 --> 00:00:32,208
+Khách hàng lọc sản phẩm theo danh mục hai cấp, chẳng hạn nhóm bút viết rồi đến bút bi và bút gel.
+
+4
+00:00:32,208 --> 00:00:39,440
+Ô tìm kiếm giúp tìm nhanh theo tên, ví dụ giấy in A bốn, và bộ lọc danh mục thu hẹp kết quả về đúng nhóm cần mua.
+
+5
+00:01:00,000 --> 00:01:08,640
+Trang chi tiết giấy in A bốn Double A tám mươi gam cho thấy ảnh sản phẩm thật, mô tả, tồn kho, đánh giá của khách đã mua và bình luận.
+
+6
+00:01:08,640 --> 00:01:15,216
+Khách chọn số lượng mười ram cho văn phòng nhỏ, thêm vào giỏ, rồi thêm tiếp năm hộp bút bi Thiên Long.
+
+7
+00:01:38,000 --> 00:01:42,496
+Trong giỏ hàng, sửa số lượng thì tổng tiền cập nhật ngay theo giá sau giảm.
+
+8
+00:01:42,496 --> 00:01:51,488
+Khi thử đặt số lượng vượt tồn kho, hệ thống giới hạn đúng số còn lại và gợi ý gọi cửa hàng để báo giá đơn lớn, tránh đặt hàng không có thật trong kho.
+
+9
+00:02:18,000 --> 00:02:21,166
+Thanh toán yêu cầu tài khoản để khách theo dõi đơn.
+
+10
+00:02:21,166 --> 00:02:26,752
+Khách mới đăng ký nhanh, gửi bình luận và bình luận chờ cửa hàng duyệt trước khi hiển thị.
+
+11
+00:02:26,752 --> 00:02:34,325
+Sau đó khách nhập người nhận, số điện thoại, địa chỉ giao hàng, ghi chú xuất hóa đơn công ty và mã giao dịch chuyển khoản.
+
+12
+00:02:34,325 --> 00:02:40,656
+Gửi đơn thành công, giỏ hàng được xóa, đơn ở trạng thái chờ xử lý và tồn kho trừ đúng số lượng đã đặt.
+
+13
+00:03:44,000 --> 00:03:52,040
+Doanh nghiệp mua số lượng lớn gửi danh sách mặt hàng để nhận báo giá trong ngày qua điện thoại hoặc thư điện tử của cửa hàng, kèm điều kiện xuất hóa đơn.
+
+14
+00:04:02,000 --> 00:04:05,381
+Phía cửa hàng, quản trị viên đăng nhập khu vực riêng.
+
+15
+00:04:05,381 --> 00:04:09,655
+Bảng điều khiển thống kê sản phẩm, đơn hàng và doanh thu sáu tháng.
+
+16
+00:04:09,655 --> 00:04:16,928
+Quản trị viên tìm và sửa sản phẩm, mở đơn vừa đặt của khách, xác nhận đã thanh toán rồi chuyển đơn sang đang giao.
+
+17
+00:05:10,000 --> 00:05:13,296
+Cây danh mục gồm bốn nhóm chính và mười hai danh mục con.
+
+18
+00:05:13,296 --> 00:05:21,160
+Bình luận mới chờ duyệt được trả lời cảm ơn ngay trong quản trị, sau khi duyệt mới hiển thị phía khách, giữ nội dung cửa hàng luôn sạch.
+
+19
+00:05:42,000 --> 00:05:47,056
+Giao diện điện thoại thu gọn để khách xem danh sách và thêm sản phẩm vào giỏ mọi lúc.
+
+20
+00:05:47,056 --> 00:05:53,005
+Website bán văn phòng phẩm An Phát đã sẵn sàng vận hành cho cửa hàng bán lẻ và báo giá doanh nghiệp.
+
+21
+00:05:53,005 --> 00:05:57,288
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

@@ -1,0 +1,84 @@
+1
+00:00:02,100 --> 00:00:09,825
+Phần mềm quản lý xưởng may gia công giúp theo dõi từng đơn sản xuất từ chờ cắt, đang may, kiểm tra, đóng gói đến hoàn thành.
+
+2
+00:00:09,775 --> 00:00:15,512
+Quản trị đăng nhập để vào bảng Kanban, nơi toàn bộ đơn hàng của xưởng hiện ra trong một màn hình.
+
+3
+00:00:30,100 --> 00:00:39,587
+Trên Kanban có năm cột công đoạn và các thẻ thống kê: tổng số đơn, đơn trễ hạn, nguyên phụ liệu sắp hết, tổng giá trị, đã thu và còn phải thu.
+
+4
+00:00:39,537 --> 00:00:43,625
+Đơn trễ hạn được cảnh báo đỏ để ưu tiên xử lý ngay đầu ngày.
+
+5
+00:01:04,100 --> 00:01:10,525
+Tìm kiếm theo mã đơn, khách hàng hoặc sản phẩm, rồi lọc theo công đoạn để xem nhanh nhóm đơn cần xử lý.
+
+6
+00:01:10,475 --> 00:01:14,587
+Xóa lọc là trở về đầy đủ danh sách đơn đang chạy trong xưởng.
+
+7
+00:01:40,100 --> 00:01:46,212
+Thêm đơn sản xuất mới với khách hàng, sản phẩm, số lượng, đơn giá gia công và hạn giao.
+
+8
+00:01:46,162 --> 00:01:50,362
+Giá trị đơn được tự tính, thẻ đơn xuất hiện ở cột chờ cắt.
+
+9
+00:01:50,362 --> 00:01:54,812
+Nếu nhập trùng mã đơn, hệ thống chặn ngay và báo rõ lý do.
+
+10
+00:03:04,100 --> 00:03:07,675
+Chuyển công đoạn ngay trên thẻ đơn khi tổ bắt đầu may.
+
+11
+00:03:07,625 --> 00:03:14,987
+Ghi sản lượng theo công nhân và đơn giá sản phẩm, tiến độ đơn tự cộng, đồng thời lương sản phẩm của công nhân được tính theo tháng.
+
+12
+00:03:43,100 --> 00:03:47,475
+Nguyên phụ liệu có tồn kho, tồn tối thiểu và cảnh báo sắp hết.
+
+13
+00:03:47,425 --> 00:03:54,637
+Xuất kho cho từng đơn được ghi lịch sử rõ ràng, và nếu xuất vượt tồn còn lại, hệ thống sẽ chặn để tránh lệch số liệu kho.
+
+14
+00:04:07,100 --> 00:04:10,150
+Giao hàng được ghi theo từng đợt cho từng đơn.
+
+15
+00:04:10,100 --> 00:04:16,375
+Hệ thống cho biết đã giao bao nhiêu, còn chưa giao bao nhiêu, và chặn giao vượt số lượng còn lại của đơn.
+
+16
+00:04:30,100 --> 00:04:35,537
+Thanh toán cũng ghi theo từng đợt, với số đã thu và còn phải thu của từng đơn luôn rõ ràng.
+
+17
+00:04:35,487 --> 00:04:39,925
+Nhờ vậy cuối kỳ không phải rà lại sổ để biết khách nào còn nợ bao nhiêu.
+
+18
+00:04:58,100 --> 00:05:03,262
+Báo cáo lương sản phẩm theo từng công nhân và từng tổ giúp chốt lương cuối tháng nhanh hơn.
+
+19
+00:05:03,212 --> 00:05:09,587
+Tổ trưởng vận hành sản xuất được, nhưng ghi thanh toán bị chặn ở máy chủ, chỉ quản trị mới thực hiện được.
+
+20
+00:05:36,100 --> 00:05:43,337
+Từ nhận đơn, cắt may, kiểm tra, đóng gói đến giao hàng và thu tiền, toàn bộ xưởng nằm trên một hệ thống.
+
+21
+00:05:43,287 --> 00:05:47,750
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+

@@ -6,10 +6,10 @@ price: 69000
 sale: 0
 thumbnail: "/img/w004-v4/01-lich-tuan.webp"
 video:
-  src: "/video/W004-demo-phong-kham-thu-y.mp4"
+  src: "/video/w004-demo.mp4"
   poster: "/video/W004-poster.webp"
-  duration: "6:57"
-  durationSeconds: 417
+  duration: "7:02"
+  durationSeconds: 422
   caption: "Đăng nhập, lịch khám và tiêm theo tuần, thêm chủ nuôi và thú cưng, đặt lịch, chặn trùng giờ bác sĩ, nhập kho và ghi mũi tiêm trừ tồn vắc xin, thống kê và phân quyền."
 images:
   - "/img/w004-v4/01-lich-tuan.webp"
@@ -90,9 +90,9 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ['nodejs', 'javascript']
 published: true
-desc: "Source code đồ án quản lý phòng khám thú y và lịch tiêm phòng Node.js: lịch tuần, đặt lịch chặn trùng giờ bác sĩ, thú cưng, chủ nuôi, tồn kho vắc xin, nhắc tiêm 30 ngày, kèm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ và dữ liệu mẫu."
+desc: "Source code đồ án quản lý phòng khám thú y và lịch tiêm phòng Node.js: lịch tuần, đặt lịch chặn trùng giờ bác sĩ, thú cưng, chủ nuôi, tồn kho vắc xin, nhắc tiêm 30 ngày, kèm báo cáo Word 27 trang, slide 14 trang, 10 sơ đồ và dữ liệu mẫu."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm chứng"
 keywords: ["phòng khám thú y", "tiêm phòng thú cưng", "lịch khám thú y", "quản lý thú cưng", "vắc xin", "nhắc tiêm", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Lịch tuần 7 ngày, chuyển tuần trước/sau, đặt lịch khám, tiêm phòng, tái khám; chặn trùng giờ của cùng bác sĩ và cập nhật Đã khám, Hủy"
@@ -134,15 +134,15 @@ faq:
   - q: "Máy chưa cài MySQL, XAMPP hay thư viện Node nào có chạy được không?"
     a: "Được. Chương trình chỉ cần Node.js 18 trở lên, dùng module http có sẵn, không cần npm install. Dữ liệu lưu file JSON tự tạo kèm dữ liệu mẫu ở lần chạy đầu. File schema.sql và seed.sql là bản mô tả quan hệ 6 bảng tương đương để trình bày thiết kế và chuyển sang SQL khi cần, chương trình không chạy SQLite trực tiếp."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ảnh giao diện và 6 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
+    a: "Có. Báo cáo Word 27 trang và slide 14 trang dùng đúng chức năng, bảng dữ liệu, ảnh giao diện và 10 sơ đồ của chương trình. Phần chưa làm được ghi rõ trong mục giới hạn."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
   - q: "Có sửa được tên vắc xin, ngưỡng cảnh báo tồn kho và dữ liệu mẫu không?"
     a: "Được. Ngưỡng cảnh báo nằm ở hằng số LOW_STOCK đầu file server.js, dữ liệu mẫu nằm trong hàm seed() và database/seed.sql. Báo cáo có hướng dẫn cấu trúc để sửa."
   - q: "Có video giới thiệu không?"
     a: "Có video giới thiệu thao tác 6:57 ở tab Video giới thiệu phía trên, quay trực tiếp trên chương trình. Ngoài video còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install, MySQL hay XAMPP. Chương trình chỉ dùng module có sẵn của Node.js."
@@ -150,7 +150,7 @@ setup:
     description: "Chạy `node server.js` trong thư mục source của gói, sau đó mở `http://127.0.0.1:8002`."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói; dữ liệu mẫu tự nạp ở lần chạy đầu."
-changelog: ["v1.4: bổ sung video giới thiệu thao tác 6:57", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 6 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
+changelog: ["v1.4: bổ sung video giới thiệu thao tác 6:57", "v1.3: cập nhật giao diện, chụp lại 7 ảnh giao diện (gồm bản điện thoại)", "v1.0: hoàn thiện gói đồ án gồm báo cáo Word 27 trang, slide 14 trang, 10 sơ đồ, 8 ảnh giao diện", "v1.1: bổ sung video giới thiệu thao tác 1:18 và siết tìm kiếm theo cụm đề tài"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -209,7 +209,7 @@ Dữ liệu mẫu gồm 8 chủ nuôi, 10 thú cưng, 5 loại vắc xin, 14 l�
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống và Sequence đặt lịch. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống và Sequence đặt lịch. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case phần mềm quản lý phòng khám thú y với quản trị và bác sĩ](/img/diagrams/W004-use-case.png)
 
@@ -229,7 +229,7 @@ Gói zip gồm:
 - `tests/test_api.js`: script kiểm thử tự động.
 - **Báo cáo Word .docx 27 trang:** bìa, mục lục, mở đầu, khảo sát yêu cầu, phân tích thiết kế, cơ sở dữ liệu, cài đặt, giao diện, kiểm thử, kết luận, tài liệu tham khảo, phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ của chương trình.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
+- **10 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity đặt lịch, Activity tiêm phòng, kiến trúc hệ thống, Sequence đặt lịch.
 - **7 ảnh giao diện** bản PNG và WebP.
 
 Có video giới thiệu thao tác 6:57 ở tab Video giới thiệu phía trên và trong gói bàn giao. Trang này còn có 7 ảnh chụp giao diện, xem trước một phần báo cáo Word và slide, báo cáo có phụ lục kịch chương trình từng bước.

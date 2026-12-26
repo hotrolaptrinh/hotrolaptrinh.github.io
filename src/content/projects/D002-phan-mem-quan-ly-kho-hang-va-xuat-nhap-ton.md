@@ -1,7 +1,7 @@
 ---
 title: "Code phần mềm quản lý kho hàng và xuất nhập tồn C# WinForms SQL Server, chặn xuất vượt tồn"
 date: 2026-12-24
-category: "khac"
+category: "desktop"
 price: 69000
 sale: 0
 thumbnail: "/img/d002/02.webp"

@@ -1,0 +1,135 @@
+1
+00:00:04,000 --> 00:00:10,023
+Chào mừng bạn đến với Hương Ngọc, website bán nước hoa và quà tặng xây dựng bằng Laravel và MySQL.
+
+2
+00:00:10,023 --> 00:00:18,750
+Trang chủ giới thiệu thương hiệu, sáu nhóm hương, sản phẩm nổi bật, khu vực quà tặng và các mã giảm giá đang chạy, với ảnh chai nước hoa thật.
+
+3
+00:00:18,750 --> 00:00:26,248
+Khách cuộn xem từng nhóm hương như hoa cỏ, trái cây, gỗ ấm hay phương đông và mở nhanh sản phẩm nổi bật ngay từ trang chủ.
+
+4
+00:00:32,000 --> 00:00:35,522
+Danh mục nước hoa gồm mười hai chai thuộc sáu nhóm hương.
+
+5
+00:00:35,522 --> 00:00:43,925
+Khách tìm kiếm theo tên, lọc theo nhóm hương, giới tính, dung tích và khoảng giá, đồng thời sắp xếp theo giá để chọn nhanh chai phù hợp.
+
+6
+00:00:43,925 --> 00:00:52,328
+Mỗi thẻ sản phẩm hiển thị ảnh chai thật, dung tích, giá bán và nút thêm vào giỏ, giúp khách so sánh nhanh giữa các chai cùng nhóm hương.
+
+7
+00:01:02,000 --> 00:01:10,525
+Trang chi tiết hiển thị ảnh chai thật, nốt hương đầu, giữa và cuối, độ lưu hương cùng dung tích ba mươi, năm mươi hoặc một trăm mi li lít.
+
+8
+00:01:10,525 --> 00:01:13,057
+Khách thêm sản phẩm vào giỏ ngay tại đây.
+
+9
+00:01:13,057 --> 00:01:20,408
+Phần mô tả kể câu chuyện mùi hương, gợi ý dịp sử dụng và sản phẩm cùng nhóm hương ở cuối trang để khách tham khảo thêm.
+
+10
+00:01:28,000 --> 00:01:35,264
+Trong giỏ hàng, khách sửa số lượng, mua kèm hộp quà, túi quà hoặc thiệp viết tay và nhập nội dung thiệp gửi người nhận.
+
+11
+00:01:35,264 --> 00:01:38,072
+Tổng tiền cập nhật rõ ràng trước khi đặt hàng.
+
+12
+00:01:38,072 --> 00:01:46,312
+Tóm tắt đơn hàng tách rõ tạm tính, tiền gói quà, phần giảm giá và tổng cộng, khách kiểm tra lại toàn bộ trước khi chuyển sang đặt hàng.
+
+13
+00:01:56,000 --> 00:02:04,859
+Hệ thống kiểm soát tồn kho chặt chẽ: số lượng trong giỏ không vượt tồn hiện có, đặt hàng trừ tồn trong giao dịch cơ sở dữ liệu và chặn mọi đơn đặt vượt tồn.
+
+14
+00:02:04,859 --> 00:02:12,128
+Trường hợp chai còn ít hàng, hệ thống báo rõ số tồn còn lại để khách điều chỉnh số lượng thay vì đặt hàng rồi mới biết hết hàng.
+
+15
+00:02:22,000 --> 00:02:27,373
+Mã giảm giá được kiểm tra thời hạn, giá trị đơn tối thiểu và số lượt sử dụng còn lại.
+
+16
+00:02:27,373 --> 00:02:33,567
+Mã hết hạn hoặc hết lượt bị từ chối kèm thông báo rõ ràng, mã còn hạn được áp đúng phần trăm giảm.
+
+17
+00:02:33,567 --> 00:02:41,152
+Khi mã hợp lệ, số tiền giảm hiển thị ngay trong tóm tắt đơn và lượt sử dụng của mã được ghi nhận khi đơn đặt thành công.
+
+18
+00:02:50,000 --> 00:02:56,394
+Khách đăng nhập bằng tài khoản của mình, màn đăng nhập chia hai phần với ảnh nước hoa thật và biểu mẫu để trống.
+
+19
+00:02:56,394 --> 00:03:00,962
+Sau đó khách xác nhận thông tin người nhận và đặt hàng thanh toán khi nhận hàng.
+
+20
+00:03:00,962 --> 00:03:08,384
+Thông tin người nhận gồm họ tên, số điện thoại và địa chỉ giao hàng, biểu mẫu kiểm tra dữ liệu và báo lỗi bằng tiếng Việt rõ ràng.
+
+21
+00:03:20,000 --> 00:03:29,042
+Đơn hàng được tạo với mã riêng, khách theo dõi trong mục đơn của tôi và có thể hủy đơn chờ xác nhận, khi đó tồn kho được hoàn lại đầy đủ cho từng sản phẩm.
+
+22
+00:03:29,042 --> 00:03:35,984
+Chi tiết đơn hiển thị sản phẩm, gói quà, nội dung thiệp và tổng tiền, giúp khách đối chiếu khi nhận hàng và thanh toán.
+
+23
+00:03:52,000 --> 00:04:00,981
+Ở khu vực quản trị, bảng điều khiển tổng hợp doanh thu, số đơn theo trạng thái, sản phẩm bán chạy và mặt hàng sắp hết hàng để cửa hàng chủ động nhập bổ sung.
+
+24
+00:04:00,981 --> 00:04:07,960
+Các đơn gần đây và trạng thái xử lý cũng hiển thị tại đây, quản trị viên nắm được việc cần làm ngay khi mở trang quản trị.
+
+25
+00:04:22,000 --> 00:04:31,263
+Quản trị viên thêm và sửa sản phẩm nước hoa với giá, tồn kho, nốt hương và ảnh thật, đồng thời quản lý nhóm hương, mã giảm giá và các lựa chọn gói quà.
+
+26
+00:04:31,263 --> 00:04:38,992
+Mọi thay đổi về giá và tồn kho áp dụng ngay phía khách hàng, không cần thao tác kỹ thuật, phù hợp cửa hàng vận hành hằng ngày.
+
+27
+00:05:04,000 --> 00:05:07,997
+Đơn hàng được xác nhận và chuyển trạng thái ngay trong khu vực quản trị.
+
+28
+00:05:07,997 --> 00:05:13,270
+Danh sách khách hàng và báo cáo doanh thu theo tháng giúp cửa hàng theo dõi kết quả kinh doanh.
+
+29
+00:05:13,270 --> 00:05:20,320
+Báo cáo tổng hợp doanh thu từng tháng từ các đơn hoàn thành, hỗ trợ cửa hàng đánh giá mùa vụ và hiệu quả chương trình giảm giá.
+
+30
+00:05:46,000 --> 00:05:53,478
+Sản phẩm mới sau khi thêm hiển thị ngay phía khách hàng trong danh mục, sẵn sàng cho khách chọn mua kèm gói quà và thiệp viết tay.
+
+31
+00:05:53,478 --> 00:06:00,784
+Toàn bộ luồng từ xem sản phẩm, chọn gói quà, áp mã giảm giá đến đặt hàng và quản trị đều vận hành liền mạch trên cùng hệ thống.
+
+32
+00:06:22,000 --> 00:06:26,114
+Hương Ngọc đã sẵn sàng vận hành cho cửa hàng nước hoa và quà tặng.
+
+33
+00:06:26,114 --> 00:06:30,601
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+34
+00:06:30,601 --> 00:06:34,528
+Cảm ơn bạn đã theo dõi phần giới thiệu thao tác của Hương Ngọc.

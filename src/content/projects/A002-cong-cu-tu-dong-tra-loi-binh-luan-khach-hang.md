@@ -2,7 +2,7 @@
 title: "Code công cụ tự động trả lời bình luận khách hàng, web kèm kịch bản trả lời cho shop bán hàng"
 date: 2026-12-24
 category: "web"
-price: 69000
+price: 99000
 sale: 0
 thumbnail: "/img/a002/01.webp"
 images:
@@ -79,7 +79,7 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, dữ liệu lưu cục bộ, flowchart triển khai và kịch bản nhận diện ý"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
+    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 99.000đ"
 faq:
   - q: "Chương trình chạy thế nào?"
     a: "Mở tệp index.html trong thư mục mã nguồn bằng trình duyệt là dùng, không cần cài đặt thêm, không cần tài khoản và không gọi dịch vụ trả phí."
@@ -107,7 +107,7 @@ require: ["Trình duyệt web hiện đại"]
 
 # Code công cụ tự động trả lời bình luận khách hàng Trả Lời Nhanh
 
-Trả Lời Nhanh A002 là công cụ web giúp shop xử lý bình luận khách hàng nhanh và nhất quán. Hộp thư bình luận kèm ảnh sản phẩm thật, tự nhận diện ý hỏi giá, hỏi giao hàng, đổi trả theo từ khóa, mẫu trả lời sửa được, trả lời hàng loạt có xem trước, gắn nhãn trạng thái và thống kê bình luận. Chương trình chạy trên máy của shop, không gọi dịch vụ trả phí, không tự đăng lên mạng xã hội. Giá HTLT: 69.000đ.
+Trả Lời Nhanh A002 là công cụ web giúp shop xử lý bình luận khách hàng nhanh và nhất quán. Hộp thư bình luận kèm ảnh sản phẩm thật, tự nhận diện ý hỏi giá, hỏi giao hàng, đổi trả theo từ khóa, mẫu trả lời sửa được, trả lời hàng loạt có xem trước, gắn nhãn trạng thái và thống kê bình luận. Chương trình chạy trên máy của shop, không gọi dịch vụ trả phí, không tự đăng lên mạng xã hội. Giá HTLT: 99.000đ.
 
 ![Hộp thư bình luận tổng quan](/img/a002/01.webp)
 

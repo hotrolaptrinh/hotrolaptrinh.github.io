@@ -5,10 +5,10 @@ category: "web"
 price: 49000
 sale: 0
 video:
-  src: "/video/W013-demo-nong-trai-rau-sach.mp4"
+  src: "/video/w013-demo.mp4"
   poster: "/video/W013-poster.webp"
-  duration: "6:17"
-  durationSeconds: 377
+  duration: "5:31"
+  durationSeconds: 331
   caption: "Video giới thiệu: đăng nhập, xem Gantt vụ mùa, thêm vụ rau muống và luống mới, ghi chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc và báo cáo sản lượng."
 thumbnail: "/img/w013-v2/02-tong-quan-gantt.webp"
 images:
@@ -92,9 +92,9 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["python", "sqlite"]
 published: true
-desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ, 10 ảnh giao diện và video giới thiệu 6:17."
+desc: "Source code đồ án quản lý nông trại rau sạch Python SQLite: Gantt chu kỳ cây trồng, luống, vụ mùa, nhật ký chăm sóc, thu hoạch sinh mã lô, truy xuất nguồn gốc, kèm báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ, 10 ảnh giao diện và video giới thiệu 5:31."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm chứng"
 keywords: ["nông trại rau sạch", "Gantt cây trồng", "truy xuất nguồn gốc", "luống trồng", "vụ mùa", "đồ án Python", "SQLite", "báo cáo Word", "ERD", "Use Case"]
 features:
   - "Ảnh thật của từng cây trồng và lô rau hiển thị ở Gantt, vụ mùa, thu hoạch, truy xuất lô và báo cáo"
@@ -107,7 +107,7 @@ features:
 documents:
   - label: "Mã nguồn"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     pages: 22
@@ -126,7 +126,7 @@ documents:
     detail: "10 ảnh giao diện máy tính và điện thoại."
   - label: "Video giới thiệu"
     format: "MP4"
-    detail: "6:17, giới thiệu đăng nhập, vụ mùa, luống trồng, chăm sóc, thu hoạch, truy xuất lô và báo cáo."
+    detail: "5:31, giới thiệu đăng nhập, vụ mùa, luống trồng, chăm sóc, thu hoạch, truy xuất lô và báo cáo."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
     format: "database/schema.sql và database/seed.sql"
     detail: "5 bảng: users, beds, crops, care_tasks, harvests, dữ liệu mẫu."
@@ -140,8 +140,8 @@ faq:
     a: "Có. Báo cáo Word 22 trang và slide 14 trang dùng đúng chức năng, 5 bảng dữ liệu, 10 ảnh giao diện và 10 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Python 3.10 trở lên"
     description: "Không cần cài thư viện ngoài hay máy chủ cơ sở dữ liệu; SQLite đi kèm Python."
@@ -149,7 +149,7 @@ setup:
     description: "Chạy python3 app.py rồi mở http://127.0.0.1:18081; cơ sở dữ liệu mẫu tự tạo ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.3: ảnh thật của từng cây trồng trong dữ liệu vụ mùa và lô thu hoạch, chụp lại ảnh giao diện", "v1.2: bổ sung video giới thiệu 6:17, báo cáo Word 22 trang, bộ 10 sơ đồ và 10 ảnh giao diện"]
+changelog: ["v1.5: quay lại video giới thiệu 5:31 đạt chuẩn, giọng NamMinh, phụ đề riêng", "v1.4: kiểm chứng lại 26/12/2026, bổ sung chương trình kiểm tra tự động trong gói, đồng bộ tài liệu với dữ liệu mẫu", "v1.3: ảnh thật của từng cây trồng trong dữ liệu vụ mùa và lô thu hoạch, chụp lại ảnh giao diện", "v1.2: bổ sung video giới thiệu 5:31, báo cáo Word 22 trang, bộ 10 sơ đồ và 10 ảnh giao diện"]
 require: ["Python 3.10 trở lên", "SQLite đi kèm Python", "Trình duyệt web hiện đại"]
 ---
 
@@ -205,7 +205,7 @@ Gói bàn giao gồm:
 - **10 ảnh giao diện** máy tính và điện thoại, với dữ liệu mẫu.
 - `database/schema.sql`, `database/seed.sql`, ảnh cây trồng tại `assets/crops/` và README.md.
 
-Trang này có video giới thiệu 6:17, ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Trang này có video giới thiệu 5:31, ảnh giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
@@ -214,7 +214,7 @@ Trang này có video giới thiệu 6:17, ảnh giao diện, xem trước báo c
 
 ## Kiểm thử
 
-Đã kiểm thử.
+Đã kiểm chứng.
 
 ## Hỗ trợ và bàn giao
 

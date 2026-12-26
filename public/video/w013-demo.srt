@@ -1,0 +1,175 @@
+1
+00:00:00,100 --> 00:00:09,625
+Chào các bạn, đây là chương trình quản lý nông trại rau sạch, giúp theo dõi vụ mùa, luống trồng, việc chăm sóc, thu hoạch và truy xuất lô hàng trong một nơi duy nhất.
+
+2
+00:00:09,575 --> 00:00:16,462
+Màn hình đăng nhập để trống cả tên đăng nhập và mật khẩu, thông tin tài khoản mẫu chỉ nằm trong hướng dẫn cài đặt kèm theo.
+
+3
+00:00:16,462 --> 00:00:23,012
+Tôi nhập tài khoản quản trị, ô mật khẩu chỉ hiện dấu chấm che kín, rồi bấm đăng nhập để vào hệ thống.
+
+4
+00:00:23,012 --> 00:00:30,612
+Tài khoản quản trị có toàn quyền thêm mới và cập nhật, còn tài khoản chỉ xem phù hợp cho nhân viên tra cứu hằng ngày mà không sửa dữ liệu.
+
+5
+00:00:31,324 --> 00:00:39,111
+Trang tổng quan hiển thị các thẻ chỉ số quan trọng như số luống đang dùng, vụ đang trồng, việc chăm sóc chờ làm và sản lượng đã thu hoạch.
+
+6
+00:00:39,061 --> 00:00:46,561
+Bên dưới là biểu đồ Gantt chu kỳ cây trồng, giúp nhìn nhanh vụ nào sắp đến ngày thu, vụ nào còn dài ngày để chủ động nhân công.
+
+7
+00:00:46,561 --> 00:00:51,324
+Danh sách thu hoạch gần nhất kèm mã lô cho phép bấm thẳng sang truy xuất nguồn gốc.
+
+8
+00:00:51,324 --> 00:00:59,449
+Chỉ cần mở trang này mỗi buổi sáng, người quản lý đã nắm được tình hình nông trại, việc cần làm trong ngày và những lô hàng vừa xuất bán gần đây nhất.
+
+9
+00:00:59,449 --> 00:01:06,549
+Các chỉ số này lấy trực tiếp từ dữ liệu vận hành, nên con số luôn khớp với danh sách chi tiết ở từng trang chức năng phía sau.
+
+10
+00:01:07,252 --> 00:01:16,614
+Sang trang vụ mùa và gieo trồng, mỗi dòng gồm ảnh cây thật, tên cây, giống, luống trồng, ngày gieo, ngày dự kiến thu và trạng thái hiện tại.
+
+11
+00:01:16,564 --> 00:01:22,489
+Tôi gõ từ khóa cải để tìm nhanh, rồi lọc theo trạng thái đang trồng để chỉ còn các vụ đang chăm sóc.
+
+12
+00:01:22,489 --> 00:01:32,202
+Khi gieo vụ mới, tôi điền tên cây, giống, chọn luống, ngày gieo, ngày dự kiến thu, lượng hạt giống và ảnh cây trồng, sau đó bấm thêm vụ.
+
+13
+00:01:32,202 --> 00:01:37,839
+Vụ mới xuất hiện ngay trong danh sách, sẵn sàng để giao việc tưới bón và theo dõi tới ngày thu hoạch.
+
+14
+00:01:38,548 --> 00:01:46,785
+Trang luống trồng quản lý từng luống với mã luống, tên gọi, diện tích, loại đất và trạng thái đang dùng, nghỉ luân canh hay bảo trì.
+
+15
+00:01:46,735 --> 00:01:54,598
+Tôi tìm kiếm theo tên luống để kiểm tra nhanh, sau đó thêm một luống mới cho khu rau ăn lá mở rộng, nhập diện tích và loại đất phù sa.
+
+16
+00:01:54,598 --> 00:01:59,148
+Luống mới được lưu ngay và sẽ xuất hiện trong danh sách chọn khi tạo vụ mùa.
+
+17
+00:01:59,148 --> 00:02:06,873
+Cách tổ chức này giúp nông trại biết rõ luống nào đang trồng cây gì, luống nào đang nghỉ để phục hồi đất, tránh gieo trùng hoặc bỏ trống diện tích.
+
+18
+00:02:07,588 --> 00:02:15,638
+Trang tưới bón và sâu bệnh liệt kê các việc chăm sóc theo từng vụ, gồm tưới nước, bón phân, kiểm tra sâu bệnh và làm cỏ.
+
+19
+00:02:15,588 --> 00:02:24,163
+Tôi lọc theo loại việc tưới nước để xem lịch tưới sắp tới, rồi thêm một việc mới cho vụ rau cải xanh với tiêu đề, chi tiết liều lượng và ngày hẹn cụ thể.
+
+20
+00:02:24,163 --> 00:02:30,588
+Khi việc đã làm xong ngoài đồng, tôi bấm hoàn thành để chuyển trạng thái, lịch sử chăm sóc vẫn được lưu lại.
+
+21
+00:02:30,588 --> 00:02:35,688
+Nhật ký này chính là bằng chứng truy xuất khi khách hàng hỏi lô rau đã được chăm sóc ra sao.
+
+22
+00:02:35,688 --> 00:02:42,750
+Việc quá hạn hay sắp đến hẹn đều nhìn thấy ngay trong bảng, giúp đội sản xuất không bỏ sót lịch tưới và lịch bón phân quan trọng.
+
+23
+00:02:43,468 --> 00:02:51,568
+Đến ngày thu, trang thu hoạch và lô hàng ghi lại vụ cây, ngày thu, khối lượng, hạng chất lượng, đơn giá và người mua.
+
+24
+00:02:51,518 --> 00:02:59,168
+Tôi chọn vụ xà lách, nhập khối lượng thu được, chọn hạng A và điền người mua là cửa hàng thực phẩm An Bình, rồi bấm lưu lô.
+
+25
+00:02:59,168 --> 00:03:05,380
+Hệ thống tự sinh mã lô theo ngày, tính thành tiền theo khối lượng, và lô mới xuất hiện ngay đầu danh sách.
+
+26
+00:03:05,380 --> 00:03:12,168
+Tôi cũng có thể tìm kiếm theo mã lô, tên cây hoặc người mua để đối chiếu sổ sách khi giao hàng và thanh toán với đối tác.
+
+27
+00:03:12,868 --> 00:03:24,705
+Trang truy xuất lô là điểm mạnh cho rau sạch: chỉ cần nhập mã lô in trên bao bì, hệ thống hiện nguồn gốc gồm cây trồng, giống, luống, ngày gieo, ngày thu, khối lượng, hạng và người mua.
+
+28
+00:03:24,655 --> 00:03:32,305
+Kèm theo là toàn bộ nhật ký chăm sóc của vụ đó, từ tưới nhỏ giọt, bón phân hữu cơ tới kiểm tra sâu bệnh và làm cỏ thủ công.
+
+29
+00:03:32,305 --> 00:03:38,405
+Tôi bấm vào mã lô vừa tạo để xem chi tiết, mọi thông tin khớp với dữ liệu đã nhập ở các trang trước.
+
+30
+00:03:38,405 --> 00:03:42,630
+Đây là cách nông trại chứng minh quy trình sạch với khách hàng và cửa hàng.
+
+31
+00:03:43,348 --> 00:03:50,473
+Trang báo cáo tổng hợp sản lượng và doanh thu theo từng cây trồng, đồng thời theo từng tháng để thấy mùa vụ nào cho kết quả tốt nhất.
+
+32
+00:03:50,423 --> 00:03:57,960
+Tôi cuộn xuống xem bảng chi tiết, đối chiếu khối lượng thu hoạch với doanh thu của rau cải xanh, cà chua, húng quế và xà lách.
+
+33
+00:03:57,960 --> 00:04:05,498
+Số liệu được tính trực tiếp từ các lô thu hoạch đã ghi, nên khi thêm lô mới báo cáo cập nhật ngay, không cần nhập lại bằng tay.
+
+34
+00:04:05,498 --> 00:04:11,785
+Chủ nông trại dùng báo cáo này để quyết định vụ sau trồng cây gì, mở rộng luống nào và thương lượng với người mua.
+
+35
+00:04:11,785 --> 00:04:20,285
+Khi cần kiểm tra một tháng cụ thể, người quản lý so sánh sản lượng giữa các tháng để chuẩn bị hạt giống, nhân công và kế hoạch giao hàng cho vụ tiếp theo.
+
+36
+00:04:21,004 --> 00:04:30,604
+Đặt vào một ngày vận hành thực tế, buổi sáng người quản lý mở tổng quan để xem việc chăm sóc chờ làm và vụ sắp thu, sau đó giao việc tưới bón cho đội sản xuất theo từng luống.
+
+37
+00:04:30,554 --> 00:04:39,566
+Trong ngày, mỗi việc hoàn thành được đánh dấu ngay, lô thu hoạch mới được ghi kèm mã lô và người mua, cuối ngày báo cáo sản lượng tự cập nhật để đối chiếu giao hàng.
+
+38
+00:04:39,566 --> 00:04:49,191
+Khi cửa hàng hỏi nguồn gốc, chỉ cần đọc mã lô trên bao bì là tra được vụ trồng, luống, nhật ký chăm sóc và ngày thu, giúp nông trại giữ uy tín rau sạch lâu dài.
+
+39
+00:04:49,900 --> 00:05:04,050
+Nhìn lại toàn bộ quy trình: đăng nhập an toàn với mật khẩu che kín, tổng quan nắm tình hình, vụ mùa và luống trồng rõ ràng, việc chăm sóc có lịch và nhật ký, thu hoạch sinh mã lô tự động, truy xuất nguồn gốc đầy đủ và báo cáo cập nhật theo dữ liệu thật.
+
+40
+00:05:04,000 --> 00:05:10,962
+Chương trình chạy gọn nhẹ, dữ liệu mẫu thực tế, giao diện tiếng Việt dễ dùng cho cả quản trị lẫn nhân viên chỉ xem.
+
+41
+00:05:10,962 --> 00:05:15,087
+Cảm ơn các bạn đã theo dõi phần giới thiệu quản lý nông trại rau sạch.
+
+42
+00:05:15,087 --> 00:05:19,550
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+43
+00:05:19,550 --> 00:05:21,325
+Đã kiểm chứng.
+
+44
+00:05:21,325 --> 00:05:29,212
+Toàn bộ thao tác vừa xem đều thực hiện trực tiếp trên chương trình đang chạy với dữ liệu mẫu của nông trại, không phải hình ảnh minh họa dựng sẵn.
