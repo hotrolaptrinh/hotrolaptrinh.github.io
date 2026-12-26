@@ -1,0 +1,135 @@
+1
+00:00:04,000 --> 00:00:11,291
+Chào mừng bạn đến với An Cư Residence, chương trình quản lý căn hộ dịch vụ cho thuê ngắn ngày xây dựng bằng PHP và MySQL.
+
+2
+00:00:11,291 --> 00:00:20,812
+Trang chủ giới thiệu mười hai căn hộ thuộc bốn loại lưu trú từ studio đến penthouse, với thanh tìm kiếm địa điểm, ngày nhận phòng, ngày trả phòng và số khách.
+
+3
+00:00:20,812 --> 00:00:26,416
+Khách cuộn xem loại lưu trú, tiện ích tòa nhà và các căn hộ được yêu thích kèm điểm đánh giá.
+
+4
+00:00:46,000 --> 00:00:53,966
+Khách tìm kiếm theo khu vực Nguyễn Huệ, Quận 1 cùng khoảng ngày lưu trú, hệ thống chỉ hiển thị căn hộ còn trống trong khoảng ngày đã chọn.
+
+5
+00:00:53,966 --> 00:01:03,952
+Danh sách lọc theo giá mỗi đêm, loại căn hộ và tiện ích như bếp đầy đủ, máy giặt, ban công hay bồn tắm, đồng thời sắp xếp theo giá từ thấp đến cao để chọn nhanh căn phù hợp.
+
+6
+00:01:28,000 --> 00:01:35,414
+Trang chi tiết căn hộ hiển thị thư viện ảnh thật, tiện ích trong căn, loại phòng, giá mỗi đêm và lịch trống ba mươi ngày.
+
+7
+00:01:35,414 --> 00:01:40,684
+Khối đặt phòng tính tổng tiền theo số đêm và tiền đặt cọc tối thiểu ba mươi phần trăm.
+
+8
+00:01:40,684 --> 00:01:44,728
+Nhận xét của khách đã ở giúp khách mới yên tâm trước khi đặt thuê.
+
+9
+00:02:10,000 --> 00:02:16,781
+Khách đăng nhập bằng tài khoản của mình, màn đăng nhập chia hai phần với ảnh căn hộ thật và biểu mẫu để trống.
+
+10
+00:02:16,781 --> 00:02:22,453
+Sau khi đăng nhập, khách chọn ngày nhận, ngày trả, số khách và tiền đặt cọc để gửi đặt thuê.
+
+11
+00:02:22,453 --> 00:02:25,720
+Thông tin tài khoản không hiển thị sẵn trên màn hình.
+
+12
+00:02:52,000 --> 00:03:00,889
+Hệ thống kiểm soát lịch thuê chặt chẽ: đặt thuê chồng ngày với kỳ thuê đã xác nhận bị chặn kèm thông báo rõ ràng, khoảng ngày căn hộ bảo trì cũng bị chặn.
+
+13
+00:03:00,889 --> 00:03:05,968
+Số khách vượt sức chứa và ngày trả trước ngày nhận đều bị từ chối ngay khi gửi biểu mẫu.
+
+14
+00:03:34,000 --> 00:03:38,941
+Tiền đặt cọc tối thiểu ba mươi phần trăm tổng tiền thuê được kiểm tra tự động.
+
+15
+00:03:38,941 --> 00:03:44,769
+Cọc dưới mức tối thiểu bị chặn kèm số tiền cần đặt, cọc vượt tổng tiền thuê cũng bị từ chối.
+
+16
+00:03:44,769 --> 00:03:51,040
+Khi đặt hợp lệ, hệ thống tạo mã đặt thuê, ghi khoản cọc và lập hóa đơn với số còn phải trả rõ ràng.
+
+17
+00:04:16,000 --> 00:04:22,870
+Trong mục đặt thuê của tôi, khách xem hóa đơn tách rõ tiền thuê, tiền dịch vụ kèm, cọc đã trả và số còn phải trả.
+
+18
+00:04:22,870 --> 00:04:30,712
+Khách có thể hủy đặt thuê đang chờ xác nhận, đặt thêm dịch vụ dọn phòng vào hóa đơn và theo dõi trạng thái từng kỳ thuê của mình.
+
+19
+00:04:58,000 --> 00:05:05,042
+Khách gửi yêu cầu bảo trì ngay trong kỳ ở, ví dụ kiểm tra điều hòa hay vòi nước, kèm mức ưu tiên để kỹ thuật tiếp nhận.
+
+20
+00:05:05,042 --> 00:05:12,616
+Sau khi trả phòng, khách đánh giá căn hộ bằng số sao và nhận xét, đánh giá hiển thị trên trang chi tiết cho khách sau tham khảo.
+
+21
+00:05:40,000 --> 00:05:47,532
+Ở khu vực quản trị, bảng tổng quan tổng hợp doanh thu, công suất thuê, đặt thuê theo từng trạng thái và căn hộ sắp trả phòng.
+
+22
+00:05:47,532 --> 00:05:54,040
+Lễ tân nắm được việc cần làm ngay khi mở trang quản trị, từ đặt thuê chờ xác nhận đến các kỳ ở sắp kết thúc.
+
+23
+00:06:22,000 --> 00:06:29,787
+Quản lý đặt thuê lọc theo trạng thái, lễ tân xác nhận đặt thuê mới để giữ lịch căn hộ, chuyển nhận phòng và trả phòng theo đúng trình tự.
+
+24
+00:06:29,787 --> 00:06:35,584
+Chuyển trạng thái không hợp lệ bị hệ thống chặn, không thể nhảy cóc từ chờ xác nhận sang đã trả phòng.
+
+25
+00:07:04,000 --> 00:07:08,429
+Ghi nhận cọc và thanh toán không vượt số còn phải trả trên hóa đơn.
+
+26
+00:07:08,429 --> 00:07:15,304
+Điện và nước lập theo chỉ số đầu kỳ, cuối kỳ, hệ thống tự tính lượng tiêu thụ và thành tiền vào hóa đơn.
+
+27
+00:07:15,304 --> 00:07:18,808
+Chỉ số cuối nhỏ hơn chỉ số đầu bị chặn kèm thông báo.
+
+28
+00:07:46,000 --> 00:07:53,983
+Quản trị viên thêm căn hộ mới với loại căn, tầng, diện tích, sức chứa, giá mỗi đêm và ảnh thật, đồng thời thêm dịch vụ kèm mới.
+
+29
+00:07:53,983 --> 00:08:01,024
+Yêu cầu bảo trì được tiếp nhận và cập nhật trạng thái, đánh giá của khách được ẩn hoặc hiện trên trang chi tiết.
+
+30
+00:08:28,000 --> 00:08:36,035
+Báo cáo doanh thu và công suất thuê theo tháng giúp chủ tòa nhà theo dõi kết quả kinh doanh, doanh thu theo loại căn hộ và hiệu quả lấp đầy phòng.
+
+31
+00:08:36,035 --> 00:08:40,768
+Căn hộ mới thêm hiển thị ngay phía khách hàng trong danh sách, sẵn sàng nhận đặt thuê.
+
+32
+00:09:10,000 --> 00:09:15,315
+An Cư Residence đã sẵn sàng vận hành cho tòa nhà căn hộ dịch vụ cho thuê ngắn ngày.
+
+33
+00:09:15,315 --> 00:09:19,926
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+34
+00:09:19,926 --> 00:09:24,280
+Cảm ơn bạn đã theo dõi phần giới thiệu thao tác của An Cư Residence.

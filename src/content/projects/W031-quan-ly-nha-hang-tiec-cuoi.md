@@ -6,185 +6,145 @@ price: 69000
 sale: 0
 thumbnail: "/img/w031/01-trang-chu-sanh-tiec.webp"
 video:
-  src: "/video/W031-demo-quan-ly-nha-hang-tiec-cuoi.mp4"
+  src: "/video/w031-demo.mp4"
   poster: "/video/W031-poster.webp"
-  duration: "6:00"
-  durationSeconds: 360
-  caption: "Xem sảnh tiệc và thực đơn, kiểm tra lịch trống theo ca, đặt tiệc với báo giá và tiền cọc 30%, tra cứu phiếu, quản trị xác nhận lịch, hợp đồng quyết toán và báo cáo doanh thu."
+  duration: "5:23"
+  durationSeconds: 323
+  caption: "Xem bốn sảnh tiệc ảnh thật và thực đơn theo bàn, kiểm tra lịch trống, đặt tiệc với báo giá tự động và đặt cọc 30%, tra cứu phiếu bằng mã, quản trị tìm phiếu kể cả gõ không dấu, hợp đồng quyết toán và báo cáo doanh thu."
 images:
   - "/img/w031/01-trang-chu-sanh-tiec.webp"
-  - "/img/w031/02-thuc-don.webp"
-  - "/img/w031/06-form-dat-tiec.webp"
-  - "/img/w031/05-lich-tiec.webp"
-  - "/img/w031/04-quan-tri-tong-quan.webp"
-  - "/img/w031/07-hop-dong-quyet-toan.webp"
-  - "/img/w031/08-bao-cao-doanh-thu.webp"
-  - "/img/w031/03-dang-nhap.webp"
+  - "/img/w031/02-sanh-tiec.webp"
+  - "/img/w031/03-thuc-don.webp"
+  - "/img/w031/04-form-dat-tiec.webp"
+  - "/img/w031/05-dat-tiec-thanh-cong.webp"
+  - "/img/w031/06-tra-cuu-phieu.webp"
+  - "/img/w031/07-dang-nhap.webp"
+  - "/img/w031/08-quan-tri-tong-quan.webp"
+  - "/img/w031/09-lich-tiec.webp"
+  - "/img/w031/10-hop-dong-quyet-toan.webp"
+  - "/img/w031/11-bao-cao-doanh-thu.webp"
 imageCaptions:
-  - "Trang chủ nhà hàng tiệc cưới Ngọc Lan, bốn sảnh tiệc theo phong cách và sức chứa"
-  - "Thực đơn theo bàn từ truyền thống đến cao cấp, liệt kê rõ từng món ăn"
-  - "Form đặt tiệc, báo giá tự động và tiền cọc 30% hiển thị ngay khi điền"
-  - "Lịch tiệc theo sảnh, ngày và ca Trưa hoặc Tối, chống trùng ca"
-  - "Tổng quan quản trị: phiếu đặt tiệc, doanh thu và tiền cọc đã thu"
-  - "Hợp đồng đặt tiệc và bảng quyết toán từng phiếu, in được"
-  - "Báo cáo doanh thu theo sảnh, trạng thái phiếu và tháng tổ chức"
+  - "Trang chủ nhà hàng tiệc cưới Ngọc Lan với bốn sảnh tiệc ảnh thật"
+  - "Danh sách sảnh tiệc lọc theo phong cách và sức chứa"
+  - "Thực đơn theo bàn kèm giá mỗi khách và từng món ăn"
+  - "Biểu mẫu đặt tiệc với báo giá và tiền cọc 30% tự tính"
+  - "Đặt tiệc thành công, hệ thống cấp mã phiếu tra cứu"
+  - "Tra cứu phiếu đặt tiệc bằng mã, xem trạng thái và số tiền còn lại"
   - "Đăng nhập quản trị dành cho nhân viên nhà hàng"
+  - "Bảng điều khiển quản trị: phiếu, doanh thu và tiền cọc đã thu"
+  - "Lịch tiệc và danh sách phiếu, tìm theo mã, tên khách, điện thoại kể cả không dấu"
+  - "Hợp đồng đặt tiệc và bảng quyết toán in được"
+  - "Báo cáo doanh thu theo sảnh, trạng thái và tháng tổ chức"
 gallery:
   - src: "/img/w031/01-trang-chu-sanh-tiec.webp"
-    caption: "Trang chủ Ngọc Lan với bốn sảnh tiệc nổi bật và phí thuê theo ca"
+    caption: "Trang chủ Ngọc Lan: bốn sảnh tiệc ảnh thật, thực đơn theo bàn, đặt tiệc chống trùng ca"
     group: "ui"
-    label: "Trang chủ và sảnh tiệc"
-  - src: "/img/w031/02-thuc-don.webp"
-    caption: "Thực đơn theo bàn kèm giá theo khách và danh sách món ăn"
-    group: "ui"
-    label: "Thực đơn"
-  - src: "/img/w031/06-form-dat-tiec.webp"
-    caption: "Đặt tiệc trực tuyến: chọn sảnh, thực đơn, dịch vụ, báo giá và cọc 30%"
+    label: "Trang chủ"
+  - src: "/img/w031/04-form-dat-tiec.webp"
+    caption: "Đặt tiệc: chọn sảnh, thực đơn, dịch vụ, ngày và ca; báo giá và cọc 30% hiển thị ngay"
     group: "ui"
     label: "Đặt tiệc"
-  - src: "/img/w031/05-lich-tiec.webp"
-    caption: "Lịch tiệc chống trùng ca, phiếu đã hủy tự giải phóng ca"
+  - src: "/img/w031/09-lich-tiec.webp"
+    caption: "Quản lý phiếu theo trạng thái, tìm kể cả khi gõ không dấu"
     group: "ui"
-    label: "Lịch tiệc"
-  - src: "/img/w031/07-hop-dong-quyet-toan.webp"
-    caption: "Hợp đồng đặt tiệc và quyết toán đủ báo giá khi hoàn thành"
+    label: "Quản lý phiếu"
+  - src: "/img/w031/11-bao-cao-doanh-thu.webp"
+    caption: "Báo cáo doanh thu theo sảnh, trạng thái phiếu và tháng tổ chức"
     group: "ui"
-    label: "Hợp đồng và quyết toán"
-  - src: "/img/w031/bia-w031.webp"
-    caption: "Ảnh bìa W031 quản lý nhà hàng tiệc cưới, giá 69.000đ"
-    group: "ui"
-    label: "Ảnh bìa sản phẩm"
-  - src: "/img/w031/preview-bao-cao-trang-04.webp"
-    caption: "Báo cáo trang 4/23, phân tích yêu cầu và chức năng phía khách hàng"
+    label: "Báo cáo doanh thu"
+  - src: "/img/w031/preview-word.webp"
+    caption: "Ảnh xem trước báo cáo Word 29 trang: trang nội dung thiết kế"
     group: "word"
-    label: "Báo cáo trang 4/23"
-  - src: "/img/w031/preview-bao-cao-trang-09.webp"
-    caption: "Báo cáo trang 9/23, bảng bốn sảnh tiệc mẫu với sức chứa, phí sảnh và phong cách"
-    group: "word"
-    label: "Báo cáo trang 9/23"
-  - src: "/img/w031/preview-bao-cao-trang-10.webp"
-    caption: "Báo cáo trang 10/23, năm phiếu đặt tiệc mẫu theo trạng thái"
-    group: "word"
-    label: "Báo cáo trang 10/23"
-  - src: "/img/w031/preview-bao-cao-trang-13.webp"
-    caption: "Báo cáo trang 13/23, giao diện chương trình với trang chủ hiện ảnh sảnh tiệc thật"
-    group: "word"
-    label: "Báo cáo trang 13/23"
-  - src: "/img/w031/preview-bao-cao-trang-16.webp"
-    caption: "Báo cáo trang 16/23, kiểm chứng đối chiếu logic đặt tiệc và báo giá"
-    group: "word"
-    label: "Báo cáo trang 16/23"
-  - src: "/img/w031/preview-bao-cao-trang-17.webp"
-    caption: "Báo cáo trang 17/23, sơ đồ ngữ cảnh và kiến trúc hệ thống"
-    group: "word"
-    label: "Báo cáo trang 17/23"
-  - src: "/img/w031/preview-bao-cao-trang-19.webp"
-    caption: "Báo cáo trang 19/23, sơ đồ State và Sequence đặt tiệc"
-    group: "word"
-    label: "Báo cáo trang 19/23"
-  - src: "/img/w031/preview-slide-trang-02.webp"
-    caption: "Slide trang 2/14, bài toán của nhà hàng tiệc cưới"
+    label: "Nội dung báo cáo"
+  - src: "/img/w031/preview-slide.webp"
+    caption: "Ảnh xem trước slide thuyết trình 14 trang"
     group: "slide"
-    label: "Slide trang 2/14"
-  - src: "/img/w031/preview-slide-bon-sanh.webp"
-    caption: "Slide trang 5/14, bốn sảnh tiệc mẫu kèm sức chứa và phí thuê theo ca"
-    group: "slide"
-    label: "Slide trang 5/14"
-  - src: "/img/w031/preview-slide-trang-07.webp"
-    caption: "Slide trang 7/14, luồng đặt tiệc chống trùng ca"
-    group: "slide"
-    label: "Slide trang 7/14"
-  - src: "/img/w031/preview-slide-trang-08.webp"
-    caption: "Slide trang 8/14, báo giá và đặt cọc 30% theo phiếu mẫu"
-    group: "slide"
-    label: "Slide trang 8/14"
-  - src: "/img/w031/preview-slide-trang-10.webp"
-    caption: "Slide trang 10/14, kiến trúc hệ thống ASP.NET Core"
-    group: "slide"
-    label: "Slide trang 10/14"
-  - src: "/img/w031/preview-slide-trang-12.webp"
-    caption: "Slide trang 12/14, API và bảo mật quản trị"
-    group: "slide"
-    label: "Slide trang 12/14"
+    label: "Slide thuyết trình"
   - src: "/img/w031/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của khách đặt tiệc và quản trị nhà hàng"
+    caption: "Sơ đồ Use Case khách đặt tiệc và nhân viên quản trị"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w031/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD của hệ thống quản lý nhà hàng tiệc cưới"
+    caption: "Sơ đồ ERD 5 bảng gồm booking_services của hệ thống nhà hàng tiệc cưới"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ['asp.net-core', 'csharp', 'dotnet']
+tags: ["asp.net-core", "csharp", "dotnet"]
 published: true
-desc: "Source code đồ án quản lý nhà hàng tiệc cưới ASP.NET Core C#: bốn sảnh tiệc, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca, báo giá tự động và đặt cọc 30%, tra cứu phiếu, hợp đồng quyết toán, quản trị và báo cáo doanh thu, kèm báo cáo Word 23 trang, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý nhà hàng tiệc cưới ASP.NET Core C#: bốn sảnh tiệc ảnh thật, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca Trưa/Tối, báo giá tự động và đặt cọc 30%, tra cứu phiếu bằng mã, quản trị trạng thái phiếu, hợp đồng quyết toán, báo cáo doanh thu và xuất CSV, kèm báo cáo Word 29 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý nhà hàng tiệc cưới asp.net core", "quản lý sảnh tiệc cưới", "đặt tiệc cưới trực tuyến", "đặt cọc tiệc cưới", "báo cáo doanh thu nhà hàng", "đồ án asp.net core c#"]
+keywords: ["quản lý nhà hàng tiệc cưới", "đặt tiệc cưới trực tuyến", "chống trùng ca đặt tiệc", "báo giá tiệc cưới", "asp.net core csharp", "phần mềm nhà hàng tiệc cưới"]
 features:
-  - "Bốn sảnh tiệc theo phong cách, sức chứa và phí thuê theo ca, lọc theo từ khóa và sức chứa tối thiểu"
-  - "Thực đơn theo bàn từ truyền thống đến cao cấp, liệt kê rõ từng món ăn và giá theo khách"
+  - "Bốn sảnh tiệc ảnh thật theo phong cách, sức chứa và phí thuê theo ca, tìm theo tên hoặc phong cách, lọc sức chứa tối thiểu"
+  - "Thực đơn theo bàn từ truyền thống đến cao cấp, liệt kê từng món ăn và giá theo mỗi khách"
   - "Dịch vụ đi kèm: trang trí hoa tươi, MC, ban nhạc, quay phim chụp ảnh, xe hoa và bánh cưới"
-  - "Đặt tiệc trực tuyến chống trùng ca: mỗi sảnh mỗi ngày một tiệc cho mỗi ca Trưa hoặc Tối"
-  - "Báo giá tự động gồm phí sảnh, thực đơn theo số khách và dịch vụ, đặt cọc 30%, mã phiếu tra cứu"
-  - "Quản trị phiếu đặt tiệc theo trạng thái, hợp đồng và quyết toán, xuất CSV, thêm sửa xóa sảnh, thực đơn, dịch vụ"
-  - "Báo cáo doanh thu theo sảnh, trạng thái phiếu và tháng tổ chức, tách doanh thu hoàn thành, dự kiến và cọc đã thu"
+  - "Đặt tiệc trực tuyến chống trùng ca: mỗi sảnh mỗi ngày một tiệc cho mỗi ca Trưa hoặc Tối, phiếu hủy tự giải phóng ca"
+  - "Báo giá tự động gồm phí sảnh, thực đơn theo số khách và dịch vụ, đặt cọc 30%, cấp mã phiếu tra cứu không cần tài khoản"
+  - "Quản trị phiếu theo trạng thái chờ xác nhận, đã đặt cọc, đã xác nhận, hoàn thành, đã hủy; chặn cọc dưới 30% và chặn hủy phiếu đã quyết toán"
+  - "Tìm phiếu theo mã, tên khách hoặc điện thoại kể cả khi gõ không dấu; hợp đồng quyết toán in được, xuất CSV tiếng Việt"
+  - "Quản lý sảnh, thực đơn, dịch vụ và báo cáo doanh thu theo sảnh, trạng thái và tháng tổ chức"
 documents:
-  - label: "Mã nguồn ASP.NET Core C#"
-    format: ".NET 8, C#"
-    detail: "Chạy một bước với dotnet run, dữ liệu nhà hàng kèm sẵn trong gói, không cần cài SQL Server"
+  - label: "Mã nguồn ASP.NET Core"
+    format: "ASP.NET Core .NET 8, C#"
+    detail: "Chạy một bước với dotnet run, dữ liệu mẫu tự tạo lần đầu gồm 4 sảnh, 4 thực đơn, 6 dịch vụ và 5 phiếu đặt tiệc, ảnh sảnh và thực đơn thật trong source, không cần cài SQL Server"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 23
     diagrams: 10
-    detail: "Báo cáo 23 trang: chức năng, kiến trúc, dữ liệu, giao diện hiện ảnh sảnh tiệc thật, luồng đặt tiệc, đặt cọc, quyết toán và kiểm chứng"
+    pages: 29
+    detail: "Báo cáo 29 trang gồm giới thiệu, phân tích yêu cầu, kiến trúc, thiết kế dữ liệu, luồng đặt tiệc, API, giao diện, kiểm chứng, kết luận, tài liệu tham khảo và phụ lục ảnh giao diện thật"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    detail: "Giới thiệu đề tài, chức năng, thiết kế dữ liệu, API, cài đặt và kết quả"
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và Mermaid (.mmd)"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart chống trùng ca và triển khai, mỗi sơ đồ kèm file nguồn Mermaid riêng"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật của chương trình"
-  - label: "Cơ sở dữ liệu và dữ liệu mẫu"
-    format: "schema.sql"
-    detail: "Lược đồ quan hệ 5 bảng sảnh, thực đơn, dịch vụ, phiếu đặt tiệc và dịch vụ theo phiếu, kèm chỉ mục chống trùng ca"
+    detail: "11 ảnh giao diện thật 1600x900 từ trang chủ, đặt tiệc, tra cứu đến quản trị và báo cáo doanh thu, kèm ảnh bìa video"
+  - label: "Cơ sở dữ liệu"
+    format: "schema.sql (PostgreSQL)"
+    detail: "5 bảng halls, menu_sets, extra_services, bookings và booking_services, kèm chỉ mục duy nhất chống trùng ca cho phiếu chưa hủy"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
-    detail: "Cài .NET SDK 8 và chạy chương trình theo hướng dẫn kèm gói"
+    detail: "Cài .NET SDK 8, chạy chương trình một bước, tài khoản quản trị mẫu ghi trong hướng dẫn cài đặt kèm gói"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 5:23"
+    detail: "Xem sảnh và thực đơn, đặt tiệc chống trùng ca, tra cứu phiếu, quản trị, hợp đồng và báo cáo, thuyết minh tiếng Việt, phụ đề riêng. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Chương trình dùng công nghệ gì?"
-    a: "ASP.NET Core .NET 8 viết bằng C#, chạy ngay một bước với dữ liệu nhà hàng kèm sẵn; gói kèm schema.sql để chuyển sang cơ sở dữ liệu quan hệ khi cần."
+    a: "ASP.NET Core .NET 8 viết bằng C#, chạy ngay một bước với dữ liệu mẫu tự tạo; gói kèm schema.sql PostgreSQL để chuyển sang cơ sở dữ liệu quan hệ khi cần."
   - q: "Hệ thống chống trùng lịch đặt tiệc như thế nào?"
     a: "Mỗi phiếu gắn với một sảnh, một ngày và một ca Trưa hoặc Tối. Nếu đã có phiếu chưa hủy trùng cả ba thông tin này, hệ thống từ chối đặt để khách chọn ca hoặc sảnh khác; phiếu đã hủy tự giải phóng ca."
   - q: "Tiền đặt cọc được tính ra sao?"
     a: "Đặt cọc yêu cầu bằng 30% tổng báo giá gồm phí sảnh, giá thực đơn theo số khách và dịch vụ đi kèm. Khi tiệc hoàn thành, hệ thống quyết toán đủ 100% báo giá."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Báo cáo Word 23 trang, slide 14 trang và 10 sơ đồ dùng đúng chức năng sảnh tiệc, thực đơn, đặt tiệc, đặt cọc và báo cáo doanh thu của chương trình."
+    a: "Báo cáo Word 29 trang, slide 14 trang và 10 sơ đồ kèm nguồn Mermaid dùng đúng chức năng sảnh tiệc, thực đơn, đặt tiệc, đặt cọc và báo cáo doanh thu của chương trình."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
-  - title: "Cài .NET SDK"
-    description: "Dùng .NET SDK 8 trở lên."
-  - title: "Giải nén mã nguồn"
-    description: "Giải nén gói, mở thư mục mã nguồn quản lý nhà hàng tiệc cưới."
+  - title: "Cài .NET SDK 8"
+    description: "Yêu cầu .NET SDK 8.0 trở lên, không cần cài SQL Server để chạy bản mẫu."
   - title: "Chạy chương trình"
-    description: "Chạy dotnet run rồi mở trình duyệt theo địa chỉ máy chủ in ra console."
-changelog: ["v1.1: trang chủ hiện ảnh sảnh tiệc cưới thật kèm credits, chụp lại ảnh Trang chủ và sảnh tiệc, bổ sung ảnh xem trước báo cáo Word 23 trang và slide 14 trang, video giới thiệu giữ nguyên", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 6:00"]
-require: [".NET SDK 8 trở lên", "Trình duyệt web hiện đại"]
+    description: "Giải nén mã nguồn, vào thư mục src rồi chạy dotnet run theo hướng dẫn kèm gói; dữ liệu mẫu được tạo tự động lần đầu, mở trình duyệt tại địa chỉ local theo hướng dẫn."
+  - title: "Đăng nhập quản trị"
+    description: "Tài khoản quản trị mẫu được ghi trong README và hướng dẫn cài đặt kèm gói; đổi mật khẩu trước khi vận hành thật."
+  - title: "Thay dữ liệu nhà hàng"
+    description: "Thay sảnh tiệc, thực đơn, dịch vụ và giá bằng dữ liệu thật của nhà hàng trong khu vực quản trị."
+changelog: ["v1.1: báo cáo Word 29 trang, slide 14 trang, 10 sơ đồ PNG kèm nguồn Mermaid, 11 ảnh giao diện, video thao tác thật 5:23 thuyết minh tiếng Việt, phụ đề riêng, nhạc Carefree CC BY 4.0, tìm phiếu không dấu", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core, báo cáo Word, slide và sơ đồ"]
+require: [".NET SDK 8.0 trở lên", "Trình duyệt web hiện đại"]
 ---
 
-# Source code quản lý nhà hàng tiệc cưới ASP.NET Core C#, sảnh tiệc, thực đơn theo bàn, đặt tiệc chống trùng ca và đặt cọc
+# Source code quản lý nhà hàng tiệc cưới ASP.NET Core C#
 
-Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.NET Core C#: bốn sảnh tiệc theo phong cách và sức chứa, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca, báo giá tự động và đặt cọc 30%, tra cứu phiếu, hợp đồng quyết toán, quản trị và báo cáo doanh thu. Phù hợp làm đồ án, bài tập lớn môn lập trình web ASP.NET Core C# hoặc nền tảng phát triển tiếp cho nhà hàng tiệc cưới quy mô nhỏ.
+Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.NET Core C#: bốn sảnh tiệc ảnh thật theo phong cách và sức chứa, thực đơn theo bàn, dịch vụ đi kèm, đặt tiệc trực tuyến chống trùng ca Trưa/Tối, báo giá tự động và đặt cọc 30%, tra cứu phiếu bằng mã, quản trị trạng thái phiếu, hợp đồng quyết toán và báo cáo doanh thu. Phù hợp làm đồ án, bài tập lớn môn lập trình web ASP.NET Core C# hoặc nền tảng phát triển tiếp cho nhà hàng tiệc cưới quy mô nhỏ.
 
 ![Trang chủ nhà hàng tiệc cưới Ngọc Lan](/img/w031/01-trang-chu-sanh-tiec.webp)
 
-*Trang chủ Ngọc Lan: bốn sảnh tiệc, thực đơn theo bàn và lịch đặt chống trùng ca.*
+*Trang chủ Ngọc Lan: bốn sảnh tiệc ảnh thật, thực đơn theo bàn và lịch đặt chống trùng ca.*
 
-![Form đặt tiệc và báo giá](/img/w031/06-form-dat-tiec.webp)
+![Biểu mẫu đặt tiệc và báo giá](/img/w031/04-form-dat-tiec.webp)
 
 *Đặt tiệc: chọn sảnh, thực đơn, dịch vụ, ngày và ca; báo giá và tiền cọc 30% hiển thị ngay khi điền.*
 
@@ -192,7 +152,7 @@ Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.N
 
 - Sảnh tiệc, thực đơn theo bàn và dịch vụ đi kèm với giá rõ ràng.
 - Đặt tiệc chống trùng ca, báo giá tự động, đặt cọc 30% và tra cứu phiếu bằng mã.
-- Quản trị phiếu theo trạng thái, hợp đồng và quyết toán từng phiếu, xuất CSV.
+- Quản trị phiếu theo trạng thái, tìm kể cả gõ không dấu, hợp đồng và quyết toán từng phiếu, xuất CSV.
 - Báo cáo doanh thu theo sảnh, trạng thái và tháng tổ chức.
 
 Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
@@ -209,14 +169,18 @@ Phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan viết bằng ASP.N
 
 ![Sơ đồ ERD cơ sở dữ liệu quản lý nhà hàng tiệc cưới](/img/w031/preview-so-do-erd.webp)
 
-*Sơ đồ ERD: các bảng dữ liệu của hệ thống quản lý nhà hàng tiệc cưới.*
+*Sơ đồ ERD: 5 bảng dữ liệu gồm booking_services của hệ thống nhà hàng tiệc cưới.*
 
 ## Báo cáo và slide kèm gói
 
-![Trang giao diện chương trình trong báo cáo Word](/img/w031/preview-bao-cao-trang-13.webp)
+![Trang nội dung báo cáo Word](/img/w031/preview-word.webp)
 
-*Báo cáo Word trang 13 trên 23: giao diện chương trình với hero và bốn thẻ sảnh hiện ảnh sảnh tiệc cưới thật.*
+*Báo cáo Word 29 trang: trang nội dung thiết kế hệ thống và dữ liệu.*
 
-![Bốn sảnh tiệc mẫu trong slide thuyết trình](/img/w031/preview-slide-bon-sanh.webp)
+![Slide thuyết trình nhà hàng tiệc cưới](/img/w031/preview-slide.webp)
 
-*Slide thuyết trình trang 5 trên 14: bốn sảnh tiệc mẫu kèm sức chứa và phí thuê theo ca.*
+*Slide thuyết trình 14 trang: chức năng, thiết kế và kết quả.*
+
+## Lưu ý triển khai
+
+Chương trình chạy thật với dữ liệu lưu JSON và dữ liệu mẫu tự tạo; schema PostgreSQL kèm gói để chuyển sang cơ sở dữ liệu quan hệ khi cần. Phần chưa kiểm chứng thật: chạy trên máy chủ PostgreSQL thật, thanh toán trực tuyến và gửi email hoặc SMS tự động. Nhạc nền video demo: Carefree của Kevin MacLeod, giấy phép CC BY 4.0.

@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Phần mềm quản lý xưởng in ấn. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:33,240
+Xin chào các bạn. Đây là phần mềm quản lý xưởng in ấn, điều độ đơn in qua sáu công đoạn sản xuất, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực và doanh thu trên một màn hình duy nhất. Trước tiên, chúng ta đăng nhập bằng tài khoản quản trị được ghi trong hướng dẫn cài đặt kèm mã nguồn. Màn hình đăng nhập có ảnh thật máy in offset và dải màu CMYK đặc trưng của ngành in.
+
+3
+00:00:33,240 --> 00:01:00,624
+Sau khi đăng nhập, màn hình tổng quan hiển thị bốn chỉ số chính: tổng số đơn in, số đơn đang in, số máy in và tổng giá trị đơn kèm công nợ còn phải thu. Các con số này tính trực tiếp từ dữ liệu vận hành của xưởng. Thanh điều hướng phía trên giúp chuyển nhanh tới pipeline sản xuất, danh sách đơn, báo giá, máy in, kho vật tư và báo cáo doanh thu.
+
+4
+00:01:00,624 --> 00:01:28,056
+Pipeline sản xuất xếp đơn in theo sáu công đoạn: đơn mới, chờ duyệt file, đang in, gia công, chờ giao và đã giao. Mỗi thẻ đơn ghi mã đơn, sản phẩm, khách hàng và máy in phụ trách. Nhìn vào pipeline, quản lý xưởng biết ngay công đoạn nào đang tắc, đơn nào sắp đến hạn giao để ưu tiên điều độ lại máy và nhân công cho hợp lý.
+
+5
+00:01:28,056 --> 00:01:56,136
+Ngay bên dưới là danh sách đơn in đầy đủ với khách hàng, sản phẩm, khổ giấy, số lượng, số màu, số mặt in, công đoạn hiện tại, máy in, hạn giao, thành tiền và tiền đặt cọc. Ô tìm kiếm hỗ trợ gõ có dấu hoặc không dấu, ví dụ gõ tên khách hàng không dấu vẫn tìm ra đúng đơn. Bộ lọc công đoạn giúp xem riêng nhóm đơn đang in hoặc chờ duyệt file.
+
+6
+00:01:56,136 --> 00:02:27,480
+Để thêm đơn in mới, bấm nút thêm đơn in và điền khách hàng, sản phẩm, khổ giấy, số lượng, số màu, số mặt, máy in, giấy sử dụng, số tờ giấy cần dùng, hạn giao, thành tiền và đặt cọc. Hệ thống kiểm tra trường bắt buộc, máy in và giấy phải tồn tại trong danh sách, tiền đặt cọc không được lớn hơn thành tiền. Sau khi lưu, đơn mới xuất hiện ngay ở công đoạn đầu tiên của pipeline.
+
+7
+00:02:27,480 --> 00:02:49,224
+Khi cần cập nhật, bấm nút sửa ở dòng của đơn. Biểu mẫu được điền sẵn dữ liệu hiện tại, chúng ta có thể đổi máy in, dời hạn giao hoặc điều chỉnh thành tiền rồi lưu lại. Mọi thay đổi ghi thẳng vào dữ liệu, lần mở lại sau nhân viên điều độ vẫn thấy đúng thông tin mới nhất của đơn hàng.
+
+8
+00:02:49,224 --> 00:03:17,520
+Phần báo giá tự động tính tiền theo khổ giấy từ A6 đến A0, số lượng bản, số màu và số mặt in. In hai mặt nhân hệ số một phẩy bảy, in một màu hoặc hai màu rẻ hơn in bốn màu CMYK, số lượng càng lớn càng được chiết khấu theo bậc. Ví dụ tờ rơi A5 hai nghìn bản bốn màu một mặt cho đơn giá và thành tiền ngay lập tức, không cần tra bảng giá thủ công.
+
+9
+00:03:17,520 --> 00:03:42,888
+Từ kết quả báo giá, bấm tạo đơn từ báo giá này để chuyển thẳng khổ giấy, số lượng, số màu, số mặt và thành tiền sang biểu mẫu đơn mới. Cách này tránh nhập lại số liệu và tránh báo giá một đằng, ghi đơn một nẻo. Nhân viên chỉ cần bổ sung khách hàng, sản phẩm, máy in và hạn giao là đơn đã sẵn sàng đưa vào sản xuất.
+
+10
+00:03:42,888 --> 00:04:07,104
+Để đưa đơn qua công đoạn tiếp theo, bấm nút chuyển công đoạn ở dòng của đơn. Khi đơn bước vào công đoạn đang in, hệ thống tự trừ số tờ giấy tương ứng trong kho, và chỉ trừ đúng một lần duy nhất. Nếu kho giấy không đủ, hệ thống chặn lại và báo rõ thiếu bao nhiêu tờ, nhân viên phải nhập kho trước rồi mới bắt đầu in được.
+
+11
+00:04:07,104 --> 00:04:31,200
+Phần máy in liệt kê từng máy với loại máy, khổ tối đa, trạng thái sẵn sàng, đang chạy hay bảo trì, kèm số đơn đang gắn với máy. Quản trị có thể thêm máy mới, sửa thông tin hoặc xóa máy trống. Máy đang có đơn chưa giao sẽ không xóa được, tránh mất dấu vết điều độ của các đơn đang sản xuất dở dang trong xưởng.
+
+12
+00:04:31,200 --> 00:04:57,840
+Kho giấy và mực hiển thị tồn kho, mức tối thiểu và cảnh báo tồn thấp cho từng vật tư như giấy couche, giấy ford, giấy bristol, mực CMYK và màng cán. Khi vật tư xuống dưới mức tối thiểu, nhãn cảnh báo đỏ xuất hiện ngay trên bảng. Bấm nhập kho để cộng thêm số lượng, hệ thống kiểm tra số lượng nhập phải lớn hơn không trước khi lưu.
+
+13
+00:04:57,840 --> 00:05:20,832
+Báo cáo doanh thu tổng hợp giá trị đơn, tiền đã đặt cọc và công nợ còn phải thu, kèm biểu đồ giá trị theo từng công đoạn sản xuất. Bảng theo khách hàng cho biết mỗi khách có bao nhiêu đơn, tổng giá trị và còn nợ bao nhiêu. Nhờ đó chủ xưởng đối chiếu thu tiền nhanh, nhắc khách thanh toán phần còn lại trước khi giao hàng.
+
+14
+00:05:20,832 --> 00:05:45,624
+Phần mềm phân quyền hai vai trò là quản trị và nhân viên. Nhân viên đăng nhập chỉ xem được dữ liệu, không thêm, sửa, xóa hay chuyển công đoạn được, hệ thống chặn ngay ở phía máy chủ. Tài khoản mẫu chỉ dùng nội bộ, khi vận hành thật cần đổi mật khẩu theo hướng dẫn kèm mã nguồn, và mật khẩu mẫu không hiển thị trên màn hình đăng nhập.
+
+15
+00:05:45,624 --> 00:06:15,024
+Như vậy, phần mềm đã đáp ứng đầy đủ nghiệp vụ quản lý xưởng in ấn: pipeline sáu công đoạn, báo giá tự động theo khổ giấy, trừ giấy khi bắt đầu in, cảnh báo tồn kho, quản lý máy in và báo cáo doanh thu công nợ. Cảm ơn các bạn đã theo dõi. Toàn bộ mã nguồn, dữ liệu mẫu, tài liệu và video hướng dẫn đều nằm trong cùng một gói bàn giao. Đã kiểm chứng.
+
+16
+00:06:15,024 --> 00:06:19,024
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.

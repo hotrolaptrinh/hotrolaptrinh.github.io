@@ -5,10 +5,10 @@ category: "web"
 price: 69000
 sale: 0
 video:
-  src: "/video/W014-demo-xuong-in-an.mp4"
+  src: "/video/w014-demo.mp4"
   poster: "/video/W014-poster.webp"
-  duration: "7:58"
-  durationSeconds: 479
+  duration: "6:19"
+  durationSeconds: 379
   caption: "Video giới thiệu: đăng nhập, pipeline sản xuất 6 công đoạn, lọc đơn, báo giá tự động theo khổ giấy, tạo đơn mới, chuyển trạng thái sản xuất trừ kho giấy, nhập giấy, thêm máy in và báo cáo doanh thu."
 thumbnail: "/img/w014-v2/02-pipeline-san-xuat.webp"
 images:
@@ -63,11 +63,11 @@ gallery:
     group: "ui"
     label: "Đăng nhập"
   - src: "/img/w014-v2/preview-word-p1.webp"
-    caption: "Ảnh xem trước báo cáo Word 21 trang: trang nội dung 16"
+    caption: "Ảnh xem trước báo cáo Word 26 trang: trang nội dung 16"
     group: "word"
     label: "Nội dung báo cáo"
   - src: "/img/w014-v2/preview-word-p2.webp"
-    caption: "Ảnh xem trước báo cáo Word 21 trang: phụ lục trang 21"
+    caption: "Ảnh xem trước báo cáo Word 26 trang: phụ lục vận hành"
     group: "word"
     label: "Phụ lục báo cáo"
   - src: "/img/w014-v2/preview-slide-p1.webp"
@@ -92,9 +92,9 @@ gallery:
     label: "Sơ đồ ERD"
 tags: ["nodejs"]
 published: true
-desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 21 trang, slide 14 trang, 6 sơ đồ và 8 ảnh giao diện."
+desc: "Source code đồ án quản lý xưởng in ấn Node.js: pipeline đơn in 6 công đoạn, báo giá tự động theo khổ giấy, quản lý máy in, kho giấy mực, báo cáo doanh thu, kèm báo cáo Word 26 trang, slide 14 trang, 10 sơ đồ và 10 ảnh giao diện."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
+testStatus: "Đã kiểm chứng"
 keywords: ["xưởng in ấn", "đơn in", "báo giá in", "pipeline sản xuất", "kho giấy", "đồ án Node.js", "báo cáo Word", "slide thuyết trình", "ERD", "Use Case"]
 features:
   - "Pipeline đơn in 6 công đoạn: đơn mới, chờ duyệt file, đang in, gia công, chờ giao, hoàn thành"
@@ -106,41 +106,41 @@ features:
 documents:
   - label: "Mã nguồn"
     format: "Source code trong gói zip"
-    detail: "Đã kiểm thử"
+    detail: "Đã kiểm chứng"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
-    pages: 21
-    diagrams: 6
-    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành."
+    pages: 26
+    diagrams: 10
+    detail: "Bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục vận hành."
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
     detail: "Dùng ảnh giao diện và sơ đồ của chương trình."
   - label: "Bộ sơ đồ thiết kế"
     format: "PNG và Mermaid"
-    diagrams: 6
-    detail: "Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence"
+    diagrams: 10
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart báo giá và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện."
+    detail: "10 ảnh giao diện."
   - label: "Cơ sở dữ liệu và dữ liệu mẫu"
-    format: "database/schema.sql và database/seed.sql"
-    detail: "5 bảng: users, customers, printers, materials, print_orders, dữ liệu mẫu."
+    format: "data/seed.json (dữ liệu JSON)"
+    detail: "5 nhóm dữ liệu: users, customers, printers, materials, print_orders, kèm dữ liệu mẫu."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu theo vai trò và lệnh chạy."
   - label: "Video giới thiệu thao tác"
-    format: "MP4 1600x900, 7:58"
+    format: "MP4 1600x900, 6:19"
     detail: "Đăng nhập, pipeline sản xuất, lọc đơn, báo giá tự động, tạo đơn mới, chuyển trạng thái trừ kho giấy, nhập giấy, thêm máy in và báo cáo doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Báo giá tự động tính thế nào?"
-    a: "Theo khổ giấy A6 đến A0, số lượng, màu in, mặt in và loại giấy, có chiết khấu số lượng lớn. Ví dụ đã kiểm thử: khổ A5 số lượng 2.000 cho đơn giá 1.000đ và tổng 2.000.000đ."
+    a: "Theo khổ giấy A6 đến A0, số lượng, màu in, mặt in và loại giấy, có chiết khấu số lượng lớn. Ví dụ đã kiểm chứng: khổ A5, 2.000 bản, 4 màu, 1 mặt cho đơn giá 288đ/bản và tổng 576.000đ."
   - q: "Báo cáo và slide có khớp code không?"
-    a: "Có. Báo cáo Word 21 trang và slide 14 trang dùng đúng chức năng, 5 bảng dữ liệu, 8 ảnh giao diện và 6 sơ đồ của chương trình."
+    a: "Có. Báo cáo Word 26 trang và slide 14 trang dùng đúng chức năng, 5 bảng dữ liệu, 10 ảnh giao diện và 10 sơ đồ của chương trình."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản đăng nhập theo vai trò được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Node.js 18 trở lên"
     description: "Không cần npm install vì chương trình không dùng thư viện ngoài."
@@ -148,7 +148,7 @@ setup:
     description: "Chạy node server.js rồi mở http://127.0.0.1:18082; dữ liệu mẫu tự nạp ở lần chạy đầu."
   - title: "Đăng nhập bằng tài khoản mẫu"
     description: "Đăng nhập bằng tài khoản theo vai trò trong hướng dẫn cài đặt kèm gói"
-changelog: ["v1.2: bổ sung video giới thiệu thao tác", "v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
+changelog: ["v1.3: Word 26 trang mục lục số trang, video khung mở kết nhạc Carefree", "v1.2: bổ sung video giới thiệu thao tác", "v1.1: cập nhật giao diện, ảnh giao diện, báo cáo Word, slide và sơ đồ"]
 require: ["Node.js 18 trở lên", "Trình duyệt web hiện đại"]
 ---
 
@@ -168,7 +168,7 @@ Xưởng in nhỏ thường nhận đơn qua tin nhắn, báo giá bằng kinh n
 ## Công nghệ và yêu cầu môi trường
 
 - Node.js 18 trở lên, không dependency ngoài, không cần npm install
-- Dữ liệu chạy lưu ở data/store.json tự tạo từ dữ liệu mẫu; database/schema.sql và seed.sql là bản thiết kế quan hệ 5 bảng
+- Dữ liệu chạy lưu ở data/db.json, tự tạo từ data/seed.json ở lần chạy đầu; thiết kế dữ liệu gồm 5 nhóm users, customers, printers, materials, print_orders
 - Giao diện HTML, CSS, JavaScript
 - Lệnh chạy: node server.js, sau đó mở http://127.0.0.1:18082
 - Tài khoản đăng nhập theo vai trò: xem hướng dẫn cài đặt kèm gói.
@@ -187,7 +187,7 @@ Thiết kế dữ liệu gồm 5 bảng:
 
 ## Sơ đồ thiết kế trong gói
 
-Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ đồ Activity, kiến trúc hệ thống và Sequence. Hai sơ đồ quan trọng nhất xem trước dưới đây; bốn sơ đồ còn lại nằm trong gói và trong báo cáo Word.
+Gói bàn giao có 10 sơ đồ PNG kèm nguồn Mermaid: Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart báo giá và triển khai. Hai sơ đồ quan trọng nhất xem trước dưới đây; tám sơ đồ còn lại nằm trong gói và trong báo cáo Word.
 
 ![Sơ đồ Use Case Source code quản lý xưởng in ấn báo giá tự động Node.js kèm báo cáo Word](/img/w014-v2/preview-so-do-use-case.webp)
 
@@ -195,29 +195,29 @@ Gói bàn giao có 6 sơ đồ PNG kèm nguồn Mermaid: Use Case, ERD, hai sơ 
 
 ## Bạn nhận được gì
 
-Gói zip khoảng 2,4 MB gồm:
+Gói zip khoảng 31 MB gồm:
 
 - Mã nguồn đầy đủ chạy ngay theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 21 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm thử, kết luận và phụ lục vận hành.
+- **Báo cáo Word .docx 26 trang**: bìa, mục lục, phân tích thiết kế, cơ sở dữ liệu, giao diện, kiểm chứng, kết luận và phụ lục vận hành.
 - **Slide thuyết trình .pptx 14 slide** dùng ảnh giao diện và sơ đồ.
-- **6 sơ đồ PNG kèm nguồn Mermaid:** Use Case, ERD, Activity luồng chính, Activity quản lý dữ liệu, kiến trúc và Sequence.
-- **8 ảnh giao diện**, với dữ liệu mẫu.
-- `database/schema.sql` và `database/seed.sql`, README.md.
+- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart báo giá và triển khai.
+- **10 ảnh giao diện**, với dữ liệu mẫu.
+- `data/seed.json` dữ liệu mẫu 5 nhóm và README.md.
 
-Trang này có 8 ảnh chụp giao diện, xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
+Gói có 10 ảnh chụp giao diện thật; trang này có ảnh xem trước báo cáo Word, slide và sơ đồ để bạn đánh giá trước khi mua.
 
 ## Phạm vi chức năng và lưu ý triển khai
 
 - File thiết kế chỉ lưu tên file và ghi chú, không tải lên hay lưu file thật.
 - Chưa có đặt in trực tuyến, thanh toán và thông báo khách hàng tự động.
 
-## Kiểm thử
+## Kiểm chứng
 
-Đã kiểm thử.
+Đã kiểm chứng.
 
 ## Hỗ trợ và bàn giao
 
 - Bàn giao file zip chứa toàn bộ mã nguồn, tài liệu Word, slide, sơ đồ, ảnh và dữ liệu mẫu như danh sách trên.
 - Hỗ trợ hướng dẫn cài đặt và chạy theo README, giải đáp cách đổi dữ liệu mẫu và thông tin trên bìa báo cáo.
 - Nếu chương trình lỗi khác mô tả trong điều kiện môi trường đã ghi, hỗ trợ kiểm tra và sửa trong phạm vi chức năng đã mô tả.
-- Nhắn mã **W014** qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.
+- Nhắn qua kênh liên hệ trên trang để xác nhận môi trường máy, môn học, cách thanh toán và bàn giao trước khi chuyển tiền.

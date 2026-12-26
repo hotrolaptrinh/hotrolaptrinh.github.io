@@ -1,0 +1,216 @@
+1
+00:00:00,100 --> 00:00:09,162
+Chào các bạn, đây là web thương mại điện tử bán máy tính và linh kiện, nơi khách chọn laptop, PC lắp ráp và từng linh kiện trong cùng một cửa hàng trực tuyến.
+
+2
+00:00:09,112 --> 00:00:17,862
+Bài toán quen thuộc khi mua máy là cấu hình dễ lệch nhau: CPU không khớp socket bo mạch, RAM sai chuẩn, hoặc nguồn không đủ cho card đồ họa.
+
+3
+00:00:17,862 --> 00:00:30,662
+Trang chủ mở đầu bằng khuyến mãi, thanh tìm kiếm và danh mục rõ ràng: laptop, PC lắp ráp, CPU, bo mạch chủ, RAM, SSD, card đồ họa, nguồn, màn hình và phụ kiện.
+
+4
+00:00:30,772 --> 00:00:36,459
+Khi cần tìm đúng cấu hình, tôi vào danh mục laptop rồi dùng bộ lọc ở cột bên trái.
+
+5
+00:00:36,409 --> 00:00:47,147
+Tôi chọn CPU Intel Core i5, RAM tối thiểu mười sáu gigabyte, SSD tối thiểu năm trăm mười hai gigabyte và đồ họa Intel Iris Xe, rồi bấm áp dụng bộ lọc.
+
+6
+00:00:47,147 --> 00:00:51,584
+Danh sách thu hẹp còn mẫu phù hợp, kèm số sản phẩm tìm thấy.
+
+7
+00:00:51,584 --> 00:00:59,459
+Tôi gõ thêm từ khóa Vivobook vào ô tìm kiếm của bộ lọc và áp dụng lại, kết quả vẫn đúng một mẫu laptop văn phòng màn hình OLED.
+
+8
+00:00:59,572 --> 00:01:08,622
+Bấm xem chi tiết, trang sản phẩm hiển thị ảnh lớn, tên máy, đánh giá, số lượng đã bán, tồn kho và mô tả chính hãng kèm bảo hành.
+
+9
+00:01:08,572 --> 00:01:16,897
+Khu vực chọn cấu hình ghi rõ từng biến thể: dung lượng RAM, SSD, phụ kiện đi kèm, còn hàng hay hết hàng và giá tương ứng.
+
+10
+00:01:16,897 --> 00:01:23,784
+Tôi chọn biến thể RAM ba mươi hai gigabyte, SSD một terabyte; biến thể hết hàng bị khóa không chọn được.
+
+11
+00:01:23,784 --> 00:01:26,834
+Bảng thông số đầy đủ nằm ngay bên dưới.
+
+12
+00:01:26,834 --> 00:01:30,909
+Tôi bấm thêm vào giỏ hàng, hệ thống báo đã thêm thành công.
+
+13
+00:01:31,012 --> 00:01:36,874
+Nếu phân vân giữa vài mẫu, trang so sánh đặt tối đa bốn sản phẩm cạnh nhau trong một bảng.
+
+14
+00:01:36,824 --> 00:01:43,849
+Tôi chọn laptop Vivobook cho văn phòng, laptop gaming Katana cho chơi game và MacBook Air cho di động nhẹ.
+
+15
+00:01:43,849 --> 00:01:58,474
+Bấm so sánh cấu hình, bảng đối chiếu hiện ảnh, giá, hãng, CPU, RAM, SSD, card đồ họa, màn hình, socket, chuẩn RAM, bảo hành, đánh giá, số lượng đã bán và tồn kho từng mẫu.
+
+16
+00:01:58,474 --> 00:02:05,737
+Nhìn ngang theo hàng, khách thấy ngay mẫu nào mạnh hiệu năng, mẫu nào nhẹ và tiết kiệm điện hơn, trước khi bấm xem và mua.
+
+17
+00:02:05,836 --> 00:02:16,023
+Phần đặc sắc nhất là xây cấu hình PC: khách tự chọn CPU, bo mạch chủ, RAM, SSD, card đồ họa, nguồn, màn hình và phụ kiện.
+
+18
+00:02:15,973 --> 00:02:31,036
+Tôi cố tình chọn cấu hình sai: CPU Ryzen năm socket AM5 nhưng bo mạch socket LGA1700, RAM DDR5 trong khi bo mạch chỉ hỗ trợ DDR4, và nguồn bốn trăm năm mươi watt cho card RTX bốn mươi bảy mươi cùng màn hình lớn.
+
+19
+00:02:31,036 --> 00:02:39,773
+Bấm kiểm tra tương thích, hệ thống báo đỏ từng lỗi: socket không lắp được, RAM không tương thích, nguồn chưa đủ công suất kèm mức tối thiểu cần thiết.
+
+20
+00:02:39,892 --> 00:02:52,479
+Tôi sửa lại cho đúng: giữ CPU Ryzen năm và RAM DDR5, đổi bo mạch sang Gigabyte B650M socket AM5 hỗ trợ DDR5, nâng nguồn lên Corsair bảy trăm năm mươi watt chuẩn Gold.
+
+21
+00:02:52,429 --> 00:02:59,992
+SSD một terabyte, card RTX bốn mươi bảy mươi, màn hình hai K một trăm sáu mươi lăm hertz và bàn phím cơ giữ nguyên.
+
+22
+00:02:59,992 --> 00:03:08,404
+Kiểm tra lại, lỗi đỏ biến mất, hệ thống xác nhận nguồn đáp ứng tốt mức tiêu thụ ước tính, còn dư địa nâng cấp, kèm tổng tiền trọn bộ.
+
+23
+00:03:08,404 --> 00:03:15,267
+Tôi bấm thêm trọn bộ vào giỏ, toàn bộ linh kiện tương thích vào giỏ cùng lúc, kèm lắp ráp miễn phí khi đặt hàng.
+
+24
+00:03:15,388 --> 00:03:23,688
+Trong giỏ hàng, mỗi dòng có ảnh, tên sản phẩm, biến thể, tồn kho, đơn giá, số lượng chỉnh được và thành tiền.
+
+25
+00:03:23,638 --> 00:03:29,675
+Giỏ gồm laptop đã chọn cùng trọn bộ PC vừa xây, khách kiểm tra lại trước khi thanh toán.
+
+26
+00:03:29,675 --> 00:03:33,738
+Tôi nhập mã MAYTINH5 rồi bấm áp dụng.
+
+27
+00:03:33,738 --> 00:03:42,975
+Hệ thống kiểm tra đơn tối thiểu, hạn dùng và lượt sử dụng, báo rõ số tiền được giảm và cập nhật tạm tính, giảm giá, phí giao hàng cùng tổng cộng.
+
+28
+00:03:42,975 --> 00:03:48,363
+Đơn giá trị lớn được miễn phí giao hàng, tổng cuối hiển thị nổi bật để khách không bất ngờ.
+
+29
+00:03:48,484 --> 00:03:53,584
+Bấm tiến hành đặt hàng, trang thanh toán gồm thông tin người nhận và tóm tắt đơn.
+
+30
+00:03:53,534 --> 00:04:00,771
+Tôi điền họ tên, số điện thoại, email, địa chỉ giao hàng và ghi chú lắp ráp, cài đặt phần mềm trước khi giao.
+
+31
+00:04:00,771 --> 00:04:07,834
+Thanh toán có thể chọn khi nhận hàng, chuyển khoản hoặc trả góp thẻ tín dụng; tôi giữ thanh toán khi nhận hàng để kiểm tra máy.
+
+32
+00:04:07,834 --> 00:04:13,084
+Tôi bấm xác nhận đặt hàng, hệ thống tạo mã đơn riêng và chuyển sang trang theo dõi.
+
+33
+00:04:13,204 --> 00:04:20,966
+Trang theo dõi hiển thị mã đơn vừa tạo, trạng thái chờ xác nhận, người nhận, sản phẩm, tổng tiền và phương thức thanh toán.
+
+34
+00:04:20,916 --> 00:04:25,466
+Khách không cần tài khoản vẫn tra cứu bằng mã đơn kèm số điện thoại đã đặt.
+
+35
+00:04:25,466 --> 00:04:33,041
+Khi cửa hàng xác nhận, đóng gói và giao hàng, trạng thái thay đổi theo từng bước, khách chủ động nắm tiến độ thay vì gọi điện hỏi.
+
+36
+00:04:33,041 --> 00:04:38,041
+Mã đơn này cũng dùng gửi yêu cầu bảo hành về sau, nối liền lịch sử mua hàng.
+
+37
+00:04:38,140 --> 00:04:42,440
+Trang bảo hành gồm gửi yêu cầu mới và tra cứu phiếu đã gửi.
+
+38
+00:04:42,390 --> 00:04:50,752
+Tôi điền mã đơn vừa đặt, họ tên, số điện thoại, sản phẩm cần bảo hành và mô tả lỗi, ví dụ quạt tản nhiệt kêu to khi chơi game.
+
+39
+00:04:50,752 --> 00:04:55,815
+Bấm gửi yêu cầu, hệ thống tạo mã phiếu riêng, trạng thái đã tiếp nhận.
+
+40
+00:04:55,815 --> 00:05:03,515
+Tôi dùng chính mã phiếu để tra cứu ngay bên dưới: kết quả hiện sản phẩm, mô tả lỗi, ngày tiếp nhận và tiến trình xử lý.
+
+41
+00:05:03,515 --> 00:05:08,790
+Khách biết phiếu đang tiếp nhận, đang xử lý hay hoàn thành mà không cần giấy tờ rời rạc.
+
+42
+00:05:08,908 --> 00:05:16,620
+Chuyển sang phía cửa hàng: trang đăng nhập để trống email và mật khẩu, tài khoản quản trị mẫu chỉ nằm trong hướng dẫn cài đặt kèm theo.
+
+43
+00:05:16,570 --> 00:05:22,308
+Tôi nhập email quản trị, ô mật khẩu chỉ hiện dấu chấm che kín, rồi bấm đăng nhập.
+
+44
+00:05:22,308 --> 00:05:31,858
+Hệ thống mở tổng quan cửa hàng: doanh thu đơn đã xác nhận, tổng đơn kèm số chờ xác nhận, sản phẩm đang bán, biến thể sắp hết hàng và phiếu bảo hành đang mở.
+
+45
+00:05:31,972 --> 00:05:37,484
+Vào quản lý đơn hàng, nhân viên lọc theo trạng thái, đơn mới nhất ở đầu danh sách.
+
+46
+00:05:37,434 --> 00:05:44,697
+Tôi xác nhận đơn vừa đặt; hệ thống kiểm tra tồn kho từng dòng, trừ kho đúng số lượng và chặn chuyển trạng thái không hợp lệ.
+
+47
+00:05:44,697 --> 00:05:48,172
+Hủy đơn đã xác nhận thì tồn kho hoàn lại tự động.
+
+48
+00:05:48,172 --> 00:05:57,497
+Sang sản phẩm và tồn kho, tôi tìm mẫu Vivobook, xem tồn từng biến thể tô màu cảnh báo khi sắp hết, cập nhật số lượng tồn cho biến thể tiêu chuẩn rồi bấm lưu.
+
+49
+00:05:57,497 --> 00:06:01,072
+Thông báo hiện ngay, bán hàng và kho luôn khớp nhau.
+
+50
+00:06:01,180 --> 00:06:09,242
+Cuối cùng là báo cáo doanh thu theo danh mục, trạng thái đơn và ngày, tính trực tiếp từ đơn đã ghi nhận nên cập nhật ngay khi đơn mới được xác nhận.
+
+51
+00:06:09,192 --> 00:06:25,917
+Nhìn lại hành trình: khách lọc đúng cấu hình, xem biến thể và tồn kho thật, so sánh nhiều mẫu, tự xây PC với kiểm tra socket, RAM, nguồn, áp mã giảm giá, đặt hàng, theo dõi đơn và gửi bảo hành; cửa hàng quản trị đơn, tồn kho, doanh thu trong cùng hệ thống.
+
+52
+00:06:25,917 --> 00:06:32,617
+Chương trình chạy ASP.NET Core, giao diện tiếng Việt, ba mươi lăm sản phẩm, năm mươi lăm biến thể.
+
+53
+00:06:32,617 --> 00:06:35,067
+Cảm ơn các bạn đã theo dõi.
+
+54
+00:06:35,067 --> 00:06:36,842
+Đã kiểm chứng.
+

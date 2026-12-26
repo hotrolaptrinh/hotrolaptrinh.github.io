@@ -1,175 +1,161 @@
 ---
-title: "Code quản lý căn hộ dịch vụ cho thuê ngắn ngày PHP MySQL, chống trùng lịch thuê và cọc tối thiểu 30%"
-date: 2026-12-24
+title: "Source code quản lý căn hộ dịch vụ cho thuê ngắn ngày PHP MySQL"
+date: 2026-12-23
 category: "web"
 price: 69000
 sale: 0
 thumbnail: "/img/w055/01-trang-chu.webp"
 video:
-  src: "/video/W055-demo-can-ho-dich-vu.mp4"
+  src: "/video/w055-demo.mp4"
   poster: "/video/W055-poster.webp"
-  duration: "9:41"
-  durationSeconds: 581
-  caption: "Trang chủ tìm căn hộ theo địa điểm, ngày nhận trả phòng và khách, lọc sắp xếp, chi tiết thư viện ảnh và lịch trống, đăng nhập đặt thuê chống trùng lịch, cọc tối thiểu 30%, dịch vụ kèm, yêu cầu bảo trì, đánh giá và quản trị đặt thuê, hóa đơn, báo cáo doanh thu."
+  duration: "9:49"
+  durationSeconds: 589
+  caption: "Tìm căn hộ còn trống theo ngày, lọc giá và tiện ích, đặt thuê chống trùng lịch với cọc tối thiểu 30%, hóa đơn dịch vụ kèm và điện nước theo chỉ số, bảo trì, đánh giá, quản trị xác nhận đặt thuê và báo cáo doanh thu, công suất thuê."
 images:
   - "/img/w055/01-trang-chu.webp"
   - "/img/w055/02-danh-sach-can-ho.webp"
   - "/img/w055/03-chi-tiet-can-ho.webp"
-  - "/img/w055/04-dat-thue.webp"
+  - "/img/w055/04-dich-vu-kem.webp"
   - "/img/w055/05-dang-nhap.webp"
   - "/img/w055/06-dat-thue-cua-toi.webp"
-  - "/img/w055/07-admin-dashboard.webp"
+  - "/img/w055/07-admin-tong-quan.webp"
   - "/img/w055/08-admin-dat-thue.webp"
+  - "/img/w055/09-admin-can-ho.webp"
+  - "/img/w055/10-admin-bao-cao.webp"
 imageCaptions:
-  - "Trang chủ An Cư Residence với thanh tìm kiếm lớn địa điểm, ngày nhận phòng, ngày trả phòng, khách và phòng"
-  - "Danh sách căn hộ còn trống theo ngày, cột lọc bên trái, thanh sắp xếp và thẻ ngang giá mỗi đêm"
-  - "Chi tiết căn hộ với thư viện ảnh, tiện ích và khối đặt phòng dính khi cuộn"
-  - "Đặt thuê chọn ngày nhận phòng, ngày trả phòng, số khách và tiền cọc"
-  - "Đăng nhập split ảnh căn hộ thật, hai ô trống"
-  - "Đặt thuê của tôi: trạng thái, tiền cọc và phần còn phải trả"
-  - "Bảng điều khiển quản trị doanh thu và công suất thuê theo tháng"
-  - "Quản trị đặt thuê, hóa đơn và yêu cầu bảo trì"
+  - "Trang chủ An Cư Residence với thanh tìm kiếm địa điểm, ngày nhận và trả phòng"
+  - "Danh sách căn hộ lọc theo giá, loại căn và tiện ích, chỉ hiện căn còn trống"
+  - "Chi tiết căn hộ với thư viện ảnh thật, lịch trống 30 ngày và khối đặt phòng"
+  - "Dịch vụ kèm tính vào hóa đơn kỳ thuê"
+  - "Đăng nhập chia hai phần với ảnh căn hộ thật, biểu mẫu để trống"
+  - "Đặt thuê của tôi với hóa đơn, dịch vụ kèm, bảo trì và đánh giá"
+  - "Tổng quan quản trị doanh thu và công suất thuê"
+  - "Quản trị đặt thuê, xác nhận, nhận phòng, trả phòng và ghi thanh toán"
+  - "Quản trị căn hộ, loại căn và trạng thái bảo trì"
+  - "Báo cáo doanh thu và công suất thuê theo tháng"
 gallery:
   - src: "/img/w055/01-trang-chu.webp"
-    caption: "Trang chủ căn hộ dịch vụ An Cư Residence với thanh tìm kiếm đặt phòng nổi bật"
+    caption: "Trang chủ kiểu trang đặt phòng với tìm kiếm theo ngày và căn hộ được yêu thích"
     group: "ui"
     label: "Trang chủ"
-  - src: "/img/w055/04-dat-thue.webp"
-    caption: "Đặt thuê ngắn ngày chống trùng lịch, đặt cọc tối thiểu 30%"
+  - src: "/img/w055/03-chi-tiet-can-ho.webp"
+    caption: "Chi tiết căn hộ, lịch trống 30 ngày, đánh giá sao và tính cọc 30% theo ngày"
     group: "ui"
-    label: "Đặt thuê"
-  - src: "/img/w055/07-admin-dashboard.webp"
-    caption: "Bảng điều khiển quản trị doanh thu và công suất thuê"
+    label: "Chi tiết căn hộ"
+  - src: "/img/w055/06-dat-thue-cua-toi.webp"
+    caption: "Đặt thuê của tôi: hóa đơn, thêm dịch vụ, gửi bảo trì, đánh giá sau trả phòng"
     group: "ui"
-    label: "Quản trị"
-  - src: "/img/w055/08-admin-dat-thue.webp"
-    caption: "Quản trị đặt thuê, hóa đơn điện nước và bảo trì"
+    label: "Đặt thuê của tôi"
+  - src: "/img/w055/07-admin-tong-quan.webp"
+    caption: "Tổng quan quản trị doanh thu, công suất thuê và đặt thuê theo trạng thái"
     group: "ui"
-    label: "Đặt thuê quản trị"
+    label: "Tổng quan quản trị"
+  - src: "/img/w055/10-admin-bao-cao.webp"
+    caption: "Báo cáo doanh thu và công suất thuê theo tháng và loại căn hộ"
+    group: "ui"
+    label: "Báo cáo"
+  - src: "/img/w055/preview-word.webp"
+    caption: "Ảnh xem trước báo cáo Word 27 trang: trang nội dung giao diện chương trình"
+    group: "word"
+    label: "Nội dung báo cáo"
+  - src: "/img/w055/preview-slide.webp"
+    caption: "Ảnh xem trước slide thuyết trình 15 trang: thiết kế cơ sở dữ liệu"
+    group: "slide"
+    label: "Slide cơ sở dữ liệu"
   - src: "/img/w055/preview-so-do-use-case.webp"
-    caption: "Sơ đồ Use Case của khách thuê và quản trị viên"
+    caption: "Sơ đồ Use Case khách hàng và quản trị viên của hệ thống căn hộ dịch vụ"
     group: "diagram"
     label: "Sơ đồ Use Case"
   - src: "/img/w055/preview-so-do-erd.webp"
-    caption: "Sơ đồ ERD 10 bảng của hệ thống quản lý căn hộ dịch vụ"
+    caption: "Sơ đồ ERD 10 bảng của hệ thống quản lý căn hộ dịch vụ cho thuê ngắn ngày"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w055/preview-word-3.webp"
-    caption: "Trang báo cáo Word: phân tích yêu cầu theo vai trò khách thuê và quản trị"
-    group: "word"
-    label: "Phân tích yêu cầu"
-  - src: "/img/w055/preview-word-9.webp"
-    caption: "Trang báo cáo Word: thiết kế chức năng module khách thuê và quản trị căn hộ"
-    group: "word"
-    label: "Thiết kế chức năng"
-  - src: "/img/w055/preview-word-10.webp"
-    caption: "Trang báo cáo Word: luồng đặt thuê chống trùng lịch, cọc và hóa đơn kỳ thuê"
-    group: "word"
-    label: "Luồng nghiệp vụ"
-  - src: "/img/w055/preview-word-19.webp"
-    caption: "Trang báo cáo Word: ảnh giao diện trang chủ và danh sách căn hộ An Cư Residence"
-    group: "word"
-    label: "Giao diện trong báo cáo"
-  - src: "/img/w055/preview-slide-2.webp"
-    caption: "Slide giới thiệu: An Cư Residence - đặt thuê theo ngày rõ ràng"
-    group: "slide"
-    label: "Slide giới thiệu"
-  - src: "/img/w055/preview-slide-4.webp"
-    caption: "Slide chức năng chọn căn hộ đúng nhu cầu chuyến đi"
-    group: "slide"
-    label: "Slide chức năng"
-  - src: "/img/w055/preview-slide-12.webp"
-    caption: "Slide giao diện xanh dương, nhấn cam trên nền sáng"
-    group: "slide"
-    label: "Slide giao diện"
-  - src: "/img/w055/preview-slide-13.webp"
-    caption: "Slide kiểm chứng và cài đặt hệ thống căn hộ dịch vụ"
-    group: "slide"
-    label: "Slide kiểm chứng"
-tags: ['php', 'mysql']
+tags: ["php", "mysql"]
 published: true
-desc: "Source code đồ án quản lý căn hộ dịch vụ cho thuê ngắn ngày PHP và MySQL: căn hộ studio, 1 phòng ngủ, 2 phòng ngủ và penthouse với ảnh thật, lịch trống theo ngày, đặt thuê chống trùng lịch và chặn căn hộ đang bảo trì, đặt cọc tối thiểu 30%, dịch vụ kèm điện nước, dọn phòng, giặt ủi và đưa đón sân bay, hóa đơn kỳ thuê rõ từng khoản, yêu cầu bảo trì trong kỳ ở, đánh giá căn hộ và báo cáo doanh thu, công suất thuê, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án quản lý căn hộ dịch vụ cho thuê ngắn ngày PHP MySQL: tìm căn còn trống theo ngày, đặt thuê chống trùng lịch, cọc tối thiểu 30%, hóa đơn dịch vụ kèm và điện nước theo chỉ số, bảo trì, đánh giá, báo cáo doanh thu và công suất thuê, kèm báo cáo Word 27 trang, slide 15 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
-keywords: ["quản lý căn hộ dịch vụ", "cho thuê căn hộ ngắn ngày", "đặt thuê căn hộ PHP", "chống trùng lịch thuê", "hóa đơn điện nước căn hộ", "website căn hộ dịch vụ"]
+keywords: ["quản lý căn hộ dịch vụ", "cho thuê căn hộ ngắn ngày", "đặt phòng căn hộ php mysql", "chống trùng lịch đặt phòng", "hóa đơn điện nước căn hộ", "báo cáo công suất thuê"]
 features:
-  - "Trang chủ kiểu trang đặt phòng: thanh tìm kiếm lớn gồm địa điểm/khu vực, ngày nhận phòng, ngày trả phòng, số khách/phòng, chip loại lưu trú studio, 1 phòng ngủ, 2 phòng ngủ, penthouse và thẻ căn hộ ngang ảnh lớn kèm điểm đánh giá, tiện ích, giá mỗi đêm"
-  - "Danh sách căn hộ có cột lọc bên trái theo giá, loại căn hộ và tiện ích, thanh sắp xếp phía trên và chỉ hiển thị căn hộ còn trống trong khoảng ngày đã chọn"
-  - "Chi tiết căn hộ có thư viện ảnh, tiện ích, loại phòng và giá cùng khối đặt phòng dính khi cuộn, tính sẵn tổng tiền thuê và đặt cọc tối thiểu 30% theo ngày"
-  - "Đặt thuê ngắn ngày chọn ngày nhận phòng, ngày trả phòng và số khách; số khách vượt sức chứa, ngày trả phòng trước ngày nhận phòng đều bị chặn"
-  - "Kiểm lịch thuê chống trùng: đặt thuê trùng ngày với kỳ đã xác nhận hoặc đang ở của cùng căn hộ bị chặn, căn hộ đang bảo trì trong khoảng ngày chọn cũng bị chặn"
-  - "Đặt cọc tối thiểu 30% tổng tiền thuê, cọc thấp hơn bị từ chối; lịch sử cọc và thanh toán hiển thị rõ trong mục Đặt thuê của tôi"
-  - "Dịch vụ kèm đặt thêm cho kỳ thuê gồm điện nước theo chỉ số, dọn phòng theo lần, giặt ủi và đưa đón sân bay, tính vào hóa đơn"
-  - "Hóa đơn kỳ thuê rõ từng khoản theo công thức tiền thuê cộng dịch vụ trừ cọc đã trả bằng số còn phải trả"
-  - "Khách theo dõi trạng thái đặt thuê, hủy đặt thuê đang chờ xác nhận để giải phóng lịch căn hộ, gửi yêu cầu bảo trì trong kỳ ở"
-  - "Quản trị bảng điều khiển doanh thu, công suất thuê theo tháng, đặt thuê theo trạng thái, căn hộ sắp trả phòng; quản lý căn hộ, loại căn hộ, dịch vụ kèm, đặt thuê, hóa đơn, yêu cầu bảo trì, đánh giá và báo cáo; phân quyền quản trị viên và khách hàng"
+  - "Trang chủ kiểu trang đặt phòng: tìm kiếm địa điểm, ngày nhận phòng, ngày trả phòng, số khách và số phòng"
+  - "Danh sách căn hộ lọc theo giá, loại căn, tiện ích, sắp xếp đề xuất, giá, đánh giá, diện tích; chỉ hiện căn còn trống trong khoảng ngày đã chọn"
+  - "Đặt thuê ngắn ngày chống trùng lịch với kỳ thuê đã xác nhận, đang ở và khoảng bảo trì; cọc tối thiểu 30% tổng tiền thuê"
+  - "Hóa đơn tách tiền thuê, dịch vụ kèm, cọc đã trả và số còn phải trả; điện nước tính theo chỉ số công tơ đầu và cuối kỳ"
+  - "Đặt thuê của tôi: hủy đặt thuê chờ xác nhận, đặt thêm dịch vụ, gửi yêu cầu bảo trì, đánh giá sau khi trả phòng"
+  - "Quản trị xác nhận, nhận phòng, trả phòng theo trình tự, ghi nhận cọc và thanh toán không vượt số còn lại"
+  - "Báo cáo doanh thu và công suất thuê theo tháng và theo loại căn hộ"
 documents:
   - label: "Mã nguồn PHP"
-    format: "PHP 8.3, PDO"
-    detail: "Mã nguồn kèm database/schema.sql và seed.sql, dữ liệu khởi tạo 4 loại căn hộ, 12 căn hộ, 6 dịch vụ kèm, 10 đặt thuê, 8 hóa đơn, 8 khoản cọc, 5 yêu cầu bảo trì và 10 đánh giá, ảnh thật trong source"
+    format: "PHP 8.1 trở lên, PDO"
+    detail: "Chạy nhanh bằng SQLite tự tạo dữ liệu vận hành; kèm schema và dữ liệu khởi tạo MySQL 10 bảng để vận hành chính thức, không cần Composer"
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo gồm chức năng, quy tắc nghiệp vụ, kiến trúc, cơ sở dữ liệu, cài đặt và kiểm chứng"
+    pages: 27
+    detail: "Báo cáo 27 trang gồm phân tích yêu cầu, thiết kế hệ thống, cơ sở dữ liệu, giao diện, kiểm chứng và kết luận"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
-    slides: 14
-    detail: "Giới thiệu đề tài, chức năng, thiết kế và kết quả"
+    slides: 15
+    detail: "Giới thiệu đề tài, chức năng, thiết kế cơ sở dữ liệu và kết quả"
   - label: "Bộ sơ đồ thiết kế"
-    format: "PNG"
+    format: "PNG và SVG"
     diagrams: 10
-    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
+    detail: "Ngữ cảnh, kiến trúc, Use Case, Activity đặt thuê, State, Sequence, Class, ERD, lưu đồ triển khai và Activity quản trị"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "8 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
-  - label: "Cơ sở dữ liệu"
-    format: "SQL"
-    detail: "10 bảng users, categories, apartments, bookings, services, booking_services, invoices, deposits, maintenance_requests và reviews"
+    detail: "11 ảnh giao diện thật gồm cả đăng nhập trên điện thoại, kèm ảnh bìa"
+  - label: "Cơ sở dữ liệu và dữ liệu vận hành ban đầu"
+    format: "schema.sql và seed.sql"
+    detail: "10 bảng gồm người dùng, loại căn, căn hộ, đặt thuê, dịch vụ kèm, hóa đơn, cọc và thanh toán, bảo trì, đánh giá"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
-    detail: "Chạy bằng PHP 8.3 theo README đi kèm mã nguồn, dữ liệu khởi tạo nạp từ schema và seed đi kèm"
+    detail: "Chạy nhanh bằng SQLite một lệnh hoặc import MySQL rồi đặt biến môi trường kết nối"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1280x720, 9:49"
+    detail: "Tìm căn còn trống, đặt thuê chống trùng lịch, hóa đơn dịch vụ kèm, bảo trì, đánh giá, quản trị và báo cáo. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
-  - q: "Lịch thuê có chống trùng ngày không?"
-    a: "Có. Đặt thuê trùng ngày với kỳ đã xác nhận hoặc đang ở của cùng căn hộ bị chặn, căn hộ đang bảo trì trong khoảng ngày chọn cũng bị chặn."
-  - q: "Tiền cọc được kiểm tra thế nào?"
-    a: "Đặt cọc tối thiểu 30% tổng tiền thuê, cọc thấp hơn bị từ chối; lịch sử cọc và phần còn phải trả hiển thị rõ trong mục Đặt thuê của tôi."
-  - q: "Hóa đơn kỳ thuê gồm những khoản nào?"
-    a: "Hóa đơn gồm tiền thuê cộng dịch vụ kèm như điện nước theo chỉ số, dọn phòng, giặt ủi và đưa đón sân bay, trừ cọc đã trả bằng số còn phải trả."
+  - q: "Chương trình có chạy được khi chưa cài MySQL không?"
+    a: "Có. Bản chạy nhanh dùng SQLite tự tạo khi khởi động lần đầu; khi vận hành chính thức, import schema và dữ liệu kèm gói vào MySQL rồi đặt biến môi trường kết nối."
+  - q: "Đặt thuê có bị trùng lịch với khách khác không?"
+    a: "Không. Hệ thống chặn đặt thuê chồng ngày với kỳ thuê đã xác nhận hoặc đang ở của cùng căn hộ, kể cả khoảng ngày căn hộ bảo trì, và kiểm tra lại ngay trong giao dịch tạo đặt thuê."
+  - q: "Tiền đặt cọc được tính như thế nào?"
+    a: "Khách đặt cọc tối thiểu 30% tổng tiền thuê để giữ căn hộ. Hóa đơn tách rõ tiền thuê, tiền dịch vụ kèm, cọc đã trả, đã thanh toán và số còn phải trả."
+  - q: "Điện nước trong kỳ thuê tính ra sao?"
+    a: "Lễ tân nhập chỉ số đầu kỳ và cuối kỳ, hệ thống tự tính lượng tiêu thụ nhân đơn giá và cộng vào hóa đơn của kỳ thuê."
   - q: "Đã kiểm chứng chưa?"
     a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
-  - title: "Cài PHP 8.3"
-    description: "Cài PHP 8.3, giải nén mã nguồn vào thư mục làm việc."
-  - title: "Chạy chương trình"
-    description: "Chạy chương trình bằng cấu hình mặc định kèm mã nguồn theo README để tạo dữ liệu khởi tạo, hoặc nhập database/schema.sql và database/seed.sql vào MySQL rồi sửa thông tin kết nối trong tệp cấu hình."
-  - title: "Đăng nhập và đổi mật khẩu"
-    description: "Đăng nhập bằng tài khoản khởi tạo trong tệp README đi kèm mã nguồn và đổi mật khẩu trước khi dùng thật."
-changelog: ["v1.1: giao diện mặt khách kiểu trang đặt phòng với thanh tìm kiếm lớn, lọc trái, thẻ ngang và chi tiết đặt phòng dính", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP, báo cáo Word, slide 14 trang và 10 sơ đồ"]
-require: ["PHP 8.3", "Trình duyệt web hiện đại"]
+  - title: "Cài PHP 8.1 trở lên"
+    description: "Cần extension PDO và pdo_sqlite hoặc pdo_mysql; không cần Composer."
+  - title: "Chạy nhanh bằng SQLite"
+    description: "Giải nén gói, chạy php -S localhost:8000 trong thư mục mã nguồn rồi mở trình duyệt; hệ thống tự tạo cơ sở dữ liệu và dữ liệu vận hành."
+  - title: "Chạy bằng MySQL"
+    description: "Import database/schema.sql rồi database/seed.sql, đặt biến môi trường DB_DSN, DB_USER, DB_PASS theo hướng dẫn kèm gói."
+  - title: "Đăng nhập bằng tài khoản mẫu"
+    description: "Tài khoản theo vai trò được ghi trong README và hướng dẫn cài đặt kèm gói; đổi mật khẩu trước khi vận hành thật."
+changelog: ["v1.1: báo cáo Word 27 trang, slide 15 trang, 10 sơ đồ PNG và SVG, video thao tác thật 9:49 thuyết minh tiếng Việt, phụ đề riêng, nhạc Carefree CC BY 4.0", "v1.0: hoàn thiện gói đồ án gồm mã nguồn PHP MySQL, báo cáo Word, slide và sơ đồ"]
+require: ["PHP 8.1 trở lên", "MySQL 8 hoặc MariaDB 10.4 trở lên khi vận hành chính thức", "Trình duyệt web hiện đại"]
 ---
 
-# Code quản lý căn hộ dịch vụ cho thuê ngắn ngày PHP MySQL
+# Source code quản lý căn hộ dịch vụ cho thuê ngắn ngày PHP MySQL
 
-An Cư Residence là chương trình quản lý căn hộ dịch vụ cho thuê ngắn ngày xây dựng bằng PHP và MySQL, phù hợp cho chủ căn hộ dịch vụ và tòa nhà cho thuê ngắn ngày quy mô vừa và nhỏ muốn nhận đặt thuê trực tuyến theo ngày nhận phòng và ngày trả phòng cụ thể. Khách xem căn hộ theo loại studio, 1 phòng ngủ, 2 phòng ngủ và penthouse, kiểm tra lịch trống theo ngày, đặt cọc tối thiểu 30% tổng tiền thuê và nhận mã đặt thuê; lịch thuê được kiểm tra chống trùng nên một căn hộ không bị nhận hai kỳ thuê chồng ngày. Giá HTLT: 69.000đ.
+An Cư Residence là chương trình quản lý căn hộ dịch vụ cho thuê ngắn ngày dành cho chủ căn hộ dịch vụ và tòa nhà cho thuê ngắn ngày quy mô vừa và nhỏ: khách xem căn hộ theo loại studio, 1 phòng ngủ, 2 phòng ngủ và penthouse, kiểm tra lịch trống theo ngày nhận và trả phòng, đặt cọc tối thiểu 30% tổng tiền thuê và nhận mã đặt thuê. Lịch thuê được kiểm tra chống trùng nên một căn hộ không bị nhận hai kỳ thuê chồng ngày.
 
-![Trang chủ An Cư Residence](/img/w055/01-trang-chu.webp)
+![Trang chủ quản lý căn hộ dịch vụ cho thuê ngắn ngày](/img/w055/01-trang-chu.webp)
 
-*Trang chủ: thanh tìm kiếm lớn địa điểm, ngày nhận phòng, ngày trả phòng, khách/phòng và thẻ căn hộ ngang.*
+*Trang chủ: tìm kiếm địa điểm, ngày nhận phòng, ngày trả phòng và căn hộ được yêu thích kèm điểm đánh giá.*
 
-![Danh sách căn hộ dịch vụ](/img/w055/02-danh-sach-can-ho.webp)
+![Chi tiết căn hộ dịch vụ với lịch trống và khối đặt phòng](/img/w055/03-chi-tiet-can-ho.webp)
 
-*Danh sách căn hộ: cột lọc bên trái, thanh sắp xếp, chỉ hiện căn hộ còn trống trong khoảng ngày đã chọn.*
+*Chi tiết căn hộ: thư viện ảnh thật, tiện ích, lịch trống 30 ngày và khối đặt phòng tính cọc 30%.*
 
-![Chi tiết căn hộ dịch vụ](/img/w055/03-chi-tiet-can-ho.webp)
+## Chức năng chính
 
-*Chi tiết căn hộ: thư viện ảnh, tiện ích và khối đặt phòng dính khi cuộn.*
-
-## Chức năng nổi bật
-
-- Đặt thuê chống trùng lịch, chặn căn hộ đang bảo trì trong khoảng ngày chọn.
-- Đặt cọc tối thiểu 30%, hóa đơn kỳ thuê rõ tiền thuê, dịch vụ kèm và phần còn phải trả.
-- Dịch vụ kèm điện nước theo chỉ số, dọn phòng, giặt ủi và đưa đón sân bay.
-- Yêu cầu bảo trì trong kỳ ở, đánh giá căn hộ, báo cáo doanh thu và công suất thuê theo tháng.
+- Danh sách căn hộ lọc theo giá, loại căn, tiện ích và sắp xếp; chỉ hiển thị căn còn trống trong khoảng ngày đã chọn, loại trùng lịch đã xác nhận, đang ở và bảo trì chồng lấn.
+- Đặt thuê ngắn ngày chặn ngày trả trước ngày nhận, ngày nhận trong quá khứ, số khách vượt sức chứa, căn hộ đang bảo trì, trùng lịch và cọc dưới 30% tổng tiền thuê.
+- Dịch vụ kèm tính vào hóa đơn: điện và nước theo chỉ số công tơ, dọn phòng, giặt ủi, đưa đón sân bay, bữa sáng tại phòng, thuê xe máy theo ngày.
+- Đăng ký và đăng nhập khách hàng, phân quyền quản trị và khách hàng; màn đăng nhập chia hai phần với ảnh căn hộ thật, hiển thị tốt trên điện thoại.
+- Quản trị tổng quan doanh thu và công suất thuê, thêm sửa xóa căn hộ, loại căn và dịch vụ, xử lý bảo trì theo mức ưu tiên, quản lý đánh giá và báo cáo theo tháng.
 
 Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
@@ -177,10 +163,17 @@ An Cư Residence là chương trình quản lý căn hộ dịch vụ cho thuê 
 
 | Nhóm bảng | Nội dung |
 |---|---|
-| Căn hộ | Loại căn hộ và căn hộ theo tầng, diện tích, sức chứa |
-| Đặt thuê | Đặt thuê, dịch vụ kèm, hóa đơn và khoản cọc |
-| Vận hành | Yêu cầu bảo trì và đánh giá căn hộ |
+| Người dùng | Tài khoản khách hàng và quản trị viên |
+| Căn hộ | Loại căn, căn hộ, giá mỗi đêm, tiện ích, trạng thái bảo trì |
+| Đặt thuê | Kỳ thuê theo ngày, số khách, tổng tiền, trạng thái |
+| Dịch vụ kèm | Dịch vụ đặt thêm và dòng dịch vụ trong hóa đơn |
+| Hóa đơn và thanh toán | Tiền thuê, dịch vụ, cọc, đã thanh toán, còn phải trả |
+| Bảo trì và đánh giá | Yêu cầu bảo trì, đánh giá sao của khách đã ở |
 
-![Sơ đồ ERD cơ sở dữ liệu căn hộ dịch vụ](/img/w055/preview-so-do-erd.webp)
+![Sơ đồ ERD cơ sở dữ liệu quản lý căn hộ dịch vụ](/img/w055/preview-so-do-erd.webp)
 
 *Sơ đồ ERD: 10 bảng dữ liệu của hệ thống quản lý căn hộ dịch vụ cho thuê ngắn ngày.*
+
+## Lưu ý triển khai
+
+Kiểm chứng chạy thật thực hiện trên bản SQLite từ mã nguồn giải nén sạch. Phần chưa kiểm chứng thật: chạy trên MySQL server thật, thanh toán trực tuyến qua cổng thanh toán và đồng bộ lịch với sàn đặt phòng bên ngoài. Nhạc nền video demo: Carefree của Kevin MacLeod, giấy phép CC BY 4.0.

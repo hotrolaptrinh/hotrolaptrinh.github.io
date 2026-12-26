@@ -6,10 +6,10 @@ price: 69000
 sale: 0
 thumbnail: "/img/w039/01-trang-chu.webp"
 video:
-  src: "/video/W039-demo-web-ban-may-tinh-linh-kien.mp4"
+  src: "/video/w039-demo.mp4"
   poster: "/video/W039-poster.webp"
-  duration: "8:21"
-  durationSeconds: 501
+  duration: "6:48"
+  durationSeconds: 408
   caption: "Xem và lọc laptop, linh kiện theo CPU, RAM, SSD và card đồ họa, so sánh cấu hình, xây PC kiểm tra tương thích socket, chuẩn RAM và công suất nguồn, giỏ hàng áp mã giảm giá, đặt hàng, bảo hành và báo cáo doanh thu."
 images:
   - "/img/w039/01-trang-chu.webp"
@@ -66,44 +66,12 @@ gallery:
     caption: "Sơ đồ ERD 11 bảng của web thương mại điện tử bán máy tính và linh kiện"
     group: "diagram"
     label: "Sơ đồ ERD"
-  - src: "/img/w039/preview-word-04.webp"
-    caption: "Báo cáo Word trang 4: Khảo sát và phân tích yêu cầu chức năng, phi chức năng"
-    group: "word"
-    label: "Báo cáo Word trang 4"
-  - src: "/img/w039/preview-word-06.webp"
-    caption: "Báo cáo Word trang 6: Quy tắc nghiệp vụ tương thích socket, chuẩn RAM, công suất nguồn và tồn kho"
-    group: "word"
-    label: "Báo cáo Word trang 6"
-  - src: "/img/w039/preview-word-07.webp"
-    caption: "Báo cáo Word trang 7: Thiết kế cơ sở dữ liệu 11 bảng của web bán máy tính và linh kiện"
-    group: "word"
-    label: "Báo cáo Word trang 7"
-  - src: "/img/w039/preview-word-14.webp"
-    caption: "Báo cáo Word trang 14: Cài đặt các chức năng lọc, so sánh, xây PC kiểm tra tương thích, giỏ hàng và quản trị"
-    group: "word"
-    label: "Báo cáo Word trang 14"
-  - src: "/img/w039/preview-slide-02.webp"
-    caption: "Slide thuyết trình 2: Tổng quan đề tài web thương mại điện tử bán máy tính và linh kiện"
-    group: "slide"
-    label: "Slide 2"
-  - src: "/img/w039/preview-slide-06.webp"
-    caption: "Slide thuyết trình 6: Xây PC kiểm tra tương thích socket, chuẩn RAM và công suất nguồn"
-    group: "slide"
-    label: "Slide 6"
-  - src: "/img/w039/preview-slide-11.webp"
-    caption: "Slide thuyết trình 11: Quản trị cửa hàng, đơn hàng, khuyến mãi và phiếu bảo hành"
-    group: "slide"
-    label: "Slide 11"
-  - src: "/img/w039/preview-slide-13.webp"
-    caption: "Slide thuyết trình 13: Thiết kế dữ liệu 11 bảng của hệ thống"
-    group: "slide"
-    label: "Slide 13"
 tags: ['csharp', 'aspnet']
 published: true
-desc: "Source code đồ án web thương mại điện tử bán máy tính và linh kiện ASP.NET Core C#: lọc CPU, RAM, SSD, VGA, so sánh cấu hình, xây PC kiểm tra tương thích socket, RAM và nguồn, giỏ hàng, mã giảm giá, bảo hành, quản trị và báo cáo, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
+desc: "Source code đồ án web thương mại điện tử bán máy tính và linh kiện ASP.NET Core C#: lọc CPU, RAM, SSD, VGA, so sánh cấu hình, xây PC kiểm tra tương thích socket, RAM và nguồn, giỏ hàng, mã giảm giá, bảo hành, quản trị và báo cáo, kèm báo cáo Word 30 trang, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
-testStatus: "Đã kiểm thử"
-keywords: ["code web bán máy tính asp.net core", "website thương mại điện tử linh kiện máy tính c#", "code xây cấu hình pc kiểm tra tương thích", "web bán laptop lọc cpu ram ssd vga", "đồ án web bán hàng asp.net core sql server", "source code shop máy tính giá rẻ"]
+testStatus: "Đã kiểm chứng"
+keywords: ["code web bán máy tính asp.net core", "website thương mại điện tử linh kiện máy tính c#", "code xây cấu hình pc kiểm tra tương thích", "web bán laptop lọc cpu ram ssd vga", "đồ án web bán hàng asp.net core", "source code shop máy tính giá rẻ"]
 features:
   - "Storefront laptop, PC lắp ráp, CPU, bo mạch chủ, RAM, SSD, card đồ họa, nguồn, màn hình và phụ kiện"
   - "Lọc theo CPU, RAM, SSD, card đồ họa và mức giá; chi tiết chọn biến thể cấu hình"
@@ -119,7 +87,8 @@ documents:
   - label: "Báo cáo đồ án"
     format: "Word (.docx)"
     diagrams: 10
-    detail: "Báo cáo 22 trang gồm chức năng, nghiệp vụ xây PC, giao diện, dữ liệu và kiểm thử"
+    pages: 30
+    detail: "Báo cáo 30 trang gồm chức năng, nghiệp vụ xây PC, giao diện, dữ liệu và kiểm chứng"
   - label: "Slide thuyết trình"
     format: "PowerPoint (.pptx)"
     slides: 14
@@ -130,13 +99,16 @@ documents:
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai"
   - label: "Ảnh giao diện"
     format: "PNG"
-    detail: "15 ảnh giao diện thật và bìa sản phẩm giá 69.000đ"
+    detail: "15 ảnh giao diện thật và bìa sản phẩm"
   - label: "Cơ sở dữ liệu và dữ liệu vận hành ban đầu"
     format: "database.sql"
     detail: "11 bảng gồm sản phẩm, biến thể, danh mục, hãng, đơn hàng, khuyến mãi và phiếu bảo hành, kèm dữ liệu khởi tạo"
   - label: "Hướng dẫn cài đặt"
     format: "Markdown"
     detail: "Chạy SQLite một bước hoặc triển khai với SQL Server theo hướng dẫn kèm gói"
+  - label: "Video giới thiệu thao tác"
+    format: "MP4 1600x900, 6:48"
+    detail: "Lọc laptop và linh kiện, so sánh cấu hình, xây PC kiểm tra tương thích, giỏ hàng, đặt hàng, bảo hành và quản trị doanh thu. Xem ngay ở tab Video giới thiệu phía trên, file video cũng nằm trong gói bàn giao"
 faq:
   - q: "Chương trình dùng công nghệ gì?"
     a: "ASP.NET Core C# trên .NET 8. Ứng dụng chạy thật với SQLite tự tạo dữ liệu khởi tạo; gói kèm database.sql cùng cấu trúc 11 bảng để triển khai SQL Server."
@@ -146,8 +118,8 @@ faq:
     a: "Có. Hệ thống kiểm tra tồn của biến thể khi thêm vào giỏ và đặt hàng, vượt tồn sẽ bị chặn. Đơn chờ chưa trừ kho; quản trị xác nhận mới trừ tồn, hủy đơn hoàn tồn."
   - q: "Bảo hành trực tuyến hoạt động ra sao?"
     a: "Khách gửi yêu cầu bảo hành trực tuyến và tra cứu tiến trình xử lý bằng mã phiếu; quản trị tiếp nhận và cập nhật trạng thái phiếu trong khu quản trị."
-  - q: "Đã kiểm thử chưa?"
-    a: "Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định."
+  - q: "Đã kiểm chứng chưa?"
+    a: "Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định."
 setup:
   - title: "Cài .NET 8"
     description: "Dùng .NET 8 SDK trên Windows, macOS hoặc Linux."
@@ -155,13 +127,13 @@ setup:
     description: "Giải nén gói, mở thư mục mã nguồn web bán máy tính và linh kiện."
   - title: "Chạy chương trình"
     description: "Chạy ứng dụng ASP.NET Core theo hướng dẫn kèm gói, dữ liệu SQLite và dữ liệu khởi tạo được tạo tự động ở lần chạy đầu."
-changelog: ["v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word 22 trang, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác 8:21"]
+changelog: ["v1.1: báo cáo Word 30 trang, video quay thao tác thật 6:48 giọng thuyết minh tiếng Việt, phụ đề riêng, nhạc Carefree CC BY 4.0", "v1.0: hoàn thiện gói đồ án gồm mã nguồn ASP.NET Core C#, báo cáo Word, slide 14 trang, 10 sơ đồ và video giới thiệu thao tác"]
 require: [".NET 8 SDK", "Trình duyệt web hiện đại"]
 ---
 
 # Source code web thương mại điện tử bán máy tính và linh kiện ASP.NET Core C#
 
-Website bán laptop, PC lắp ráp và linh kiện máy tính hoàn chỉnh bằng ASP.NET Core C# (.NET 8): lọc theo CPU, RAM, SSD, card đồ họa; so sánh cấu hình; xây cấu hình PC kiểm tra tương thích socket, chuẩn RAM và công suất nguồn; giỏ hàng, mã giảm giá, đặt hàng, theo dõi đơn, bảo hành trực tuyến và trang quản trị đầy đủ. Giá HTLT: 69.000đ. Phù hợp làm đồ án tốt nghiệp, bài tập lớn môn lập trình web hoặc nền tảng mở shop máy tính, linh kiện trực tuyến.
+Website bán laptop, PC lắp ráp và linh kiện máy tính hoàn chỉnh bằng ASP.NET Core C# (.NET 8): lọc theo CPU, RAM, SSD, card đồ họa; so sánh cấu hình; xây cấu hình PC kiểm tra tương thích socket, chuẩn RAM và công suất nguồn; giỏ hàng, mã giảm giá, đặt hàng, theo dõi đơn, bảo hành trực tuyến và trang quản trị đầy đủ. Phù hợp làm đồ án tốt nghiệp, bài tập lớn môn lập trình web hoặc nền tảng mở shop máy tính, linh kiện trực tuyến.
 
 ![Trang chủ web bán máy tính và linh kiện](/img/w039/01-trang-chu.webp)
 
@@ -179,7 +151,7 @@ Website bán laptop, PC lắp ráp và linh kiện máy tính hoàn chỉnh bằ
 - Giỏ hàng áp mã giảm giá, chặn đặt vượt tồn, theo dõi đơn và bảo hành trực tuyến bằng mã phiếu.
 - Quản trị sản phẩm, biến thể, tồn kho, đơn hàng, khuyến mãi, phiếu bảo hành và báo cáo doanh thu.
 
-Đã kiểm thử đầy đủ các chức năng chính, chương trình vận hành ổn định.
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
 
 ## Cơ sở dữ liệu
 
@@ -195,3 +167,7 @@ Website bán laptop, PC lắp ráp và linh kiện máy tính hoàn chỉnh bằ
 ![Sơ đồ ERD cơ sở dữ liệu web bán máy tính](/img/w039/preview-so-do-erd.webp)
 
 *Sơ đồ ERD: 11 bảng dữ liệu của web thương mại điện tử bán máy tính và linh kiện.*
+
+## Lưu ý triển khai
+
+Bản chạy thật dùng SQLite; file database.sql kèm theo để triển khai SQL Server và chưa chạy kiểm chứng trên máy chủ SQL Server thật. Thanh toán khi nhận hàng, chuyển khoản và trả góp là lựa chọn ghi nhận trên đơn, chưa tích hợp cổng thanh toán trực tuyến. Nhạc nền video demo: Carefree của Kevin MacLeod, giấy phép CC BY 4.0.

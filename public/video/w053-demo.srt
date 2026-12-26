@@ -1,0 +1,131 @@
+1
+00:00:04,000 --> 00:00:08,242
+Chào mừng bạn đến với web bán đồ thể thao và giày chạy bộ StrideVN.
+
+2
+00:00:08,242 --> 00:00:16,599
+Cửa hàng bán giày chạy bộ, áo thể thao, đồ tập gym, phụ kiện và công nghệ thể thao, với tồn kho riêng cho từng biến thể màu và size.
+
+3
+00:00:16,599 --> 00:00:21,285
+Màn đăng nhập chia hai phần với ảnh người chạy bộ thật, biểu mẫu để trống.
+
+4
+00:00:21,285 --> 00:00:27,616
+Từ trang chủ, khách xem danh mục nổi bật, sản phẩm nổi bật và các chương trình khuyến mãi đang chạy.
+
+5
+00:00:46,000 --> 00:00:53,720
+Trang sản phẩm có bộ lọc theo danh mục, thương hiệu, màu sắc, size và khoảng giá, kèm sắp xếp theo giá tăng dần hoặc giảm dần.
+
+6
+00:00:53,720 --> 00:01:02,421
+Khi lọc danh mục giày chạy bộ, cửa hàng hiển thị bốn mẫu giày với ảnh chụp thật, giá bán, đánh giá sao của khách và tổng số đôi còn trong kho.
+
+7
+00:01:02,421 --> 00:01:07,936
+Khách dễ dàng thu hẹp lựa chọn đúng nhu cầu chạy đường dài, chạy tốc độ hay chạy địa hình.
+
+8
+00:01:32,000 --> 00:01:39,962
+Trang chi tiết giày chạy bộ Velocity Pro cho chọn đúng màu và size của biến thể, mỗi size ghi rõ số đôi còn lại trong kho.
+
+9
+00:01:39,962 --> 00:01:43,813
+Khách chọn màu đỏ, size bốn mươi hai rồi thêm vào giỏ hàng.
+
+10
+00:01:43,813 --> 00:01:50,796
+Nếu số lượng vượt tồn kho của size đã chọn, hệ thống chặn ngay và báo số lượng còn lại, tránh bán vượt kho.
+
+11
+00:01:50,796 --> 00:01:55,952
+Phía dưới là đánh giá sao và nhận xét độ vừa size của những khách đã mua trước.
+
+12
+00:02:18,000 --> 00:02:22,759
+Trong giỏ hàng, khách kiểm tra màu, size, số lượng và thành tiền từng dòng.
+
+13
+00:02:22,759 --> 00:02:28,597
+Mã khuyến mãi đã hết hạn hoặc đã hết lượt dùng sẽ bị hệ thống từ chối kèm thông báo rõ ràng.
+
+14
+00:02:28,597 --> 00:02:38,496
+Mã CHAYBO10 còn hiệu lực giảm mười phần trăm, đơn này được giảm một trăm tám mươi chín nghìn đồng, tổng thanh toán còn một triệu bảy trăm lẻ một nghìn đồng.
+
+15
+00:02:38,496 --> 00:02:43,128
+Mọi điều kiện đơn tối thiểu và mức giảm tối đa đều được kiểm tra tự động.
+
+16
+00:03:04,000 --> 00:03:07,155
+Để đặt hàng, khách đăng nhập bằng tài khoản của mình.
+
+17
+00:03:07,155 --> 00:03:16,618
+Nguyễn Văn An đăng nhập, quay lại giỏ hàng, kiểm tra họ tên người nhận, số điện thoại, địa chỉ giao hàng và ghi chú giao giờ hành chính, rồi bấm đặt hàng ngay.
+
+18
+00:03:16,618 --> 00:03:24,832
+Hệ thống kiểm tra lại tồn kho từng biến thể và điều kiện mã khuyến mãi trước khi trừ tồn, cấp mã đơn và lưu đơn ở trạng thái chờ xác nhận.
+
+19
+00:03:50,000 --> 00:03:55,698
+Đơn mới hiện ngay trong mục đơn của tôi với mã đơn, tổng tiền và trạng thái chờ xác nhận.
+
+20
+00:03:55,698 --> 00:03:59,923
+Khách theo dõi được các đơn đang giao, đã giao và đã hủy của mình.
+
+21
+00:03:59,923 --> 00:04:08,374
+Với đơn chưa vừa size, khách gửi yêu cầu đổi size ngay trong trang này, chọn size mới còn tồn và ghi lý do cụ thể để cửa hàng duyệt.
+
+22
+00:04:08,374 --> 00:04:12,920
+Nếu đổi ý, khách hủy đơn chờ xác nhận và hệ thống hoàn tồn kho tự động.
+
+23
+00:04:36,000 --> 00:04:43,101
+Sau khi nhận giày và chạy thử, khách gửi đánh giá sao kèm nhận xét về độ êm và độ vừa size ngay tại trang chi tiết sản phẩm.
+
+24
+00:04:43,101 --> 00:04:48,370
+Đánh giá hiển thị công khai giúp khách sau chọn đúng size hơn, giảm đổi trả không cần thiết.
+
+25
+00:04:48,370 --> 00:04:55,872
+Quản trị viên có thể ẩn hoặc xóa những đánh giá không phù hợp để giữ thông tin trên trang sản phẩm luôn đáng tin cậy cho người mua.
+
+26
+00:05:18,000 --> 00:05:20,674
+Quản trị viên đăng nhập vào khu vực quản trị.
+
+27
+00:05:20,674 --> 00:05:28,995
+Tổng quan cho thấy doanh thu, tổng số đơn, sản phẩm đang bán, đơn hàng theo từng trạng thái, sản phẩm bán chạy và các biến thể sắp hết hàng.
+
+28
+00:05:28,995 --> 00:05:39,336
+Trang quản lý đơn hàng chuyển trạng thái theo đúng luồng chờ xác nhận, đã xác nhận, đang giao và đã giao; thao tác nhảy cóc trạng thái bị hệ thống chặn kèm thông báo rõ ràng.
+
+29
+00:06:04,000 --> 00:06:12,994
+Yêu cầu đổi size của khách được duyệt tại khu vực quản trị: khi duyệt, hệ thống trừ tồn kho của size mới và hoàn tồn cho size cũ trong cùng một thao tác.
+
+30
+00:06:12,994 --> 00:06:21,283
+Cửa hàng thêm sản phẩm, thêm biến thể màu và size, tạo mã khuyến mãi mới và xem báo cáo doanh thu theo tháng để quyết định nhập thêm mẫu nào.
+
+31
+00:06:21,283 --> 00:06:26,632
+Toàn bộ chương trình chạy bằng Java Spring Boot với cơ sở dữ liệu lưu bền vững ngay khi mở.
+
+32
+00:06:50,000 --> 00:06:54,316
+Web bán đồ thể thao và giày chạy bộ StrideVN đã sẵn sàng vận hành.
+
+33
+00:06:54,316 --> 00:06:59,024
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.

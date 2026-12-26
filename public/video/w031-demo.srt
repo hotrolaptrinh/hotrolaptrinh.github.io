@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:03,000
+Quản lý nhà hàng tiệc cưới Ngọc Lan. Đã kiểm chứng.
+
+2
+00:00:03,000 --> 00:00:28,368
+Xin chào các bạn. Đây là phần mềm quản lý nhà hàng tiệc cưới Ngọc Lan, hỗ trợ xem sảnh tiệc, thực đơn theo bàn, đặt tiệc chống trùng ca và quản trị phiếu đặt tiệc trên cùng một hệ thống. Trang chủ giới thiệu bốn sảnh tiệc với ảnh thật, phong cách, sức chứa và phí thuê theo ca rõ ràng, giúp khách chọn không gian phù hợp trước khi gửi yêu cầu đặt tiệc.
+
+3
+00:00:28,368 --> 00:00:53,064
+Ở mục sảnh tiệc, khách có thể tìm theo tên hoặc phong cách, đồng thời lọc theo sức chứa tối thiểu. Mỗi sảnh hiển thị ảnh thật, mô tả không gian, số khách tối đa và phí thuê. Khi đã chọn được sảnh ưng ý, chỉ cần bấm đặt tiệc tại sảnh này, biểu mẫu đặt tiệc sẽ tự điền sẵn sảnh đã chọn để khách không phải chọn lại từ đầu.
+
+4
+00:00:53,064 --> 00:01:16,248
+Mục thực đơn trình bày bốn thực đơn theo bàn, từ truyền thống đến cao cấp, kèm giá tính theo mỗi khách và danh sách từng món ăn. Ảnh món ăn thật giúp khách hình dung mâm cỗ sẽ phục vụ trong ngày cưới. Giá theo khách nhân với số khách dự kiến sẽ cộng vào báo giá, nên khách cân đối ngân sách ngay từ khâu chọn thực đơn.
+
+5
+00:01:16,248 --> 00:01:41,808
+Biểu mẫu đặt tiệc thu thập họ tên, số điện thoại, số khách, sảnh, thực đơn, ngày tổ chức và ca Trưa hoặc Tối. Ngay khi điền, hệ thống tính báo giá tự động gồm phí sảnh, tiền thực đơn theo số khách và các dịch vụ đi kèm đã chọn. Tiền cọc ba mươi phần trăm cũng hiển thị ngay, khách biết trước số tiền cần đóng để giữ lịch.
+
+6
+00:01:41,808 --> 00:02:04,680
+Trước khi gửi, khách bấm kiểm tra lịch trống để xác nhận sảnh còn trống đúng ngày và ca mong muốn. Mỗi sảnh chỉ nhận một tiệc cho mỗi ca trong ngày, nên lịch được giữ công bằng cho khách đặt trước. Nếu ca đã có tiệc, hệ thống báo rõ để khách đổi ca, đổi ngày hoặc chọn sảnh khác mà không mất thông tin đã nhập.
+
+7
+00:02:04,680 --> 00:02:26,040
+Khi gửi yêu cầu thành công, hệ thống cấp mã phiếu đặt tiệc riêng cho khách. Mã này dùng để tra cứu trạng thái phiếu bất cứ lúc nào mà không cần tài khoản. Phiếu mới tạo ở trạng thái chờ xác nhận, nhà hàng sẽ liên hệ lại để xác nhận lịch và hướng dẫn đóng tiền cọc giữ sảnh cho ngày cưới.
+
+8
+00:02:26,040 --> 00:02:46,968
+Ở mục tra cứu phiếu, khách nhập mã phiếu để xem trạng thái, báo giá chi tiết từng khoản, tiền cọc đã đóng và số tiền còn lại khi quyết toán. Mọi con số đều lấy trực tiếp từ phiếu đã lưu, nên khách và nhà hàng cùng nhìn một nguồn thông tin thống nhất, tránh tranh cãi khi thanh toán sau tiệc.
+
+9
+00:02:46,968 --> 00:03:08,712
+Phần quản trị dành cho nhân viên nhà hàng, đăng nhập bằng tài khoản được ghi trong hướng dẫn cài đặt kèm mã nguồn. Mật khẩu mẫu không hiển thị trên màn hình đăng nhập. Sau khi đăng nhập, bảng điều khiển tổng hợp số phiếu, phiếu chờ xác nhận, tiệc sắp diễn ra, doanh thu và tiền cọc đã thu.
+
+10
+00:03:08,712 --> 00:03:31,968
+Danh sách phiếu đặt tiệc cho phép lọc theo trạng thái và tìm theo mã phiếu, tên khách hoặc số điện thoại, kể cả khi gõ không dấu. Nhân viên cập nhật trạng thái theo quy trình chờ xác nhận, đã đặt cọc, đã xác nhận rồi hoàn thành. Hệ thống chặn đóng cọc dưới ba mươi phần trăm và chặn hoàn thành phiếu còn chờ xác nhận.
+
+11
+00:03:31,968 --> 00:03:52,776
+Khi phiếu hoàn thành, hệ thống ghi đủ tổng báo giá vào tiền đã thu và khóa không cho hủy phiếu đã quyết toán. Phiếu bị hủy sẽ tự giải phóng ca tiệc, khách khác có thể đặt lại đúng sảnh, ngày và ca đó. Các quy tắc này giữ lịch tiệc luôn nhất quán và tránh trùng ca ngoài ý muốn.
+
+12
+00:03:52,776 --> 00:04:14,760
+Nút hợp đồng mở bản hợp đồng đặt tiệc kèm bảng quyết toán từng phiếu, in được để ký với khách. Hợp đồng ghi rõ sảnh, thực đơn, dịch vụ, báo giá, tiền cọc và số tiền còn lại. Nhân viên in trực tiếp từ trình duyệt, không cần soạn lại văn bản thủ công cho từng đám cưới.
+
+13
+00:04:14,760 --> 00:04:36,312
+Quản trị còn quản lý danh mục sảnh, thực đơn và dịch vụ đi kèm: thêm mới, sửa thông tin hoặc ngừng phục vụ. Hệ thống không cho xóa sảnh hay thực đơn đang có phiếu chưa hủy, bảo vệ dữ liệu đặt tiệc đang vận hành. Thay đổi danh mục áp dụng ngay cho biểu mẫu đặt tiệc phía khách hàng.
+
+14
+00:04:36,312 --> 00:04:54,744
+Báo cáo doanh thu tổng hợp theo sảnh, theo trạng thái phiếu và theo tháng tổ chức, giúp chủ nhà hàng nắm tình hình kinh doanh từng mùa cưới. Danh sách phiếu cũng xuất được ra tập tin bảng tính mở đúng tiếng Việt, thuận tiện lưu trữ và đối chiếu kế toán cuối tháng.
+
+15
+00:04:54,744 --> 00:05:17,400
+Như vậy, phần mềm đã đáp ứng trọn vẹn nghiệp vụ nhà hàng tiệc cưới: giới thiệu sảnh và thực đơn, đặt tiệc chống trùng ca, báo giá và cọc ba mươi phần trăm, tra cứu phiếu, quản trị trạng thái, hợp đồng quyết toán và báo cáo doanh thu. Cảm ơn các bạn đã theo dõi. Đã kiểm chứng.
+
+16
+00:05:18,680 --> 00:05:22,680
+Đã kiểm chứng. Nhạc: "Carefree" Kevin MacLeod (incompetech.com), CC BY 4.0.
