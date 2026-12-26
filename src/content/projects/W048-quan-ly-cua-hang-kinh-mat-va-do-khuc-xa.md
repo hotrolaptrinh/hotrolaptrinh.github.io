@@ -1,7 +1,7 @@
 ---
 title: "Web quản lý cửa hàng kính mắt Laravel MySQL: toa hai mắt, lịch đo khúc xạ, đơn cắt kính theo toa, bảo hành gọng tròng"
 date: 2026-12-26
-category: "website"
+category: "web"
 price: 69000
 sale: 0
 video:

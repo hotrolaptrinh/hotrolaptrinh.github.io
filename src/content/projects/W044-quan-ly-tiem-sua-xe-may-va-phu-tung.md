@@ -1,7 +1,7 @@
 ---
 title: "Code quản lý tiệm sửa xe máy và phụ tùng Laravel PHP MySQL, phiếu sửa theo thợ, kho phụ tùng, bảo hành, POS"
 date: 2026-12-26
-category: "website"
+category: "web"
 price: 69000
 sale: 0
 video:

@@ -1,7 +1,7 @@
 ---
 title: "Source code quản lý dịch vụ sửa chữa điện lạnh C# WinForms, phiếu kỹ thuật viên và báo giá linh kiện"
 date: 2026-12-26
-category: "desktop"
+category: "khac"
 price: 99000
 sale: 0
 video:
