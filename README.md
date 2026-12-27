@@ -56,6 +56,11 @@ Xem nhanh:
 | [W075 - Quản lý tiệm giặt giày Laravel](https://hotrolaptrinh.github.io/products/w075-quan-ly-tiem-giat-giay-laravel/) | 69.000đ |
 | [W076 - Quản lý cửa hàng phân bón Laravel](https://hotrolaptrinh.github.io/products/w076-quan-ly-cua-hang-phan-bon-laravel/) | 69.000đ |
 | [W077 - Quản lý tour du lịch nội địa Laravel](https://hotrolaptrinh.github.io/products/w077-quan-ly-tour-du-lich-laravel/) | 69.000đ |
+| [W078 - Quản lý in tem nhãn bao bì Laravel](https://hotrolaptrinh.github.io/products/w078-quan-ly-in-tem-nhan-bao-bi-laravel/) | 69.000đ |
+| [W079 - Quản lý thi công điện mặt trời Next.js](https://hotrolaptrinh.github.io/products/w079-quan-ly-thi-cong-dien-mat-troi-nextjs/) | 69.000đ |
+| [W080 - Booking KOL livestream Next.js](https://hotrolaptrinh.github.io/products/w080-booking-kol-livestream-nextjs/) | 69.000đ |
+| [W081 - Quản lý homestay combo Next.js](https://hotrolaptrinh.github.io/products/w081-quan-ly-homestay-combo-nextjs/) | 69.000đ |
+| [W082 - Vệ sinh nhà theo giờ Next.js](https://hotrolaptrinh.github.io/products/w082-ve-sinh-nha-theo-gio-nextjs/) | 69.000đ |
 
 Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 
