@@ -1,0 +1,11 @@
+---
+const items=[
+ {code:'Mã 5',name:'Marketplace sinh viên',note:'18 tin, 6 trường, 5 danh mục, tìm/lọc/chat/lưu/đăng tin chờ duyệt'},
+ {code:'Mã 12',name:'Dịch vụ vệ sinh nhà theo giờ',note:'4 gói, đặt lịch tính giá, nhân viên, đánh giá, quản trị, thống kê'},
+ {code:'Mã 13',name:'Sửa điện nước tại nhà',note:'4 dịch vụ, 6 thợ, đặt lịch khẩn cấp tính giá, quản trị trạng thái'},
+ {code:'Mã 17',name:'Trung tâm gia sư tại nhà',note:'4 môn, 8 gia sư, tìm/lọc, đặt học thử, quản trị, thống kê'},
+ {code:'Mã 20',name:'Dịch vụ chuyển nhà / xe tải nhỏ',note:'4 gói xe, báo giá theo km/tầng/dịch vụ thêm, đặt lịch, quản trị'},
+];
+---
+<html lang="vi"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Preview Gate 1 | Hỗ Trợ Lập Trình</title><meta name="description" content="Trang xem trước các đề tài Gate 1 đang được đội Hỗ Trợ Lập Trình kiểm chứng."/><meta name="robots" content="noindex,follow"/></head>
+<body style="font-family:system-ui,sans-serif;margin:0;background:#f6f7fb;color:#172033"><main style="max-width:960px;margin:0 auto;padding:48px 20px"><h1>Preview Gate 1</h1><p>Các đề tài đang ở vòng kiểm chứng Gate 1. Đây là bản xem trước nội bộ của đội, chưa phải trang bán chính thức.</p><section style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px">{items.map(i=>(<article style="background:white;border-radius:16px;padding:20px;box-shadow:0 4px 20px rgba(0,0,0,.06)"><strong>{i.code}</strong><h2 style="font-size:20px">{i.name}</h2><p>{i.note}</p></article>))}</section><p style="margin-top:32px"><a href="/products/">Xem các source code đang bán</a></p></main></body></html>
