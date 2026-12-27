@@ -51,6 +51,11 @@ Xem nhanh:
 | [W070 - Quản lý vườn ươm cây giống ASP.NET](https://hotrolaptrinh.github.io/products/w070-quan-ly-vuon-uom-cay-giong-asp-net/) | 69.000đ |
 | [W071 - Quản lý hợp tác xã lúa giống Laravel](https://hotrolaptrinh.github.io/products/w071-quan-ly-hop-tac-xa-lua-giong-laravel/) | 69.000đ |
 | [W072 - Quản lý kho tự quản mini Laravel](https://hotrolaptrinh.github.io/products/w072-quan-ly-kho-tu-quan-mini-laravel/) | 69.000đ |
+| [W073 - Quản lý vườn thú mini Laravel](https://hotrolaptrinh.github.io/products/w073-quan-ly-vuon-thu-mini-laravel/) | 69.000đ |
+| [W074 - Học tiếng Trung HSK Laravel](https://hotrolaptrinh.github.io/products/w074-hoc-tieng-trung-hsk-laravel/) | 69.000đ |
+| [W075 - Quản lý tiệm giặt giày Laravel](https://hotrolaptrinh.github.io/products/w075-quan-ly-tiem-giat-giay-laravel/) | 69.000đ |
+| [W076 - Quản lý cửa hàng phân bón Laravel](https://hotrolaptrinh.github.io/products/w076-quan-ly-cua-hang-phan-bon-laravel/) | 69.000đ |
+| [W077 - Quản lý tour du lịch nội địa Laravel](https://hotrolaptrinh.github.io/products/w077-quan-ly-tour-du-lich-laravel/) | 69.000đ |
 
 Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 
