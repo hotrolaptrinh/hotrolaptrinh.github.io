@@ -45,6 +45,11 @@ Xem nhanh:
 | [W064 - Quản lý fan club Laravel](https://hotrolaptrinh.github.io/products/w064-quan-ly-fan-club-laravel/) | 69.000đ |
 | [W065 - Quản lý phục hồi chức năng Laravel](https://hotrolaptrinh.github.io/products/w065-quan-ly-phuc-hoi-chuc-nang-laravel/) | 69.000đ |
 | [W066 - Quản lý học viện KOL Next.js](https://hotrolaptrinh.github.io/products/w066-quan-ly-hoc-vien-kol-nextjs/) | 69.000đ |
+| [W067 - Cho thuê thiết bị livestream Laravel](https://hotrolaptrinh.github.io/products/w067-cho-thue-thiet-bi-livestream-laravel/) | 69.000đ |
+| [W068 - Quản lý chợ sỉ livestream Next.js](https://hotrolaptrinh.github.io/products/w068-quan-ly-cho-si-livestream-nextjs/) | 69.000đ |
+| [W069 - Thuê phiên dịch hướng dẫn viên Next.js](https://hotrolaptrinh.github.io/products/w069-thue-phien-dich-huong-dan-vien-nextjs/) | 69.000đ |
+| [W070 - Quản lý vườn ươm cây giống ASP.NET](https://hotrolaptrinh.github.io/products/w070-quan-ly-vuon-uom-cay-giong-asp-net/) | 69.000đ |
+| [W071 - Quản lý hợp tác xã lúa giống Laravel](https://hotrolaptrinh.github.io/products/w071-quan-ly-hop-tac-xa-lua-giong-laravel/) | 69.000đ |
 
 Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 
