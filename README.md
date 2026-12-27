@@ -40,6 +40,11 @@ Xem nhanh:
 | [M004 - Quiz tiếng Anh theo cấp độ Flutter](https://hotrolaptrinh.github.io/products/m004-quiz-tieng-anh-theo-cap-do-flutter/) | 69.000đ |
 | [M005 - Nhắc uống thuốc lịch tái khám Flutter](https://hotrolaptrinh.github.io/products/m005-nhac-uong-thuoc-lich-tai-kham-flutter/) | 69.000đ |
 | [W062 - Đặt vé sự kiện sơ đồ ghế QR Laravel](https://hotrolaptrinh.github.io/products/w062-dat-ve-su-kien-so-do-ghe-qr-laravel/) | 69.000đ |
+| [M006 - Đưa đón học sinh xe buýt Flutter](https://hotrolaptrinh.github.io/products/m006-dua-don-hoc-sinh-xe-buyt-flutter/) | 69.000đ |
+| [W063 - Điều phối cứu hộ giao thông Laravel](https://hotrolaptrinh.github.io/products/w063-dieu-phoi-cuu-ho-giao-thong-laravel/) | 69.000đ |
+| [W064 - Quản lý fan club Laravel](https://hotrolaptrinh.github.io/products/w064-quan-ly-fan-club-laravel/) | 69.000đ |
+| [W065 - Quản lý phục hồi chức năng Laravel](https://hotrolaptrinh.github.io/products/w065-quan-ly-phuc-hoi-chuc-nang-laravel/) | 69.000đ |
+| [W066 - Quản lý học viện KOL Next.js](https://hotrolaptrinh.github.io/products/w066-quan-ly-hoc-vien-kol-nextjs/) | 69.000đ |
 
 Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 
