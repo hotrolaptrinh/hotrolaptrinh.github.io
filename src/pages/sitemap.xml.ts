@@ -31,15 +31,19 @@ function priorityOf(path: string): string {
 
 export async function GET() {
   const projects = await getPublishedProjects();
-  const paths = [
-    ...STATIC_PATHS,
-    ...projects.map((project) => `/products/${project.slug}/`),
-    ...TECH_PAGES.map((tech) => `/source-code/${tech.slug}/`),
-  ].sort();
-  const urls = paths
+  const today = new Date().toISOString().slice(0, 10);
+  const entries = [
+    ...STATIC_PATHS.map((path) => ({ path, lastmod: today })),
+    ...projects.map((project) => ({
+      path: `/products/${project.slug}/`,
+      lastmod: project.data.date ? new Date(project.data.date).toISOString().slice(0, 10) : today,
+    })),
+    ...TECH_PAGES.map((tech) => ({ path: `/source-code/${tech.slug}/`, lastmod: today })),
+  ].sort((a, b) => a.path.localeCompare(b.path));
+  const urls = entries
     .map(
-      (path) =>
-        `  <url><loc>${SITE_URL}${path}</loc><changefreq>weekly</changefreq><priority>${priorityOf(path)}</priority></url>`,
+      ({ path, lastmod }) =>
+        `  <url><loc>${SITE_URL}${path}</loc><lastmod>${lastmod}</lastmod><changefreq>weekly</changefreq><priority>${priorityOf(path)}</priority></url>`,
     )
     .join("\n");
   const body = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;

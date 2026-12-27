@@ -16,4 +16,3 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://hotrolaptrinh.github.io/sitemap.xml
-Sitemap: https://hotrolaptrinh.github.io/sitemap-index.xml

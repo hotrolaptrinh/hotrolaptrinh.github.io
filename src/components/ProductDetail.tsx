@@ -197,7 +197,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         aria-label={`Xem ảnh ${index + 1}: ${item.caption}`}
                         className={`w-36 shrink-0 snap-start overflow-hidden rounded-xl border-2 bg-white text-left transition sm:w-44 ${selectedIndex === index ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-slate-200 opacity-80 hover:border-indigo-300 hover:opacity-100'}`}>
                         <span className="block aspect-video bg-slate-100">
-                          <img src={item.src} alt="" width="440" height="248" loading="lazy" decoding="async" sizes="176px"
+                          <img src={item.src} alt={item.caption || product.title} width="440" height="248" loading="lazy" decoding="async" sizes="176px"
                             className={`h-full w-full ${item.group === 'word' || item.group === 'diagram' ? 'object-contain' : 'object-cover object-top'}`} />
                         </span>
                         <span className="block px-2.5 py-2 text-xs font-bold leading-4 text-slate-700">{item.label || `Ảnh ${index + 1}`}</span>

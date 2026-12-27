@@ -163,11 +163,19 @@ export function slimProduct(product: Product): Product {
   return {
     ...product,
     description: "",
+    desc: product.desc.length > 180 ? `${product.desc.slice(0, 177).trimEnd()}…` : product.desc,
     setup: [],
     changelog: [],
     faq: [],
     images: [],
     imageCaptions: product.imageCaptions.slice(0, 1),
     gallery: [],
+    features: product.features.slice(0, 3),
+    keywords: [],
+    require: [],
+    demo: "",
+    date: product.date.slice(0, 10),
+    documents: product.documents.map((d) => ({ label: d.label, format: d.format, pages: d.pages, slides: d.slides, diagrams: d.diagrams })),
+    video: product.video ? { ...product.video, src: "", poster: "", caption: "" } : undefined,
   };
 }

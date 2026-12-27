@@ -59,9 +59,28 @@ const SEO_TITLES: Record<string, string> = {
     W020: "Code đồ án quản lý trường mầm non Laravel",
     W022: "Code đồ án quản lý sửa chữa điện lạnh WinForms",
 };
-const seoTitle = SEO_TITLES[code]
-    ? `${SEO_TITLES[code]} kèm báo cáo | ${formatPrice(product.price)}`
-    : product.title;
+// Title SEO <=60 ký tự cho mọi sản phẩm: Source code [tên ngắn] [stack]
+// kèm báo cáo Word. Tên ngắn lấy từ SEO_TITLES nếu có, không thì rút từ
+// title đầy đủ (bỏ tiền tố, cắt ở dấu phẩy và bỏ token công nghệ cuối).
+const STACK_PRIORITY = ["Laravel", "ASP.NET", "WinForms", "Spring Boot", "Node.js", "PHP", "Java", "Python", "C#", "JavaScript", "React", "Go", "Flutter", "Next.js"];
+const stack = STACK_PRIORITY.find((s) => product.techStack.includes(s)) || product.techStack[0] || "";
+const rawTopic = (SEO_TITLES[code] || product.title)
+    .replace(/^Source code\s+/i, "")
+    .replace(/^Code\s+(đồ án\s+)?/i, "")
+    .split(",")[0]
+    .replace(/\s+kèm báo cáo( Word)?$/i, "")
+    .replace(/\s+(Laravel|ASP\.NET|WinForms|Spring Boot|Node\.js|PHP|Java|Python|C#|JavaScript|React|Go|Flutter|Next\.js)(\s+(PHP|MySQL|SQL Server|SQLite))*$/i, "")
+    .replace(/\s+(Laravel|ASP\.NET|WinForms|Spring Boot|Node\.js|PHP|Java|Python|C#|JavaScript|React|Go|Flutter|Next\.js|MySQL|SQL Server|SQLite)(?=\s|$)/gi, "")
+    .trim();
+const titleSuffix = `${stack ? ` ${stack}` : ""} kèm báo cáo Word`;
+const topicBudget = 60 - "Source code ".length - titleSuffix.length;
+let shortTopic = rawTopic;
+if (shortTopic.length > topicBudget) {
+    const cut = shortTopic.slice(0, topicBudget);
+    const boundary = cut.lastIndexOf(" ");
+    shortTopic = (boundary > 10 ? cut.slice(0, boundary) : cut).trim();
+}
+const seoTitle = `Source code ${shortTopic}${titleSuffix}`;
 const rawDescription = product.desc || "Source code kèm hướng dẫn cài đặt, ghi rõ trạng thái kiểm thử.";
 const normalizedDescription = rawDescription.replace(/\s+/g, " ").trim();
 // Meta description tối đa khoảng 170 ký tự, cắt ở ranh giới từ/dấu phẩy
@@ -130,10 +149,26 @@ const videoJsonLd = product.video
         uploadDate: product.date ? product.date.slice(0, 10) : undefined,
     }]
     : [];
-const faqJsonLd = product.faq.length
+const faqItems = product.faq.length
+    ? product.faq
+    : [
+        {
+            q: "Mua source code này gồm những gì?",
+            a: "Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, dữ liệu mẫu, báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt; chi tiết tài liệu ghi ở mục tài liệu kèm theo trên trang này.",
+        },
+        {
+            q: "Source code có hướng dẫn cài đặt không?",
+            a: "Có hướng dẫn cài đặt kèm gói. Bạn cài theo hướng dẫn, nếu chương trình chưa chạy hãy báo lại bước cài đặt và thông báo lỗi để được hỗ trợ.",
+        },
+        {
+            q: "Giá source code là bao nhiêu?",
+            a: `Giá hiện tại là ${formatPrice(product.price)}, ghi rõ ở đầu trang chi tiết này.`,
+        },
+    ];
+const faqJsonLd = faqItems.length
     ? [{
         "@type": "FAQPage",
-        mainEntity: product.faq.map((item) => ({
+        mainEntity: faqItems.map((item) => ({
             "@type": "Question",
             name: item.q,
             acceptedAnswer: { "@type": "Answer", text: item.a },
@@ -153,7 +188,7 @@ const faqJsonLd = product.faq.length
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:idle />
         <main>
-            <ProductDetail client:idle product={product} related={related} />
+            <ProductDetail client:idle product={{ ...product, faq: faqItems }} related={related} />
         </main>
         <Footer />
     </div>
