@@ -1,6 +1,6 @@
 # Hỗ Trợ Lập Trình - Code đồ án và đồ án CNTT có báo cáo, slide
 
-**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Mỗi sản phẩm là một chương trình quản lý theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **49.000đ đến 69.000đ** tùy sản phẩm.
+**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Mỗi sản phẩm là một chương trình quản lý theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **49.000đ đến 99.000đ** tùy sản phẩm.
 
 Xem nhanh:
 
@@ -35,6 +35,11 @@ Xem nhanh:
 | [W019 - Quản lý vận chuyển hàng hóa nội thành Node.js](https://hotrolaptrinh.github.io/products/w019-quan-ly-van-chuyen-hang-hoa-noi-thanh/) | 69.000đ |
 | [W020 - Quản lý trường mầm non Laravel, điểm danh và học phí](https://hotrolaptrinh.github.io/products/w020-quan-ly-truong-mam-non/) | 69.000đ |
 | [W022 - Quản lý dịch vụ sửa chữa điện lạnh WinForms](https://hotrolaptrinh.github.io/products/w022-quan-ly-dich-vu-sua-chua-dien-lanh/) | 49.000đ |
+| [W060 - Quản lý trung tâm tiêm chủng ASP.NET](https://hotrolaptrinh.github.io/products/w060-quan-ly-trung-tam-tiem-chung-asp-net/) | 79.000đ |
+| [W061 - Quản lý hồ bơi trường dạy bơi Laravel](https://hotrolaptrinh.github.io/products/w061-quan-ly-ho-boi-truong-day-boi-laravel/) | 69.000đ |
+| [M004 - Quiz tiếng Anh theo cấp độ Flutter](https://hotrolaptrinh.github.io/products/m004-quiz-tieng-anh-theo-cap-do-flutter/) | 69.000đ |
+| [M005 - Nhắc uống thuốc lịch tái khám Flutter](https://hotrolaptrinh.github.io/products/m005-nhac-uong-thuoc-lich-tai-kham-flutter/) | 69.000đ |
+| [W062 - Đặt vé sự kiện sơ đồ ghế QR Laravel](https://hotrolaptrinh.github.io/products/w062-dat-ve-su-kien-so-do-ghe-qr-laravel/) | 69.000đ |
 
 Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu môi trường, tài liệu bàn giao và giá. Gói bàn giao gồm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide thuyết trình, bộ sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt theo đúng danh mục ghi trên trang sản phẩm.
 
@@ -74,7 +79,7 @@ Tại [hotrolaptrinh.github.io/code-do-an/](https://hotrolaptrinh.github.io/code
 
 ### Code đồ án CNTT giá bao nhiêu?
 
-Giá hiện tại từ 49.000đ đến 69.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
+Giá hiện tại từ 49.000đ đến 99.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
 
 ### Gói code đồ án gồm những gì?
 
