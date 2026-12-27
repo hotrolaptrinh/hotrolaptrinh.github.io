@@ -51,19 +51,36 @@ const docsOptions: { value: DocsFilter; label: string; test: (p: Product) => boo
 ];
 
 interface MarketplaceProps {
+  /** Chỉ đợt đầu (mới nhất) để HTML nhẹ; toàn bộ tải từ /products-data.json. */
   products: Product[];
   variant: 'home' | 'products';
+  total: number;
+  minPrice: number;
+  categories: string[];
+  techs: string[];
 }
 
-const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
-  const categories = useMemo(
-    () => Array.from(new Set(products.map((p) => p.category))),
-    [products],
-  );
-  const techs = useMemo(
-    () => Array.from(new Set(products.flatMap((p) => p.techStack))).sort((a, b) => a.localeCompare(b, 'vi')),
-    [products],
-  );
+const PAGE_SIZE = 24;
+
+const Marketplace: React.FC<MarketplaceProps> = ({ products: initialProducts, variant, total, minPrice, categories, techs }) => {
+  const [products, setProducts] = useState<Product[]>(initialProducts);
+  const [loadedAll, setLoadedAll] = useState(false);
+  const [showCount, setShowCount] = useState(PAGE_SIZE);
+
+  // Tải toàn bộ danh mục từ file JSON tĩnh riêng, không nhúng 72 sản phẩm vào HTML.
+  useEffect(() => {
+    let alive = true;
+    fetch('/products-data.json')
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((data: Product[]) => {
+        if (alive && Array.isArray(data) && data.length) {
+          setProducts(data);
+          setLoadedAll(true);
+        }
+      })
+      .catch(() => { /* giữ đợt đầu nếu mạng lỗi */ });
+    return () => { alive = false; };
+  }, []);
 
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('all');
@@ -120,6 +137,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
     }
   }, [query, category, tech, price, test, docs, sort]);
 
+  useEffect(() => { setShowCount(PAGE_SIZE); }, [query, category, tech, price, test, docs, sort]);
+
   const filtered = useMemo(() => {
     const priceTest = priceOptions.find((o) => o.value === price)?.test || (() => true);
     const docsTest = docsOptions.find((o) => o.value === docs)?.test || (() => true);
@@ -145,7 +164,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
     }
   }, [products, query, category, tech, price, test, docs, sort]);
 
-  const visible = variant === 'home' ? filtered.slice(0, 12) : filtered;
+  const visible = variant === 'home' ? filtered.slice(0, 12) : filtered.slice(0, showCount);
   const hasFilter =
     query.trim() !== '' || category !== 'all' || tech !== 'all' || price !== 'all' || test !== 'all' || docs !== 'all';
   const activeCount =
@@ -202,7 +221,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
         'Danh mục',
         'filter-category',
         [
-          { value: 'all', label: 'Tất cả danh mục', count: products.length },
+          { value: 'all', label: 'Tất cả danh mục', count: total },
           ...categories.map((c) => ({ value: c, label: c, count: countFor((p) => p.category === c) })),
         ],
         category,
@@ -244,7 +263,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
         testOptions.map((o) => ({
           value: o.value,
           label: o.label,
-          count: o.value === 'all' ? products.length : countFor((p) => testStatusKind(p.testStatus) === o.value),
+          count: o.value === 'all' ? total : countFor((p) => testStatusKind(p.testStatus) === o.value),
         })),
         test,
         setTest,
@@ -345,8 +364,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                   : 'Tất cả source code đang bán'}
               </h1>
               <p className="mt-2 max-w-3xl text-sm leading-6 text-indigo-100 sm:text-base">
-                Hỗ Trợ Lập Trình bán {products.length} source code đồ án đã kiểm thử
-                {products.length ? `, giá từ ${Math.min(...products.map((p) => p.price)).toLocaleString('vi-VN')}đ` : ''},
+                Hỗ Trợ Lập Trình bán {total} source code đồ án đã kiểm thử
+                {total ? `, giá từ ${minPrice.toLocaleString('vi-VN')}đ` : ''},
                 mỗi sản phẩm kèm mã nguồn, cơ sở dữ liệu, báo cáo Word, slide, sơ đồ, ảnh giao diện và hướng dẫn cài đặt.
               </p>
             </div>
@@ -405,8 +424,8 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
           <div className="sticky top-16 z-40 -mx-4 border-b border-slate-200 bg-[#f6f8f7]/95 px-4 py-3 backdrop-blur sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
             <div className="flex flex-wrap items-center gap-2">
               <p className="shrink-0 text-sm text-slate-600" role="status">
-                <strong className="text-base font-extrabold text-slate-950">{filtered.length}</strong> sản phẩm
-                {hasFilter && <span className="hidden sm:inline"> trong {products.length} đang bán</span>}
+                <strong className="text-base font-extrabold text-slate-950">{loadedAll || hasFilter ? filtered.length : total}</strong> sản phẩm
+                {hasFilter && <span className="hidden sm:inline"> trong {total} đang bán</span>}
               </p>
 
               <div className="chip-scroll order-3 flex min-w-0 basis-full gap-1.5 overflow-x-auto px-1 py-0.5 lg:order-none lg:basis-auto lg:flex-1" aria-label="Lọc nhanh">
@@ -549,13 +568,25 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
               </div>
             )}
 
-            {variant === 'home' && filtered.length > visible.length && (
+            {variant === 'products' && filtered.length > visible.length && (
+              <div className="mt-8 text-center">
+                <button
+                  type="button"
+                  onClick={() => setShowCount((c) => c + PAGE_SIZE)}
+                  className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-7 py-3 font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-700"
+                >
+                  Xem thêm sản phẩm ({visible.length}/{filtered.length}) <ChevronDown size={18} aria-hidden="true" />
+                </button>
+              </div>
+            )}
+
+            {variant === 'home' && (loadedAll ? filtered.length : total) > visible.length && (
               <div className="mt-8 text-center">
                 <a
                   href="/products/"
                   className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-7 py-3 font-bold text-white shadow-lg shadow-indigo-600/20 transition hover:bg-indigo-700"
                 >
-                  Xem tất cả {filtered.length} sản phẩm <ArrowRight size={18} aria-hidden="true" />
+                  Xem tất cả {loadedAll ? filtered.length : total} sản phẩm <ArrowRight size={18} aria-hidden="true" />
                 </a>
               </div>
             )}
@@ -726,7 +757,7 @@ const Marketplace: React.FC<MarketplaceProps> = ({ products, variant }) => {
                 onClick={() => setDrawerOpen(false)}
                 className="flex-1 rounded-xl bg-indigo-600 px-4 py-3 font-bold text-white transition hover:bg-indigo-700"
               >
-                Xem {filtered.length} kết quả
+                Xem {loadedAll || hasFilter ? filtered.length : total} kết quả
               </button>
             </div>
           </div>

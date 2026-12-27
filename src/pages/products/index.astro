@@ -10,6 +10,10 @@ import { documentLabel, formatPrice, slimProduct } from "../../lib/products";
 // Chỉ sản phẩm published (đạt chuẩn) mới vào danh sách, tìm kiếm và schema.
 const products = await getPublishedProducts();
 const minPrice = products.length ? Math.min(...products.map((p) => p.price)) : 0;
+// HTML chỉ nhúng đợt đầu mới nhất; toàn bộ danh mục ở /products-data.json.
+const initialProducts = [...products].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 24).map(slimProduct);
+const categories = Array.from(new Set(products.map((p) => p.category)));
+const techs = Array.from(new Set(products.flatMap((p) => p.techStack))).sort((a, b) => a.localeCompare(b, "vi"));
 
 const title = "Source code đồ án kèm Word, slide, video demo";
 const description = `Danh sách source code đồ án đã kiểm thử kèm database, báo cáo Word, slide, sơ đồ và video demo, giá từ ${formatPrice(minPrice)}. Lọc theo công nghệ, giá và tài liệu.`;
@@ -67,7 +71,7 @@ const breadcrumb = {
     <div class="min-h-screen bg-white font-sans text-gray-900">
         <Navbar client:idle />
         <main>
-            <Marketplace client:load products={products.map(slimProduct)} variant="products" />
+            <Marketplace client:load products={initialProducts} variant="products" total={products.length} minPrice={minPrice} categories={categories} techs={techs} />
             <section class="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:px-8" aria-labelledby="bang-so-sanh">
                 <h2 id="bang-so-sanh" class="text-2xl font-extrabold tracking-tight text-slate-950">
                     Bảng so sánh source code đồ án đang bán
