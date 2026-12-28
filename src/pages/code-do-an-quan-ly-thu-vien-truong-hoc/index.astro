@@ -1,0 +1,13 @@
+---
+import ArticlePage from "../../components/ArticlePage.astro";
+import { CODE_QUAN_LY_THU_VIEN } from "../../lib/seoCluster3";
+import { getPublishedProducts } from "../../lib/catalog";
+
+const CODES = ["w046", "w020", "w052", "w023", "w074", "m006"];
+const all = await getPublishedProducts();
+const products = CODES.map((code) => all.find((p) => p.code.toLowerCase() === code)).filter(
+  (p): p is NonNullable<typeof p> => Boolean(p),
+);
+---
+
+<ArticlePage article={CODE_QUAN_LY_THU_VIEN} products={products} />

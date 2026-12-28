@@ -18,6 +18,8 @@ export interface SeoArticle {
   sections: SeoSection[];
   faqs: { q: string; a: string }[];
   related: [string, string][];
+  datePublished?: string;
+  dateModified?: string;
 }
 
 const link = (href: string, label: string) =>
@@ -132,6 +134,10 @@ export const CODE_DO_AN: SeoArticle = {
     ["/de-tai-do-an-cntt-de-lam/", "Đề tài đồ án CNTT dễ làm mà vẫn có chiều sâu"],
     ["/code-do-an-theo-cong-nghe/", "Code đồ án PHP, Java, Python, ASP.NET, Node.js nên chọn loại nào?"],
     ["/huong-dan-mua-source-code-do-an/", "Hướng dẫn mua source code đồ án: kiểm tra trước khi trả tiền"],
+    ["/code-do-an-quan-ly-ban-hang/", "Code đồ án quản lý bán hàng, POS và thương mại điện tử"],
+    ["/code-do-an-quan-ly-thu-vien-truong-hoc/", "Code đồ án quản lý thư viện trường học"],
+    ["/code-do-an-quan-ly-phong-kham/", "Code đồ án quản lý phòng khám và nhà thuốc"],
+    ["/code-do-an-quan-ly-khach-san-dat-phong/", "Code đồ án quản lý khách sạn và đặt phòng"],
   ],
 };
 
@@ -237,5 +243,7 @@ export const DO_AN_CNTT: SeoArticle = {
     ["/de-tai-do-an-cntt-de-lam/", "Đề tài đồ án CNTT dễ làm mà vẫn có chiều sâu"],
     ["/bao-cao-do-an-cntt-gom-nhung-gi/", "Báo cáo đồ án CNTT gồm những phần nào?"],
     ["/cau-hoi-phan-bien-do-an-cntt/", "Câu hỏi phản biện đồ án CNTT thường gặp"],
+    ["/do-an-cntt-web-hay-desktop/", "Đồ án CNTT nên làm web, desktop hay mobile?"],
+    ["/tuy-bien-code-do-an-khong-trung-de-tai/", "Tùy biến code đồ án thế nào để không trùng đề tài?"],
   ],
 };

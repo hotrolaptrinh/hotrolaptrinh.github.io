@@ -1,0 +1,13 @@
+---
+import ArticlePage from "../../components/ArticlePage.astro";
+import { DO_AN_WEB_HAY_DESKTOP } from "../../lib/seoCluster3";
+import { getPublishedProducts } from "../../lib/catalog";
+
+const CODES = ["d001", "d002", "d003", "w012", "w022", "m004", "m005", "w036"];
+const all = await getPublishedProducts();
+const products = CODES.map((code) => all.find((p) => p.code.toLowerCase() === code)).filter(
+  (p): p is NonNullable<typeof p> => Boolean(p),
+);
+---
+
+<ArticlePage article={DO_AN_WEB_HAY_DESKTOP} products={products} />

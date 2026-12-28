@@ -19,6 +19,12 @@ const STATIC_PATHS = [
   "/dieu-khoan-su-dung/",
   "/do-an-cntt/",
   "/huong-dan-mua-source-code-do-an/",
+  "/code-do-an-quan-ly-ban-hang/",
+  "/code-do-an-quan-ly-thu-vien-truong-hoc/",
+  "/code-do-an-quan-ly-phong-kham/",
+  "/code-do-an-quan-ly-khach-san-dat-phong/",
+  "/do-an-cntt-web-hay-desktop/",
+  "/tuy-bien-code-do-an-khong-trung-de-tai/",
   "/products/",
 ];
 

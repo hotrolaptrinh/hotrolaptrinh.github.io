@@ -1,0 +1,13 @@
+---
+import ArticlePage from "../../components/ArticlePage.astro";
+import { CODE_QUAN_LY_BAN_HANG } from "../../lib/seoCluster3";
+import { getPublishedProducts } from "../../lib/catalog";
+
+const CODES = ["w001", "w002", "w029", "w036", "w038", "w041", "d001"];
+const all = await getPublishedProducts();
+const products = CODES.map((code) => all.find((p) => p.code.toLowerCase() === code)).filter(
+  (p): p is NonNullable<typeof p> => Boolean(p),
+);
+---
+
+<ArticlePage article={CODE_QUAN_LY_BAN_HANG} products={products} />

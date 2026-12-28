@@ -32,6 +32,10 @@ const Footer: React.FC = () => (
             <li><a href="/de-tai-do-an-cntt-de-lam/" className="hover:text-indigo-600">Đề tài đồ án CNTT dễ làm</a></li>
             <li><a href="/chon-de-tai-do-an-lap-trinh/" className="hover:text-indigo-600">Chọn đề tài đồ án</a></li>
             <li><a href="/chuan-bi-bao-ve-do-an-lap-trinh/" className="hover:text-indigo-600">Chuẩn bị bảo vệ đồ án</a></li>
+            <li><a href="/code-do-an-quan-ly-ban-hang/" className="hover:text-indigo-600">Code đồ án quản lý bán hàng</a></li>
+            <li><a href="/code-do-an-quan-ly-thu-vien-truong-hoc/" className="hover:text-indigo-600">Code đồ án quản lý thư viện</a></li>
+            <li><a href="/code-do-an-quan-ly-phong-kham/" className="hover:text-indigo-600">Code đồ án quản lý phòng khám</a></li>
+            <li><a href="/code-do-an-quan-ly-khach-san-dat-phong/" className="hover:text-indigo-600">Code đồ án quản lý khách sạn</a></li>
           </ul>
         </div>
 
