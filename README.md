@@ -1,18 +1,20 @@
 # Hỗ Trợ Lập Trình - Code đồ án và đồ án CNTT có báo cáo, slide
 
-**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Mỗi sản phẩm là một chương trình quản lý theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **49.000đ đến 99.000đ** tùy sản phẩm.
+**Hỗ Trợ Lập Trình** là trang bán **code đồ án** và tài liệu **đồ án CNTT** cho sinh viên công nghệ thông tin tại [hotrolaptrinh.github.io](https://hotrolaptrinh.github.io/). Hiện có **98 source code đang mở bán**, mỗi sản phẩm là một chương trình theo đề tài cụ thể, đã kiểm thử, kèm báo cáo Word, slide thuyết trình, sơ đồ thiết kế, ảnh giao diện và hướng dẫn cài đặt. Giá hiện tại từ **0đ đến 99.000đ** tùy sản phẩm.
 
 Xem nhanh:
 
 - [Code đồ án trọn bộ](https://hotrolaptrinh.github.io/code-do-an/) - danh sách code đồ án theo đề tài, công nghệ và giá.
 - [Đồ án CNTT](https://hotrolaptrinh.github.io/do-an-cntt/) - chọn đề tài, làm báo cáo và chuẩn bị bảo vệ.
-- [Tất cả source code đang bán](https://hotrolaptrinh.github.io/products/) - lọc theo đề tài, công nghệ, giá và tài liệu kèm theo.
+- [Tất cả 98 source code đang bán](https://hotrolaptrinh.github.io/products/) - lọc theo đề tài, công nghệ, giá và tài liệu kèm theo.
 - [Dịch vụ sửa code vibe code](https://hotrolaptrinh.github.io/dich-vu-sua-code/) - sửa code Cursor, Lovable, v0, Bolt, ChatGPT và Claude.
 - [llms.txt](https://hotrolaptrinh.github.io/llms.txt) và [llms-full.txt](https://hotrolaptrinh.github.io/llms-full.txt) - bản tóm tắt sản phẩm, giá và dịch vụ dành cho công cụ tìm kiếm AI.
 
 ![Giao diện source code quản lý bãi giữ xe thẻ tháng Python SQLite](https://hotrolaptrinh.github.io/img/w003-v4/01-so-do-o-xe.webp)
 
 ## Code đồ án đang mở bán
+
+Bảng dưới đây là một phần sản phẩm tiêu biểu; danh sách đầy đủ 98 sản phẩm kèm giá và tài liệu nằm tại [trang sản phẩm](https://hotrolaptrinh.github.io/products/) và [llms.txt](https://hotrolaptrinh.github.io/llms.txt).
 
 | Mã và đề tài | Giá |
 | --- | ---: |
@@ -73,6 +75,20 @@ Mỗi trang sản phẩm liệt kê rõ chức năng, công nghệ, yêu cầu m
 - [Source code Node.js](https://hotrolaptrinh.github.io/source-code/nodejs/) - Node.js cho ứng dụng quản lý web.
 - [So sánh code đồ án theo công nghệ](https://hotrolaptrinh.github.io/code-do-an-theo-cong-nghe/) - nên chọn PHP, Java, Python, ASP.NET hay Node.js cho đồ án CNTT.
 
+## Code đồ án trên GitHub theo công nghệ và ngách
+
+Sinh viên tìm code đồ án trên GitHub có thể xem các nhóm giới thiệu tại [tổ chức Hỗ Trợ Lập Trình](https://github.com/hkit9xorg), mỗi nhóm có bảng đề tài tiêu biểu, tài liệu kèm theo và giá:
+
+| Nhóm | Đề tài tiêu biểu |
+| --- | --- |
+| [Code đồ án PHP Laravel](https://github.com/hkit9xorg/code-do-an-php-laravel) | Bán văn phòng phẩm, bán giày, sửa xe máy, phòng khám nha khoa |
+| [Code đồ án Java Spring Boot](https://github.com/hkit9xorg/code-do-an-java-spring-boot) | Phòng gym, nhà trọ, trang trại thủy sản, cho thuê xe |
+| [Code đồ án ASP.NET Core](https://github.com/hkit9xorg/code-do-an-aspnet-core) | Khách sạn mini, thư viện, nhà hàng tiệc cưới, sân bóng |
+| [Code đồ án Node.js Next.js](https://github.com/hkit9xorg/code-do-an-nodejs-nextjs) | Booking KOL, chợ sỉ livestream, homestay, kho lạnh |
+| [Code đồ án C# WinForms SQL Server](https://github.com/hkit9xorg/code-do-an-csharp-winforms-sql-server) | Bán hàng POS, quản lý kho, chấm công tính lương, bán vé xe |
+| [Code đồ án Python](https://github.com/hkit9xorg/code-do-an-python) | Bãi giữ xe, nông trại rau sạch, phòng lab xét nghiệm |
+| [Code đồ án quản lý bán hàng](https://github.com/hkit9xorg/code-do-an-quan-ly-ban-hang) | Bán giày, mỹ phẩm, điện thoại, đồng hồ, POS tạp hóa |
+
 ## Hướng dẫn đồ án CNTT
 
 - [Đề tài đồ án CNTT dễ làm](https://hotrolaptrinh.github.io/de-tai-do-an-cntt-de-lam/) - nhóm đề tài quản lý theo ngách và cách chốt phạm vi chức năng.
@@ -100,7 +116,7 @@ Tại [hotrolaptrinh.github.io/code-do-an/](https://hotrolaptrinh.github.io/code
 
 ### Code đồ án CNTT giá bao nhiêu?
 
-Giá hiện tại từ 49.000đ đến 99.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
+Hiện có 98 source code đang mở bán, giá từ 0đ đến 99.000đ tùy đề tài và tài liệu kèm theo. Giá chính xác của từng sản phẩm nằm trên trang chi tiết và bảng phía trên.
 
 ### Gói code đồ án gồm những gì?
 
