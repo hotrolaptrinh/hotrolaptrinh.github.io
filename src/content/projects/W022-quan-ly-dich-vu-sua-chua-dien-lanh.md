@@ -87,7 +87,7 @@ gallery:
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ["csharp", "winforms"]
-published: true
+published: false
 desc: "Source code đồ án quản lý dịch vụ sửa chữa điện lạnh C# WinForms .NET 8: phiếu sửa chữa mười trạng thái, lịch hẹn đến nhà khách, phân công kỹ thuật viên chặn quá tải, báo giá công sửa phí đi lại linh kiện trừ tồn kho, bảo hành tự kiểm tra hạn, kèm báo cáo Word 25 trang, slide 15 trang, 10 sơ đồ, 9 ảnh giao diện và video giới thiệu 7:04."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"

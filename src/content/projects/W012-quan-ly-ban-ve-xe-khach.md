@@ -83,7 +83,7 @@ gallery:
     group: "diagram"
     label: "Sơ đồ ERD"
 tags: ["csharp", "winforms"]
-published: true
+published: false
 desc: "Source code đồ án quản lý bán vé xe khách C# WinForms .NET 8: tuyến và chuyến xe, sơ đồ ghế 40 chỗ, chặn bán trùng ghế, bán và hủy vé, tìm hành khách không dấu, doanh thu theo chuyến, kèm báo cáo Word 25 trang, slide 14 trang, 10 sơ đồ và 9 ảnh giao diện."
 imageNote: "Ảnh giao diện"
 testStatus: "Đã kiểm chứng"
