@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:05.000 --> 00:00:25.780
+Xin chào, đây là Trang Phục Sao Mai, phần mềm quản lý cho thuê trang phục biểu diễn và cosplay. Màn hình đăng nhập dùng ảnh kho trang phục thật, ô email được che dạng dấu chấm khi đăng nhập mẫu để không lộ tài khoản, ô mật khẩu cũng được che. Hệ thống phân quyền quản trị, nhân viên và khách hàng, chặn quyền ngay ở máy chủ.
+
+2
+00:00:26.380 --> 00:00:43.230
+Sau khi đăng nhập quản trị, trang tổng quan cho thấy số bộ trang phục sẵn sàng, đơn chờ duyệt, đơn quá hạn trả, tiền cọc đang giữ và doanh thu đã quyết toán. Các thẻ chỉ số dùng biểu tượng SVG màu riêng từng mục, giúp nhân viên nắm ngay việc cần xử lý trong ngày.
+
+3
+00:00:43.830 --> 00:00:59.020
+Phần dưới tổng quan liệt kê đơn thuê sắp tới, đơn đang thuê và phiếu giặt bảo trì đang mở. Nhờ vậy cửa hàng biết bộ nào sắp giao, bộ nào cần nhắc khách trả, bộ nào chưa thể cho thuê lại vì đang giặt hoặc sửa chữa, tránh hứa trùng với khách mới.
+
+4
+00:00:59.620 --> 00:01:21.290
+Danh mục trang phục gồm áo dài, cosplay, biểu diễn sân khấu, váy cưới dạ hội, truyền thống quốc tế, múa dân gian, mascot và Halloween. Mỗi thẻ có ảnh thật đúng loại, size, màu, tình trạng, giá thuê theo ngày, tiền cọc và phụ kiện kèm theo. Tìm kiếm gõ không dấu vẫn ra kết quả.
+
+5
+00:01:21.890 --> 00:01:36.460
+Trang chi tiết một bộ trang phục cho xem mô tả, phụ kiện, lịch trống mười bốn ngày phân màu ngày trống, ngày đã thuê và ngày giặt đệm. Khách chọn ngày nhận và ngày trả ngay tại đây, hệ thống tự tính tiền thuê và giảm giá khi thuê dài ngày.
+
+6
+00:01:37.060 --> 00:01:56.930
+Lịch thuê là nơi chống trùng ngày. Mỗi bộ đồ bị chiếm từ ngày nhận đến ngày trả cộng thêm một ngày giặt, nên khách sau không nhận đồ chưa giặt sạch. Khách đặt qua hệ thống ở trạng thái chờ duyệt, chiếm lịch tạm để tránh trùng nhưng chưa thu cọc. Nhân viên duyệt mới ghi thu cọc và chuyển đơn sang đã đặt giữ đồ.
+
+7
+00:01:57.530 --> 00:02:13.920
+Thuê ba ngày trở lên được giảm mười phần trăm, thuê bảy ngày trở lên giảm hai mươi phần trăm, tối đa ba mươi ngày mỗi đơn. Khi tạo đơn tại quầy, nhân viên giữ đồ và thu cọc ngay. Mọi khoản thu cọc đều ghi vào sổ cọc trong cùng giao dịch với đơn thuê.
+
+8
+00:02:14.520 --> 00:02:31.630
+Trang chi tiết đơn thuê ghi rõ khách hàng, trang phục, ngày nhận trả, sự kiện, tiền thuê, giảm giá và tiền cọc. Nhân viên duyệt đơn, giao đồ và nhận trả ngay trên trang này. Chỉ giao đồ khi đã thu cọc, tránh rủi ro mất đồ giá trị cao.
+
+9
+00:02:32.230 --> 00:02:48.910
+Khi giao đồ, nhân viên ghi checklist phụ kiện và tình trạng đồ. Khi nhận trả, nhân viên kiểm lại phụ kiện, nhập phí hư hỏng, mất phụ kiện, giặt bẩn đặc biệt nếu có. Phí trả muộn tự tính bằng năm mươi phần trăm giá thuê cho mỗi ngày muộn.
+
+10
+00:02:49.510 --> 00:03:05.110
+Quyết toán cọc rất minh bạch. Hệ thống cộng các khoản khấu trừ, hoàn phần cọc còn lại cho khách, hoặc ghi thu thêm nếu khấu trừ vượt tiền cọc. Sổ cọc lưu từng khoản thu, hoàn, khấu trừ và thu thêm để đối soát bất cứ lúc nào.
+
+11
+00:03:05.710 --> 00:03:20.040
+Trang cọc đồ tổng hợp tiền cọc đang giữ theo từng đơn, lịch sử thu hoàn và khấu trừ. Quản trị và nhân viên nhìn rõ cửa hàng đang giữ bao nhiêu tiền của khách, đơn nào đã hoàn đủ, đơn nào bị khấu trừ vì hư hỏng hoặc trả muộn.
+
+12
+00:03:20.640 --> 00:03:35.210
+Trang khách hàng lưu hồ sơ, số điện thoại, địa chỉ, lịch sử thuê và cọc đang giữ, chỉ lưu bốn số cuối căn cước để giảm rủi ro dữ liệu. Khách hàng đăng nhập chỉ thấy đơn thuê và cọc của chính mình, không xem được của người khác.
+
+13
+00:03:35.810 --> 00:03:53.330
+Giặt và bảo trì tự tạo phiếu khi khách trả đồ. Đồ đang giặt, sửa chữa hoặc hư hỏng bị khóa khỏi đặt thuê mới. Khi phiếu hoàn tất, trang phục mới trở lại trạng thái sẵn sàng. Chi phí giặt hấp, giặt khô và sửa chữa được theo dõi từng phiếu.
+
+14
+00:03:53.930 --> 00:04:10.800
+Với đội múa và nhóm biểu diễn, cửa hàng lọc trang phục theo danh mục, size và trạng thái để gom đủ bộ cùng tông màu cho cả đội. Mỗi bộ vẫn là một mã riêng với lịch thuê riêng, nên đội đặt nhiều bộ cùng ngày vẫn được kiểm tra trùng lịch từng bộ, không bộ nào bị hứa cho hai đội.
+
+15
+00:04:11.400 --> 00:04:30.050
+Với mascot khai trương và trang phục Halloween, phụ kiện đi kèm rất nhiều và dễ thất lạc. Checklist giao trả ghi rõ đầu mascot, thân bông, găng tay, giày, mặt nạ và pin quạt. Thiếu phụ kiện khi trả sẽ khấu trừ vào cọc theo phí nhân viên nhập, có ghi chú rõ trong sổ cọc.
+
+16
+00:04:30.650 --> 00:04:47.880
+Khách hàng thân thiết có tài khoản riêng để đặt thuê trước mùa kỷ yếu, lễ hội và cưới hỏi. Khách xem lịch trống, gửi yêu cầu, chờ cửa hàng duyệt và thu cọc giữ đồ. Đơn chờ duyệt vẫn chiếm lịch để tránh trùng, nhưng chưa ghi thu cọc cho đến khi nhân viên xác nhận.
+
+17
+00:04:48.480 --> 00:05:06.500
+Toàn bộ thao tác quan trọng đều chạy trong giao dịch cơ sở dữ liệu. Tạo đơn và ghi thu cọc đi cùng nhau, nhận trả và quyết toán cọc, đổi trạng thái đồ, tạo phiếu giặt cũng đi cùng nhau. Nếu một bước lỗi, giao dịch hủy toàn bộ, sổ cọc không bị lệch so với đơn thuê.
+
+18
+00:05:07.100 --> 00:05:25.770
+Báo cáo doanh thu dành cho quản trị, gồm doanh thu theo danh mục, trang phục được thuê nhiều, đơn quá hạn và cọc đang giữ. Hệ thống đã kiểm chứng chạy thật, đăng nhập ba vai, chống trùng lịch, quyết toán cọc và giải nén sạch cài đặt lại. Cảm ơn bạn đã xem giới thiệu Trang Phục Sao Mai.
+
+19
+00:05:26.370 --> 00:05:33.370
+Trang Phục Sao Mai. Đã kiểm chứng chạy thật trên SQLite. Nhạc nền: Carefree, Kevin MacLeod, giấy phép CC BY 4.0.

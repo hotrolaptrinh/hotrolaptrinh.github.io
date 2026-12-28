@@ -1,0 +1,183 @@
+1
+00:00:02,000 --> 00:00:03,152
+Xin chào các bạn.
+
+2
+00:00:03,152 --> 00:00:12,080
+Đây là Website Quản Lý Xưởng May Đồng Phục, phần mềm dành cho xưởng may nhận đơn theo tổ chức như trường học, doanh nghiệp, chuỗi cửa hàng và bệnh viện.
+
+3
+00:00:12,080 --> 00:00:20,144
+Chương trình quản lý khách tổ chức, mẫu áo, danh sách đo size, báo giá, đơn sản xuất, kho vải và thanh toán trong cùng một hệ thống.
+
+4
+00:00:20,144 --> 00:00:27,056
+Nhờ đó chủ xưởng không còn phải ghi chép rời rạc bằng sổ tay hay nhiều bảng tính khác nhau cho từng đơn hàng.
+
+5
+00:00:32,000 --> 00:00:35,693
+Màn hình đăng nhập chia đôi với ảnh thật chuyền may tại xưởng.
+
+6
+00:00:35,693 --> 00:00:40,237
+Hệ thống có bốn vai trò gồm quản trị, sản xuất, kho và khách tổ chức.
+
+7
+00:00:40,237 --> 00:00:43,078
+Mỗi vai trò chỉ thấy đúng chức năng của mình.
+
+8
+00:00:43,078 --> 00:00:48,759
+Khách tổ chức chỉ xem được dữ liệu của tổ chức mình, không xem được đơn của đơn vị khác.
+
+9
+00:00:48,759 --> 00:00:56,144
+Tên đăng nhập và mật khẩu được kiểm tra phía máy chủ, mật khẩu lưu dưới dạng mã hóa một chiều trong cơ sở dữ liệu.
+
+10
+00:01:02,000 --> 00:01:09,234
+Sau khi đăng nhập, màn hình tổng quan cho thấy số đơn hàng, tổng số áo, số tiền đã thu và vật tư sắp hết.
+
+11
+00:01:09,234 --> 00:01:16,469
+Luồng công đoạn chuẩn của xưởng gồm chờ cắt, đang cắt, đang may, thêu in logo, kiểm tra chất lượng, đóng gói và đã giao.
+
+12
+00:01:16,469 --> 00:01:19,073
+Mọi đơn đi lần lượt, không nhảy công đoạn.
+
+13
+00:01:19,073 --> 00:01:27,176
+Các đơn gần đây và hạn giao được liệt kê ngay bên dưới để điều phối lịch cắt, lịch may và lịch bàn giao cho từng tổ chức.
+
+14
+00:01:32,000 --> 00:01:39,557
+Danh mục khách tổ chức lưu tên đơn vị, loại tổ chức, người liên hệ, số điện thoại, thư điện tử và địa chỉ giao hàng.
+
+15
+00:01:39,557 --> 00:01:43,916
+Quản trị có thể thêm, sửa, xóa, tìm kiếm và lọc theo loại tổ chức.
+
+16
+00:01:43,916 --> 00:01:50,310
+Số điện thoại được kiểm tra đúng mười chữ số, dữ liệu trùng tên hoặc trùng số điện thoại sẽ bị chặn.
+
+17
+00:01:50,310 --> 00:01:58,448
+Thông tin liên hệ rõ ràng giúp xưởng gọi xác nhận mẫu, lịch đo size và địa chỉ giao hàng mà không phải tìm lại trong tin nhắn.
+
+18
+00:02:02,000 --> 00:02:08,912
+Danh mục mẫu đồng phục hiển thị ảnh thật từng mẫu áo, chất vải, bảng màu, cách làm logo và giá gốc một áo.
+
+19
+00:02:08,912 --> 00:02:18,416
+Xưởng có mẫu polo cổ bẻ, polo trơn chọn màu nhận diện, polo đỏ đô, polo trắng phối cổ sọc trường học, sơ mi kẻ văn phòng và áo đội nhóm ngoài trời.
+
+20
+00:02:18,416 --> 00:02:25,616
+Mỗi mẫu có ghi chú riêng về form áo và đối tượng phù hợp, giúp tư vấn nhanh khi tổ chức chưa chọn được mẫu.
+
+21
+00:02:32,000 --> 00:02:40,316
+Mở chi tiết một mẫu, chương trình hiển thị bảng số đo cho từng size từ S đến ba XL, gồm vòng ngực, dài áo, vai và dài tay.
+
+22
+00:02:40,316 --> 00:02:47,485
+Bảng size này giúp tổ chức chốt số lượng theo đúng người mặc, giảm tình trạng áo quá rộng hoặc quá chật khi bàn giao.
+
+23
+00:02:47,485 --> 00:02:54,080
+Khi thêm mẫu mới, chương trình tự tạo bảng size chuẩn cho mẫu đó để dùng ngay trong báo giá và tạo đơn.
+
+24
+00:03:02,000 --> 00:03:09,998
+Danh sách đo size lưu từng nhân sự hoặc học sinh kèm bộ phận hay lớp, giới tính, chiều cao, cân nặng, vòng ngực và size đã chốt.
+
+25
+00:03:09,998 --> 00:03:18,281
+Chương trình thống kê số người theo từng size, hỗ trợ tìm kiếm, lọc theo tổ chức và size, đồng thời kiểm tra số đo trong khoảng hợp lý.
+
+26
+00:03:18,281 --> 00:03:25,136
+Người trùng tên trong cùng tổ chức và cùng bộ phận sẽ được nhắc kiểm tra, tránh đếm thừa số áo khi chốt đơn.
+
+27
+00:03:32,000 --> 00:03:34,786
+Trang báo giá tính tiền minh bạch theo số lượng.
+
+28
+00:03:34,786 --> 00:03:43,699
+Từ năm mươi áo giảm bốn phần trăm, một trăm áo giảm tám phần trăm, hai trăm áo giảm mười hai phần trăm và năm trăm áo giảm mười tám phần trăm.
+
+29
+00:03:43,699 --> 00:03:48,992
+Phí thêu hoặc in logo và phụ thu size lớn được cộng rõ từng dòng để khách đối chiếu.
+
+30
+00:03:48,992 --> 00:03:58,184
+Ví dụ hai trăm áo giá gốc một trăm bốn mươi lăm nghìn đồng, thêu logo, size hai XL cho đơn giá một trăm năm mươi bốn nghìn sáu trăm đồng một áo.
+
+31
+00:04:02,000 --> 00:04:09,938
+Khi tạo đơn sản xuất, người dùng chọn tổ chức, mẫu áo, cách làm logo, màu áo, ngày hẹn giao và nhập số lượng cho từng size.
+
+32
+00:04:09,938 --> 00:04:11,702
+Đơn cần tối thiểu mười áo.
+
+33
+00:04:11,702 --> 00:04:18,170
+Đơn giá từng dòng được tính tự động theo đúng công thức báo giá, gồm chiết khấu số lượng và phí logo.
+
+34
+00:04:18,170 --> 00:04:26,696
+Mã đơn được sinh tự động theo năm, ghi chú giao hàng theo lớp hoặc theo chi nhánh được lưu cùng đơn để bộ phận đóng gói đối chiếu.
+
+35
+00:04:32,000 --> 00:04:38,127
+Chi tiết đơn hiển thị số lượng theo size, đơn giá, tổng tiền, số tiền đã thu và số còn phải thu.
+
+36
+00:04:38,127 --> 00:04:43,697
+Bộ phận sản xuất chuyển đơn lần lượt qua từng công đoạn kèm ghi chú và nhật ký thời gian.
+
+37
+00:04:43,697 --> 00:04:48,711
+Quản trị ghi nhận tạm ứng hoặc thanh toán khi giao, không thu vượt số còn phải thu.
+
+38
+00:04:48,711 --> 00:04:55,952
+Nhật ký công đoạn cho biết ai đã chuyển đơn, chuyển lúc nào và ghi chú gì, rất tiện khi khách hỏi tiến độ sản xuất.
+
+39
+00:05:02,000 --> 00:05:07,171
+Kho quản lý vải và nguyên phụ liệu theo màu, đơn vị tính, tồn kho và mức tối thiểu.
+
+40
+00:05:07,171 --> 00:05:11,526
+Vật tư dưới mức tối thiểu được cảnh báo để nhập bổ sung trước khi cắt.
+
+41
+00:05:11,526 --> 00:05:18,331
+Khi xuất kho, người dùng chọn nguyên phụ liệu và đơn hàng, chương trình trừ tồn và không cho xuất vượt số lượng đang có.
+
+42
+00:05:18,331 --> 00:05:25,952
+Lịch sử xuất kho gắn với từng mã đơn, giúp đối chiếu lượng vải đã dùng cho mỗi tổ chức và kiểm soát hao hụt nguyên phụ liệu.
+
+43
+00:05:32,000 --> 00:05:40,115
+Báo cáo tổng hợp số đơn theo công đoạn, doanh thu theo tổ chức và tiền đã thu theo tháng, giúp chủ xưởng nắm tiến độ và dòng tiền.
+
+44
+00:05:40,115 --> 00:05:46,830
+Chương trình chạy bằng PHP tám và SQLite, tự tạo cơ sở dữ liệu khi chạy lần đầu, kèm lược đồ MySQL tương ứng.
+
+45
+00:05:46,830 --> 00:05:48,789
+Cảm ơn các bạn đã theo dõi.
+
+46
+00:05:48,789 --> 00:05:56,624
+Giao diện tiếng Việt, xem tốt trên máy tính và điện thoại, phù hợp cho cả nhân viên xưởng lẫn người phụ trách của tổ chức đặt hàng.

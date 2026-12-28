@@ -132,7 +132,7 @@ Tiền cọc và thanh toán đủ được xác nhận thủ công sau chuyển
 
 34
 00:04:15,238 --> 00:04:25,885
-Về công nghệ, hệ thống dùng PHP tám chấm ba, Laravel mười ba, giao diện Blade tiếng Việt và cơ sở dữ liệu MySQL mặc định, đồng thời chạy nhanh bằng SQLite.
+Về công nghệ, hệ thống dùng PHP tám chấm ba, Laravel mười ba, giao diện Blade tiếng Việt; bản kiểm chứng chạy SQLite, MySQL kèm lược đồ, chưa nối thật.
 
 35
 00:04:25,885 --> 00:04:35,708
@@ -140,7 +140,7 @@ Mã nguồn tách rõ controller, lớp hỗ trợ nghiệp vụ và mười m�
 
 36
 00:04:36,028 --> 00:04:44,147
-Toàn bộ nghiệp vụ đã được kiểm chứng đạt bằng kiểm thử tự động, chạy máy chủ thật và giải nén sạch gói nguồn cài đặt theo hướng dẫn đầy đủ.
+Nghiệp vụ chính đã kiểm chứng trên SQLite và cài đặt từ gói nguồn; MySQL, thanh toán, máy in và thiết bị thật chưa kiểm chứng.
 
 37
 00:04:44,147 --> 00:04:51,098
@@ -152,7 +152,7 @@ Cuối cùng, đăng nhập bằng tài khoản khách hàng, bạn chỉ thấy
 
 39
 00:05:01,905 --> 00:05:07,196
-Toàn bộ nghiệp vụ đã được kiểm chứng bằng kiểm thử tự động và chạy thật trên máy chủ.
+Phần đã kiểm chứng là nghiệp vụ chính trên SQLite; giới hạn còn lại ghi rõ trong tài liệu.
 
 40
 00:05:07,196 --> 00:05:11,366

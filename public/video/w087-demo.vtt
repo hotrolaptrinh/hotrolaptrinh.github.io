@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:06.200
+Xin chào các bạn, đây là Mộc Trà, ứng dụng web điều hành chuỗi trà sữa nhượng quyền. Ngay ở trang chủ, đối tác thấy thương
+
+2
+00:00:06.350 --> 00:00:12.550
+hiệu, hình ảnh quán thật, các con số của hệ thống và ba gói nhượng quyền Kiosk, Tiêu chuẩn và Flagship kèm mức vốn tham khảo. Cách
+
+3
+00:00:12.700 --> 00:00:18.900
+trình bày này giúp người muốn mở quán tự đối chiếu khả năng đầu tư của mình trước khi liên hệ, đồng thời hiểu rõ hệ thống
+
+4
+00:00:19.050 --> 00:00:25.250
+điều hành phía sau theo dõi tồn kho theo định lượng từng ly, đơn nguyên liệu, nhân viên từng chi nhánh và công nợ phí minh bạch.
+
+5
+00:00:25.400 --> 00:00:31.600
+Trang hệ thống cửa hàng liệt kê các quán đang hoạt động trong chuỗi, kèm địa chỉ, mô hình và chủ quán. Đối tác có
+
+6
+00:00:31.750 --> 00:00:37.950
+thể tìm theo thành phố, quận huyện hoặc tên quán để thấy độ phủ hiện tại của thương hiệu. Việc tra cứu này rất quan
+
+7
+00:00:38.100 --> 00:00:44.300
+trọng khi chọn mặt bằng, vì mở quán quá gần một chi nhánh đang hoạt động sẽ chia sẻ cùng tệp khách. Dữ liệu mẫu
+
+8
+00:00:44.450 --> 00:00:50.650
+có sáu chi nhánh ở nhiều khu vực, đủ để thấy cách hệ thống tổ chức thông tin cửa hàng theo từng địa phương rõ ràng.
+
+9
+00:00:50.800 --> 00:00:57.000
+Khi đã chọn được khu vực, đối tác gửi hồ sơ nhượng quyền trực tuyến ngay trên trang đăng ký. Biểu mẫu thu thập họ tên,
+
+10
+00:00:57.150 --> 00:01:03.350
+số điện thoại, khu vực dự kiến mở quán, gói nhượng quyền quan tâm, vốn dự kiến và ghi chú về mặt bằng. Sau khi gửi,
+
+11
+00:01:03.500 --> 00:01:09.700
+hệ thống ghi nhận hồ sơ ở trạng thái mới tiếp nhận và thông báo đội phát triển sẽ liên hệ trong giờ làm việc. Điểm
+
+12
+00:01:09.850 --> 00:01:16.050
+quan trọng là biểu mẫu công khai chỉ tạo hồ sơ mới, hoàn toàn không đọc được bất kỳ dữ liệu nội bộ nào của chuỗi.
+
+13
+00:01:16.200 --> 00:01:22.400
+Khu điều hành phía sau yêu cầu đăng nhập với tài khoản được cấp. Hệ thống có ba vai rõ ràng: quản trị hệ thống toàn
+
+14
+00:01:22.550 --> 00:01:28.750
+quyền, điều phối nhượng quyền phụ trách hồ sơ và đơn nguyên liệu, và quản lý chi nhánh chỉ làm việc với dữ liệu của quán mình.
+
+15
+00:01:28.900 --> 00:01:35.100
+Phiên đăng nhập do máy chủ cấp và mọi kiểm tra quyền đều thực hiện ở máy chủ, nên người dùng không thể tự sửa địa chỉ
+
+16
+00:01:35.250 --> 00:01:41.450
+hay dữ liệu trình duyệt để xem phần không thuộc trách nhiệm của mình. Màn hình đăng nhập chia cột ảnh thật, ô nhập trống hoàn toàn.
+
+17
+00:01:41.600 --> 00:01:47.800
+Sau khi đăng nhập, tổng quan điều hành hiển thị số chi nhánh đang hoạt động, nhân viên trong hệ thống, hồ sơ nhượng
+
+18
+00:01:47.950 --> 00:01:54.150
+quyền, giá trị tồn kho và công nợ còn phải thu. Ngay bên dưới là bảng cảnh báo tồn kho thấp, liệt kê chi nhánh
+
+19
+00:01:54.300 --> 00:02:00.500
+và nguyên liệu dưới mức tối thiểu để xử lý trước khi hết hàng. Cách sắp xếp này giúp người quản lý mở hệ
+
+20
+00:02:00.650 --> 00:02:06.850
+thống lên là thấy ngay việc cần làm trong ngày, thay vì phải vào từng màn hình kiểm tra thủ công từng chi nhánh một.
+
+21
+00:02:07.000 --> 00:02:13.200
+Bảng hồ sơ nhượng quyền là nơi đội phát triển theo dõi toàn bộ đối tác tiềm năng. Mỗi hồ sơ có mã, tên đối tác,
+
+22
+00:02:13.350 --> 00:02:19.550
+điện thoại, khu vực, gói quan tâm, vốn dự kiến và trạng thái. Hồ sơ đi qua bốn bước: mới tiếp nhận, đang tư vấn, khảo
+
+23
+00:02:19.700 --> 00:02:25.900
+sát mặt bằng và đã ký hợp đồng. Điều phối cập nhật trạng thái trực tiếp trên bảng, còn quản lý chi nhánh không xem được
+
+24
+00:02:26.050 --> 00:02:32.250
+hồ sơ của toàn hệ thống. Nhờ vậy phễu nhượng quyền luôn rõ ràng, không thất lạc đối tác giữa các cuộc trao đổi rời rạc.
+
+25
+00:02:32.400 --> 00:02:38.600
+Màn hình chi nhánh và nhân viên cho thấy từng quán với địa chỉ, mô hình, chủ quán, ngày khai trương và số nhân viên hiện
+
+26
+00:02:38.750 --> 00:02:44.950
+có. Danh sách nhân viên gắn với chi nhánh, vị trí như pha chế, thu ngân, phục vụ, quản lý ca và ca làm sáng, chiều,
+
+27
+00:02:45.100 --> 00:02:51.300
+tối. Quản trị hệ thống thêm nhân viên mới trực tiếp tại đây, trong khi hai vai còn lại bị chặn ở máy chủ. Việc tổ
+
+28
+00:02:51.450 --> 00:02:57.650
+chức nhân sự theo chi nhánh là nền để mọi số liệu tồn kho, đơn hàng và công nợ quy về đúng đơn vị chịu trách nhiệm.
+
+29
+00:02:57.800 --> 00:03:04.000
+Đây là nghiệp vụ lõi của Mộc Trà: tồn kho theo định lượng món. Mỗi món như hồng trà sữa hay trà sữa trân châu
+
+30
+00:03:04.150 --> 00:03:10.350
+đường đen có công thức nguyên liệu cho đúng một ly. Khi quản lý chi nhánh ghi nhận đã bán năm mươi ly, máy chủ nhân
+
+31
+00:03:10.500 --> 00:03:16.700
+định lượng với số ly, kiểm tra tồn của từng nguyên liệu tại chi nhánh đó rồi mới trừ kho. Nếu một nguyên liệu không đủ,
+
+32
+00:03:16.850 --> 00:03:23.050
+hệ thống chặn ngay và nêu rõ nguyên liệu thiếu, lượng cần và lượng còn, tránh số tồn âm và sai lệch kiểm kho cuối tháng.
+
+33
+00:03:23.200 --> 00:03:29.400
+Khi tồn xuống thấp, chi nhánh tạo đơn đặt nguyên liệu ngay trên hệ thống, chọn nguyên liệu và số lượng cần bổ
+
+34
+00:03:29.550 --> 00:03:35.750
+sung. Thành tiền được máy chủ tính tự động theo đơn giá, đơn mới ở trạng thái chờ duyệt. Điều phối là người
+
+35
+00:03:35.900 --> 00:03:42.100
+duyệt đơn, quản lý chi nhánh không tự duyệt được đơn của mình, đúng nguyên tắc tách trách nhiệm. Mọi đơn đều lưu
+
+36
+00:03:42.250 --> 00:03:48.450
+mã, ngày đặt, chi nhánh, số lượng và thành tiền để đối chiếu khi giao nhận và khi quyết toán chi phí nguyên liệu.
+
+37
+00:03:48.600 --> 00:03:54.800
+Đơn nguyên liệu đi qua vòng đời đầy đủ: chờ duyệt, đã duyệt, đang giao và đã nhận. Khi hàng tới nơi, chi nhánh
+
+38
+00:03:54.950 --> 00:04:01.150
+xác nhận đã nhận và tồn kho được cộng tự động đúng số lượng của đơn, không cần nhập tay lại số tồn. Hệ
+
+39
+00:04:01.300 --> 00:04:07.500
+thống cũng chặn xác nhận nhận hàng hai lần để tránh cộng kho trùng làm sai số liệu. Nhờ vòng đời khép kín này,
+
+40
+00:04:07.650 --> 00:04:13.850
+bộ phận điều phối luôn biết đơn nào đang ở bước nào, chi nhánh nào sắp thiếu hàng và kho thực tế còn bao nhiêu.
+
+41
+00:04:14.000 --> 00:04:20.200
+Màn hình công nợ và phí nhượng quyền theo dõi từng khoản phải thu của chi nhánh: tổng số tiền, đã trả, còn nợ,
+
+42
+00:04:20.350 --> 00:04:26.550
+hạn thanh toán và tiến độ. Chỉ quản trị hệ thống mới ghi nhận được thanh toán, ghi từng phần theo số tiền thực nhận,
+
+43
+00:04:26.700 --> 00:04:32.900
+và hệ thống chặn ghi vượt quá số còn nợ để tránh sai sổ. Điều phối xem được công nợ để nhắc chi nhánh đúng
+
+44
+00:04:33.050 --> 00:04:39.250
+hạn, còn quản lý chi nhánh chỉ thấy khoản của quán mình. Tổng công nợ còn phải thu luôn hiện ở tổng quan điều hành.
+
+45
+00:04:39.400 --> 00:04:45.600
+Trên điện thoại, trang chủ hiển thị gọn gàng với thương hiệu, gói nhượng quyền và nút đăng ký tư vấn dễ chạm. Đối tác
+
+46
+00:04:45.750 --> 00:04:51.950
+có thể tìm hiểu mô hình, xem hệ thống cửa hàng và gửi hồ sơ mọi lúc mọi nơi, không cần máy tính. Giao diện
+
+47
+00:04:52.100 --> 00:04:58.300
+đáp ứng tốt màn hình nhỏ, chữ rõ, ảnh thật đúng ngành và các nút thao tác đủ lớn. Đây là điểm chạm đầu tiên
+
+48
+00:04:58.450 --> 00:05:04.650
+của thương hiệu với đối tác mới, nên sự rõ ràng và tốc độ tải trang được ưu tiên ngay từ thiết kế ban đầu.
+
+49
+00:05:04.800 --> 00:05:11.000
+Trang chủ trên điện thoại giữ ảnh thật quán trà sữa và thông điệp rõ ràng, nút mật khẩu trống hoàn toàn, không điền
+
+50
+00:05:11.150 --> 00:05:17.350
+sẵn hay gợi ý tài khoản mẫu. Tổng kết lại, Mộc Trà nối liền ba dòng việc của chuỗi nhượng quyền: tiếp nhận và
+
+51
+00:05:17.500 --> 00:05:23.700
+theo dõi hồ sơ đối tác, vận hành chi nhánh với tồn kho định lượng và đơn nguyên liệu khép kín, cùng công nợ
+
+52
+00:05:23.850 --> 00:05:30.050
+phí minh bạch theo từng quán. Phân quyền ba vai ở máy chủ giữ dữ liệu đúng người, đúng trách nhiệm. Đã kiểm chứng.

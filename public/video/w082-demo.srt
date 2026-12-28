@@ -127,7 +127,7 @@ Cách ghi nhận này tránh tính doanh thu cho lịch chưa làm hoặc đã h
 Số lịch chờ xác nhận giảm dần khi quản trị xử lý, giúp đội vận hành không bỏ sót khách đang chờ và phân bổ nhân viên hợp lý theo khu vực.
 
 33
-00:04:20,490 --> 00:04:30,089
+00:04:20,802 --> 00:04:30,089
 Về kỹ thuật, hệ thống xây dựng bằng Next.js với các API Routes phía máy chủ cho đăng nhập, dịch vụ, nhân viên, đánh giá, thống kê và lịch hẹn.
 
 34
@@ -139,7 +139,7 @@ Lược đồ MySQL gồm người dùng, gói dịch vụ, nhân viên, bảng 
 Dữ liệu mẫu đi kèm gồm bốn gói dịch vụ, sáu nhân viên, hai mươi lịch hẹn ở nhiều trạng thái và tám đánh giá, đủ để chạy thử toàn bộ nghiệp vụ ngay sau cài đặt.
 
 36
-00:04:50,820 --> 00:05:05,947
+00:04:51,314 --> 00:05:05,947
 Tài liệu Word và slide thuyết trình trình bày bài toán, phân tích yêu cầu, thiết kế với mười sơ đồ, cơ sở dữ liệu, giao diện, kiểm thử và hướng phát triển như thanh toán trực tuyến, nhắc lịch qua tin nhắn, gói định kỳ hằng tuần và ứng dụng di động cho nhân viên nhận lịch.
 
 37
@@ -147,8 +147,8 @@ Tài liệu Word và slide thuyết trình trình bày bài toán, phân tích y
 Mười sơ đồ thiết kế và mười hai ảnh giao diện thật trong tài liệu giúp người đọc đối chiếu chức năng với hệ thống đang chạy mà không cần đoán.
 
 38
-00:05:13,530 --> 00:05:23,626
-Sạch Nhanh đã kiểm chứng đầy đủ các chức năng chính: đặt lịch, tính giá theo hệ số và mã giảm, chống trùng lịch, phân quyền ba vai trò và cập nhật trạng thái kèm doanh thu.
+00:05:13,844 --> 00:05:23,626
+Đặt lịch, tính giá, chống trùng lịch và phân quyền đã kiểm chứng trên dữ liệu bộ nhớ; MySQL thật và thanh toán chưa kiểm chứng.
 
 39
 00:05:23,626 --> 00:05:28,968

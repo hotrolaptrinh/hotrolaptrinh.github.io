@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.129
+Xin chào quý vị.
+
+2
+00:00:01.129 --> 00:00:11.007
+Đây là An Nhiên Travel, website thuê xe du lịch dành cho doanh nghiệp cho thuê xe từ năm đến mười sáu chỗ, phục vụ cả hình thức thuê kèm tài xế và tự lái.
+
+3
+00:00:11.007 --> 00:00:21.449
+Ngay trang chủ, khách thấy thông điệp rõ ràng, nút đặt xe nổi bật, cùng các con số tổng quan về đội xe, đội tài xế, định mức quãng đường mỗi ngày và mức cọc giữ xe.
+
+4
+00:00:21.449 --> 00:00:25.400
+Phía dưới là danh sách xe tiêu biểu để khách bắt đầu lựa chọn.
+
+5
+00:00:25.400 --> 00:00:36.653
+Ở phần đội xe, An Nhiên Travel giới thiệu mười xe thuộc nhiều phân khúc, từ xe năm chỗ gọn nhẹ, xe bảy chỗ cho gia đình, đến xe van chín, mười một và mười sáu chỗ cho đoàn đông.
+
+6
+00:00:36.653 --> 00:00:47.905
+Mỗi thẻ xe có ảnh đúng mẫu xe, loại xe, số chỗ, trạng thái sẵn sàng, đang thuê hay bảo dưỡng, cùng trang bị nổi bật như điều hòa, ghế da, màn hình giải trí và khoang hành lý rộng.
+
+7
+00:00:47.905 --> 00:00:51.000
+Khách so sánh nhanh rồi chọn xe phù hợp hành trình.
+
+8
+00:00:51.000 --> 00:01:00.871
+Tiếp theo là các tuyến du lịch tiêu biểu mà An Nhiên Travel phục vụ thường xuyên, gồm Hạ Long, Ninh Bình, Sapa, Đà Nẵng, Hội An, Huế, Đà Lạt, Nha Trang và Phú Quốc.
+
+9
+00:01:00.871 --> 00:01:08.485
+Mỗi tuyến có ảnh điểm đến, thời gian gợi ý, quãng đường và lịch trình tóm tắt, giúp khách hình dung chuyến đi trước khi đặt xe.
+
+10
+00:01:08.485 --> 00:01:16.100
+Từ một tuyến yêu thích, khách có thể chuyển thẳng sang bước đặt xe với thông tin tuyến được điền sẵn, tiết kiệm thời gian nhập liệu.
+
+11
+00:01:16.100 --> 00:01:23.715
+Tại màn hình đặt xe, khách chọn xe, ngày nhận, ngày trả, hình thức kèm tài xế hay tự lái, điểm đón và thông tin liên hệ.
+
+12
+00:01:23.715 --> 00:01:32.175
+Hệ thống tạm tính chi phí theo số ngày thuê, phí tài xế nếu có và khoản cọc giữ xe, rồi hiển thị minh bạch trước khi gửi yêu cầu.
+
+13
+00:01:32.175 --> 00:01:36.970
+Khi khách gửi, máy chủ tính lại toàn bộ để tránh sai lệch từ phía trình duyệt.
+
+14
+00:01:36.970 --> 00:01:41.200
+Yêu cầu mới xuất hiện ngay trong hàng chờ xác nhận của đội điều hành.
+
+15
+00:01:41.200 --> 00:01:47.691
+Khu vực điều hành được bảo vệ bằng đăng nhập riêng cho quản trị, điều phối và tài xế của An Nhiên Travel.
+
+16
+00:01:47.691 --> 00:01:56.440
+Phiên đăng nhập dùng cookie an toàn phía máy chủ, và quyền truy cập được kiểm tra ở máy chủ cho từng thao tác, không chỉ ẩn hiện trên giao diện.
+
+17
+00:01:56.440 --> 00:02:04.060
+Nhờ vậy, tài xế chỉ thấy chuyến được gán cho mình, điều phối xử lý lịch và thu cọc, còn quản trị có toàn quyền vận hành.
+
+18
+00:02:04.060 --> 00:02:06.600
+Đăng xuất sẽ kết thúc phiên ngay lập tức.
+
+19
+00:02:06.600 --> 00:02:17.009
+Sau đăng nhập, màn hình tổng quan cho thấy bức tranh vận hành trong một cái nhìn: số tiền đã thu, số còn phải thu, xe đang thuê, lịch chờ xác nhận và quy mô đội xe.
+
+20
+00:02:17.009 --> 00:02:25.730
+Biểu đồ lịch theo trạng thái giúp điều phối nhận ra điểm nghẽn, còn danh sách chuyến sắp tới liệt kê khách, tuyến, xe, tài xế, thời gian và trạng thái.
+
+21
+00:02:25.730 --> 00:02:32.200
+Mọi con số đều tính trực tiếp từ dữ liệu lịch thuê hiện tại, không nhập tay, nên luôn khớp với thực tế.
+
+22
+00:02:32.200 --> 00:02:36.148
+Màn hình lịch thuê xe là trung tâm điều phối của An Nhiên Travel.
+
+23
+00:02:36.148 --> 00:02:45.173
+Mỗi lịch thể hiện khách hàng, tuyến đường, xe, tài xế, thời gian nhận trả và trạng thái từ chờ xác nhận, đã xác nhận, đang thuê, hoàn thành đến đã hủy.
+
+24
+00:02:45.173 --> 00:02:57.300
+Khi xác nhận một lịch, hệ thống khóa xe và tài xế trong khoảng thời gian đó, đồng thời chặn trùng lịch xe, trùng tài xế và trùng thời gian bảo dưỡng, báo rõ lịch đang giữ để điều phối xử lý ngay.
+
+25
+00:02:57.300 --> 00:03:06.043
+Ở phía điều hành, danh sách đội xe cho thấy từng xe cùng biển số, số chỗ, trạng thái, số ki lô mét hiện tại và mốc bảo dưỡng sắp tới.
+
+26
+00:03:06.043 --> 00:03:11.965
+Điều phối biết xe nào sẵn sàng nhận lịch mới, xe nào đang chạy chuyến, xe nào cần đưa vào xưởng.
+
+27
+00:03:11.965 --> 00:03:22.400
+Khi một xe đạt mốc bảo dưỡng sau chuyến đi, hệ thống tự sinh phiếu chờ bảo dưỡng, giúp doanh nghiệp không bỏ sót việc chăm sóc xe và giữ đội xe luôn an toàn cho khách.
+
+28
+00:03:22.400 --> 00:03:30.297
+Màn hình tài xế quản lý đội ngũ lái xe của An Nhiên Travel với kinh nghiệm, hạng bằng lái, số điện thoại và trạng thái sẵn sàng.
+
+29
+00:03:30.297 --> 00:03:38.475
+Khi gán tài xế cho một lịch, hệ thống kiểm tra trùng thời gian với các chuyến khác để một tài xế không bị xếp hai chuyến cùng lúc.
+
+30
+00:03:38.475 --> 00:03:47.500
+Tài xế đăng nhập bằng tài khoản riêng, chỉ xem chuyến được gán cho mình và cập nhật ghi chú chuyến đi, giữ thông tin gọn gàng và đúng người, đúng việc.
+
+31
+00:03:47.500 --> 00:03:51.727
+Khi lịch được xác nhận, hợp đồng thuê xe tự sinh gắn với lịch đó.
+
+32
+00:03:51.727 --> 00:03:59.618
+Màn hình hợp đồng và thu tiền theo dõi từng phiếu thu cọc và thanh toán, số đã thu và số còn phải thu của mỗi hợp đồng.
+
+33
+00:03:59.618 --> 00:04:07.509
+Hệ thống chặn thu vượt số còn phải thu, và nếu khách chưa đóng đủ mức cọc giữ xe theo quy định thì không cho bàn giao xe.
+
+34
+00:04:07.509 --> 00:04:12.300
+Cách làm này giúp dòng tiền rõ ràng, tránh thất thoát và tranh chấp khi quyết toán.
+
+35
+00:04:12.300 --> 00:04:20.202
+Phần bảo dưỡng ghi lại các phiếu chăm sóc xe theo mốc ki lô mét, gồm hạng mục, ngày thực hiện và trạng thái chờ hay đã xong.
+
+36
+00:04:20.202 --> 00:04:27.822
+Tạo phiếu bảo dưỡng trùng với lịch thuê đang giữ xe sẽ bị hệ thống chặn, tránh tình huống xe vừa hứa với khách vừa nằm xưởng.
+
+37
+00:04:27.822 --> 00:04:32.620
+Sau bảo dưỡng, mốc ki lô mét được cập nhật để tính lần chăm sóc tiếp theo.
+
+38
+00:04:32.620 --> 00:04:37.700
+Đây là vòng kiểm soát giúp đội xe An Nhiên Travel vận hành bền bỉ và an toàn.
+
+39
+00:04:37.700 --> 00:04:40.798
+Toàn bộ An Nhiên Travel hiển thị tốt trên điện thoại.
+
+40
+00:04:40.798 --> 00:04:49.246
+Trang chủ di động giữ nguyên thông điệp, nút đặt xe và thẻ xe trong bố cục một cột dễ vuốt, chữ rõ, nút bấm đủ lớn cho ngón tay.
+
+41
+00:04:49.246 --> 00:04:59.384
+Khách đang di chuyển vẫn xem được đội xe, tuyến du lịch và gửi yêu cầu đặt xe ngay trên điện thoại, còn đội điều hành kiểm tra nhanh lịch thuê khi không ở văn phòng.
+
+42
+00:04:59.384 --> 00:05:02.200
+Trải nghiệm nhất quán giữa máy tính và di động.
+
+43
+00:05:02.200 --> 00:05:08.097
+Màn hình đăng nhập trên di động cũng gọn gàng, với ô nhập rõ ràng và nút đăng nhập nổi bật.
+
+44
+00:05:08.097 --> 00:05:25.507
+Tổng kết lại, An Nhiên Travel kết nối trọn vẹn hành trình thuê xe du lịch: khách xem xe, chọn tuyến, đặt xe trực tuyến; đội điều hành xác nhận lịch, gán tài xế, lập hợp đồng, thu tiền, bàn giao, nhận trả và bảo dưỡng xe trong cùng một hệ thống, với kiểm soát trùng lịch và phân quyền chặt chẽ.
+
+45
+00:05:25.507 --> 00:05:29.158
+Cảm ơn quý vị đã theo dõi phần trình diễn An Nhiên Travel.
+
+46
+00:05:29.158 --> 00:05:30.000
+Đã kiểm chứng.

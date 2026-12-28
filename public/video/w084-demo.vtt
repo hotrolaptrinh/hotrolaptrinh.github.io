@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:20.540
+Xin chào, đây là phần mềm Đơn Livestream, hỗ trợ shop chốt đơn trong phiên live, import Excel gom đơn theo số điện thoại và in phiếu giao hàng. Hệ thống dùng Next.js, React và cơ sở dữ liệu SQLite, giao diện tiếng Việt cho đội vận hành live, kho và quản trị shop.
+
+2
+00:00:22.540 --> 00:00:44.040
+Trang đăng nhập dùng ảnh thật host livestream bán hàng, hai ô nhập để trống, không gợi ý tài khoản mẫu. Hệ thống có ba vai trò là quản trị shop, chốt đơn vận hành live, và kho giao vận. Phân quyền được chặn ở máy chủ, nên mỗi vai trò chỉ làm đúng phần việc của mình.
+
+3
+00:00:46.040 --> 00:01:06.920
+Sau đăng nhập là màn hình tổng quan. Phiên đang live hiển thị doanh thu và số đơn hiện tại, đường ống trạng thái cho biết còn bao nhiêu đơn mới chốt, chờ xác nhận, đang đóng gói và đang giao. Bên dưới là doanh thu tháng, tiền COD chưa thu và biểu đồ doanh thu bảy ngày gần nhất.
+
+4
+00:01:08.920 --> 00:01:29.440
+Ở mục Phiên live, mỗi phiên gắn với nền tảng như TikTok, Shopee Live, Facebook hoặc YouTube, kèm host dẫn live và mục tiêu doanh thu. Hệ thống chỉ cho một phiên đang live tại một thời điểm, giúp đội vận hành không chốt nhầm đơn sang phiên khác và theo dõi tiến độ đạt mục tiêu rõ ràng.
+
+5
+00:01:31.440 --> 00:01:53.690
+Mục Đơn chốt trong live liệt kê toàn bộ đơn theo trạng thái, phiên và từ khóa tìm kiếm không dấu. Đơn đi từ mới chốt, chờ xác nhận, đã xác nhận, đang đóng gói, đã gửi, đang giao đến đã giao. Nhân viên xác nhận hoặc hủy đơn ngay trên danh sách tùy vai trò được cấp.
+
+6
+00:01:55.690 --> 00:02:16.930
+Khi khách chốt mua trong live, nhân viên vào mục Chốt đơn và Import Excel, nhập số điện thoại, tên, địa chỉ và chọn sản phẩm. Máy chủ kiểm tra tồn khả dụng theo thời gian thực, chặn chốt vượt hàng và sản phẩm tạm hết, rồi tạo đơn mới chốt và giữ chỗ tồn kho ngay lập tức.
+
+7
+00:02:18.930 --> 00:02:40.100
+Sau phiên live, shop cũng có thể import hàng loạt từ file Excel. Hệ thống đọc trực tiếp file xlsx, file CSV hoặc dòng dán từ Excel, tự gom các dòng cùng số điện thoại thành một đơn nhiều sản phẩm, gộp hồ sơ khách trùng số điện thoại và báo rõ dòng lỗi bị bỏ qua.
+
+8
+00:02:42.100 --> 00:03:00.840
+Mục Sản phẩm và tồn kho hiển thị giá bán live, giá vốn, tồn thực, số hàng đang giữ chỗ cho đơn chưa gửi và số khả dụng còn chốt được. Khả dụng bằng tồn thực trừ giữ chỗ, đây là giới hạn máy chủ dùng để tránh bán vượt hàng trong phiên live đông khách.
+
+9
+00:03:02.840 --> 00:03:23.170
+Mục Khách hàng quản lý hồ sơ duy nhất theo số điện thoại, gồm hạng thường hoặc VIP, số đơn, tổng chi tiêu và số lần hoàn. Ô tìm kiếm không dấu ở góc trên giúp tìm nhanh đơn, khách, số điện thoại, mã SKU hoặc phiên live ngay cả khi gõ không dấu tiếng Việt.
+
+10
+00:03:25.170 --> 00:03:44.510
+Khi đơn đã xác nhận, kho vào mục Vận chuyển và in phiếu, chọn các đơn cùng hãng như Giao Hàng Nhanh, Viettel Post hoặc J&T Express rồi gom thành một lô. Hệ thống trừ tồn thực, cấp mã vận đơn nội bộ cho từng đơn và chuyển đơn sang trạng thái đã gửi hàng.
+
+11
+00:03:46.510 --> 00:04:08.490
+Phiếu giao hàng in ra gồm người nhận, số điện thoại, địa chỉ, sản phẩm, mã vận đơn và tiền thu hộ COD in lớn để shipper dễ nhìn. Đơn đã chuyển khoản in rõ không thu tiền khi giao. Cần lưu ý mã vận đơn là mã nội bộ, hệ thống chưa kết nối API hãng vận chuyển.
+
+12
+00:04:10.490 --> 00:04:31.420
+Mục Thanh toán và COD tổng hợp tiền COD chưa thu, đã thu, chuyển khoản đã nhận và tỷ lệ hoàn. Khi kho xác nhận đã giao, đơn COD tự chuyển sang đã thu. Đối soát với hãng theo kỳ ghi rõ số kỳ vọng, số đã nhận và chênh lệch để kế toán làm việc với hãng.
+
+13
+00:04:33.420 --> 00:04:52.480
+Mục Báo cáo doanh thu phiên cho biết doanh thu, số đơn hợp lệ, giá trị đơn trung bình, số hủy hoàn và phần trăm đạt mục tiêu của từng phiên live. Bên dưới là sản phẩm bán chạy và hiệu quả từng hãng vận chuyển, giúp shop chuẩn bị hàng và chọn hãng cho phiên tiếp theo.
+
+14
+00:04:54.480 --> 00:05:17.280
+Trên đây là toàn bộ quy trình từ phiên live, chốt và import đơn, giữ chỗ tồn kho, gom lô in phiếu, thu COD đến báo cáo doanh thu. Hệ thống không tự kéo đơn từ TikTok hay Shopee, đơn do đội vận hành chốt tay hoặc import Excel. Cảm ơn bạn đã theo dõi phần trình diễn.
