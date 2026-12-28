@@ -7,7 +7,7 @@ sale: 0
 video:
   src: "/video/w079-demo.mp4"
   poster: "/video/dien-mat-troi-mai-nha-poster.webp"
-  captions: "/video/w079-demo.srt"
+  captions: "/video/w079-demo.vtt"
   duration: "5:16"
   durationSeconds: 316
   caption: "Video giới thiệu thao tác: đăng nhập điện mặt trời mái nhà, tổng quan quản trị, dự án lắp đặt, chi tiết dự án, khảo sát mái và điện, báo giá và hoàn vốn."
