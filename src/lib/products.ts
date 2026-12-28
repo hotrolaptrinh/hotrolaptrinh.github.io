@@ -41,6 +41,7 @@ const TECH_LABELS: Record<string, string> = {
   mysql: "MySQL",
   laravel: "Laravel",
   nodejs: "Node.js",
+  nextjs: "Next.js",
   java: "Java",
   "spring-boot": "Spring Boot",
   csharp: "C#",

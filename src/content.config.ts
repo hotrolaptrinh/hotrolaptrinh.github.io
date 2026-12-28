@@ -31,6 +31,7 @@ const projects = defineCollection({
       duration: z.string(),
       durationSeconds: z.number(),
       caption: z.string(),
+      captions: z.string().optional(),
     }).optional(),
     setup: z.array(
       z.object({

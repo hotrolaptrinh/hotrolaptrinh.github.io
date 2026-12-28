@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:03.500 --> 00:00:20.440
+Xin chào các bạn. Đây là KOL Booking Livestream, ứng dụng quản lý booking KOL cho agency và nhãn hàng vận hành livestream bán hàng. Màn hình đăng nhập dùng ảnh thật host livestream, ô đăng nhập để trống và không gợi ý tài khoản mẫu.
+
+2
+00:00:21.040 --> 00:00:40.650
+Sau khi đăng nhập bằng tài khoản quản trị, trang tổng quan hiện GMV ròng tháng này một phẩy ba mươi hai tỷ đồng, hoa hồng ghi nhận, số đơn và số tiền còn phải trả KOL. Bốn thẻ số liệu cho thấy GMV ròng lũy kế hai phẩy hai mươi tám tỷ, hoa hồng hai trăm năm mươi triệu và mười KOL đang hợp tác.
+
+3
+00:00:41.250 --> 00:00:58.380
+Kéo xuống dưới, lịch live sắp tới liệt kê tám buổi gần nhất với mã booking, KOL, campaign, phí cố định cộng phần trăm hoa hồng và trạng thái. Bên phải là biểu đồ GMV ròng sáu tháng cùng bảng top KOL theo GMV ròng để trưởng vận hành nắm xu hướng.
+
+4
+00:00:58.980 --> 00:01:21.080
+Chuyển sang mục KOL và kênh. Mười hai hồ sơ KOL hiện dạng thẻ, mỗi KOL một ảnh thật riêng theo ngành hàng: mỹ phẩm, ẩm thực, công nghệ, thời trang, gia dụng, mẹ và bé. Mỗi thẻ ghi nền tảng, người theo dõi, đánh giá, phí cố định mỗi buổi và phần trăm hoa hồng mặc định.
+
+5
+00:01:21.680 --> 00:01:37.570
+Đội booking có thể lọc KOL theo ngành hàng hoặc trạng thái, ví dụ chỉ xem KOL mỹ phẩm đang hợp tác. KOL đang tạm nghỉ vẫn hiện trong danh sách để giữ lịch sử, nhưng hệ thống sẽ chặn tạo booking mới cho KOL này ở bước sau.
+
+6
+00:01:38.170 --> 00:01:53.460
+Mục nhãn hàng và campaign cho thấy mười campaign của tám nhãn hàng, mỗi campaign một ảnh thật riêng theo sản phẩm. Thanh tiến độ cho biết GMV ròng đã đạt bao nhiêu phần trăm mục tiêu, kèm ngân sách booking, hoa hồng đã ghi nhận và người phụ trách.
+
+7
+00:01:54.060 --> 00:02:07.690
+Kéo xuống là danh sách nhãn hàng với ngành hàng, người liên hệ, số điện thoại và email. Khi nhãn hàng giao campaign mới, đội booking tạo campaign với ngân sách, mục tiêu GMV và ảnh campaign ngay tại đây.
+
+8
+00:02:08.290 --> 00:02:25.020
+Mục booking và lịch live liệt kê hai mươi sáu buổi gồm mười bảy buổi đã live, tám buổi sắp tới và một buổi đã hủy. Mỗi dòng ghi ngày giờ, thời lượng, nền tảng, brief, thỏa thuận phí cố định cộng phần trăm, GMV ròng và hoa hồng của buổi.
+
+9
+00:02:25.620 --> 00:02:43.160
+Bấm tạo booking để chốt buổi live mới: chọn campaign, chọn KOL, ngày giờ, thời lượng, nền tảng, phí cố định, phần trăm hoa hồng và brief. Nếu buổi mới trùng lịch với buổi khác của cùng KOL, máy chủ sẽ chặn và báo rõ buổi đang trùng.
+
+10
+00:02:43.760 --> 00:02:57.270
+Mục doanh thu và hoa hồng là nơi ghi nhận số liệu sau buổi live. Cần khai rõ hệ thống không kết nối API TikTok hay Shopee, doanh thu do đội vận hành nhập tay hoặc nhập từ Excel theo số liệu nhãn hàng gửi.
+
+11
+00:02:57.870 --> 00:03:13.300
+Nhập tay một buổi bằng cách chọn buổi đã live, điền GMV gộp, số đơn, tiền hoàn hủy và ghi chú đối soát. Hệ thống tự tính GMV ròng bằng GMV gộp trừ hoàn hủy, rồi nhân phần trăm chốt trong booking để ra hoa hồng.
+
+12
+00:03:13.900 --> 00:03:31.750
+Với nhiều buổi, nhân viên dán trực tiếp các dòng copy từ Excel gồm mã booking, GMV, số đơn, tiền hoàn, hoặc chọn file CSV xuất từ Excel. Dòng lỗi như sai mã hoặc buổi chưa live bị bỏ qua và báo rõ, dòng hợp lệ ghi kèm lô nhập và người nhập.
+
+13
+00:03:32.350 --> 00:03:47.540
+Sổ doanh thu phía dưới liệt kê mười bảy dòng mẫu với GMV gộp, số đơn, hoàn hủy, GMV ròng, hoa hồng và nguồn nhập tay hay import. Nhờ dấu vết này, kế toán truy được mọi con số hoa hồng về đúng buổi live và người nhập.
+
+14
+00:03:48.140 --> 00:04:03.110
+Mục thanh toán và đối soát tổng hợp công nợ từng KOL: phí cố định các buổi đã live, hoa hồng, tổng phải trả, đã chi, đang chờ và còn lại. Toàn hệ thống mẫu còn phải trả KOL hai trăm bảy mươi hai triệu đồng.
+
+15
+00:04:03.710 --> 00:04:20.820
+Tạo phiếu thanh toán bằng cách chọn KOL, kỳ thanh toán và số tiền. Hệ thống chặn phiếu vượt số còn lại, kế toán tạo phiếu chờ duyệt, quản trị duyệt, rồi kế toán mới chi. Phiếu đã chi không hủy được, đúng nguyên tắc tách bạch tiền bạc.
+
+16
+00:04:21.420 --> 00:04:36.660
+Mục báo cáo cho thấy tỷ lệ hoa hồng bình quân mười một phần trăm GMV ròng, hiệu quả từng campaign và hiệu quả từng KOL. Nguyên Ăn Ngon dẫn đầu với bốn trăm chín mươi phẩy ba triệu GMV ròng, là căn cứ đàm phán phí kỳ sau.
+
+17
+00:04:37.260 --> 00:04:51.060
+Thanh tìm kiếm chung tìm không dấu: gõ linh beauty vẫn ra hồ sơ Linh Beauty cùng các mã booking liên quan. Gõ tên nhãn hàng không dấu cũng ra campaign tương ứng, tiện cho nhân viên tra cứu nhanh khi nhãn hàng gọi điện.
+
+18
+00:04:51.660 --> 00:05:04.880
+Đăng xuất rồi đăng nhập bằng vai kế toán thanh toán. Kế toán nhập được doanh thu, tạo và chi phiếu thanh toán, nhưng không sửa được hồ sơ KOL, campaign hay booking vì máy chủ chặn theo vai trò.
+
+19
+00:05:05.480 --> 00:05:21.510
+Đăng nhập bằng vai booking và campaign. Vai này quản lý KOL, nhãn hàng, campaign và lịch live, nhập doanh thu, nhưng không tạo phiếu hay chi tiền thanh toán. Ba vai tách bạch giúp agency kiểm soát tiền bạc chặt chẽ.
+
+20
+00:05:22.110 --> 00:05:34.950
+Quay lại tổng quan để khép lại vòng vận hành: lịch sắp tới, GMV tháng, hoa hồng và công nợ còn phải trả đều cập nhật từ cùng một dữ liệu. Mọi con số giữa các màn hình nhất quán với nhau.
+
+21
+00:05:35.550 --> 00:05:50.160
+Tóm lại, KOL Booking Livestream giúp agency chốt lịch không trùng, nhập doanh thu tay hoặc Excel có dấu vết, tính hoa hồng đúng trên GMV ròng và đối soát thanh toán rõ từng KOL. Cảm ơn các bạn đã theo dõi.
+
+22
+00:05:50.760 --> 00:05:55.260
+KOL Booking Livestream. Đã kiểm chứng chạy thật trên SQLite. Nhạc nền: Carefree, Kevin MacLeod, giấy phép CC BY 4.0.

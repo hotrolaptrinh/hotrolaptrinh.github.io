@@ -6,9 +6,10 @@ price: 69000
 sale: 0
 video:
   src: "/video/w081-demo.mp4"
-  poster: "/video/W081-poster.webp"
+  poster: "/video/homestay-combo-poster.webp"
+  captions: "/video/w081-demo.vtt"
   duration: "5:10"
-  durationSeconds: 311
+  durationSeconds: 310
   caption: "Video giới thiệu thao tác: đăng nhập homestay, tổng quan homestay, phòng và căn, combo trải nghiệm, đặt phòng, lịch trải nghiệm."
 thumbnail: "/img/w081/02-tong-quan.webp"
 images:
@@ -86,7 +87,7 @@ gallery:
     caption: "Sơ đồ ERD"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ["nodejs"]
+tags: ["nextjs"]
 published: true
 desc: "Source code đồ án quản lý homestay combo trải nghiệm Next.js: 8 phòng căn 5 combo 6 trải nghiệm ảnh thật riêng, đặt phòng nhập tay import Excel CSV chống trùng, dọn phòng, thu tiền chặn thu vượt và báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
@@ -117,8 +118,8 @@ documents:
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
   - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "10 ảnh giao diện."
+    format: "WebP"
+    detail: "8 ảnh giao diện và 4 ảnh xem trước Word, slide, sơ đồ trên trang."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu và lệnh chạy."
@@ -132,8 +133,6 @@ faq:
     a: "Không. Đặt từ kênh bán phòng do lễ tân nhập tay hoặc gom Excel để import, chưa đọc trực tiếp file .xlsx."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản mẫu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Node.js"
     description: "Node.js 22.5 trở lên, lần chạy đầu cần Internet tải gói npm theo README."
@@ -148,27 +147,6 @@ require: ["Node.js 22.5 trở lên", "npm", "SQLite hoặc PostgreSQL MySQL"]
 # Source code quản lý homestay combo trải nghiệm Next.js kèm báo cáo Word
 
 **Công nghệ:** Node.js 22.5 trở lên, Next.js, SQLite đã kiểm chứng, kèm lược đồ PostgreSQL MySQL tham khảo · **Giá: 69.000đ**
-
-Đã kiểm chứng.
-
-Source code đồ án quản lý homestay combo trải nghiệm Next.js: 8 phòng căn 5 combo 6 trải nghiệm ảnh thật riêng, đặt phòng nhập tay import Excel CSV chống trùng, dọn phòng, thu tiền chặn thu vượt và báo cáo doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ.
-
-## Chức năng chính
-
-- Phân quyền quản trị, lễ tân đặt phòng và kế toán thu tiền kiểm tra ở máy chủ từng thao tác
-- 8 phòng căn 5 combo 6 trải nghiệm, mỗi phòng combo trải nghiệm một ảnh thật riêng ưu tiên Việt Nam châu Á
-- Đặt phòng lẻ và combo chặn trùng lịch, vượt sức chứa, ngày trả sai và phòng bảo trì
-- Import đặt phòng dán dòng Excel hoặc file CSV báo lỗi từng dòng, dòng đúng vẫn nhập
-- Trải nghiệm chặn đăng ký vượt sức chứa ngày, dọn phòng tự tạo việc khi khách trả phòng
-- Thu cọc thanh toán một phần chặn thu vượt, mẫu 48 đặt phòng đã thu 91.860.000đ còn thu 22.180.000đ, báo cáo doanh thu công suất
-
-## Bạn nhận được gì
-
-- Mã nguồn đầy đủ chạy theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 27 trang**.
-- **Slide thuyết trình .pptx 14 slide**.
-- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
-- **10 ảnh giao diện** với dữ liệu mẫu.
 
 ## Phạm vi chức năng và lưu ý triển khai
 

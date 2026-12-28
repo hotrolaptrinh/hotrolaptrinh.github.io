@@ -6,9 +6,10 @@ price: 69000
 sale: 0
 video:
   src: "/video/w078-demo.mp4"
-  poster: "/video/W078-poster.webp"
+  poster: "/video/in-tem-nhan-bao-bi-poster.webp"
+  captions: "/video/w078-demo.vtt"
   duration: "5:15"
-  durationSeconds: 316
+  durationSeconds: 315
   caption: "Video giới thiệu thao tác: đăng nhập xưởng in tem nhãn, tổng quan xưởng in, mẫu tem nhãn, chi tiết mẫu tem bậc giá, báo giá tính giá, đơn in tem."
 thumbnail: "/img/w078/02-tong-quan.webp"
 images:
@@ -86,7 +87,7 @@ gallery:
     caption: "Sơ đồ ERD"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ["php"]
+tags: ["laravel"]
 published: true
 desc: "Source code đồ án quản lý in tem nhãn bao bì Laravel: mẫu tem ảnh riêng, báo giá bậc số lượng theo diện tích chất liệu gia công, duyệt proof trước khi in, lệnh sản xuất theo máy ca và tồn kho vật liệu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
@@ -117,8 +118,8 @@ documents:
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
   - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "12 ảnh giao diện."
+    format: "WebP"
+    detail: "8 ảnh giao diện và 4 ảnh xem trước Word, slide, sơ đồ trên trang."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu và lệnh chạy."
@@ -132,8 +133,6 @@ faq:
     a: "Không. Đơn bị chặn đưa vào sản xuất cho tới khi khách duyệt bản proof trên hệ thống."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản mẫu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng."
 setup:
   - title: "Cài PHP và Composer"
     description: "PHP 8.3 trở lên và Composer theo README."
@@ -148,27 +147,6 @@ require: ["PHP 8.3 trở lên", "Composer", "SQLite hoặc MySQL"]
 # Source code quản lý in tem nhãn bao bì Laravel kèm báo cáo Word
 
 **Công nghệ:** PHP 8.3 trở lên, Laravel, SQLite đã kiểm chứng, kèm lược đồ và cấu hình MySQL · **Giá: 69.000đ**
-
-Đã kiểm chứng.
-
-Source code đồ án quản lý in tem nhãn bao bì Laravel: mẫu tem ảnh riêng, báo giá bậc số lượng theo diện tích chất liệu gia công, duyệt proof trước khi in, lệnh sản xuất theo máy ca và tồn kho vật liệu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ.
-
-## Chức năng chính
-
-- Phân quyền quản trị viên, nhân viên sản xuất và khách hàng, khách chỉ xem báo giá và đơn của mình
-- 20 mẫu tem 8 danh mục ảnh minh họa riêng, kích thước mm, 8 chất liệu và 7 kiểu gia công
-- Báo giá 5 bậc số lượng nhân hệ số diện tích chất liệu gia công, cộng phí thiết kế, ước tính ngày sản xuất
-- Đơn in 6 trạng thái chặn nhảy bước, chặn đưa vào in khi khách chưa duyệt bản proof
-- Lệnh sản xuất theo 6 loại máy 3 ca, tiến độ và hao hụt từng lệnh
-- Tồn kho cuộn decal giấy mực, xuất gắn lệnh sản xuất chặn xuất vượt tồn, cảnh báo sắp hết, thanh toán cọc chặn thu vượt
-
-## Bạn nhận được gì
-
-- Mã nguồn đầy đủ chạy theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 27 trang**.
-- **Slide thuyết trình .pptx 14 slide**.
-- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
-- **12 ảnh giao diện** với dữ liệu mẫu.
 
 ## Phạm vi chức năng và lưu ý triển khai
 

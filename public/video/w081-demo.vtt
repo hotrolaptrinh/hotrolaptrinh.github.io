@@ -1,0 +1,97 @@
+WEBVTT
+
+1
+00:00:05.000 --> 00:00:20.890
+Xin chào các bạn. Đây là An Nhiên Homestay, ứng dụng quản lý homestay trải nghiệm combo. Màn đăng nhập dùng ảnh thật bản làng Pù Luông, ô đăng nhập để trống và khai rõ đặt phòng từ kênh ngoài được nhập tay hoặc import từ Excel.
+
+2
+00:00:21.490 --> 00:00:32.740
+Sau khi đăng nhập bằng tài khoản quản trị, màn tổng quan cho thấy ngay ba trên tám phòng đang có khách, tám khách lưu trú, hai lượt nhận và một lượt trả phòng trong ngày, cùng số tiền đã thu trong tháng.
+
+3
+00:00:33.340 --> 00:00:45.770
+Biểu đồ doanh thu đã thu sáu tháng gần nhất nằm ngay trên tổng quan, bên cạnh trải nghiệm hôm nay và danh sách khách sắp đến. Tổng đã thu lũy kế của dữ liệu mẫu là chín mươi mốt triệu tám trăm sáu mươi nghìn đồng.
+
+4
+00:00:46.370 --> 00:01:00.020
+Màn phòng và căn liệt kê tám phòng và căn, mỗi phòng một ảnh thật riêng, ưu tiên cảnh Việt Nam và châu Á. Mỗi thẻ phòng hiện loại phòng, sức chứa, tiện nghi, giá mỗi đêm và trạng thái hiện tại.
+
+5
+00:01:00.620 --> 00:01:12.710
+Lễ tân lọc phòng theo trạng thái sẵn sàng, đang có khách, đang dọn hoặc bảo trì để xếp phòng nhanh. Quản trị có thể thêm phòng mới ngay cuối màn hình, còn lễ tân đổi trạng thái phòng khi cần.
+
+6
+00:01:13.310 --> 00:01:27.830
+Màn combo trải nghiệm gồm năm combo, mỗi combo một ảnh thật riêng, hiện số đêm, số khách, phần bao gồm, lượt đã bán và giá trị đặt. Combo gia đình nhà vườn đang có giá trị đặt cao nhất trong dữ liệu mẫu.
+
+7
+00:01:28.430 --> 00:01:40.670
+Khi khách đặt theo combo, tổng tiền lấy giá combo, đêm ở thêm ngoài combo tính theo giá lẻ của phòng. Quản trị thêm combo mới tại đây, còn lễ tân chỉ chọn combo khi tạo đặt phòng.
+
+8
+00:01:41.270 --> 00:01:53.290
+Màn đặt phòng hiện bốn mươi tám đặt phòng trong hệ thống, gồm đặt lẻ và đặt combo, với khách, phòng, ngày nhận trả, nguồn đặt, tổng tiền, đã thu, còn lại và trạng thái từng đặt.
+
+9
+00:01:53.890 --> 00:02:07.400
+Bây giờ tôi tạo một đặt phòng mới nhập tay: chọn khách, chọn phòng, chọn combo, ngày nhận, ngày trả và số khách. Máy chủ sẽ chặn nếu trùng lịch phòng, vượt sức chứa hoặc phòng đang bảo trì.
+
+10
+00:02:08.000 --> 00:02:23.430
+Với nhiều đặt từ kênh ngoài, lễ tân dán các dòng copy từ Excel hoặc chọn file CSV. Tôi nhập thử hai dòng, trong đó một dòng sai mã phòng. Hệ thống nhập dòng đúng, bỏ qua dòng lỗi và báo rõ từng dòng.
+
+11
+00:02:24.030 --> 00:02:38.330
+Lịch trải nghiệm gồm tour vườn cà phê, workshop gốm, BBQ sân vườn, ăn sáng, đạp xe và trà chiều. Mỗi trải nghiệm có ảnh thật riêng, giá theo người, sức chứa mỗi ngày và số chỗ đã đăng ký hôm nay.
+
+12
+00:02:38.930 --> 00:02:50.400
+Lễ tân đăng ký trải nghiệm cho một đặt phòng đang ở hoặc đã xác nhận. Máy chủ chặn đăng ký vượt sức chứa mỗi ngày, tiền trải nghiệm thu riêng và kế toán ghi đã thu khi khách thanh toán.
+
+13
+00:02:51.000 --> 00:03:03.090
+Màn dọn phòng quản lý việc chờ làm, đang làm và đã xong, kèm người phụ trách và hạn làm. Khi khách trả phòng, hệ thống tự tạo việc dọn sau trả phòng và chuyển phòng sang đang dọn.
+
+14
+00:03:03.690 --> 00:03:13.220
+Màn thu tiền cho kế toán xem đã thu lũy kế, tiền phòng và combo đã thu, tiền trải nghiệm đã thu và số còn phải thu của các đặt sắp tới cùng đặt đang ở.
+
+15
+00:03:13.820 --> 00:03:25.290
+Kế toán ghi một khoản thu mới theo đặt phòng, khoản thu và hình thức thanh toán. Máy chủ chặn thu vượt số còn phải thu, nên sổ thu không bao giờ vượt tổng tiền khách phải trả.
+
+16
+00:03:25.890 --> 00:03:36.900
+Màn báo cáo tổng hợp doanh thu đã thu theo tháng, giá trị đặt theo nguồn, combo bán chạy, giá trị đặt theo phòng và công suất phòng đang ở, giúp chủ nhà quyết định giá và kênh bán.
+
+17
+00:03:37.500 --> 00:03:48.920
+Ô tìm kiếm trên cùng tìm không dấu theo phòng, combo, khách và mã đặt. Lễ tân gõ tên phòng không dấu vẫn ra đúng kết quả để trả lời nhanh khi khách gọi điện hỏi phòng.
+
+18
+00:03:49.520 --> 00:04:01.830
+Hệ thống tách ba vai trò rõ ràng: quản trị toàn quyền và thêm phòng, thêm combo; lễ tân vận hành đặt phòng, trải nghiệm và dọn phòng; kế toán ghi thu tiền. Quyền được kiểm tra ở máy chủ cho từng thao tác.
+
+19
+00:04:02.430 --> 00:04:15.650
+Cài đặt rất gọn: cần Node.js bản mới, cài gói, dựng bản chạy rồi khởi động. Lần chạy đầu hệ thống tự tạo cơ sở dữ liệu và dữ liệu mẫu, sao lưu chỉ cần chép thư mục dữ liệu.
+
+20
+00:04:16.250 --> 00:04:28.250
+Giới hạn cũng khai rõ: hệ thống không tự kết nối kênh bán phòng, chưa đọc trực tiếp file bảng tính gốc, chưa có cổng thanh toán trực tuyến hay hóa đơn điện tử, bản chạy kèm dùng cơ sở dữ liệu tại chỗ.
+
+21
+00:04:28.850 --> 00:04:38.860
+Dữ liệu mẫu tính ngày tương đối theo lần chạy đầu tiên, nên khi cài mới luôn có khách đang ở, lượt nhận phòng trong ngày và đặt sắp tới để người dùng thao tác thử ngay mọi màn hình.
+
+22
+00:04:39.460 --> 00:04:50.040
+Tài liệu kèm theo gồm báo cáo chi tiết, slide thuyết trình, mười sơ đồ thiết kế tách riêng từng hộp và ảnh giao diện thật, giúp chủ homestay hoặc người kỹ thuật nắm hệ thống nhanh chóng.
+
+23
+00:04:50.640 --> 00:05:02.950
+An Nhiên Homestay gom phòng, combo, đặt phòng, trải nghiệm, dọn phòng, thu tiền và báo cáo vào một hệ thống gọn cho homestay nhỏ. Cảm ơn các bạn đã theo dõi phần giới thiệu này.
+
+24
+00:05:03.550 --> 00:05:10.550
+An Nhiên Homestay. Đã kiểm chứng chạy thật trên SQLite. Nhạc nền: Carefree, Kevin MacLeod, giấy phép CC BY 4.0.

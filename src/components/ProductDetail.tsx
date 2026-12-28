@@ -152,6 +152,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                         className="aspect-video h-full w-full bg-slate-950 object-contain"
                         aria-label={product.video.caption}
                       >
+                        {product.video.captions && <track kind="captions" src={product.video.captions} srcLang="vi" label="Tiếng Việt" default />}
                         Trình duyệt của bạn chưa hỗ trợ phát video. Hãy xem ảnh giao diện và tài liệu xem trước bên cạnh.
                       </video>
                     </div>
@@ -232,6 +233,7 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                     <Download size={22} aria-hidden="true" />
                     Liên hệ mua qua Zalo
                   </button>
+                  <button type="button" onClick={() => navigator.clipboard?.writeText(`Em muốn hỏi mua source code ${product.code} - ${product.title}, giá ${formatPrice(product.price)}. Anh/chị xác nhận tài liệu bàn giao và cách thanh toán giúp em.`)} className="flex flex-1 items-center justify-center gap-2 rounded-xl border-2 border-slate-200 bg-white px-4 py-4 text-lg font-bold text-slate-800 transition hover:border-indigo-300 hover:bg-indigo-50">Copy mẫu tin nhắn</button>
                   {product.video ? (
                     <button
                       type="button"
@@ -281,9 +283,6 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
                 <div>
                   <h2 id="delivery-heading" className="text-2xl font-extrabold text-slate-950">Bạn nhận được gì</h2>
                   <p className="mt-1 text-sm leading-6 text-slate-600">Toàn bộ file trong gói bàn giao, kèm hướng dẫn cài đặt.</p>
-                  {!product.description.includes('Đã kiểm thử đầy đủ các chức năng chính') && !product.description.includes('Đã kiểm chứng đầy đủ các chức năng chính') && (
-                    <p className="mt-1 text-sm font-semibold leading-6 text-emerald-700">Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.</p>
-                  )}
                 </div>
                 <div className="flex flex-wrap gap-2 text-sm font-semibold">
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-100 px-3 py-1.5 text-emerald-800">
@@ -451,6 +450,10 @@ const ProductDetail: React.FC<ProductDetailProps> = ({ product, related = [] }) 
         </div>
       </div>
 
+      <div className="fixed inset-x-0 bottom-0 z-40 flex items-center gap-3 border-t border-slate-200 bg-white/95 px-4 py-3 backdrop-blur lg:hidden">
+        <span className="text-lg font-extrabold text-indigo-600">{formatPrice(product.price)}</span>
+        <button type="button" onClick={() => setIsContactModalOpen(true)} className="flex-1 rounded-xl bg-indigo-600 px-4 py-3 font-bold text-white">Liên hệ mua qua Zalo</button>
+      </div>
       {/* Liên quan: chỉ sản phẩm published; chưa có thì nói thật */}
       <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8" aria-labelledby="related-heading">
         <div className="mb-5 flex flex-wrap items-end justify-between gap-3">

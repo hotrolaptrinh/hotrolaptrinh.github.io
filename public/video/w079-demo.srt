@@ -1,0 +1,91 @@
+1
+00:00:05,000 --> 00:00:20,980
+Xin chào các bạn. Đây là Ánh Dương Solar, ứng dụng quản lý thi công điện mặt trời mái nhà viết bằng Next.js. Màn hình đăng nhập dùng ảnh tấm pin thật trên mái tôn, ô email và mật khẩu để trống, không lộ tài khoản mẫu.
+
+2
+00:00:21,580 --> 00:00:35,470
+Đăng nhập bằng vai quản trị, tổng quan cho thấy ba hệ đang vận hành với tổng mười bảy phẩy không năm ki lô oát đỉnh. Sản lượng tháng mười hai đạt một nghìn năm trăm tám mươi tám ki lô oát giờ, kèm cảnh báo thiết bị sắp hết kho.
+
+3
+00:00:36,070 --> 00:00:51,360
+Kéo xuống dưới là tiến độ mười dự án theo từng trạng thái, từ tiếp nhận, khảo sát, báo giá đến vận hành bảo hành. Đã thu hai trăm chín mươi lăm triệu chín trăm năm mươi bốn nghìn đồng trên tổng hợp đồng ba trăm bảy mươi bảy triệu không trăm chín mươi lăm nghìn đồng.
+
+4
+00:00:51,960 --> 00:01:05,160
+Ở danh sách dự án, mình tìm theo quận bảy để lọc nhanh dự án nhà anh Đức. Mỗi dòng hiện khách hàng, loại mái, công suất, ngày dự kiến, người phụ trách và trạng thái hiện tại của dự án lắp đặt.
+
+5
+00:01:05,760 --> 00:01:20,160
+Mở chi tiết dự án DA không không một, hệ năm phẩy năm ki lô oát đỉnh gồm mười tấm pin năm trăm năm mươi oát đỉnh. Trang này gom thông tin dự án, khảo sát gần nhất, báo giá, hợp đồng, sản lượng và bảo hành.
+
+6
+00:01:20,760 --> 00:01:34,920
+Khu vực khảo sát mái và điện ghi diện tích mái, tỷ lệ dùng được, hướng mái, góc nghiêng, che bóng, aptomat tổng, pha điện và hóa đơn mỗi tháng. Tám phiếu khảo sát mẫu hiện rõ sức chứa mái tối đa.
+
+7
+00:01:35,520 --> 00:01:48,600
+Bây giờ mình tạo một phiếu khảo sát thật với mái sáu mươi mét vuông, tỷ lệ dùng được bảy mươi lăm phần trăm và đề xuất mười tấm. Hệ thống tự tính diện tích dùng được, số tấm tối đa và công suất ki lô oát đỉnh.
+
+8
+00:01:49,200 --> 00:02:03,120
+Sang báo giá, công thức được trình bày minh bạch ngay đầu trang. Ki lô oát đỉnh bằng số tấm nhân công suất mỗi tấm chia một nghìn. Sản lượng ngày bằng ki lô oát đỉnh nhân giờ nắng đỉnh và hệ số hiệu suất.
+
+9
+00:02:03,720 --> 00:02:15,240
+Tám báo giá mẫu hiện chi phí trọn gói, sản lượng tháng, tiền tiết kiệm và thời gian hoàn vốn. Khách hàng có thể chốt hoặc từ chối báo giá của chính mình ngay trên danh sách này.
+
+10
+00:02:15,840 --> 00:02:29,330
+Mình lập một báo giá thật mười tấm pin, inverter năm ki lô oát và chi phí tủ điện. Hệ thống tính tổng trọn gói, sản lượng khoảng năm trăm sáu mươi ba ki lô oát giờ mỗi tháng và thời gian hoàn vốn ước tính.
+
+11
+00:02:29,930 --> 00:02:42,910
+Hợp đồng được lập từ báo giá đã chốt và chia ba đợt thanh toán ba mươi, bốn mươi, ba mươi phần trăm. Mỗi đợt có hạn thu, số đã thu, trạng thái đến hạn, thu một phần hoặc quá hạn.
+
+12
+00:02:43,510 --> 00:02:55,560
+Khi ghi thu, hệ thống chặn thu vượt số còn phải thu của từng đợt. Thời hạn bảo hành cũng hiện rõ: tấm pin mười hai năm, inverter năm năm và thi công hai năm kể từ nghiệm thu.
+
+13
+00:02:56,160 --> 00:03:09,430
+Thiết bị và tồn kho gồm tấm pin, inverter, pin lưu trữ, khung giá đỡ và phụ kiện điện. Mười mặt hàng mẫu có hai mặt hàng sắp hết kho, nhập xuất kho bị chặn nếu xuất vượt tồn hiện có.
+
+14
+00:03:10,030 --> 00:03:22,410
+Bảo hành và bảo trì theo dõi phiếu vệ sinh tấm, bảo trì định kỳ sáu tháng và xử lý sự cố theo lịch hẹn. Khách hàng gửi yêu cầu cho dự án của mình, nhân viên cập nhật trạng thái và ngày hẹn.
+
+15
+00:03:23,010 --> 00:03:34,530
+Sản lượng điện theo tháng có biểu đồ cột mười hai tháng đối chiếu kỳ vọng theo công suất và giờ nắng. Bảng chi tiết hiện tự dùng, phát lên lưới và tiền điện tiết kiệm ước tính từng tháng.
+
+16
+00:03:35,130 --> 00:03:48,060
+Báo cáo doanh thu chỉ dành cho quản trị, gồm đã thu, công nợ quá hạn, tỷ lệ báo giá đã chốt và giá trị tồn kho. Nhân viên kỹ thuật và khách hàng bị chặn khỏi khu vực này ngay ở máy chủ.
+
+17
+00:03:48,660 --> 00:04:00,780
+Khách hàng đăng nhập chỉ thấy dự án, báo giá, hợp đồng, bảo hành và sản lượng của chính mình. Khách bị chặn khỏi báo cáo, thiết bị, danh sách khách hàng và dự án của người khác.
+
+18
+00:04:01,380 --> 00:04:14,630
+Trong tài khoản khách, biểu đồ mười hai tháng của hệ năm phẩy năm ki lô oát đỉnh hiện rõ tháng nào đạt kỳ vọng, tháng nào thấp hơn do mưa hoặc tấm bẩn. Khách tự theo dõi tiền điện tiết kiệm mà không cần gọi nhân viên.
+
+19
+00:04:15,230 --> 00:04:28,040
+Quay lại vai quản trị, ở thiết bị mình lọc theo danh mục inverter để kiểm tra tồn kho từng công suất. Mặt hàng nào tồn dưới mức tối thiểu sẽ có cảnh báo sắp hết để đặt hàng trước khi thi công dự án mới.
+
+20
+00:04:28,640 --> 00:04:41,620
+Ở bảo hành, nhân viên tạo phiếu vệ sinh tấm pin theo lịch hẹn cho dự án đang vận hành. Phiếu có loại việc, ngày hẹn, người phụ trách và trạng thái, giúp đội kỹ thuật không bỏ sót lịch chăm sóc định kỳ.
+
+21
+00:04:42,220 --> 00:04:54,480
+Báo cáo còn tổng hợp dự án theo trạng thái và khách hàng theo giá trị hợp đồng. Quản trị nhìn nhanh dự án nào đang chờ chốt báo giá, hợp đồng nào quá hạn và nhóm khách nào mang lại doanh thu lớn nhất.
+
+22
+00:04:55,080 --> 00:05:08,590
+Tổng kết lại, Ánh Dương Solar khép kín quy trình khảo sát mái, báo giá ki lô oát đỉnh và hoàn vốn, hợp đồng theo đợt, bảo hành tấm pin và sản lượng theo tháng. Cảm ơn các bạn đã theo dõi phần giới thiệu này.
+
+23
+00:05:09,190 --> 00:05:16,190
+Ánh Dương Solar. Đã kiểm chứng chạy thật trên SQLite. Nhạc nền: Carefree, Kevin MacLeod, giấy phép CC BY 4.0.

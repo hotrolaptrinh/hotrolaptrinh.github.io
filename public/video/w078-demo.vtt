@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:07.972
+Chào bạn, đây là hệ thống quản lý in tem nhãn bao bì xây dựng bằng Laravel.
+
+2
+00:00:07.972 --> 00:00:13.674
+Trang đăng nhập dùng ảnh thật máy in offset công nghiệp, ô email và mật khẩu để trống.
+
+3
+00:00:13.674 --> 00:00:22.558
+Hệ thống phân quyền ba nhóm: quản trị viên, nhân viên sản xuất và khách hàng, quyền được chặn ngay ở máy chủ chứ không chỉ ẩn nút bấm.
+
+4
+00:00:26.158 --> 00:00:36.308
+Sau khi đăng nhập, trang tổng quan cho thấy doanh thu tháng hiện tại hơn một trăm mười triệu đồng, hai mươi đơn đang xử lý, tám báo giá chờ xác nhận và ba vật liệu sắp hết.
+
+5
+00:00:36.308 --> 00:00:44.924
+Biểu đồ doanh thu sáu tháng tính từ tiền cọc và thanh toán đã xác nhận, bên dưới là đơn theo trạng thái, đơn sắp đến hạn giao và cảnh báo tồn kho.
+
+6
+00:00:45.148 --> 00:00:54.618
+Mục mẫu tem có hai mươi mẫu thuộc tám danh mục: thực phẩm, mỹ phẩm, chai lọ, hộp carton, chống giả, dược phẩm, đồ uống và nông sản.
+
+7
+00:00:54.618 --> 00:01:02.641
+Mỗi mẫu có ảnh minh họa tem riêng khớp tên sản phẩm, kích thước và chất liệu, chữ hiển thị đầy đủ không bị cắt.
+
+8
+00:01:02.641 --> 00:01:08.858
+Bạn có thể tìm không dấu, ví dụ gõ tem chong gia, hoặc lọc theo danh mục và chất liệu.
+
+9
+00:01:09.138 --> 00:01:18.531
+Mở chi tiết một mẫu tem, bạn thấy kích thước mi li mét, chất liệu, kiểu gia công, phí thiết kế, thời gian sản xuất và bảng năm bậc giá.
+
+10
+00:01:18.531 --> 00:01:25.071
+Đặt càng nhiều, giá mỗi tem càng giảm, từ bậc năm trăm tem tới bậc năm mươi nghìn tem trở lên.
+
+11
+00:01:25.071 --> 00:01:29.176
+Đây là nền tảng để hệ thống tính báo giá tự động chính xác.
+
+12
+00:01:29.448 --> 00:01:32.099
+Trang báo giá là điểm nhấn của hệ thống.
+
+13
+00:01:32.099 --> 00:01:43.631
+Chọn mẫu tem, nhập số lượng, kích thước, chất liệu và gia công, hệ thống tìm bậc giá theo số lượng rồi nhân hệ số diện tích, chất liệu và gia công, cộng phí thiết kế một lần.
+
+14
+00:01:43.631 --> 00:01:50.590
+Kết quả hiển thị đơn giá, tổng tiền và ngày sản xuất ước tính ngay lập tức, không cần bảng tính thủ công.
+
+15
+00:01:50.928 --> 00:01:56.089
+Khi đã hài lòng với mức giá, khách gửi yêu cầu báo giá kèm ghi chú nội dung in.
+
+16
+00:01:56.089 --> 00:02:00.727
+Nhân viên xưởng xác nhận hoặc từ chối, rồi chuyển báo giá thành đơn in.
+
+17
+00:02:00.727 --> 00:02:08.566
+Hệ thống chặn chuyển trùng, mỗi báo giá chỉ thành một đơn duy nhất, tránh in thừa và tránh trùng công nợ cho khách hàng.
+
+18
+00:02:17.338 --> 00:02:25.251
+Danh sách đơn in hiển thị mã đơn, khách hàng, mẫu tem, số lượng, tổng tiền, đã trả, hạn giao và trạng thái.
+
+19
+00:02:25.251 --> 00:02:33.237
+Đơn đi qua sáu bước: chờ duyệt thiết kế, đang in, gia công bế, kiểm tra chất lượng, giao hàng và hoàn thành.
+
+20
+00:02:33.237 --> 00:02:38.192
+Hệ thống chặn nhảy bước ngoài quy trình đã định sẵn trong mã nguồn.
+
+21
+00:02:38.538 --> 00:02:44.628
+Mở chi tiết đơn, bạn thấy bản proof, trạng thái duyệt và toàn bộ lịch sử chuyển trạng thái.
+
+22
+00:02:44.628 --> 00:02:50.450
+Khách hàng duyệt proof hoặc yêu cầu sửa kèm ghi chú, xưởng gửi lại bản mới sau khi sửa.
+
+23
+00:02:50.450 --> 00:02:57.544
+Điều kiện cứng của hệ thống là chưa duyệt proof thì không thể đưa đơn vào in, giảm rủi ro in sai thiết kế.
+
+24
+00:02:57.818 --> 00:03:07.867
+Mục sản xuất quản lý lệnh in theo từng đơn, gắn với sáu loại máy: flexo, offset cuộn, kỹ thuật số, bế, cán màng và in UV cuộn, cùng ba ca làm việc.
+
+25
+00:03:07.867 --> 00:03:17.232
+Mỗi lệnh ghi tiến độ phần trăm, số lượng đã sản xuất và hao hụt, giúp trưởng ca biết dây chuyền đang chạy tới đâu và còn thiếu bao nhiêu.
+
+26
+00:03:17.458 --> 00:03:22.132
+Tồn kho gồm hai mươi bốn vật liệu: cuộn decal, giấy, mực và màng cán.
+
+27
+00:03:22.132 --> 00:03:26.671
+Phiếu nhập và xuất gắn với lệnh sản xuất, ghi rõ tồn sau mỗi phiếu.
+
+28
+00:03:26.671 --> 00:03:36.968
+Khi xuất vượt tồn, hệ thống chặn ngay trong giao dịch nên tồn không bao giờ âm, đồng thời cảnh báo vật liệu chạm mức tối thiểu để nhập bổ sung kịp thời.
+
+29
+00:03:39.738 --> 00:03:46.240
+Mục khách hàng lưu hồ sơ doanh nghiệp, người liên hệ, số điện thoại, địa chỉ giao và mã số thuế.
+
+30
+00:03:46.240 --> 00:03:51.658
+Tìm kiếm không dấu giúp nhân viên tìm nhanh theo tên công ty hoặc số điện thoại.
+
+31
+00:03:51.658 --> 00:03:58.024
+Quản trị viên thêm, sửa, xóa khách hàng, còn nhân viên sản xuất chỉ xem để vận hành hằng ngày.
+
+32
+00:03:58.338 --> 00:04:06.651
+Trang doanh thu tổng hợp sáu tháng gần nhất, khách đóng góp nhiều nhất, mẫu tem đặt nhiều nhất, công nợ còn phải thu và các thanh toán gần đây.
+
+33
+00:04:06.651 --> 00:04:14.848
+Tiền cọc và thanh toán đủ được xác nhận thủ công sau chuyển khoản, hệ thống chặn thu vượt số còn phải trả của từng đơn để đối soát luôn khớp.
+
+34
+00:04:15.238 --> 00:04:25.885
+Về công nghệ, hệ thống dùng PHP tám chấm ba, Laravel mười ba, giao diện Blade tiếng Việt và cơ sở dữ liệu MySQL mặc định, đồng thời chạy nhanh bằng SQLite.
+
+35
+00:04:25.885 --> 00:04:35.708
+Mã nguồn tách rõ controller, lớp hỗ trợ nghiệp vụ và mười một model, kèm mười sơ đồ thiết kế và bản Mermaid khớp schema để dễ bảo trì, mở rộng.
+
+36
+00:04:36.028 --> 00:04:44.147
+Toàn bộ nghiệp vụ đã được kiểm chứng đạt bằng kiểm thử tự động, chạy máy chủ thật và giải nén sạch gói nguồn cài đặt theo hướng dẫn đầy đủ.
+
+37
+00:04:44.147 --> 00:04:51.098
+Những phần chưa làm như cổng thanh toán trực tuyến hay kết nối máy in thật đều được ghi rõ, không quảng bá quá sự thật.
+
+38
+00:04:53.128 --> 00:05:01.905
+Cuối cùng, đăng nhập bằng tài khoản khách hàng, bạn chỉ thấy báo giá và đơn của chính mình, tự duyệt bản proof và theo dõi tiến độ giao hàng.
+
+39
+00:05:01.905 --> 00:05:07.196
+Toàn bộ nghiệp vụ đã được kiểm chứng bằng kiểm thử tự động và chạy thật trên máy chủ.
+
+40
+00:05:07.196 --> 00:05:11.366
+Cảm ơn bạn đã theo dõi phần giới thiệu hệ thống in tem nhãn bao bì.
+
+41
+00:05:11.966 --> 00:05:15.966
+Nhạc nền: “Carefree” — Kevin MacLeod (incompetech.com), giấy phép CC BY 4.0.

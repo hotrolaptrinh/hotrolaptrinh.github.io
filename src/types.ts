@@ -29,6 +29,7 @@ export interface ProductVideo {
   duration: string;
   durationSeconds: number;
   caption: string;
+  captions?: string;
 }
 
 export interface Product {

@@ -6,7 +6,8 @@ price: 69000
 sale: 0
 video:
   src: "/video/w080-demo.mp4"
-  poster: "/video/W080-poster.webp"
+  poster: "/video/booking-kol-livestream-poster.webp"
+  captions: "/video/w080-demo.vtt"
   duration: "5:55"
   durationSeconds: 355
   caption: "Video giới thiệu thao tác: đăng nhập booking kol livestream, tổng quan booking kol, kol và kênh, nhãn hàng campaign, booking lịch live, doanh thu hoa hồng."
@@ -86,7 +87,7 @@ gallery:
     caption: "Sơ đồ ERD"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ["nodejs"]
+tags: ["nextjs"]
 published: true
 desc: "Source code đồ án booking KOL livestream Next.js: hồ sơ KOL nhãn hàng campaign ảnh thật riêng, booking chống trùng lịch, nhập doanh thu tay Excel CSV, hoa hồng trên GMV ròng và đối soát thanh toán KOL, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
@@ -117,8 +118,8 @@ documents:
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
   - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "10 ảnh giao diện."
+    format: "WebP"
+    detail: "8 ảnh giao diện và 4 ảnh xem trước Word, slide, sơ đồ trên trang."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu và lệnh chạy."
@@ -132,8 +133,6 @@ faq:
     a: "Không. Doanh thu nhập tay hoặc nhập Excel CSV theo số liệu nhãn hàng gửi sau buổi live, chưa đọc trực tiếp file .xlsx."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản mẫu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Node.js"
     description: "Node.js 22.5 trở lên theo README."
@@ -148,27 +147,6 @@ require: ["Node.js 22.5 trở lên", "npm", "SQLite hoặc PostgreSQL MySQL"]
 # Source code booking KOL livestream Next.js kèm báo cáo Word
 
 **Công nghệ:** Node.js 22.5 trở lên, Next.js, SQLite đã kiểm chứng, kèm lược đồ PostgreSQL MySQL tham khảo · **Giá: 69.000đ**
-
-Đã kiểm chứng.
-
-Source code đồ án booking KOL livestream Next.js: hồ sơ KOL nhãn hàng campaign ảnh thật riêng, booking chống trùng lịch, nhập doanh thu tay Excel CSV, hoa hồng trên GMV ròng và đối soát thanh toán KOL, kèm báo cáo Word, slide 14 trang và 10 sơ đồ.
-
-## Chức năng chính
-
-- Phân quyền quản trị, booking campaign và kế toán thanh toán chặn ở máy chủ
-- 12 KOL 8 nhãn hàng 10 campaign, mỗi KOL và campaign một ảnh thật riêng theo ngành hàng sản phẩm
-- Booking 26 buổi mẫu, máy chủ chặn trùng lịch cùng KOL và chặn booking KOL đang tạm nghỉ
-- Nhập doanh thu tay hoặc dán dòng Excel chọn file CSV, dòng lỗi bỏ qua báo rõ, ghi nguồn và lô nhập
-- GMV ròng trừ hoàn hủy, hoa hồng theo phần trăm chốt từng buổi, mẫu GMV ròng 2,28 tỷ hoa hồng 250,0 triệu
-- Đối soát công nợ từng KOL tách phí cố định hoa hồng đã chi còn lại, chặn phiếu vượt số còn lại, luồng tạo duyệt chi tách người
-
-## Bạn nhận được gì
-
-- Mã nguồn đầy đủ chạy theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 26 trang**.
-- **Slide thuyết trình .pptx 14 slide**.
-- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
-- **10 ảnh giao diện** với dữ liệu mẫu.
 
 ## Phạm vi chức năng và lưu ý triển khai
 

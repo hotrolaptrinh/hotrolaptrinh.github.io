@@ -58,11 +58,13 @@ const SEO_TITLES: Record<string, string> = {
     W019: "Code đồ án quản lý vận chuyển hàng hóa Node.js",
     W020: "Code đồ án quản lý trường mầm non Laravel",
     W022: "Code đồ án quản lý sửa chữa điện lạnh WinForms",
+    W079: "quản lý điện mặt trời mái nhà",
+    W081: "quản lý homestay combo",
 };
 // Title SEO <=60 ký tự cho mọi sản phẩm: Source code [tên ngắn] [stack]
 // kèm báo cáo Word. Tên ngắn lấy từ SEO_TITLES nếu có, không thì rút từ
 // title đầy đủ (bỏ tiền tố, cắt ở dấu phẩy và bỏ token công nghệ cuối).
-const STACK_PRIORITY = ["Laravel", "ASP.NET", "WinForms", "Spring Boot", "Node.js", "PHP", "Java", "Python", "C#", "JavaScript", "React", "Go", "Flutter", "Next.js"];
+const STACK_PRIORITY = ["Laravel", "Next.js", "ASP.NET", "WinForms", "Spring Boot", "Node.js", "PHP", "Java", "Python", "C#", "JavaScript", "React", "Go", "Flutter"];
 const stack = STACK_PRIORITY.find((s) => product.techStack.includes(s)) || product.techStack[0] || "";
 const rawTopic = (SEO_TITLES[code] || product.title)
     .replace(/^Source code\s+/i, "")
@@ -73,7 +75,7 @@ const rawTopic = (SEO_TITLES[code] || product.title)
     .replace(/\s+(Laravel|ASP\.NET|WinForms|Spring Boot|Node\.js|PHP|Java|Python|C#|JavaScript|React|Go|Flutter|Next\.js|MySQL|SQL Server|SQLite)(?=\s|$)/gi, "")
     .trim();
 const titleSuffix = `${stack ? ` ${stack}` : ""} kèm báo cáo Word`;
-const topicBudget = 60 - "Source code ".length - titleSuffix.length;
+const topicBudget = 70 - "Source code ".length - titleSuffix.length;
 let shortTopic = rawTopic;
 if (shortTopic.length > topicBudget) {
     const cut = shortTopic.slice(0, topicBudget);

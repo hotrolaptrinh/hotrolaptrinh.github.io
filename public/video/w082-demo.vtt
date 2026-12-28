@@ -1,0 +1,166 @@
+WEBVTT
+
+1
+00:00:03.000 --> 00:00:08.783
+Xin chào các bạn, đây là Sạch Nhanh, website dịch vụ vệ sinh nhà theo giờ tại thành phố Hồ Chí Minh.
+
+2
+00:00:08.783 --> 00:00:18.789
+Hệ thống giúp khách hàng đặt lịch nhanh, biết trước giá và chọn nhân viên tin cậy ngay trên trình duyệt, thay vì gọi điện hỏi giá rồi chờ xác nhận như cách làm truyền thống.
+
+3
+00:00:18.789 --> 00:00:27.464
+Khách có thể đặt cho căn hộ, nhà phố hay văn phòng nhỏ, chọn giờ sáng, chiều hoặc tối ngoài giờ hành chính, và nhận mã lịch hẹn ngay sau khi xác nhận.
+
+4
+00:00:27.050 --> 00:00:36.588
+Trang chủ hiển thị thống kê lịch hẹn đã ghi nhận, điểm đánh giá trung bình, số nhân viên nổi bật, doanh thu từ các lịch hoàn thành và số lịch đang chờ xác nhận.
+
+5
+00:00:36.588 --> 00:00:47.200
+Bốn gói dịch vụ gồm vệ sinh căn hộ, vệ sinh bếp chuyên sâu, vệ sinh phòng tắm và vệ sinh văn phòng nhỏ, mỗi gói có ảnh thật riêng, mô tả công việc cụ thể và giá theo giờ rõ ràng.
+
+6
+00:00:47.200 --> 00:00:55.546
+Giá theo giờ đã gồm dụng cụ và dung dịch vệ sinh cơ bản, khách chỉ cần chuẩn bị lối vào và thông báo trước nếu nhà có thú cưng hoặc trẻ nhỏ.
+
+7
+00:00:55.300 --> 00:00:59.933
+Phần đăng nhập phân quyền ba vai trò gồm quản trị viên, nhân viên và khách hàng.
+
+8
+00:00:59.933 --> 00:01:05.029
+Trang đăng nhập chia hai cột với ảnh thật đúng ngành vệ sinh, ô nhập để trống hoàn toàn.
+
+9
+00:01:05.029 --> 00:01:13.368
+Sau khi đăng nhập, hệ thống hiển thị tên và vai trò ở thanh trên cùng, đồng thời bảo vệ các chức năng quản trị bằng token kiểm tra phía máy chủ.
+
+10
+00:01:13.368 --> 00:01:22.692
+Tài khoản nhân viên gắn với hồ sơ nhân viên tương ứng nên mỗi người chỉ thấy lịch được giao cho mình, tránh nhầm lẫn khi nhiều nhân viên cùng làm trong một ngày.
+
+11
+00:01:24.540 --> 00:01:35.922
+Khi đặt lịch, khách nhập họ tên, số điện thoại, chọn gói dịch vụ và nhân viên, chọn ngày và giờ bắt đầu, kéo thanh số giờ từ hai đến sáu giờ, rồi nhập diện tích căn nhà và địa chỉ.
+
+12
+00:01:35.922 --> 00:01:42.246
+Mỗi lựa chọn đều cập nhật thẻ báo giá bên phải ngay lập tức, khách không cần bấm nút tính giá riêng.
+
+13
+00:01:42.246 --> 00:01:51.668
+Địa chỉ và ghi chú giúp nhân viên chuẩn bị đúng dụng cụ, ví dụ ưu tiên bếp, nhà có thú cưng, gửi xe ở tầng hầm hoặc cần mang thêm thang lau kính cao.
+
+14
+00:01:51.270 --> 00:01:55.869
+Giá được tính tức thì theo công thức giá giờ nhân số giờ nhân hệ số diện tích.
+
+15
+00:01:55.869 --> 00:02:03.888
+Diện tích trên bảy mươi mét vuông nhân hệ số một phẩy một, trên một trăm mét vuông nhân hệ số một phẩy hai, kết quả làm tròn nghìn đồng.
+
+16
+00:02:03.888 --> 00:02:10.492
+Công thức này dùng chung một thư viện cho giao diện, máy chủ và kiểm thử nên báo giá luôn khớp số tiền ghi nhận.
+
+17
+00:02:10.492 --> 00:02:18.806
+Nhờ vậy nhà càng lớn, thời gian và công sức càng tăng tương ứng, nhưng khách vẫn biết chính xác số tiền phải trả trước khi nhân viên đến nơi.
+
+18
+00:02:18.390 --> 00:02:25.789
+Khách có thể nhập mã giảm giá Sách mười để giảm mười phần trăm, hoặc mã Bạn mới để giảm mười lăm phần trăm cho lần đặt đầu tiên.
+
+19
+00:02:25.789 --> 00:02:34.459
+Tổng tiền, tiền giảm và hệ số diện tích cập nhật ngay khi gõ mã, giúp khách minh bạch chi phí trước khi xác nhận, không phát sinh khoản ngoài báo giá.
+
+20
+00:02:34.459 --> 00:02:42.494
+Mã giảm hiển thị ngay trong thẻ báo giá và được ghi vào lịch hẹn, quản trị viên đối soát doanh thu theo từng mã mà không cần hỏi lại khách.
+
+21
+00:02:42.190 --> 00:02:50.938
+Sau khi bấm xác nhận đặt lịch, máy chủ kiểm tra họ tên, số điện thoại mười số, gói dịch vụ, nhân viên và đặc biệt là trùng khung giờ của nhân viên.
+
+22
+00:02:50.938 --> 00:02:59.864
+Nếu hợp lệ, hệ thống tạo mã lịch hẹn, đưa lịch vào bảng quản trị với trạng thái chờ xác nhận và hiển thị thông báo thành công kèm tổng tiền cho khách.
+
+23
+00:02:59.864 --> 00:03:08.790
+Nếu nhân viên đã có lịch trùng khung giờ, hệ thống từ chối ngay và gợi ý đổi giờ hoặc chọn nhân viên khác, tránh tình trạng nhận lịch rồi mới báo bận.
+
+24
+00:03:08.440 --> 00:03:15.833
+Nhân viên nổi bật được hiển thị kèm ảnh thật, điểm đánh giá, số lượt thực hiện, năm kinh nghiệm, chuyên môn và khu vực phục vụ.
+
+25
+00:03:15.833 --> 00:03:24.508
+Đánh giá của khách hàng trước đó giúp người dùng mới yên tâm lựa chọn nhân viên phù hợp với căn nhà của mình, từ nhà có trẻ nhỏ tới bếp nhiều dầu mỡ.
+
+26
+00:03:24.508 --> 00:03:33.240
+Điểm đánh giá và số lượt được cập nhật từ các lịch hoàn thành, tạo động lực giữ chất lượng phục vụ và giúp khách chọn đúng người cho nhu cầu của mình.
+
+27
+00:03:32.980 --> 00:03:43.175
+Bảng quản trị lịch hẹn cho phép quản trị viên lọc theo trạng thái và cập nhật từng lịch từ chờ xác nhận, đã xác nhận, đang thực hiện đến hoàn thành, hoặc hủy khi chưa thực hiện.
+
+28
+00:03:43.175 --> 00:03:49.625
+Nhân viên chỉ cập nhật lịch của mình, khách hàng chỉ xem lịch của mình, mọi kiểm tra quyền đều nằm phía máy chủ.
+
+29
+00:03:49.625 --> 00:03:57.804
+Mỗi lần cập nhật, bảng quản trị và thống kê trang chủ thay đổi đồng bộ, quản trị viên không cần tải lại trang hay tổng hợp thủ công cuối ngày.
+
+30
+00:03:57.490 --> 00:04:05.467
+Khi một lịch chuyển sang hoàn thành, doanh thu trên trang chủ tự cập nhật đúng tổng tiền của lịch đó, số lịch chờ xác nhận cũng thay đổi theo.
+
+31
+00:04:05.467 --> 00:04:13.106
+Cách ghi nhận này tránh tính doanh thu cho lịch chưa làm hoặc đã hủy, giúp đơn vị vận hành nắm tình hình kinh doanh theo thời gian thực.
+
+32
+00:04:13.106 --> 00:04:20.802
+Số lịch chờ xác nhận giảm dần khi quản trị xử lý, giúp đội vận hành không bỏ sót khách đang chờ và phân bổ nhân viên hợp lý theo khu vực.
+
+33
+00:04:20.490 --> 00:04:30.089
+Về kỹ thuật, hệ thống xây dựng bằng Next.js với các API Routes phía máy chủ cho đăng nhập, dịch vụ, nhân viên, đánh giá, thống kê và lịch hẹn.
+
+34
+00:04:30.089 --> 00:04:40.566
+Lược đồ MySQL gồm người dùng, gói dịch vụ, nhân viên, bảng nối nhân viên dịch vụ, lịch hẹn và đánh giá, khớp tên bảng, tên cột với mã nguồn và dữ liệu mẫu.
+
+35
+00:04:40.566 --> 00:04:51.314
+Dữ liệu mẫu đi kèm gồm bốn gói dịch vụ, sáu nhân viên, hai mươi lịch hẹn ở nhiều trạng thái và tám đánh giá, đủ để chạy thử toàn bộ nghiệp vụ ngay sau cài đặt.
+
+36
+00:04:50.820 --> 00:05:05.947
+Tài liệu Word và slide thuyết trình trình bày bài toán, phân tích yêu cầu, thiết kế với mười sơ đồ, cơ sở dữ liệu, giao diện, kiểm thử và hướng phát triển như thanh toán trực tuyến, nhắc lịch qua tin nhắn, gói định kỳ hằng tuần và ứng dụng di động cho nhân viên nhận lịch.
+
+37
+00:05:05.947 --> 00:05:13.844
+Mười sơ đồ thiết kế và mười hai ảnh giao diện thật trong tài liệu giúp người đọc đối chiếu chức năng với hệ thống đang chạy mà không cần đoán.
+
+38
+00:05:13.530 --> 00:05:23.626
+Sạch Nhanh đã kiểm chứng đầy đủ các chức năng chính: đặt lịch, tính giá theo hệ số và mã giảm, chống trùng lịch, phân quyền ba vai trò và cập nhật trạng thái kèm doanh thu.
+
+39
+00:05:23.626 --> 00:05:28.968
+Cảm ơn các bạn đã theo dõi phần giới thiệu website dịch vụ vệ sinh nhà theo giờ Sạch Nhanh.
+
+40
+00:05:28.968 --> 00:05:37.010
+Sạch Nhanh sẵn sàng cho việc học tập, trình diễn đồ án và phát triển tiếp thành dịch vụ thật khi bổ sung thanh toán và nhắc lịch tự động.
+
+41
+00:05:37.310 --> 00:05:40.710
+Nhạc nền: Carefree của Kevin MacLeod (incompetech.com), giấy phép CC BY 4.0.
+

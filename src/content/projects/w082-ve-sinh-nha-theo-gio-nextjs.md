@@ -6,9 +6,10 @@ price: 69000
 sale: 0
 video:
   src: "/video/w082-demo.mp4"
-  poster: "/video/W082-poster.webp"
+  poster: "/video/ve-sinh-nha-theo-gio-poster.webp"
+  captions: "/video/w082-demo.vtt"
   duration: "5:40"
-  durationSeconds: 341
+  durationSeconds: 340
   caption: "Video giới thiệu thao tác: trang chủ vệ sinh nhà theo giờ, gói dịch vụ vệ sinh, form đặt lịch, báo giá mã giảm giá, nhân viên nổi bật, đánh giá khách hàng."
 thumbnail: "/img/w082/02-goi-dich-vu.webp"
 images:
@@ -86,7 +87,7 @@ gallery:
     caption: "Sơ đồ ERD"
     group: "diagram"
     label: "Sơ đồ ERD"
-tags: ["nodejs"]
+tags: ["nextjs"]
 published: true
 desc: "Source code đồ án website dịch vụ vệ sinh nhà theo giờ Next.js: 4 gói dịch vụ ảnh thật riêng, đặt lịch báo giá tức thì theo hệ số diện tích, mã giảm giá, chống trùng lịch nhân viên và bảng quản trị trạng thái doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ."
 imageNote: "Ảnh giao diện"
@@ -117,8 +118,8 @@ documents:
     diagrams: 10
     detail: "Ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai."
   - label: "Ảnh giao diện"
-    format: "PNG"
-    detail: "12 ảnh giao diện."
+    format: "WebP"
+    detail: "8 ảnh giao diện và 4 ảnh xem trước Word, slide, sơ đồ trên trang."
   - label: "Hướng dẫn cài đặt"
     format: "README.md"
     detail: "Tài khoản mẫu và lệnh chạy."
@@ -132,8 +133,6 @@ faq:
     a: "Kèm lược đồ và dữ liệu mẫu MySQL 8 khớp mã nguồn; bản chạy thử dùng dữ liệu trong bộ nhớ, thay lớp dữ liệu khi triển khai."
   - q: "Tài khoản mẫu là gì?"
     a: "Tài khoản mẫu được ghi trong hướng dẫn cài đặt kèm gói. Khi triển khai cần đổi mật khẩu mặc định."
-  - q: "Đã kiểm chứng chưa?"
-    a: "Đã kiểm chứng."
 setup:
   - title: "Cài Node.js"
     description: "Node.js 18 trở lên theo README."
@@ -147,28 +146,7 @@ require: ["Node.js 18 trở lên", "npm", "MySQL 8 khi triển khai thật"]
 
 # Source code vệ sinh nhà theo giờ Next.js kèm báo cáo Word
 
-**Công nghệ:** Node.js 18 trở lên, Next.js API Routes, dữ liệu mẫu trong bộ nhớ đã kiểm chứng, kèm lược đồ và seed MySQL 8 · **Giá: 69.000đ**
-
-Đã kiểm chứng.
-
-Source code đồ án website dịch vụ vệ sinh nhà theo giờ Next.js: 4 gói dịch vụ ảnh thật riêng, đặt lịch báo giá tức thì theo hệ số diện tích, mã giảm giá, chống trùng lịch nhân viên và bảng quản trị trạng thái doanh thu, kèm báo cáo Word, slide 14 trang và 10 sơ đồ.
-
-## Chức năng chính
-
-- Trang chủ thống kê lịch hẹn điểm đánh giá nhân viên doanh thu và lịch chờ xác nhận
-- 4 gói vệ sinh căn hộ bếp chuyên sâu phòng tắm văn phòng nhỏ, mỗi gói ảnh thật riêng giá theo giờ
-- Đặt lịch họ tên số điện thoại dịch vụ nhân viên ngày giờ số giờ 2 đến 6 diện tích
-- Báo giá tức thì giá giờ nhân số giờ nhân hệ số diện tích trên 70 mét vuông 1,1 trên 100 mét vuông 1,2
-- Mã giảm giá SACH10 giảm 10 phần trăm BANMOI giảm 15 phần trăm, chống trùng lịch nhân viên ở máy chủ
-- Đăng nhập ba vai quản trị nhân viên khách hàng, bảng quản trị chuyển trạng thái một chiều doanh thu tự cập nhật
-
-## Bạn nhận được gì
-
-- Mã nguồn đầy đủ chạy theo hướng dẫn trong README.md.
-- **Báo cáo Word .docx 26 trang**.
-- **Slide thuyết trình .pptx 14 slide**.
-- **10 sơ đồ PNG kèm nguồn Mermaid:** ngữ cảnh, kiến trúc, Use Case, Activity, State, Sequence, Class, ERD, flowchart và triển khai.
-- **12 ảnh giao diện** với dữ liệu mẫu.
+**Công nghệ:** Node.js 18 trở lên, Next.js API Routes. Bản chạy thử đã kiểm chứng dùng dữ liệu mẫu trong bộ nhớ, chưa nối MySQL server thật; gói kèm lược đồ và seed MySQL 8 để thay lớp dữ liệu khi triển khai · **Giá: 69.000đ**
 
 ## Phạm vi chức năng và lưu ý triển khai
 
