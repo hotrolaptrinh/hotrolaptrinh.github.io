@@ -1,0 +1,284 @@
+1
+00:00:04,000 --> 00:00:08,543
+ColorKids Art là website quản lý lớp vẽ thiếu nhi dành cho trung tâm mỹ thuật và đội giáo viên,
+
+2
+00:00:08,543 --> 00:00:12,798
+gom khóa học vẽ cơ bản, màu nước, sáng tạo, combo, khách hàng, lịch xử lý, chỗ trống lớp,
+
+3
+00:00:12,798 --> 00:00:19,684
+thanh toán và báo cáo trong một nơi. Trang đăng nhập chia hai cột, bên trái là ảnh họa cụ lớp vẽ thật, bên phải là ô email và mật khẩu để trống,
+
+4
+00:00:19,684 --> 00:00:26,043
+không lộ tài khoản khởi tạo trên màn hình. Hệ thống chạy bằng Python và cơ sở dữ liệu SQLite, lần đầu tự tạo hai mươi bốn khách hàng,
+
+5
+00:00:26,043 --> 00:00:30,920
+hai mươi khóa học và ba mươi sáu đăng ký lớp. Giới hạn ghi rõ: chưa nối thanh toán trực tuyến hay điểm danh QR thật.
+
+6
+00:00:31,920 --> 00:00:36,114
+Bảng tổng quan là màn hình đầu tiên sau đăng nhập, hiển thị ngay ba mươi sáu đăng ký lớp,
+
+7
+00:00:36,114 --> 00:00:41,437
+hai mươi hai đăng ký đang xử lý, hai mươi bốn khách hàng và doanh thu hoàn thành mười ba triệu tám trăm chín mươi
+
+8
+00:00:41,437 --> 00:00:48,929
+bảy nghìn đồng tính từ bảy đăng ký đã hoàn thành. Bên dưới là mười đăng ký gần đây kèm mã đăng ký, khách hàng, khóa học, số học viên, tổng học phí, trạng thái,
+
+9
+00:00:48,929 --> 00:00:52,085
+người phụ trách và ngày tạo theo định dạng ngày tháng năm Việt Nam.
+
+10
+00:00:52,085 --> 00:00:56,578
+Tư vấn viên mở đầu ngày chỉ cần nhìn một màn hình là biết còn bao nhiêu đăng ký chờ xếp lớp và học phí đã chốt tới đâu.
+
+11
+00:00:57,578 --> 00:01:02,897
+Trang đăng ký lớp là nơi tư vấn làm việc nhiều nhất, liệt kê toàn bộ đăng ký với mã, khách, khóa học đã chọn,
+
+12
+00:01:02,897 --> 00:01:05,873
+số học viên, tổng học phí, trạng thái, phụ trách và ngày tạo.
+
+13
+00:01:05,873 --> 00:01:09,679
+Nhân viên lọc nhanh theo từ khóa mã đăng ký, tên khách hoặc nội dung khóa học,
+
+14
+00:01:09,679 --> 00:01:14,705
+đồng thời lọc theo năm trạng thái gồm mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+15
+00:01:14,705 --> 00:01:19,390
+Lọc trạng thái đã hoàn thành cho đúng bảy đăng ký khớp với bảy phiếu thu trong trang thanh toán,
+
+16
+00:01:19,390 --> 00:01:22,074
+giúp đối chiếu cuối ngày không lệch số. Mọi con số đều tính từ dữ liệu thật.
+
+17
+00:01:23,074 --> 00:01:27,651
+Tạo đăng ký lớp mới chỉ gồm chọn khách hàng, chọn khóa học vẽ cơ bản, màu nước, sáng tạo hoặc combo,
+
+18
+00:01:27,651 --> 00:01:31,312
+nhập số học viên từ một tới chín mươi chín và ghi chú độ tuổi, khung giờ của bé.
+
+19
+00:01:31,312 --> 00:01:36,346
+Trong thao tác quay thật này, nhân viên tạo đăng ký combo vẽ cơ bản và màu nước cho khách đầu tiên với hai học
+
+20
+00:01:36,346 --> 00:01:41,380
+viên, hệ thống tự tính tổng một triệu chín trăm chín mươi tám nghìn đồng theo học phí chín trăm chín mươi chín
+
+21
+00:01:41,380 --> 00:01:46,645
+nghìn đồng và giảm chỗ combo từ mười hai xuống còn mười. Số học viên vượt chỗ trống, bằng không hoặc khách không tồn tại đều bị máy chủ chặn.
+
+22
+00:01:47,645 --> 00:01:51,671
+Danh mục gồm hai mươi khóa học chia bốn loại rõ ràng: năm khóa vẽ cơ bản từ vẽ chì,
+
+23
+00:01:51,671 --> 00:01:58,363
+sáp màu bốn trăm năm mươi nghìn đồng, hình khối, phong cảnh tới chân dung cơ bản; năm khóa màu nước như màu nước cơ bản, acrylic, gouache,
+
+24
+00:01:58,363 --> 00:02:02,340
+tranh lụa và màu bột; năm khóa sáng tạo gồm truyện tranh, minh họa sách, thủ công,
+
+25
+00:02:02,340 --> 00:02:06,657
+đất sét ba chiều và vẽ kỹ thuật số trên tablet; cùng năm combo cho anh chị em, cuối tuần,
+
+26
+00:02:06,657 --> 00:02:10,819
+mùa hè và luyện thi năng khiếu. Mỗi thẻ hiển thị mô tả, học phí, trạng thái nhận học viên và chỗ trống lớp.
+
+27
+00:02:11,819 --> 00:02:15,780
+Lọc danh mục theo loại combo giúp tư vấn báo nhanh các lộ trình tiết kiệm cho phụ huynh,
+
+28
+00:02:15,780 --> 00:02:20,955
+từ combo anh chị em tám trăm chín mươi chín nghìn đồng, combo vẽ cơ bản và màu nước chín trăm chín mươi chín nghìn,
+
+29
+00:02:20,955 --> 00:02:25,860
+combo cuối tuần sáng tạo, combo hè sáng tạo tới combo luyện thi năng khiếu một triệu chín trăm chín mươi chín
+
+30
+00:02:25,860 --> 00:02:29,190
+nghìn đồng. Sau đăng ký vừa tạo, chỗ combo vẽ cơ bản và màu nước còn mười,
+
+31
+00:02:29,190 --> 00:02:32,746
+con số cập nhật ngay trên thẻ khóa học nên nhân viên không nhận vượt sĩ số lớp.
+
+32
+00:02:32,746 --> 00:02:35,193
+Học phí và chỗ trống luôn hiển thị cùng nhau để báo phụ huynh chính xác.
+
+33
+00:02:36,193 --> 00:02:41,033
+Trang khách hàng lưu hai mươi bốn hồ sơ gồm họ tên, điện thoại, email, địa chỉ và ghi chú khách quen,
+
+34
+00:02:41,033 --> 00:02:44,339
+phục vụ phụ huynh đăng ký một bé lẫn gia đình có hai bé học cùng lúc.
+
+35
+00:02:44,339 --> 00:02:49,610
+Nhân viên tìm nhanh theo tên, số điện thoại hoặc email thay vì dò từng dòng trong sổ tay khi phụ huynh gọi hỏi
+
+36
+00:02:49,610 --> 00:02:52,485
+lịch học. Danh sách khách chỉ quản lý và nhân viên xem được,
+
+37
+00:02:52,485 --> 00:02:55,600
+khách hàng đăng nhập không thấy thông tin liên hệ của người khác.
+
+38
+00:02:55,600 --> 00:02:58,751
+Hồ sơ gắn với từng đăng ký nên lịch sử học của mỗi bé truy vết được theo mã đăng ký.
+
+39
+00:02:59,751 --> 00:03:04,402
+Ví dụ gõ Thu Hà vào ô tìm kiếm là ra đúng hồ sơ Trần Thu Hà kèm điện thoại, email và địa chỉ,
+
+40
+00:03:04,402 --> 00:03:07,653
+giúp tư vấn gọi lại xác nhận khung giờ học cho bé trong vài giây.
+
+41
+00:03:07,653 --> 00:03:10,639
+Ba vai trò đăng nhập riêng gồm quản lý, nhân viên và khách hàng
+
+42
+00:03:10,639 --> 00:03:18,478
+mật khẩu khởi tạo chỉ ghi trong tài liệu hướng dẫn cài đặt. Khi quay giới thiệu, ô đăng nhập được làm mờ trước khi điền để không lộ thông tin tài khoản trên khung hình.
+
+43
+00:03:18,478 --> 00:03:21,338
+Đăng nhập sai báo lỗi rõ ràng, đăng xuất xong không vào lại được trang cũ.
+
+44
+00:03:22,338 --> 00:03:28,920
+Lịch xử lý xếp các đăng ký theo ngày tạo mới nhất trước, hiển thị hai mươi bốn đăng ký gần nhất để tư vấn nắm đăng ký đang chờ xếp lớp,
+
+45
+00:03:28,920 --> 00:03:32,284
+đăng ký chờ xác nhận và việc cần chốt trước buổi học đầu tiên của bé.
+
+46
+00:03:32,284 --> 00:03:37,842
+Ba nhân sự gồm cô Mai, thầy Tuấn và tư vấn Lan được ghi rõ ở cột phụ trách, tránh cảnh đăng ký treo không ai nhận.
+
+47
+00:03:37,842 --> 00:03:43,401
+Khách hàng đăng nhập chỉ thấy đăng ký của chính mình, còn nhân viên và quản lý thấy toàn bộ đăng ký của trung tâm.
+
+48
+00:03:43,401 --> 00:03:46,677
+Lịch dùng chung dữ liệu với trang đăng ký nên cập nhật trạng thái ở đâu cũng đồng bộ ngay.
+
+49
+00:03:47,676 --> 00:03:51,875
+Trang chỗ trống lớp theo dõi sức chứa của từng khóa học bằng thanh tiến trình trực quan,
+
+50
+00:03:51,875 --> 00:03:57,219
+khóa còn từ năm chỗ trở xuống được gắn cảnh báo sắp đầy lớp để tư vấn chủ động mở thêm lớp hoặc xếp lịch chờ cho
+
+51
+00:03:57,219 --> 00:04:02,706
+phụ huynh. Vẽ kỹ thuật số trên tablet và combo luyện thi năng khiếu là hai khóa sắp đầy lớp trong dữ liệu khởi tạo.
+
+52
+00:04:02,706 --> 00:04:08,527
+Khi tạo đăng ký mới, chỗ trống giảm tương ứng ngay lập tức, và hệ thống chặn tạo đăng ký nếu số học viên vượt chỗ còn lại,
+
+53
+00:04:08,527 --> 00:04:10,860
+tránh nhận quá sĩ số khiến giáo viên không theo sát được từng bé.
+
+54
+00:04:11,860 --> 00:04:16,225
+Mỗi đăng ký được cập nhật trạng thái ngay trên dòng của nó, đi qua mới tiếp nhận, đang xử lý,
+
+55
+00:04:16,225 --> 00:04:20,731
+chờ xác nhận rồi đã hoàn thành hoặc đã hủy. Khi đăng ký combo vừa tạo chuyển sang đã hoàn thành,
+
+56
+00:04:20,731 --> 00:04:24,675
+hệ thống tự ghi một phiếu thu tiền mặt một triệu chín trăm chín mươi tám nghìn đồng,
+
+57
+00:04:24,675 --> 00:04:31,246
+đưa tổng số phiếu thu từ bảy lên tám. Hoàn thành lại lần nữa cũng không ghi trùng phiếu, tránh doanh thu bị nhân đôi khi nhân viên bấm nhầm.
+
+58
+00:04:31,246 --> 00:04:35,657
+Trạng thái lạ ngoài danh sách năm trạng thái chuẩn bị chặn ngay ở máy chủ, bảo đảm dữ liệu báo cáo luôn sạch.
+
+59
+00:04:36,657 --> 00:04:41,682
+Trang báo cáo tổng hợp doanh thu hoàn thành mười ba triệu tám trăm chín mươi bảy nghìn đồng, tổng đã thu,
+
+60
+00:04:41,682 --> 00:04:46,036
+số đăng ký theo từng trạng thái và cho xuất CSV tiếng Việt để đối chiếu sổ sách cuối tháng.
+
+61
+00:04:46,036 --> 00:04:49,816
+Bảy phiếu thu khởi tạo gồm tiền mặt tám triệu ba trăm chín mươi bảy nghìn đồng,
+
+62
+00:04:49,816 --> 00:04:55,128
+chuyển khoản hai triệu năm trăm nghìn và thẻ ba triệu đồng, cộng đúng doanh thu hoàn thành trên bảng tổng quan.
+
+63
+00:04:55,128 --> 00:04:58,382
+Trang thanh toán liệt kê từng phiếu thu gắn với mã đăng ký, số tiền,
+
+64
+00:04:58,382 --> 00:05:00,946
+phương thức và ngày thu để kế toán rà soát nhanh khi phụ huynh hỏi lại học phí.
+
+65
+00:05:01,946 --> 00:05:05,431
+Trang cài đặt chỉ quản lý truy cập được, ghi rõ đội giáo viên gồm cô Mai,
+
+66
+00:05:05,431 --> 00:05:10,061
+thầy Tuấn và tư vấn Lan cùng quy tắc phân quyền ba vai kiểm tra ở máy chủ: quản lý vào mọi trang,
+
+67
+00:05:10,061 --> 00:05:14,501
+nhân viên vận hành đăng ký lớp, chỗ trống lớp, thanh toán và báo cáo nhưng không vào cài đặt,
+
+68
+00:05:14,501 --> 00:05:21,089
+khách hàng chỉ xem đăng ký của chính mình. Giới hạn được ghi rõ trong hệ thống: chưa nối cổng thanh toán trực tuyến hay điểm danh QR thật,
+
+69
+00:05:21,089 --> 00:05:25,921
+hủy đăng ký tự hoàn chỗ trống lớp đúng một lần. ColorKids Art sẵn sàng vận hành lớp vẽ thiếu nhi ngay sau khi cài đặt.
+
+70
+00:05:26,461 --> 00:05:27,194
+Đã kiểm chứng.
+
+71
+00:05:28,194 --> 00:05:32,000
+Cảm ơn bạn đã theo dõi ColorKids Art.
+

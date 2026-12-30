@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:02.200 --> 00:00:07.774
+Xin chào các bạn, đây là video giới thiệu PDFree Tools, công cụ xử lý PDF miễn phí kèm quản lý tác vụ dịch vụ.
+
+00:00:09.226 --> 00:00:17.563
+Người dùng tự tải tệp lên để xem thông tin, đếm trang, gộp, tách, xoay, đánh số, chèn chữ mờ, bảo vệ mật khẩu và tải kết quả xuống ngay.
+
+00:00:17.613 --> 00:00:24.553
+Bên cạnh đó, nhân viên tiếp nhận tác vụ xử lý hộ theo suất, theo dõi trạng thái, phiếu thu và báo cáo rõ ràng.
+
+00:00:25.103 --> 00:00:30.133
+Đầu tiên là trang đăng nhập với ảnh bàn làm việc thật và hai ô nhập để trống.
+
+00:00:30.183 --> 00:00:37.470
+Thông tin đăng nhập không hiển thị trên giao diện, ảnh chụp hay video này, cả hai ô đều được che thành dấu chấm khi nhập.
+
+00:00:37.520 --> 00:00:41.421
+Hệ thống có ba vai trò gồm quản lý, nhân viên và thành viên.
+
+00:00:41.471 --> 00:00:49.605
+Quản lý toàn quyền kể cả trang cài đặt, nhân viên tạo và cập nhật tác vụ, còn thành viên chỉ xem tác vụ và phiếu thu của mình.
+
+00:00:50.155 --> 00:01:02.781
+Sau khi đăng nhập, trang tổng quan hiển thị bốn chỉ số chính gồm ba mươi sáu tác vụ PDF, hai mươi hai tác vụ đang xử lý, hai mươi bốn thành viên và phí suất hoàn thành một trăm mười lăm nghìn đồng.
+
+00:01:02.831 --> 00:01:10.559
+Phía dưới là các tác vụ gần đây với mã, thành viên, nội dung, số tệp, tổng phí suất, trạng thái, người phụ trách và ngày tạo.
+
+00:01:10.609 --> 00:01:15.168
+Từ thanh điều hướng bên trái, người dùng chuyển nhanh tới mọi khu vực làm việc.
+
+00:01:15.718 --> 00:01:23.917
+Trang danh mục hiển thị hai mươi công cụ khác nhau thuộc bốn nhóm chỉnh sửa, chuyển đổi, bảo mật và tiện ích, không có mục nào lặp lại.
+
+00:01:23.967 --> 00:01:29.321
+Mỗi thẻ ghi mô tả đúng khả năng thật, phí suất xử lý dịch vụ và suất còn trống.
+
+00:01:29.371 --> 00:01:37.569
+Trạng thái hiển thị theo suất gồm đang nhận xử lý khi còn nhiều suất, sắp hết suất khi còn ít và hết suất khi không còn suất nào.
+
+00:01:37.619 --> 00:01:39.845
+Công cụ tự xử lý vẫn miễn phí.
+
+00:01:40.395 --> 00:01:43.383
+Bây giờ chúng ta tạo một tác vụ dịch vụ mới.
+
+00:01:43.433 --> 00:01:48.356
+Chọn thành viên, chọn dịch vụ, nhập số tệp từ một đến mười và ghi chú yêu cầu.
+
+00:01:48.406 --> 00:01:53.329
+Khi bấm tạo mới, máy chủ kiểm tra vai trò, thành viên, dịch vụ và suất còn trống.
+
+00:01:53.379 --> 00:01:56.644
+Nếu vượt suất, hệ thống báo lỗi và không ghi dữ liệu.
+
+00:01:56.694 --> 00:02:03.274
+Nếu đủ suất, hệ thống trừ suất đúng một lần, tính tổng phí suất và đưa tác vụ vào trạng thái mới tiếp nhận.
+
+00:02:03.824 --> 00:02:06.408
+Tiếp theo là cập nhật trạng thái xử lý.
+
+00:02:06.458 --> 00:02:12.554
+Tác vụ đi qua các trạng thái mới tiếp nhận, đang xử lý và chờ xác nhận trước khi kết thúc.
+
+00:02:12.604 --> 00:02:19.578
+Khi chuyển sang đã hoàn thành, hệ thống ghi đúng một phiếu thu bằng tổng phí suất của tác vụ rồi khóa trạng thái.
+
+00:02:19.628 --> 00:02:23.090
+Khi hủy, hệ thống hoàn lại suất đã trừ đúng một lần.
+
+00:02:23.140 --> 00:02:28.650
+Hai trạng thái cuối đều bị khóa, nên không thể trừ suất hai lần hay ghi trùng phiếu thu.
+
+00:02:29.200 --> 00:02:39.248
+Trang thành viên liệt kê hai mươi bốn hồ sơ với họ tên, điện thoại, thư điện tử, địa chỉ và ghi chú, kèm biểu mẫu thêm thành viên có kiểm tra trùng số điện thoại.
+
+00:02:39.298 --> 00:02:47.382
+Trang suất xử lý còn trống dùng thanh tiến trình cho từng công cụ, suất giảm khi tạo tác vụ và tăng trở lại khi tác vụ bị hủy.
+
+00:02:47.432 --> 00:02:52.712
+Nhờ vậy nhân viên luôn biết công cụ nào còn nhận việc và công cụ nào đã hết suất.
+
+00:02:53.262 --> 00:02:55.135
+Đây là trang xử lý PDF thật.
+
+00:02:55.185 --> 00:03:02.277
+Trước hết chúng ta xem thông tin một tệp để đọc số trang, phiên bản, dung lượng, tiêu đề, tác giả và tình trạng mã hóa.
+
+00:03:02.327 --> 00:03:07.496
+Sau đó chúng ta gộp hai tệp PDF thành một tệp duy nhất theo đúng thứ tự đã chọn.
+
+00:03:07.546 --> 00:03:14.912
+Máy chủ xử lý ngay và trả trang kết quả kèm nút tải xuống, chúng ta bấm tải tệp kết quả thật về máy để kiểm tra.
+
+00:03:15.462 --> 00:03:25.353
+Tiếp tục với tách và trích trang theo khoảng nhập, ví dụ trích các trang đầu thành một tệp PDF mới, khoảng trang sai hoặc vượt số trang sẽ bị báo lỗi rõ ràng.
+
+00:03:25.403 --> 00:03:38.803
+Hệ thống còn xoay trang chín mươi, một trăm tám mươi hoặc hai trăm bảy mươi độ, đánh số trang ở chân mỗi trang, chèn chữ mờ xoay chéo có dấu tiếng Việt và chèn chữ ký dạng chữ kèm đường kẻ ở góc dưới trang.
+
+00:03:39.353 --> 00:03:47.616
+Công cụ văn bản sang PDF tạo tệp nhiều trang giữ đúng dấu tiếng Việt nhờ phông chữ nhúng thật, như đoạn văn bản đang nhập trên màn hình.
+
+00:03:47.666 --> 00:04:02.523
+Ngoài ra hệ thống trích văn bản thuần thành tệp tê ích tê, nén PDF và báo dung lượng trước và sau khi nén, chuyển ảnh giây pê gi và pê en gi thành PDF nhiều trang, đồng thời đặt hoặc xóa siêu dữ liệu tiêu đề và tác giả của tệp.
+
+00:04:03.073 --> 00:04:10.649
+Về bảo mật, chúng ta đặt mật khẩu mở tệp theo chuẩn a xê bốn một trăm hai mươi tám rồi tải tệp đã bảo vệ xuống.
+
+00:04:10.699 --> 00:04:14.885
+Tệp này mở bằng trình đọc PDF thông thường sẽ yêu cầu đúng mật khẩu.
+
+00:04:14.935 --> 00:04:21.663
+Khi biết mật khẩu hiện tại, người dùng cũng mở khóa được ngay trên hệ thống, còn sai mật khẩu sẽ bị từ chối.
+
+00:04:21.713 --> 00:04:26.465
+Các biểu mẫu khác cũng nhận mật khẩu hiện tại để xử lý tiếp tệp đang khóa.
+
+00:04:27.015 --> 00:04:36.693
+Trang thanh toán liệt kê phiếu thu theo mã tác vụ, số tiền, phương thức và ngày thu, tác vụ vừa hoàn thành trong video cũng xuất hiện đúng một dòng tại đây.
+
+00:04:36.743 --> 00:04:43.768
+Trang báo cáo tổng hợp số tác vụ theo năm trạng thái và cho xuất tệp xê ét vê để mở bằng bảng tính.
+
+00:04:43.818 --> 00:04:50.253
+Cần nói rõ hệ thống chưa nối cổng thanh toán thật, phiếu thu hiện là bản ghi nội bộ để đối chiếu.
+
+00:04:50.803 --> 00:04:58.277
+Về kỹ thuật, ứng dụng chạy bằng thư viện chuẩn và cơ sở dữ liệu ét qui lai cục bộ, không cần cài thêm gói thư viện.
+
+00:04:58.327 --> 00:05:11.653
+Giới hạn thật gồm trích văn bản chỉ lấy chữ thuần, không giữ định dạng như tệp văn phòng, chưa nhận dạng chữ trong ảnh quét, chữ ký dạng chữ không phải chữ ký số chứng thư, và chưa hỗ trợ tệp mã hóa theo chuẩn mới hơn.
+
+00:05:11.703 --> 00:05:14.997
+Các giới hạn này được ghi rõ ngay trên trang xử lý.
+
+00:05:15.547 --> 00:05:24.220
+Tổng kết lại, PDFree Tools vừa xử lý PDF thật miễn phí với hai mươi công cụ khác nhau, vừa quản lý tác vụ dịch vụ minh bạch theo suất, trạng thái và phiếu thu đối chiếu được.
+
+00:05:24.770 --> 00:05:26.199
+Đã kiểm chứng.
+
+00:05:26.749 --> 00:05:29.304
+Cảm ơn các bạn đã theo dõi video giới thiệu này.

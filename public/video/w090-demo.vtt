@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.135
+Chào mừng bạn đến với Đắc Sản Việt, website quản lý cửa hàng đặc sản vùng miền gom sản phẩm miền Bắc, miền Trung, miền Nam và quà tặng cùng khách hàng, đơn hàng, kho, thanh toán và báo cáo vào một nơi.
+
+00:00:10.215 --> 00:00:18.211
+Ngay sau khung mở đầu, màn hình đăng nhập hiện ra với ảnh thật chợ ẩm thực Hội An, hai ô nhập đang để trống, không lộ tài khoản khởi tạo trên màn hình.
+
+00:00:18.291 --> 00:00:27.713
+Hệ thống chạy bằng ngôn ngữ lập trình Pai Thon và cơ sở dữ liệu Éc Quy Lai, lần đầu tự tạo hai mươi bốn khách hàng, hai mươi sản phẩm và ba mươi sáu đơn hàng để bán ngay.
+
+00:00:28.243 --> 00:00:34.440
+Quản lý nhập thông tin tài khoản của mình vào hai ô đăng nhập, nội dung nhập được che kín để bảo vệ thông tin cá nhân.
+
+00:00:34.520 --> 00:00:40.020
+Ba vai trò gồm quản lý, nhân viên và khách hàng đăng nhập riêng, mật khẩu lưu dạng băm trong cơ sở dữ liệu.
+
+00:00:40.100 --> 00:00:50.713
+Sau khi đăng nhập, trang tổng quan hiển thị ba mươi sáu đơn hàng, hai mươi hai đơn đang xử lý, hai mươi bốn khách hàng và doanh thu hoàn thành năm triệu bốn trăm bảy mươi bảy nghìn đồng từ bảy đơn đã hoàn thành.
+
+00:00:50.793 --> 00:00:54.201
+Chủ cửa hàng nhìn một màn hình là nắm được nhịp bán hàng trong ngày.
+
+00:00:54.731 --> 00:01:03.243
+Bảng tổng quan còn liệt kê mười đơn gần đây kèm mã đơn, khách hàng, sản phẩm, số lượng, tổng tiền, trạng thái, người phụ trách và ngày tạo theo định dạng Việt Nam.
+
+00:01:03.323 --> 00:01:12.088
+Thanh điều hướng bên trái gồm tổng quan, đơn hàng, danh mục, khách hàng, lịch xử lý, kho hàng, thanh toán, báo cáo và cài đặt, mỗi phân hệ mở đúng một khâu vận hành.
+
+00:01:12.168 --> 00:01:17.395
+Khách hàng đăng nhập chỉ thấy đơn của chính mình, còn nhân viên và quản lý thấy toàn bộ cửa hàng.
+
+00:01:17.475 --> 00:01:21.439
+Mọi con số đều tính trực tiếp từ dữ liệu thật trong cơ sở dữ liệu.
+
+00:01:21.969 --> 00:01:27.171
+Danh mục gồm hai mươi sản phẩm chia bốn loại rõ ràng, mỗi sản phẩm có ảnh riêng hiển thị ngay trên thẻ.
+
+00:01:27.251 --> 00:01:41.182
+Miền Bắc có trà Shan Tuyết Hà Giang, bánh đậu xanh Hải Dương và chả mực Hạ Long; miền Trung có mắm tôm chua Huế, nem chua Thanh Hóa và mực rim me Đà Nẵng; miền Nam có kẹo dừa Bến Tre, bánh pía Sóc Trăng và mật ong rừng U Minh; cùng năm set quà tặng cho dịp biếu tặng.
+
+00:01:41.262 --> 00:01:46.694
+Nhân viên lọc theo từng miền để tư vấn nhanh, mỗi thẻ ghi mô tả, giá, trạng thái bán và tồn kho còn lại.
+
+00:01:47.224 --> 00:01:56.036
+Trang khách hàng lưu hai mươi bốn hồ sơ gồm họ tên, điện thoại, thư điện tử, địa chỉ và ghi chú khách quen, phục vụ khách mua lẻ lẫn khách đặt hộp quà biếu tặng.
+
+00:01:56.116 --> 00:02:00.976
+Nhân viên tìm nhanh theo tên, số điện thoại hoặc thư điện tử thay vì dò từng dòng trong sổ.
+
+00:02:01.056 --> 00:02:06.903
+Danh sách khách chỉ quản lý và nhân viên xem được, khách hàng đăng nhập không thấy thông tin liên hệ của người khác.
+
+00:02:06.983 --> 00:02:13.819
+Hồ sơ gắn với từng đơn hàng nên lịch sử mua đặc sản và đặt quà của mỗi khách truy vết được theo mã đơn trong hệ thống.
+
+00:02:14.349 --> 00:02:21.234
+Bây giờ nhân viên tạo đơn hàng mới cho khách Trần Thu Hà với sản phẩm hộp quà ba miền, số lượng hai hộp và ghi chú giao hàng.
+
+00:02:21.314 --> 00:02:29.641
+Hệ thống tự tính tổng chín trăm chín mươi tám nghìn đồng theo đơn giá bốn trăm chín mươi chín nghìn đồng, đồng thời trừ tồn kho hộp quà từ mười hai xuống còn mười.
+
+00:02:29.721 --> 00:02:37.807
+Số lượng vượt tồn kho còn lại, số lượng bằng không hoặc khách không tồn tại đều bị máy chủ chặn kèm thông báo tiếng Việt, đơn sai không được ghi vào dữ liệu.
+
+00:02:37.887 --> 00:02:40.929
+Đơn mới xuất hiện ngay đầu bảng với trạng thái mới tiếp nhận.
+
+00:02:41.459 --> 00:02:47.421
+Nhân viên lọc danh sách theo trạng thái mới tiếp nhận để tìm đơn vừa tạo, sau đó chuyển sang đang xử lý và bấm lưu.
+
+00:02:47.501 --> 00:02:51.835
+Năm trạng thái gồm mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+00:02:51.915 --> 00:02:55.089
+Hủy đơn sẽ hoàn lại đúng số tồn kho đã trừ khi tạo đơn.
+
+00:02:55.169 --> 00:03:01.595
+Đơn đã hủy là trạng thái cuối, không chuyển sang đã hoàn thành được; đơn đã hoàn thành và đã có phiếu thu cũng không hủy ngược được.
+
+00:03:01.675 --> 00:03:06.242
+Hai quy tắc này giữ tồn kho và doanh thu luôn khớp với thực tế bán hàng của cửa hàng.
+
+00:03:06.772 --> 00:03:15.674
+Lịch xử lý xếp các đơn theo ngày tạo mới nhất trước, hiển thị hai mươi bốn đơn gần nhất để đội bán hàng nắm đơn đang đóng gói, đơn chờ xác nhận và đơn cần giao trong ngày.
+
+00:03:15.754 --> 00:03:21.892
+Ba nhân sự gồm bán hàng Mai, kho Tuấn và giao hàng Sơn được ghi rõ ở cột phụ trách, tránh cảnh đơn treo không ai nhận.
+
+00:03:21.972 --> 00:03:27.189
+Khách hàng đăng nhập chỉ thấy lịch của chính mình, còn nhân viên và quản lý thấy toàn bộ lịch của cửa hàng.
+
+00:03:27.269 --> 00:03:31.795
+Lịch dùng chung dữ liệu với trang đơn hàng nên cập nhật trạng thái ở đâu cũng đồng bộ ngay.
+
+00:03:32.325 --> 00:03:40.940
+Khu vực kho hàng hiển thị tồn kho của từng sản phẩm kèm thanh mức tồn trực quan và cảnh báo sắp hết khi số lượng còn thấp, như yến sào Khánh Hòa và hộp khô cá quà biếu.
+
+00:03:41.020 --> 00:03:46.960
+Nhân viên nhìn kho trước khi tư vấn để tránh hứa bán sản phẩm đã hết, đồng thời chủ động nhập thêm hàng cho dịp lễ Tết.
+
+00:03:47.040 --> 00:03:52.311
+Tồn kho giảm khi tạo đơn, hoàn lại khi hủy đơn và không bao giờ bị trừ âm nhờ kiểm tra ở máy chủ.
+
+00:03:52.391 --> 00:03:56.102
+Số liệu kho khớp trực tiếp với danh mục sản phẩm và từng đơn hàng đã tạo.
+
+00:03:56.632 --> 00:04:09.360
+Mục thanh toán liệt kê bảy phiếu thu từ bảy đơn đã hoàn thành, gồm mã đơn, số tiền, phương thức tiền mặt, chuyển khoản hoặc thẻ và ngày thu, tổng đã thu năm triệu bốn trăm bảy mươi bảy nghìn đồng khớp doanh thu hoàn thành trên trang tổng quan.
+
+00:04:09.440 --> 00:04:15.136
+Khi đơn chuyển sang đã hoàn thành lần đầu, hệ thống tự ghi một phiếu thu và không ghi trùng nếu bấm lại.
+
+00:04:15.216 --> 00:04:22.419
+Quản lý đối chiếu từng khoản theo mã đơn vào cuối ngày. Hệ thống chưa nối cổng thanh toán trực tuyến nên tiền thật vẫn thu ngoài chương trình.
+
+00:04:22.949 --> 00:04:31.132
+Báo cáo tổng hợp ba mươi bảy đơn hàng theo năm trạng thái sau khi tạo thêm đơn mới, kèm doanh thu hoàn thành, tổng đã thu và thanh tỷ lệ trực quan cho từng trạng thái.
+
+00:04:31.212 --> 00:04:38.948
+Nút xuất tệp Xê Ét Vê tải toàn bộ danh sách đơn hàng về máy với tên tệp đơn hàng đặc sản rõ ràng, mở được bằng bảng tính để lưu trữ và đối chiếu.
+
+00:04:39.028 --> 00:04:43.638
+Số liệu báo cáo cập nhật trực tiếp từ cơ sở dữ liệu nên luôn khớp thao tác vừa thực hiện.
+
+00:04:43.718 --> 00:04:47.434
+Chủ cửa hàng dùng báo cáo để quyết định nhập thêm sản phẩm bán chạy theo miền.
+
+00:04:47.964 --> 00:04:53.277
+Mục cài đặt giới thiệu nhân sự cửa hàng, phân quyền ba vai trò và giới hạn vận hành của hệ thống.
+
+00:04:53.357 --> 00:05:02.100
+Quản lý vào mọi trang; nhân viên vận hành đơn hàng, kho, thanh toán và báo cáo nhưng không vào cài đặt; khách hàng chỉ xem tổng quan, danh mục, lịch và đơn của chính mình.
+
+00:05:02.180 --> 00:05:07.738
+Hệ thống chưa nối đơn vị vận chuyển hay cổng thanh toán trực tuyến, việc giao hàng theo dõi qua trạng thái đơn.
+
+00:05:07.818 --> 00:05:13.865
+Giới hạn ghi rõ giúp cửa hàng chủ động quy trình thủ công bên ngoài và cân nhắc nâng cấp khi quy mô tăng lên.
+
+00:05:14.395 --> 00:05:20.071
+Quay lại trang tổng quan, toàn bộ hoạt động của Đắc Sản Việt vẫn rõ ràng sau các thao tác vừa thực hiện.
+
+00:05:20.151 --> 00:05:32.584
+Chương trình giúp cửa hàng đặc sản quản lý trọn vòng đời đơn hàng: chọn sản phẩm theo miền với ảnh riêng, tạo đơn trừ tồn, hủy đơn hoàn tồn, chặn chuyển trạng thái sai, ghi phiếu thu không trùng, theo dõi kho, thanh toán và báo cáo xuất tệp.
+
+00:05:32.664 --> 00:05:36.588
+Mỗi màn hình phục vụ một khâu cụ thể trong công việc bán hàng hằng ngày.
+
+00:05:36.668 --> 00:05:40.342
+Đã kiểm chứng đầy đủ các chức năng chính, chương trình vận hành ổn định.
+
+00:05:40.422 --> 00:05:42.845
+Cảm ơn bạn đã theo dõi phần giới thiệu này.

@@ -1,0 +1,160 @@
+WEBVTT
+
+00:00:04.400 --> 00:00:09.791
+MajorAI Guide là hệ thống quản lý hồ sơ tư vấn chọn ngành cho học sinh cuối cấp và trung tâm hướng nghiệp.
+
+00:00:09.791 --> 00:00:15.652
+Dữ liệu mẫu gồm hai mươi bốn học sinh, hai mươi mục ngành học, cùng ba mươi sáu hồ sơ tư vấn đã ghi nhận.
+
+00:00:15.652 --> 00:00:21.043
+Tư vấn viên Hà và tư vấn viên Nam phụ trách tư vấn, hỗ trợ Linh tiếp nhận đăng ký của phụ huynh.
+
+00:00:21.043 --> 00:00:27.372
+Video này đi qua đăng nhập, tổng quan, danh mục ngành, hồ sơ học sinh, hồ sơ tư vấn, lịch, sức chứa, thanh toán và báo cáo.
+
+00:00:30.572 --> 00:00:36.454
+Trang đăng nhập dùng ảnh thật học sinh tung mũ tốt nghiệp, đúng bối cảnh chọn ngành sau trung học phổ thông.
+
+00:00:36.454 --> 00:00:43.139
+Ba vai quản lý, nhân viên và khách hàng đăng nhập riêng, ô email và mật khẩu để trống, không hiển thị tài khoản mẫu.
+
+00:00:43.139 --> 00:00:47.952
+Mật khẩu trong cơ sở dữ liệu SQLite lưu dạng băm, không lưu chữ rõ trong hệ thống.
+
+00:00:47.952 --> 00:00:54.369
+Sau đăng nhập, hỗ trợ Linh vào màn hình tổng quan để xem hồ sơ tư vấn gần đây và doanh thu hoàn thành.
+
+00:00:57.569 --> 00:01:04.164
+Màn hình tổng quan hiển thị số học sinh, số hồ sơ tư vấn, hồ sơ đang hoạt động và doanh thu từ hồ sơ đã hoàn thành.
+
+00:01:04.164 --> 00:01:09.110
+Danh sách gần đây cho thấy học sinh, ngành đã chọn, tư vấn viên phụ trách, trạng thái và tổng tiền.
+
+00:01:09.110 --> 00:01:14.999
+Hỗ trợ Linh nhận ra ngay hồ sơ mới tiếp nhận cần xếp buổi tư vấn công nghệ thông tin cho học sinh giỏi toán.
+
+00:01:14.999 --> 00:01:20.181
+Quản lý trung tâm dùng các con số này để quyết định mở thêm buổi tư vấn y dược mùa tuyển sinh.
+
+00:01:23.381 --> 00:01:29.258
+Danh mục gồm hai mươi mục thuộc bốn nhóm công nghệ, sức khỏe, kinh doanh và xã hội theo định hướng nghề.
+
+00:01:29.258 --> 00:01:34.867
+Công nghệ thông tin, y dược, kinh tế và sư phạm là ngành học sinh quan tâm nhiều nhất hiện nay.
+
+00:01:34.867 --> 00:01:40.210
+Kỹ thuật xây dựng, thiết kế đồ họa, marketing và luật phục vụ học sinh có năng khiếu riêng biệt.
+
+00:01:40.210 --> 00:01:45.819
+Du lịch và nông nghiệp công nghệ cao mở thêm lựa chọn cho học sinh yêu thích trải nghiệm thực tế.
+
+00:01:49.019 --> 00:01:54.352
+Hồ sơ học sinh lưu tên, số điện thoại phụ huynh, email, địa chỉ và ghi chú cho hai mươi bốn hồ sơ mẫu.
+
+00:01:54.352 --> 00:01:59.240
+Học sinh phân vân giữa y dược và công nghệ được đánh dấu để tư vấn viên Hà đào sâu sở thích.
+
+00:01:59.240 --> 00:02:04.350
+Phụ huynh đăng ký buổi tư vấn tiếp theo, nhân viên tìm nhanh theo tên thay vì nhập lại hồ sơ của em.
+
+00:02:04.350 --> 00:02:09.460
+Số điện thoại rõ ràng giúp hỗ trợ Linh nhắc lịch tư vấn và gửi kết quả gợi ý ngành cho gia đình.
+
+00:02:12.660 --> 00:02:19.024
+Tạo hồ sơ tư vấn mới bắt đầu bằng chọn học sinh, chọn ngành quan tâm, nhập số lượng buổi, ngày, tư vấn viên và ghi chú.
+
+00:02:19.024 --> 00:02:24.210
+Tổng tiền tính theo giá gói nhân số lượng, hiển thị ngay trên danh sách hồ sơ tư vấn của trung tâm.
+
+00:02:24.210 --> 00:02:29.867
+Hồ sơ mới mang trạng thái mới tiếp nhận để tư vấn viên Nam xác nhận điểm số và sở thích với học sinh.
+
+00:02:29.867 --> 00:02:35.052
+Ghi chú là nơi ghi môn học thế mạnh, ngành gia đình kỳ vọng hoặc băn khoăn về học phí đại học.
+
+00:02:38.252 --> 00:02:43.915
+Danh sách hồ sơ lọc được theo năm trạng thái mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+00:02:43.915 --> 00:02:49.579
+Nhân viên cập nhật trạng thái ngay trên từng dòng khi phụ huynh xác nhận, khi đang tư vấn hoặc khi buổi hẹn bị hủy.
+
+00:02:49.579 --> 00:02:55.242
+Bộ lọc giúp tư vấn viên Hà tách hồ sơ chờ xác nhận khỏi hồ sơ đã hoàn thành để chuẩn bị đúng thứ tự.
+
+00:02:55.242 --> 00:03:00.226
+Ba mươi sáu hồ sơ mẫu trải đều các trạng thái để người xem thấy rõ quy trình quản lý tư vấn.
+
+00:03:03.426 --> 00:03:09.255
+Màn hình lịch gom hồ sơ tư vấn theo ngày để tư vấn viên Nam biết ngày nào nhiều học sinh hỏi ngành kinh tế.
+
+00:03:09.255 --> 00:03:14.618
+Buổi tư vấn marketing và thiết kế đồ họa nên xếp cuối tuần khi phụ huynh có thời gian tham dự cùng con.
+
+00:03:14.618 --> 00:03:19.515
+Hỗ trợ Linh dựa vào lịch để tránh xếp hai buổi cùng một tư vấn viên trong một khung giờ hẹn.
+
+00:03:19.515 --> 00:03:24.645
+Lịch ngoài và nhắc tự động chưa được nối, hệ thống ghi nhận lịch nội bộ trong ứng dụng cho trung tâm.
+
+00:03:27.845 --> 00:03:32.542
+Màn hình kho và sức chứa cho thấy số lượng còn của từng ngành trong danh mục hai mươi mục.
+
+00:03:32.542 --> 00:03:38.179
+Mục sắp hết được đánh dấu để quản lý cân nhắc giới hạn buổi tư vấn y dược giờ cao điểm mùa tuyển sinh.
+
+00:03:38.179 --> 00:03:43.346
+Số lượng còn giúp hỗ trợ Linh không nhận thêm hồ sơ vượt khả năng của hai tư vấn viên hiện tại.
+
+00:03:43.346 --> 00:03:48.983
+Đây là quản lý số lượng trong ứng dụng, không phải kết nối dữ liệu tuyển sinh hay cổng đăng ký nguyện vọng thật.
+
+00:03:52.183 --> 00:03:57.850
+Thanh toán ghi nhận theo từng hồ sơ tư vấn với số tiền, phương thức và ngày thanh toán của phụ huynh.
+
+00:03:57.850 --> 00:04:03.774
+Gia đình đăng ký gói tư vấn nhiều buổi có thể trả trước một phần, phần còn lại ghi thêm sau buổi cuối.
+
+00:04:03.774 --> 00:04:09.184
+Hỗ trợ Linh đối chiếu các khoản đã thu với tổng tiền gói tư vấn để tránh thiếu sót cuối tháng.
+
+00:04:09.184 --> 00:04:15.108
+Cổng thanh toán trực tuyến thật chưa được nối, nhân viên ghi nhận tiền mặt hoặc chuyển khoản thủ công vào hệ thống.
+
+00:04:18.308 --> 00:04:24.837
+Báo cáo tổng hợp doanh thu hoàn thành, số hồ sơ tư vấn và danh sách giao dịch để quản lý đánh giá hiệu quả hướng nghiệp.
+
+00:04:24.837 --> 00:04:29.431
+Công nghệ thông tin và y dược thường là ngành được học sinh chọn nhiều trong dữ liệu mẫu.
+
+00:04:29.431 --> 00:04:34.025
+Nút xuất CSV tải dữ liệu hồ sơ về máy để kế toán đối chiếu doanh thu theo tháng.
+
+00:04:34.025 --> 00:04:39.586
+Báo cáo trong ứng dụng không thay thế phần mềm kế toán, nhưng đủ cho vận hành hằng ngày của trung tâm nhỏ.
+
+00:04:42.786 --> 00:04:48.702
+Về kỹ thuật, hệ thống chạy bằng Python với cơ sở dữ liệu SQLite tự tạo dữ liệu mẫu ở lần chạy đầu tiên.
+
+00:04:48.702 --> 00:04:53.878
+Ba vai quản lý, nhân viên và khách hàng đăng nhập riêng, mật khẩu lưu dạng băm trong bảng người dùng.
+
+00:04:53.878 --> 00:04:59.301
+Màn hình cài đặt hiển thị thông tin vận hành trung tâm và đội tư vấn viên phụ trách từng nhóm ngành.
+
+00:04:59.301 --> 00:05:07.929
+AI chọn ngành chưa được kiểm chứng, gợi ý theo dữ liệu mẫu và chưa nối model AI hay dữ liệu tuyển sinh thật, quyết định cuối cùng thuộc về học sinh và gia đình.
+
+00:05:11.129 --> 00:05:17.147
+Để đưa vào sử dụng, trung tâm nhập danh mục ngành thật, phí tư vấn từng gói và lịch hẹn thay cho dữ liệu mẫu.
+
+00:05:17.147 --> 00:05:23.164
+Tiếp theo là tạo tài khoản cho tư vấn viên và nhân viên hỗ trợ, rồi nhập hồ sơ học sinh đang được tư vấn.
+
+00:05:23.164 --> 00:05:29.663
+Quy trình mỗi ngày bắt đầu từ tổng quan, xác nhận hồ sơ mới, tư vấn theo lịch và ghi thanh toán khi phụ huynh đóng phí.
+
+00:05:29.663 --> 00:05:31.830
+Hệ thống đã kiểm chứng các nghiệp vụ chính.
+
+00:05:31.830 --> 00:05:36.162
+Cảm ơn bạn đã theo dõi phần giới thiệu hệ thống tư vấn chọn ngành MajorAI Guide này.

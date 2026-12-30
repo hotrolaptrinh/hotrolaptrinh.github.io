@@ -1,0 +1,259 @@
+1
+00:00:04,000 --> 00:00:08,183
+HomeCut Barber là website quản lý dịch vụ cắt tóc tại nhà dành cho thợ và đơn vị điều phối,
+
+2
+00:00:08,183 --> 00:00:13,413
+gom dịch vụ cắt tóc, tạo kiểu, chăm sóc, combo, khách hàng, lịch xử lý, suất thợ, thanh toán và báo cáo trong một nơi.
+
+3
+00:00:13,413 --> 00:00:20,315
+Trang đăng nhập chia hai cột, bên trái là ảnh tiệm cắt tóc thật, bên phải là ô email và mật khẩu để trống, không lộ tài khoản khởi tạo trên màn hình.
+
+4
+00:00:20,315 --> 00:00:27,427
+Hệ thống chạy bằng Python và cơ sở dữ liệu SQLite, lần đầu tự tạo hai mươi bốn khách hàng, hai mươi dịch vụ và ba mươi sáu lịch hẹn để vận hành ngay.
+
+5
+00:00:27,427 --> 00:00:29,728
+Giới hạn ghi rõ: chưa nối bản đồ hay định vị.
+
+6
+00:00:30,000 --> 00:00:35,648
+Ba vai trò đăng nhập riêng gồm quản lý, nhân viên và khách hàng, mật khẩu lưu dạng băm PBKDF2 có muối trong cơ sở dữ liệu,
+
+7
+00:00:35,648 --> 00:00:41,713
+biểu mẫu gửi dữ liệu kèm mã chống giả mạo yêu cầu, còn mật khẩu khởi tạo chỉ ghi trong tài liệu hướng dẫn cài đặt kèm mã nguồn.
+
+8
+00:00:41,713 --> 00:00:46,524
+Khi quay giới thiệu, ô đăng nhập được làm mờ trước khi điền để không lộ thông tin tài khoản trên khung hình.
+
+9
+00:00:46,524 --> 00:00:52,799
+Đăng nhập sai sẽ quay lại trang đăng nhập kèm thông báo lỗi rõ ràng, chưa đăng nhập mà mở trang quản trị cũng bị chuyển về trang đăng nhập.
+
+10
+00:00:52,799 --> 00:00:56,355
+Phiên đăng nhập giữ bằng cookie bảo mật, đăng xuất xong không vào lại được trang cũ.
+
+11
+00:00:56,000 --> 00:01:01,086
+Bảng tổng quan là màn hình đầu tiên sau đăng nhập, hiển thị ngay ba mươi sáu lịch hẹn, hai mươi hai lịch đang xử lý,
+
+12
+00:01:01,086 --> 00:01:06,172
+hai mươi bốn khách hàng và doanh thu hoàn thành ba triệu bảy trăm bốn mươi ba nghìn đồng tính từ bảy lịch đã hoàn thành.
+
+13
+00:01:06,172 --> 00:01:10,280
+Bên dưới là mười lịch hẹn gần đây kèm mã lịch, khách hàng, dịch vụ, số người, tổng tiền, trạng thái,
+
+14
+00:01:10,280 --> 00:01:13,018
+người phụ trách và ngày tạo theo định dạng ngày tháng năm Việt Nam.
+
+15
+00:01:13,018 --> 00:01:19,278
+Điều phối viên mở đầu ngày chỉ cần nhìn một màn hình là biết còn bao nhiêu lịch cắt tóc tại nhà đang chờ thợ và doanh thu đã chốt tới đâu.
+
+16
+00:01:22,000 --> 00:01:29,551
+Trang lịch hẹn là nơi điều phối làm việc nhiều nhất, liệt kê toàn bộ lịch với mã, khách, dịch vụ đã chọn, số người, tổng tiền, trạng thái, phụ trách và ngày tạo.
+
+17
+00:01:29,551 --> 00:01:35,547
+Nhân viên lọc nhanh theo từ khóa mã lịch, tên khách hoặc nội dung dịch vụ, đồng thời lọc theo năm trạng thái gồm mới tiếp nhận,
+
+18
+00:01:35,547 --> 00:01:38,212
+đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+19
+00:01:38,212 --> 00:01:44,208
+Lọc trạng thái đã hoàn thành cho đúng bảy lịch khớp với bảy phiếu thu trong trang thanh toán, giúp đối chiếu cuối ngày không lệch số.
+
+20
+00:01:44,208 --> 00:01:46,207
+Mọi con số đều tính từ dữ liệu thật.
+
+21
+00:01:48,000 --> 00:01:52,267
+Tạo lịch hẹn mới chỉ gồm chọn khách hàng, chọn dịch vụ cắt tóc, tạo kiểu, chăm sóc hoặc combo,
+
+22
+00:01:52,267 --> 00:01:56,108
+nhập số người từ một tới chín mươi chín và ghi chú địa chỉ, yêu cầu của khách.
+
+23
+00:01:56,108 --> 00:02:01,015
+Trong thao tác quay thật này, nhân viên tạo lịch combo gia đình tại nhà cho khách đầu tiên với số người hai,
+
+24
+00:02:01,015 --> 00:02:07,842
+hệ thống tự tính tổng bảy trăm chín mươi tám nghìn đồng theo đơn giá ba trăm chín mươi chín nghìn đồng và giảm suất combo từ mười hai xuống còn mười.
+
+25
+00:02:07,842 --> 00:02:12,323
+Số người vượt suất thợ còn trống, số người bằng không hoặc khách không tồn tại đều bị máy chủ chặn.
+
+26
+00:02:14,000 --> 00:02:19,640
+Danh mục gồm hai mươi dịch vụ chia bốn loại rõ ràng: năm dịch vụ cắt tóc từ cắt tóc trẻ em bảy mươi chín nghìn đồng,
+
+27
+00:02:19,640 --> 00:02:25,488
+cắt tóc nam chín mươi chín nghìn, cắt tóc nữ một trăm bốn mươi chín nghìn tới cắt và cạo mặt; năm dịch vụ tạo kiểu như uốn,
+
+28
+00:02:25,488 --> 00:02:29,875
+nhuộm, duỗi, bấm phồng và tạo kiểu sự kiện; năm dịch vụ chăm sóc gồm gội đầu massage, phục hồi tóc,
+
+29
+00:02:29,875 --> 00:02:34,261
+chăm sóc da đầu, hấp dầu và tẩy tế bào da đầu; cùng năm combo cho gia đình và cô dâu.
+
+30
+00:02:34,261 --> 00:02:37,603
+Mỗi thẻ hiển thị mô tả, giá, trạng thái nhận lịch và suất thợ còn trống.
+
+31
+00:02:40,000 --> 00:02:44,407
+Lọc danh mục theo loại combo giúp điều phối tư vấn nhanh các gói tiết kiệm cho khách đặt cắt tóc tại nhà,
+
+32
+00:02:44,407 --> 00:02:48,431
+từ combo cắt và gội một trăm bảy mươi chín nghìn đồng, combo gia đình ba trăm chín mươi chín nghìn,
+
+33
+00:02:48,431 --> 00:02:52,838
+combo uốn và phục hồi, combo nhuộm và chăm sóc tới combo cô dâu tại nhà sáu trăm chín mươi chín nghìn đồng.
+
+34
+00:02:52,838 --> 00:02:59,353
+Sau lịch vừa tạo, suất combo gia đình còn mười, con số cập nhật ngay trên thẻ dịch vụ nên nhân viên không nhận trùng quá số thợ có thể phục vụ trong ngày.
+
+35
+00:02:59,353 --> 00:03:02,036
+Giá và suất trống luôn hiển thị cùng nhau để báo khách chính xác.
+
+36
+00:03:06,000 --> 00:03:10,413
+Trang khách hàng lưu hai mươi bốn hồ sơ gồm họ tên, điện thoại, email, địa chỉ và ghi chú khách quen,
+
+37
+00:03:10,413 --> 00:03:13,622
+phục vụ khách đặt cắt tóc lẻ lẫn gia đình đặt combo định kỳ tại nhà.
+
+38
+00:03:13,622 --> 00:03:20,040
+Nhân viên tìm nhanh theo tên, số điện thoại hoặc email, ví dụ gõ Thu Hà là ra đúng hồ sơ Trần Thu Hà thay vì dò từng dòng trong sổ tay.
+
+39
+00:03:20,040 --> 00:03:24,853
+Danh sách khách chỉ quản lý và nhân viên xem được, khách hàng đăng nhập không thấy thông tin liên hệ của người khác.
+
+40
+00:03:24,853 --> 00:03:29,266
+Hồ sơ gắn với từng lịch hẹn nên lịch sử đặt dịch vụ của mỗi khách truy vết được theo mã lịch.
+
+41
+00:03:32,000 --> 00:03:38,470
+Lịch xử lý xếp các lịch hẹn theo ngày tạo mới nhất trước, hiển thị hai mươi bốn lịch gần nhất để điều phối nắm lịch cắt tóc tại nhà đang chờ thợ,
+
+42
+00:03:38,470 --> 00:03:41,019
+lịch chờ xác nhận và việc cần chốt trước giờ hẹn với khách.
+
+43
+00:03:41,019 --> 00:03:46,313
+Ba nhân sự gồm thợ Tuấn, thợ Mai và điều phối Lan được ghi rõ ở cột phụ trách, tránh cảnh lịch hẹn treo không ai nhận.
+
+44
+00:03:46,313 --> 00:03:50,823
+Khách hàng đăng nhập chỉ thấy lịch của chính mình, còn nhân viên và quản lý thấy toàn bộ lịch của đội thợ.
+
+45
+00:03:50,823 --> 00:03:54,744
+Lịch dùng chung dữ liệu với trang lịch hẹn nên cập nhật trạng thái ở đâu cũng đồng bộ ngay.
+
+46
+00:03:58,000 --> 00:04:03,671
+Trang suất thợ theo dõi sức chứa phục vụ của từng dịch vụ bằng thanh tiến trình trực quan, dịch vụ còn từ năm suất trở xuống được
+
+47
+00:04:03,671 --> 00:04:07,924
+gắn cảnh báo sắp kín lịch để điều phối chủ động sắp xếp thêm thợ hoặc dời giờ hẹn với khách.
+
+48
+00:04:07,924 --> 00:04:12,582
+Tẩy tế bào da đầu và combo cô dâu tại nhà là hai dịch vụ sắp kín lịch trong dữ liệu khởi tạo.
+
+49
+00:04:12,582 --> 00:04:17,645
+Khi tạo lịch mới, suất thợ giảm tương ứng ngay lập tức, và hệ thống chặn tạo lịch nếu số người vượt suất còn trống,
+
+50
+00:04:17,645 --> 00:04:19,873
+tránh nhận quá tải khiến thợ đến nhà khách trễ hẹn.
+
+51
+00:04:24,000 --> 00:04:30,283
+Mỗi lịch hẹn được cập nhật trạng thái ngay trên dòng của nó, đi qua mới tiếp nhận, đang xử lý, chờ xác nhận rồi đã hoàn thành hoặc đã hủy.
+
+52
+00:04:30,283 --> 00:04:35,958
+Khi lịch combo gia đình vừa tạo chuyển sang đã hoàn thành, hệ thống tự ghi một phiếu thu tiền mặt bảy trăm chín mươi tám nghìn đồng,
+
+53
+00:04:35,958 --> 00:04:42,038
+đưa tổng số phiếu thu từ bảy lên tám. Hoàn thành lại lần nữa cũng không ghi trùng phiếu, tránh doanh thu bị nhân đôi khi nhân viên bấm nhầm.
+
+54
+00:04:42,038 --> 00:04:45,281
+Trạng thái lạ ngoài danh sách năm trạng thái chuẩn bị chặn ngay ở máy chủ.
+
+55
+00:04:50,000 --> 00:04:55,586
+Trang thanh toán liệt kê từng phiếu thu gắn với mã lịch hẹn, số tiền, phương thức và ngày thu, gồm tiền mặt, chuyển khoản và thẻ.
+
+56
+00:04:55,586 --> 00:04:59,724
+Bảy phiếu thu khởi tạo cộng đúng doanh thu hoàn thành ba triệu bảy trăm bốn mươi ba nghìn đồng,
+
+57
+00:04:59,724 --> 00:05:05,517
+trong đó tiền mặt hai triệu một trăm bảy mươi mốt nghìn, chuyển khoản bảy trăm sáu mươi bảy nghìn và thẻ tám trăm lẻ năm nghìn đồng.
+
+58
+00:05:05,517 --> 00:05:11,931
+Trang báo cáo tổng hợp doanh thu hoàn thành, tổng đã thu, số lịch theo từng trạng thái và cho xuất CSV tiếng Việt để đối chiếu sổ sách cuối tháng.
+
+59
+00:05:16,000 --> 00:05:21,789
+Trang cài đặt chỉ quản lý truy cập được, ghi rõ đội thợ gồm thợ Tuấn, thợ Mai và điều phối Lan cùng quy tắc phân quyền ba
+
+60
+00:05:21,789 --> 00:05:27,784
+vai kiểm tra ở máy chủ: quản lý vào mọi trang, nhân viên vận hành lịch hẹn, suất thợ, thanh toán và báo cáo nhưng không vào cài đặt,
+
+61
+00:05:27,784 --> 00:05:29,438
+khách hàng chỉ xem lịch của chính mình.
+
+62
+00:05:29,438 --> 00:05:35,227
+Giới hạn được ghi rõ trong hệ thống: chưa nối bản đồ, định vị GPS hay cổng thanh toán trực tuyến, hủy lịch hoàn suất thợ một lần.
+
+63
+00:05:35,227 --> 00:05:38,328
+HomeCut Barber sẵn sàng vận hành cắt tóc tại nhà ngay sau khi cài đặt.
+
+64
+00:05:38,328 --> 00:05:38,948
+Đã kiểm chứng.
+
+65
+00:05:38,948 --> 00:05:40,602
+Cảm ơn bạn đã theo dõi HomeCut Barber.
