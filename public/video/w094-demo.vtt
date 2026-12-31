@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:26.378
+Chào mừng bạn đến với Rửa xe tại nhà Hôm Quát Ca, phần mềm quản lý dịch vụ rửa xe lưu động dành cho cơ sở nhận lịch tận nơi. Ngay từ đầu, chúng ta mở danh sách lượt rửa, nơi mỗi lượt được trình bày như một phiếu đặt lượt rõ ràng với mã phiếu, khách hàng, dịch vụ, khung giờ và trạng thái xử lý. Cách tổ chức này giúp nhân viên nhìn một lượt là biết việc nào mới tiếp nhận, việc nào đang chờ xác nhận và việc nào đã hoàn thành trong ngày. Toàn bộ quy trình đặt lượt, phân công thợ, theo dõi tiến độ và đối chiếu phiếu thu được gom về một nơi, hạn chế ghi chép rời rạc và tránh bỏ sót lịch hẹn của khách.
+
+00:00:26.378 --> 00:00:50.306
+Để tạo một lượt rửa mới, nhân viên chọn khách hàng, chọn dịch vụ phù hợp với loại xe, nhập số lượng, ghi chú địa chỉ và yêu cầu riêng nếu có. Hệ thống tự tính tổng tiền theo dịch vụ đã chọn, đồng thời trừ suất thợ còn trống ngay khi tạo lượt để tránh nhận quá khả năng phục vụ trong cùng khung giờ. Khung giờ sáng, chiều và tối được thể hiện rõ trên phiếu, giúp điều phối viên cân đối lịch giữa các thợ. Sau khi lưu, lượt rửa xuất hiện trong danh sách với trạng thái mới tiếp nhận, sẵn sàng để liên hệ xác nhận với khách hàng trước khi di chuyển.
+
+00:00:50.306 --> 00:01:13.816
+Mỗi lượt rửa đi qua các trạng thái có thứ tự rõ ràng, gồm mới tiếp nhận, chờ xác nhận, đang xử lý, đã hoàn thành hoặc đã hủy. Nhân viên cập nhật trạng thái theo tiến độ thực tế, từ lúc gọi xác nhận, lúc thợ bắt đầu rửa cho đến khi bàn giao xe cho khách. Hệ thống chỉ cho phép chuyển trạng thái hợp lệ, không nhảy cóc và không quay lui tùy tiện, nhờ đó lịch sử xử lý luôn nhất quán. Ghi chú theo từng lượt cũng được lưu lại, ví dụ khách đổi giờ, xe đỗ ở hầm hoặc cần vệ sinh thêm nội thất, để thợ tiếp theo nắm được thông tin.
+
+00:01:13.816 --> 00:01:38.650
+Khi khách hủy lịch, hệ thống hoàn lại suất thợ đúng một lần duy nhất, tránh hoàn trùng làm sai số suất còn trống. Lượt đã hoàn thành hoặc đã hủy được khóa ở trạng thái cuối, không chuyển tiếp và không hủy trực tiếp được nữa. Quy tắc này bảo vệ dữ liệu đã chốt, đồng thời giúp báo cáo cuối ngày phản ánh đúng số lượt thực tế. Nếu cần điều chỉnh, quản lý tạo lượt mới thay vì sửa ngược lịch sử, giữ cho mọi thay đổi đều truy vết được. Đây là điểm quan trọng với dịch vụ lưu động, nơi lịch hẹn thay đổi thường xuyên nhưng số liệu vẫn phải minh bạch.
+
+00:01:38.650 --> 00:02:03.344
+Khi lượt rửa hoàn thành, hệ thống ghi phiếu thu đúng một lần cho lượt đó, ghi nhận số tiền và phương thức thu tiền mặt hoặc chuyển khoản do nhân viên đối chiếu. Phiếu thu gắn trực tiếp với mã lượt rửa, khách hàng và dịch vụ đã thực hiện, nên cuối ca chỉ cần mở danh sách thanh toán để rà soát. Hệ thống không cho ghi phiếu thu trùng cho cùng một lượt, tránh đội doanh thu và tránh thu hai lần. Cần lưu ý phần mềm chưa nối cổng thanh toán trực tuyến, vì vậy tiền vẫn được thu và xác nhận ngoài hệ thống, còn phiếu thu trong phần mềm đóng vai trò sổ đối chiếu nội bộ.
+
+00:02:03.344 --> 00:02:35.701
+Màn hình tổng quan cho quản lý cái nhìn nhanh về hoạt động trong ngày, gồm tổng số lượt rửa đã đặt, số lượt đang xử lý, số khách hàng và số dịch vụ đang cung cấp. Các con số này được tính trực tiếp từ cơ sở dữ liệu, không phải số liệu trang trí, nên luôn khớp với danh sách chi tiết bên dưới. Từ tổng quan, quản lý nhận ra ngay khung giờ nào đang quá tải, dịch vụ nào được đặt nhiều và còn bao nhiêu lượt chưa hoàn thành. Nhờ vậy việc bố trí thợ theo ca sáng, chiều, tối trở nên chủ động hơn, giảm thời gian chờ của khách và giảm quãng đường di chuyển không cần thiết. Vào giờ cao điểm, quản lý cũng thấy ngay lượt nào cần ưu tiên xác nhận trước để đội thợ xuất phát đúng hẹn và không chồng chéo lịch giữa các khu vực gần nhau.
+
+00:02:35.701 --> 00:03:02.218
+Danh mục dịch vụ gồm rửa xe cơ bản, rửa ngoài cho xe gầm cao và bán tải, vệ sinh nội thất, vệ sinh nội thất chuyên sâu, vệ sinh khoang máy, phủ sáp bóng nhanh, phủ gốm bảo vệ sơn và các gói theo tháng. Mỗi dịch vụ có mô tả phạm vi công việc, thời gian xử lý dự kiến và suất thợ tiêu hao tương ứng, giúp nhân viên tư vấn đúng nhu cầu của khách. Gói theo tháng phù hợp với khách rửa định kỳ, còn gói đội xe dành cho doanh nghiệp có nhiều xe cần chăm sóc thường xuyên. Khi tạo lượt, chỉ cần chọn đúng dịch vụ trong danh mục, hệ thống sẽ áp dụng thông tin đã khai báo một cách thống nhất.
+
+00:03:02.218 --> 00:03:28.097
+Phần khách hàng lưu tên, số điện thoại, địa chỉ rửa xe và ghi chú riêng của từng khách, hỗ trợ tìm nhanh theo tên hoặc số điện thoại khi khách gọi lại. Khi thêm khách mới, hệ thống kiểm tra số điện thoại đủ mười chữ số, định dạng thư điện tử và cảnh báo trùng số điện thoại để tránh tạo hai hồ sơ cho cùng một người. Lịch sử các lượt rửa trước đây của khách được liên kết với hồ sơ, giúp nhân viên biết khách thường chọn dịch vụ nào, hay đặt khung giờ nào và có yêu cầu đặc biệt gì. Nhờ đó, lần đặt lịch tiếp theo diễn ra nhanh hơn và trải nghiệm phục vụ cũng nhất quán hơn.
+
+00:03:28.097 --> 00:03:52.466
+Lịch làm việc được sắp xếp theo ngày và khung giờ, kết hợp với số suất thợ còn trống để điều phối viên không nhận lịch vượt quá năng lực đội thợ. Mỗi lượt đã tạo đều chiếm suất tương ứng với dịch vụ, và suất chỉ được hoàn lại khi lượt bị hủy đúng quy trình. Cách quản lý suất này thay thế bảng ghi tay dễ sai sót, đặc biệt vào cuối tuần khi lượng đặt lịch tăng cao. Nhân viên cũng lọc được các lượt theo trạng thái để tập trung gọi xác nhận những lịch sắp tới, đồng thời theo dõi những lượt đang xử lý ngoài hiện trường cho đến khi hoàn thành và ghi phiếu thu.
+
+00:03:52.466 --> 00:04:24.022
+Phần báo cáo tổng hợp doanh thu và số lượt rửa theo thời gian, giúp chủ cơ sở đánh giá hiệu quả từng dịch vụ và từng khung giờ trong ngày. Dữ liệu có thể xuất ra tệp xê ét vê để lưu trữ, đối chiếu kế toán hoặc phân tích thêm bằng bảng tính quen thuộc. Báo cáo chỉ tính những lượt đã hoàn thành và đã ghi phiếu thu, không tính lượt đã hủy, nên con số doanh thu phản ánh đúng hoạt động thực tế. Từ báo cáo, quản lý quyết định nên bổ sung thợ vào khung giờ nào, nên đẩy mạnh gói tháng ra sao và dịch vụ nào cần điều chỉnh mô tả để khách dễ lựa chọn hơn. Số liệu theo tuần và theo tháng cũng cho thấy mùa cao điểm rõ ràng, từ đó chủ cơ sở chuẩn bị nhân sự và vật tư rửa xe từ sớm thay vì xử lý bị động khi lịch đặt tăng đột ngột.
+
+00:04:24.022 --> 00:04:51.050
+Hệ thống phân quyền theo ba vai trò gồm quản lý, nhân viên và khách hàng, kiểm tra quyền ngay tại máy chủ chứ không chỉ ẩn nút trên giao diện. Quản lý xem được toàn bộ lượt rửa, khách hàng, dịch vụ và báo cáo; nhân viên xử lý các lượt được phân công trong phạm vi công việc; khách hàng chỉ xem thông tin liên quan đến mình. Cách phân quyền này giúp dữ liệu khách hàng được bảo vệ, đồng thời tránh thao tác nhầm làm sai lệch lịch và phiếu thu. Mọi thao tác quan trọng như hủy lượt, hoàn suất thợ và ghi phiếu thu đều tuân theo quy tắc đã định, không phụ thuộc vào việc người dùng bấm nút nào trước.
+
+00:04:51.050 --> 00:05:16.151
+Về công nghệ, phần mềm chạy trên nền Pai thon với cơ sở dữ liệu ét kiu lai gọn nhẹ, phù hợp triển khai cho một cơ sở rửa xe lưu động quy mô vừa và nhỏ. Hệ thống ban đầu đã có hai mươi bốn khách hàng, hai mươi dịch vụ và ba mươi sáu lượt rửa, đủ để làm quen mọi chức năng ngay sau khi cài đặt. Cần nói rõ giới hạn hiện tại: hệ thống chưa nối bản đồ hay định vị gi pi ét, chưa có cổng thanh toán trực tuyến và chưa tự động nhắn tin cho khách. Địa chỉ rửa xe được ghi nhận dạng văn bản để nhân viên tự liên hệ và di chuyển, còn tiền được thu ngoài hệ thống rồi đối chiếu bằng phiếu thu.
+
+00:05:16.151 --> 00:05:39.684
+Cuối cùng là trang đăng nhập theo họ phiếu đặt lượt rửa, với ảnh rửa xe thật ở dải ngang phía trên và thẻ phiếu lệch phải ở phía dưới. Cuống phiếu dọc chứa chỉ số thật tính từ cơ sở dữ liệu cùng khung giờ sáng, chiều, tối, ngăn cách bằng đường xé nét đứt và lỗ đục như phiếu giấy. Ba nhãn quản lý, nhân viên và khách hàng khớp đúng vai trò trong hệ thống, còn ô thư điện tử và mật khẩu để trống hoàn toàn khi mở trang. Trên điện thoại, số phiếu giữ nguyên một dòng, không bị xuống dòng, giúp bố cục phiếu vẫn gọn gàng ở màn hình nhỏ.
+
+00:05:39.684 --> 00:05:40.729
+Đã kiểm chứng.
+
+00:05:40.729 --> 00:05:43.585
+Cảm ơn bạn đã theo dõi phần giới thiệu Rửa xe tại nhà Hôm Quát Ca.

@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:29,942
+Chào các bạn, chúng ta bắt đầu ngay với quy trình đơn thuê trong ứng dụng quản lý cho thuê thiết bị quay. Khi khách cần máy quay, ống kính, đèn, gim bồ hay mi cờ rô, nhân viên mở đơn thuê, chọn khách, chọn từng thiết bị theo số xê ri, rồi ghi ngày nhận, ngày trả và mục đích quay. Ngay trong bước đầu tiên này, hệ thống đã kiểm tra lịch của từng máy để cửa hàng không hứa cùng một thiết bị cho hai đoàn quay trong cùng một khoảng ngày. Toàn bộ buổi giới thiệu này đi theo đúng trình tự vận hành thật của cửa hàng, từ đơn thuê, giao nhận, thu tiền, bảo trì cho tới báo cáo, để người xem hình dung được một ngày làm việc hoàn chỉnh thay vì chỉ xem từng màn hình rời rạc.
+
+2
+00:00:29,942 --> 00:00:58,758
+Từ đơn thuê, quy trình tiếp tục với giao máy, nhận trả và đối chiếu tình trạng thực tế của từng thiết bị. Khi giao, trạng thái đơn chuyển sang đang thuê để cả ca trực biết máy đang ở ngoài cửa hàng và hạn trả dự kiến là khi nào. Khi khách trả, nhân viên ghi nhận máy nguyên vẹn hay có hư hỏng; nếu trả trễ, phí trễ hạn được tính theo tổng mức thuê mỗi ngày của các máy trong đơn nhân với số ngày trễ, cộng thêm phí hư hỏng nếu có. Nhân viên kho kiểm tra phụ kiện đi kèm như pin, thẻ nhớ, dây cáp và túi đựng ngay khi giao, rồi đối chiếu lại đúng danh sách ấy khi khách trả, hạn chế thất lạc những món nhỏ nhưng rất cần cho buổi quay.
+
+3
+00:00:58,758 --> 00:01:27,223
+Phần thu tiền gắn trực tiếp với từng đơn thuê, cho phép ghi nhận nhiều lần như đặt cọc trước và thanh toán phần còn lại khi trả máy. Hệ thống chặn thu vượt số tiền còn phải trả, còn hóa đơn liệt kê rõ tiền thuê, tiền cọc, phí trễ và phí hư hỏng để hai bên đối chiếu nhanh. Đây là ghi nhận thu tiền thủ công trong phần mềm, không phải cổng thanh toán trực tuyến, nên kế toán vẫn kiểm tra chứng từ thực tế bên ngoài trước khi xác nhận. Mọi khoản thu đều gắn với người thu và thời điểm thu, giúp chủ cửa hàng kiểm tra lại khi có chênh lệch, đồng thời khách nhận được hóa đơn rõ ràng để quyết toán chi phí sản xuất với đoàn quay của mình.
+
+4
+00:01:27,223 --> 00:01:46,883
+Màn hình tổng quan giúp nhân viên bắt đầu ca làm việc bằng một cái nhìn toàn cảnh: số thiết bị sẵn sàng, đơn đang thuê, lịch giao sắp tới và cảnh báo đơn quá hạn trả máy. Nhìn một lượt là biết hôm nay cần giao máy nào, đơn nào cần nhắc khách, máy nào đang bảo trì và doanh thu thực thu đang ở mức nào. Nhờ vậy cửa hàng không phải mở nhiều sổ hay bảng tính rời rạc, và các việc gấp được xử lý kịp trước giờ đoàn quay khởi hành.
+
+5
+00:01:46,883 --> 00:02:07,770
+Danh mục thiết bị được chia thành sáu nhóm gồm máy quay, ống kính, đèn, gim bồ, mi cờ rô và phụ kiện. Mỗi máy có mã riêng, số xê ri duy nhất, mức thuê theo ngày, mức cọc gợi ý và tình trạng sẵn sàng, bảo trì, hỏng hoặc ngừng cho thuê. Quản lý theo từng xê ri giúp tránh nhầm hai máy giống nhau, truy vết lịch sử thuê của từng máy, và khi cần một ống kính cụ thể, nhân viên lọc theo danh mục hoặc tình trạng để biết ngay máy có sẵn hay đang ở hiện trường.
+
+6
+00:02:07,770 --> 00:02:37,261
+Danh sách khách thuê lưu thông tin liên hệ cùng lịch sử thuê, giúp nhân viên kiểm tra khách quen, đơn đang giữ máy và các khoản còn nợ trước khi giao thêm thiết bị. Dữ liệu ban đầu có mười khách tại nhiều tỉnh thành và mười ba đơn ở đủ trạng thái đặt trước, đang thuê, đã trả và đã hủy để trình diễn nghiệp vụ. Lịch sử rõ ràng giúp cửa hàng đánh giá độ tin cậy của khách, quyết định mức cọc phù hợp và nhắc trả máy đúng hạn bằng thông tin chính xác. Khi khách quen quay lại thuê lần sau, nhân viên mở lại hồ sơ cũ trong vài giây, xem thiết bị khách thường dùng và mức cọc đã áp dụng, từ đó tư vấn nhanh hơn mà vẫn giữ đúng quy định của cửa hàng.
+
+7
+00:02:37,261 --> 00:03:05,524
+Khi tạo đơn thuê chi tiết, nhân viên có thể đưa nhiều thiết bị vào cùng một đơn, chẳng hạn một thân máy, hai ống kính, một bộ đèn và một gim bồ cho cùng một buổi quay. Hệ thống tính tiền theo số ngày tính cả ngày nhận và ngày trả, ghi tiền cọc giữ chỗ và trình bày tổng tiền dự kiến ngay khi chọn máy. Cách tính minh bạch này giúp khách cân đối ngân sách, còn nhân viên tư vấn được gói thiết bị phù hợp với nhu cầu quay thật của đoàn. Nếu khách đổi lịch quay, nhân viên sửa ngày nhận và ngày trả ngay trên đơn, hệ thống kiểm tra lại trùng lịch và tính lại tổng tiền dự kiến, tránh sai lệch do tính tay hoặc ghi chép ngoài sổ.
+
+8
+00:03:05,524 --> 00:03:32,759
+Điểm quan trọng nhất của ứng dụng là kiểm tra trùng lịch theo từng số xê ri: nếu một máy đã có đơn giao trong khoảng ngày chồng lấn, hệ thống từ chối tạo đơn mới và báo rõ lý do. Đồng thời, máy đang bảo trì hoặc đang hỏng cũng bị chặn cho thuê. Nhờ vậy cửa hàng không phải dò sổ tay, không hứa trùng máy cho hai đoàn quay, và tránh được sự cố một lần trùng lịch làm hỏng cả buổi quay cùng uy tín của khách hàng. Thông báo trùng lịch nêu rõ thiết bị nào đang bận và trong khoảng ngày nào, để nhân viên đề xuất máy thay thế tương đương hoặc đổi ngày thuê, giữ được khách thay vì từ chối một cách chung chung.
+
+9
+00:03:32,759 --> 00:03:51,398
+Trạng thái của mỗi đơn được theo dõi xuyên suốt từ đặt trước, đang thuê, đã trả cho tới đã hủy. Đơn đặt trước có thể hủy để giải phóng lịch cho khách khác, còn mọi thay đổi trạng thái đều được lưu lại để quản trị biết máy đang ở đâu, ai đang giữ và hạn trả dự kiến. Trạng thái rõ ràng giúp ca trực sau bàn giao công việc dễ dàng, không phụ thuộc vào trí nhớ của một nhân viên duy nhất trong cửa hàng cho thuê.
+
+10
+00:03:51,398 --> 00:04:20,480
+Bảo trì được quản lý bằng phiếu riêng cho từng máy: khi lập phiếu, máy tự rời khỏi danh sách cho thuê cho tới khi phiếu hoàn thành, nên không ai vô tình cho thuê máy đang sửa. Lịch sử bảo trì giúp cửa hàng biết máy nào hay hỏng, chi phí sửa chữa ra sao và khi nào nên ngừng cho thuê để thay máy mới. Quản trị viên nhìn được toàn bộ vòng đời thiết bị từ nhập kho, cho thuê, bảo trì, sửa chữa cho tới khi ngừng khai thác, phục vụ quyết định đầu tư dài hạn. Chi phí bảo trì từng phiếu được cộng dồn theo máy, giúp chủ cửa hàng biết thiết bị nào đang ăn mòn lợi nhuận, từ đó quyết định sửa tiếp, giảm mức thuê hay thay mới vào thời điểm hợp lý.
+
+11
+00:04:20,480 --> 00:04:40,346
+Báo cáo tổng hợp doanh thu thực thu theo tháng, thiết bị được thuê nhiều nhất và doanh thu quy đổi theo danh mục, kèm cảnh báo đơn quá hạn ngay trên tổng quan. Từ số liệu này, chủ cửa hàng quyết định mua thêm ống kính hay đèn nào đang được thuê nhiều, điều chỉnh mức thuê và lên kế hoạch bảo trì trước mùa quay cao điểm. Báo cáo hỗ trợ cả khuyến mãi mùa thấp điểm và chọn thiết bị đầu tư tiếp theo dựa trên nhu cầu thuê thật, thay vì cảm tính.
+
+12
+00:04:40,346 --> 00:05:12,904
+Ứng dụng chạy bằng ây ét pi chấm nét Co và Rây giờ Pây giờ trên chấm nét tám, với ét qui lai tự tạo và nạp dữ liệu ban đầu, phù hợp học tập, đồ án và cửa hàng nhỏ. Cần nói rõ giới hạn hiện tại: phần mềm chưa nối thanh toán trực tuyến, chưa có định vị thiết bị và chưa gửi nhắn tin hay thư điện tử tự động; các khoản thu và việc nhắc khách vẫn do nhân viên thực hiện và ghi nhận thủ công. Khi đưa vào vận hành thật, cửa hàng nên sao lưu dữ liệu định kỳ và đổi mật khẩu ban đầu. Tài liệu hướng dẫn cài đặt kèm theo trình bày cách chạy ứng dụng, tạo dữ liệu ban đầu và sao lưu, để người học tự triển khai trên máy cá nhân, còn cửa hàng nhỏ có thể bắt đầu dùng ngay với quy mô vừa phải.
+
+13
+00:05:12,904 --> 00:05:34,813
+Cuối cùng là trang đăng nhập với ảnh thật thiết bị quay phủ toàn màn hình và thẻ kính mờ đặt trên nền ảnh, ô tài khoản và ô mật khẩu để trống hoàn toàn, không hiển thị thông tin mẫu trên giao diện. Sau đăng nhập, hệ thống phân quyền quản trị, nhân viên kho và kế toán ngay tại máy chủ, nên thao tác vượt quyền bị chặn kể cả khi gửi yêu cầu trực tiếp. Kế toán tập trung phần tiền và báo cáo, nhân viên kho tập trung giao nhận máy, còn quản trị theo dõi toàn bộ vận hành của cửa hàng.
+
+14
+00:05:34,813 --> 00:05:36,370
+Đã kiểm chứng.
+
+15
+00:05:36,370 --> 00:05:39,424
+Cảm ơn các bạn đã theo dõi ứng dụng quản lý cho thuê thiết bị quay.

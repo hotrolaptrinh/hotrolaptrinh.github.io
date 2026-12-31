@@ -1,0 +1,46 @@
+WEBVTT
+
+00:00:05.000 --> 00:00:33.075
+Chào mừng quý khách đến với Mini Garden, phần mềm quản lý cửa hàng cây cảnh mini. Ngay khi mở phần mềm, màn hình Đơn hàng cho thấy toàn bộ đơn của cửa hàng, từ đơn mới tiếp nhận, đơn đang xử lý, đơn chờ xác nhận cho tới đơn đã hoàn thành và đơn đã hủy. Mỗi dòng hiển thị mã đơn, khách hàng, tên cây, số lượng, tổng tiền, trạng thái, nhân viên phụ trách và ngày tạo. Nhờ vậy, nhân viên bán hàng nắm ngay việc cần làm trong ngày, không phải lục lại sổ tay hay bảng tính rời rạc. Toàn bộ thông tin nằm trên một màn hình duy nhất, nhân viên mới cũng làm quen được chỉ sau vài phút hướng dẫn ngắn.
+
+00:00:33.875 --> 00:00:59.210
+Ở đầu trang Đơn hàng là bộ lọc tiện lợi. Nhân viên có thể tìm theo mã đơn, tên khách hàng hoặc tên cây, đồng thời lọc theo từng trạng thái để tập trung vào nhóm đơn cần xử lý trước. Ví dụ, khi cần kiểm tra các đơn đang chờ xác nhận, chỉ cần chọn đúng trạng thái rồi bấm Lọc, danh sách sẽ thu hẹp ngay. Cách tìm này giúp cửa hàng trả lời khách nhanh hơn, tránh bỏ sót đơn và giảm nhầm lẫn khi số lượng đơn tăng lên mỗi ngày. Bộ lọc còn giúp quản lý rà soát cuối ngày, xem còn đơn nào chưa xử lý để phân công người phụ trách tiếp theo.
+
+00:01:00.010 --> 00:01:26.536
+Tạo đơn hàng mới cũng rất gọn. Nhân viên chọn khách hàng, chọn cây cảnh trong danh mục, nhập số lượng và ghi chú giao cây hoặc lời nhắn thiệp nếu khách tặng quà. Khi bấm Tạo mới, hệ thống tự tính tổng tiền theo đơn giá nhân số lượng, đồng thời trừ tồn kho tương ứng. Nếu số lượng vượt quá tồn kho còn lại, đơn sẽ không được tạo và chương trình báo rõ lý do. Nhờ kiểm tra ngay lúc tạo, cửa hàng tránh bán quá số chậu đang có trên kệ. Ghi chú trên đơn cũng là nơi ghi lời nhắn thiệp, giúp người đóng gói chuẩn bị đúng món quà khách đã dặn trước.
+
+00:01:27.336 --> 00:01:52.334
+Sau khi tạo, đơn mới nằm ở đầu danh sách với trạng thái Mới tiếp nhận. Nhân viên cập nhật trạng thái ngay trên dòng đơn, chẳng hạn chuyển sang Đang xử lý khi bắt đầu chuẩn bị cây, đóng gói và liên hệ khách. Các bước chuyển được kiểm soát chặt: đơn đã hoàn thành hoặc đã hủy là trạng thái cuối, không chuyển ngược lại được. Nếu hủy đơn, hệ thống tự hoàn lại đúng số lượng vào tồn kho, giúp số liệu trên kệ và trên phần mềm luôn khớp nhau. Nhờ các bước chuyển rõ ràng, khách hỏi tiến độ lúc nào nhân viên cũng trả lời được ngay, không cần hỏi lại đồng nghiệp.
+
+00:01:53.134 --> 00:02:16.130
+Trang Danh mục trình bày hai mươi mặt hàng gồm sen đá, xương rồng, cây để bàn và quà tặng, mỗi sản phẩm có ảnh thật, mô tả chăm sóc, giá bán và số chậu còn lại. Nhân viên lọc theo từng nhóm cây để tư vấn nhanh, ví dụ chỉ xem sen đá khi khách tìm cây nhỏ gọn cho bàn làm việc. Sản phẩm sắp hết được gắn nhãn cảnh báo rõ ràng, để cửa hàng chủ động nhập thêm trước khi khách hỏi mà không còn hàng để bán. Ảnh thật của từng chậu giúp khách hình dung đúng dáng cây, màu lá và kích thước trước khi quyết định mua.
+
+00:02:16.930 --> 00:02:39.635
+Trang Khách hàng lưu tên, số điện thoại, thư điện tử, địa chỉ và ghi chú của từng khách. Nhân viên tìm nhanh theo tên, điện thoại hoặc thư điện tử khi khách gọi điện hỏi lại đơn cũ. Thông tin tập trung một nơi giúp cửa hàng chăm sóc khách quen tốt hơn, nhớ được sở thích tặng cây, địa chỉ giao hàng và lịch sử mua sắm, thay vì lưu rải rác trong điện thoại của từng nhân viên bán hàng. Hồ sơ khách còn hỗ trợ gửi lời chúc và gợi ý cây mới đúng dịp, tăng cơ hội khách quay lại mua lần sau.
+
+00:02:40.435 --> 00:03:01.968
+Lịch xử lý xếp các đơn theo ngày tạo, mới nhất trước, để đội bán hàng theo dõi lượt đang xử lý và lượt chờ xác nhận trong ngày. Nhìn vào lịch, quản lý biết đơn nào cần gọi xác nhận, đơn nào cần chuẩn bị đóng gói, đơn nào đã xong để bàn giao. Cách sắp xếp theo thời gian giúp công việc trôi chảy, hạn chế đơn bị quên qua ngày và giữ trải nghiệm mua cây của khách luôn nhẹ nhàng, đúng hẹn. Lịch xử lý cũng là căn cứ để sắp xếp ca làm, biết ngày nào nhiều đơn để bố trí thêm người đóng gói.
+
+00:03:02.768 --> 00:03:25.247
+Trang Tồn kho cho thấy từng mặt hàng còn bao nhiêu chậu, kèm thanh mức tồn kho trực quan. Mặt hàng còn ít sẽ hiện cảnh báo sắp hết hàng để cửa hàng kịp đặt thêm từ vườn ươm. Vì tồn kho tự giảm khi tạo đơn và tự hoàn khi hủy đơn, con số ở đây phản ánh đúng thực tế trên kệ. Nhờ đó, nhân viên tư vấn tự tin hơn, không hứa bán những chậu đã hết và không bỏ lỡ cơ hội bán hàng. Quản lý nhìn thanh tồn kho là biết nhóm cây nào bán chạy, nhóm nào còn nhiều để lên kế hoạch trưng bày lại.
+
+00:03:26.047 --> 00:03:52.479
+Trang Thanh toán quản lý phiếu thu ngay trong hệ thống. Với mỗi đơn chưa thu đủ, nhân viên nhập số tiền thu, chọn phương thức tiền mặt, chuyển khoản hoặc thẻ, rồi ghi phiếu thu. Hệ thống cho thu một phần, chặn thu vượt tổng đơn và chặn thu đơn đã hủy. Khi đơn hoàn thành, phần còn lại được ghi nhận gọn gàng, không trùng lặp. Cần lưu ý phần mềm chưa nối cổng thanh toán trực tuyến, việc thu tiền vẫn do cửa hàng thực hiện và ghi lại tại đây. Phiếu thu lưu theo từng đơn giúp đối chiếu tiền mặt cuối ca nhanh chóng, giảm thất thoát và tranh cãi không đáng có.
+
+00:03:53.279 --> 00:04:17.129
+Trang Báo cáo tổng hợp doanh thu hoàn thành, tổng đã thu và số đơn theo từng trạng thái, kèm biểu đồ thanh dễ nhìn. Quản lý nắm nhanh tình hình bán hàng mà không cần cộng sổ thủ công. Khi cần đối chiếu hoặc lưu trữ, cửa hàng xuất danh sách đơn hàng ra tệp bảng tính chỉ bằng một liên kết. Số liệu báo cáo lấy trực tiếp từ đơn hàng và phiếu thu thật, nên luôn đồng bộ với hoạt động bán hàng hằng ngày của cửa hàng. Báo cáo còn cho thấy tỉ lệ đơn hoàn thành so với đơn hủy, để cửa hàng cải thiện cách tư vấn và chăm sóc khách.
+
+00:04:17.929 --> 00:04:43.850
+Trang Tổng quan đưa các con số quan trọng lên đầu: tổng đơn hàng, đơn đang xử lý, số khách hàng và doanh thu hoàn thành, kèm danh sách đơn gần đây. Trang Cài đặt ghi rõ phân quyền: quản lý vào mọi trang, nhân viên vận hành đơn hàng, tồn kho, thanh toán và báo cáo, còn khách hàng chỉ xem tổng quan, danh mục, lịch và đơn của chính mình. Phần mềm cũng nêu rõ giới hạn: chưa nối đơn vị vận chuyển, việc giao cây do cửa hàng tự sắp xếp. Phân quyền rõ ràng giúp dữ liệu an toàn hơn, mỗi vai trò chỉ thấy đúng phần việc của mình trong cửa hàng.
+
+00:04:44.650 --> 00:05:09.619
+Nhìn lại một vòng làm việc trong ngày: nhân viên mở Đơn hàng để tiếp nhận và xử lý đơn, xem Danh mục để tư vấn đúng cây khách cần, kiểm tra Tồn kho trước khi hứa bán, ghi phiếu thu ở trang Thanh toán và cuối ngày xem Báo cáo. Mọi thao tác nối tiếp nhau trên cùng một dữ liệu, từ lúc khách đặt chậu sen đá đầu tiên tới khi đơn hoàn thành. Mini Garden giúp cửa hàng cây cảnh mini vận hành gọn gàng, rõ ràng và ít sai sót hơn. Quy trình khép kín này phù hợp với cửa hàng nhỏ đang chuyển từ sổ tay sang quản lý bằng phần mềm chuyên nghiệp.
+
+00:05:10.419 --> 00:05:35.824
+Cuối cùng là trang đăng nhập họ nhãn chậu nhà kính. Ảnh cây thật nằm trong khung vòm kính, khung nhập liệu là thẻ nhãn cắm đất có dây treo và cọc gỗ trên dải đất, các nhãn chậu bên cạnh hiển thị số mặt hàng, tồn kho, khách hàng và đơn hàng lấy thật từ cơ sở dữ liệu. Ba nhãn vai trò Quản lý, Nhân viên và Khách hàng khớp với phân quyền thật của hệ thống. Khung nhập liệu để trống, mỗi người dùng tài khoản được cấp cho vai trò của mình. Thiết kế nhãn chậu tạo cảm giác gần gũi như bước vào nhà kính, đồng thời vẫn rõ ràng, dễ đọc trên mọi màn hình.
+
+00:05:36.624 --> 00:05:38.041
+Đã kiểm chứng.
+
+00:05:38.841 --> 00:05:43.416
+Cảm ơn quý khách đã theo dõi phần giới thiệu Mini Garden, phần mềm quản lý cửa hàng cây cảnh mini.

@@ -1,0 +1,195 @@
+1
+00:00:00,000 --> 00:00:07,986
+Chào mừng bạn đến với Quán Cà Phê Phố Nhỏ, game quản lý quán cà phê chạy ngay trên trình duyệt bằng HTML, CSS và JavaScript thuần.
+
+2
+00:00:08,036 --> 00:00:16,888
+Người chơi đóng vai chủ quán, đón khách, pha chế đúng công thức, phục vụ kịp lúc, quản lý nguyên liệu, nhập hàng và nâng cấp quán qua từng ngày.
+
+3
+00:00:16,938 --> 00:00:24,368
+Ngay sau khung mở đầu, màn hình đăng nhập hiện ra với ảnh phin cà phê thật tại một quán vỉa hè, hai ô nhập đang để trống.
+
+4
+00:00:24,418 --> 00:00:28,819
+Giao diện ấm áp, chữ rõ ràng, phù hợp để bắt đầu ngày bán hàng đầu tiên.
+
+5
+00:00:29,369 --> 00:00:35,881
+Chủ quán nhập thông tin tài khoản của mình vào hai ô đăng nhập, nội dung nhập được che kín để bảo vệ thông tin cá nhân.
+
+6
+00:00:35,931 --> 00:00:42,332
+Sau khi bấm nút mở quán, game kiểm tra tài khoản ngay trên trình duyệt và chuyển vào khu bàn khách của ngày đầu tiên.
+
+7
+00:00:42,382 --> 00:00:51,320
+Thanh trên cùng hiển thị ngày, giờ, tiền quán, uy tín và mục tiêu hôm nay, còn thanh công cụ gồm nhập nguyên liệu, nâng cấp quán, thực đơn, cách chơi và đóng quán.
+
+8
+00:00:51,370 --> 00:00:56,724
+Người chơi tạm dừng ngay để quan sát toàn bộ không gian trước khi phục vụ những vị khách đầu tiên.
+
+9
+00:00:57,274 --> 00:01:05,720
+Ngày đầu tiên bắt đầu lúc bảy giờ sáng với năm trăm nghìn đồng tiền quán, uy tín năm sao và mục tiêu doanh thu hai trăm nghìn đồng cùng sáu khách được phục vụ.
+
+10
+00:01:05,770 --> 00:01:10,369
+Quán có bốn bàn, ba vị khách đầu tiên đã ngồi chờ với món gọi và thanh kiên nhẫn riêng.
+
+11
+00:01:10,419 --> 00:01:21,910
+Mỗi ngày chơi kéo dài chín mươi giây tương ứng khung giờ mở cửa từ bảy giờ tới hai mươi mốt giờ, kèm sự kiện như ngày thường, nắng đẹp, mưa rào, cuối tuần hoặc ngày lễ ảnh hưởng lượng khách, độ kiên nhẫn và tiền boa.
+
+12
+00:01:22,460 --> 00:01:31,780
+Thực đơn gồm tám món mở dần theo ngày: cà phê sữa đá, bạc xỉu, cà phê đen đá, trà đào cam sả, trà vải, matcha latte, cà phê trứng và cacao sữa đá.
+
+13
+00:01:31,830 --> 00:01:43,332
+Ngày đầu tiên mở bốn món đầu, các món còn lại mở ở ngày thứ hai và thứ ba để quán luôn có điều mới mẻ. Mỗi món ghi rõ mô tả, giá trong game và công thức nguyên liệu cần cho vào ly.
+
+14
+00:01:43,382 --> 00:01:50,456
+Người chơi cuộn thực đơn để ghi nhớ công thức, tránh cho sai hoặc cho thừa làm hỏng ly và lãng phí nguyên liệu.
+
+15
+00:01:51,006 --> 00:01:54,721
+Mục cách chơi hướng dẫn toàn bộ vòng lặp của game một cách ngắn gọn.
+
+16
+00:01:54,771 --> 00:02:02,751
+Chạm vào khách để xem món và công thức, chạm nguyên liệu đúng số lượng cho vào ly, bấm pha chế, chờ thanh tiến trình chạy xong rồi phục vụ khách.
+
+17
+00:02:02,801 --> 00:02:07,016
+Thanh kiên nhẫn cạn dần theo thời gian, hết thanh khách bỏ đi và uy tín giảm.
+
+18
+00:02:07,066 --> 00:02:17,150
+Hết nguyên liệu thì nhập thêm theo gói, dùng tiền quán nâng cấp bàn, máy pha, trang trí và biển hiệu, đồng thời tiến trình tự lưu trên trình duyệt để tải lại trang vẫn chơi tiếp được.
+
+19
+00:02:17,700 --> 00:02:22,056
+Bây giờ người chơi tiếp tục ngày bán hàng và chạm vào vị khách đầu tiên đang chờ.
+
+20
+00:02:22,106 --> 00:02:27,768
+Quầy pha chế hiển thị món khách gọi cùng các thẻ công thức ghi rõ từng nguyên liệu và số lượng cần thiết.
+
+21
+00:02:27,818 --> 00:02:33,643
+Người chơi chạm lần lượt các nguyên liệu đúng công thức, mỗi phần cho vào ly trừ một phần tồn kho tương ứng.
+
+22
+00:02:33,693 --> 00:02:40,007
+Khi đủ nguyên liệu, nút pha chế sáng lên, thanh tiến trình chạy trong vài giây và ly chuyển sang trạng thái sẵn sàng.
+
+23
+00:02:40,057 --> 00:02:44,141
+Phục vụ càng sớm khi khách còn nhiều kiên nhẫn, tiền boa nhận được càng cao.
+
+24
+00:02:44,691 --> 00:02:51,043
+Sau vị khách đầu tiên, người chơi chọn tiếp một khách khác đang ngồi chờ và lặp lại quy trình pha chế đúng công thức.
+
+25
+00:02:51,093 --> 00:03:01,658
+Sáu nhóm khách gồm sinh viên, dân văn phòng, du khách, khách quen, người lớn tuổi và nhóm bạn trẻ có mức kiên nhẫn cùng tiền boa khác nhau, buộc người chơi ưu tiên những khách sắp hết kiên nhẫn.
+
+26
+00:03:01,708 --> 00:03:10,904
+Doanh thu hôm nay và số khách đã phục vụ cập nhật ngay trên thanh mục tiêu sau mỗi lần phục vụ. Nhật ký quán ghi lại từng ly đã bán để người chơi theo dõi nhịp bán hàng.
+
+27
+00:03:11,454 --> 00:03:23,072
+Khu vực nhập nguyên liệu liệt kê mười hai nguyên liệu gồm cà phê, sữa đặc, sữa tươi, trà, đào ngâm, vải ngâm, matcha, cacao, trứng gà, cam tươi, đá viên và đường, kèm tồn kho hiện tại và gói nhập thêm.
+
+28
+00:03:23,122 --> 00:03:30,444
+Người chơi nhập thêm một gói đá viên để chuẩn bị cho những ly tiếp theo, tiền quán giảm tương ứng và tồn kho tăng ngay lập tức.
+
+29
+00:03:30,494 --> 00:03:40,021
+Quán tạm nghỉ trong lúc nhập hàng nên người chơi không mất khách. Nguyên liệu sắp hết được đánh dấu để chủ quán chủ động nhập trước khi hết sạch giữa giờ đông khách.
+
+30
+00:03:40,571 --> 00:03:52,247
+Mục nâng cấp quán gồm bốn hướng nhiều cấp: máy pha và phin nhanh giúp pha nhanh hơn, thêm bàn khách tối đa tám bàn, trang trí ấm cúng giúp khách kiên nhẫn chờ lâu hơn, biển hiệu và đèn phố thu hút khách ghé đông hơn.
+
+31
+00:03:52,297 --> 00:03:59,087
+Người chơi nâng cấp trang trí ấm cúng cấp đầu tiên bằng tiền quán tích lũy, hiệu quả áp dụng ngay và được lưu cùng tiến trình.
+
+32
+00:03:59,137 --> 00:04:06,144
+Mỗi cấp nâng cấp đều ghi rõ chi phí và tác dụng để người chơi cân nhắc giữa nhập nguyên liệu, mở rộng bàn và đầu tư hình ảnh quán.
+
+33
+00:04:06,694 --> 00:04:14,245
+Người chơi thử các nút điều khiển nhịp game gồm tạm dừng, tốc độ gấp đôi rồi trở về tốc độ thường, và tắt mở âm thanh hiệu ứng bằng WebAudio.
+
+34
+00:04:14,295 --> 00:04:21,953
+Tốc độ gấp đôi giúp ngày chơi trôi nhanh hơn khi quán vắng, còn tạm dừng cho phép quan sát công thức hoặc kiểm tra kho mà không lo khách bỏ đi.
+
+35
+00:04:22,003 --> 00:04:26,050
+Game chơi được bằng chuột và cảm ứng, giao diện co giãn tốt trên điện thoại.
+
+36
+00:04:26,100 --> 00:04:32,519
+Tiền trong game là tiền ảo, không có tài khoản mạng, bảng xếp hạng trực tuyến hay thanh toán thật bên ngoài trình duyệt.
+
+37
+00:04:33,069 --> 00:04:37,599
+Khi đã phục vụ một số khách, người chơi đóng quán sớm để xem tổng kết ngày đầu tiên.
+
+38
+00:04:37,649 --> 00:04:46,378
+Bảng tổng kết hiển thị doanh thu thực tế so với mục tiêu hai trăm nghìn đồng, số khách đã phục vụ so với mục tiêu sáu khách, số khách bỏ đi và tiền quán hiện có.
+
+39
+00:04:46,428 --> 00:04:52,976
+Vì mới phục vụ hai khách trong phần giới thiệu, ngày đầu chưa đạt mục tiêu và uy tín giảm nhẹ, đúng luật chơi đã công bố.
+
+40
+00:04:53,026 --> 00:04:58,047
+Cách tổng kết minh bạch giúp người chơi rút kinh nghiệm cho ngày bán hàng tiếp theo của quán.
+
+41
+00:04:58,597 --> 00:05:01,496
+Người chơi mở quán ngày thứ hai ngay từ bảng tổng kết.
+
+42
+00:05:01,546 --> 00:05:09,195
+Mục tiêu doanh thu và số khách nhích lên một chút, sự kiện của ngày mới xuất hiện trên thanh công cụ và những vị khách đầu tiên lại ghé quán.
+
+43
+00:05:09,245 --> 00:05:16,129
+Thực đơn ngày thứ hai mở thêm trà vải và matcha latte, mang lại lựa chọn mới cho khách và thử thách công thức mới cho chủ quán.
+
+44
+00:05:16,179 --> 00:05:24,101
+Tiền, kho nguyên liệu, nâng cấp, uy tín và thống kê đều được giữ lại nhờ bộ nhớ trình duyệt, tải lại trang vẫn tiếp tục đúng tiến trình đang chơi.
+
+45
+00:05:24,651 --> 00:05:31,647
+Quay lại khu bàn khách của ngày thứ hai, toàn bộ hoạt động của Quán Cà Phê Phố Nhỏ vẫn rõ ràng sau các thao tác vừa thực hiện.
+
+46
+00:05:31,697 --> 00:05:41,433
+Game giúp người chơi trải nghiệm trọn vòng lặp đón khách, pha đúng công thức, phục vụ kịp lúc, nhập nguyên liệu, nâng cấp quán và chinh phục mục tiêu doanh thu theo từng ngày.
+
+47
+00:05:41,483 --> 00:05:45,002
+Mỗi màn hình phục vụ một khâu cụ thể trong hành trình làm chủ quán cà phê nhỏ.
+
+48
+00:05:45,452 --> 00:05:46,521
+Đã kiểm chứng.
+
+49
+00:05:46,971 --> 00:05:49,166
+Cảm ơn bạn đã theo dõi phần giới thiệu này.
