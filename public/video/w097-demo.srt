@@ -1,0 +1,191 @@
+1
+00:00:00,000 --> 00:00:07,960
+Chào mừng bạn đến với Farm Day Trip, hệ thống quản lý tour nông trại dành cho gia đình, trường học và đội điều phối trải nghiệm cuối tuần.
+
+2
+00:00:08,010 --> 00:00:15,417
+Hệ thống tập trung danh mục tour, hồ sơ khách, lượt đặt tour, lịch xử lý, chỗ trống, thanh toán và báo cáo trong cùng một nơi.
+
+3
+00:00:15,467 --> 00:00:22,046
+Ngay sau khung mở đầu, màn hình đăng nhập hiện ra với hình ảnh chợ rau tươi sáng, hai ô nhập đang để trống.
+
+4
+00:00:22,096 --> 00:00:27,846
+Giao diện rõ ràng, chữ lớn dễ đọc, phù hợp để nhân viên đón khách ghi nhận lượt đặt nhanh chóng.
+
+5
+00:00:28,396 --> 00:00:35,653
+Quản lý nhập thông tin tài khoản của mình vào hai ô đăng nhập, nội dung nhập được che kín để bảo vệ thông tin cá nhân.
+
+6
+00:00:35,703 --> 00:00:41,065
+Sau khi bấm nút đăng nhập, hệ thống kiểm tra vai trò và chuyển thẳng vào màn hình tổng quan.
+
+7
+00:00:41,115 --> 00:00:48,643
+Phiên đăng nhập và phân quyền ba vai được kiểm tra ngay tại máy chủ, khách hàng không thể tạo lượt đặt hay mở khu vực cài đặt.
+
+8
+00:00:48,693 --> 00:00:53,243
+Thanh điều hướng bên trái liệt kê đầy đủ các khu vực làm việc của nông trại.
+
+9
+00:00:53,793 --> 00:00:57,601
+Màn hình tổng quan cho thấy ngay bức tranh vận hành của nông trại.
+
+10
+00:00:57,651 --> 00:01:08,072
+Hiện có ba mươi sáu lượt đặt tour, hai mươi hai lượt đang trong quá trình xử lý, hai mươi bốn hồ sơ khách và doanh thu hoàn thành ba triệu ba trăm sáu mươi ba nghìn đồng.
+
+11
+00:01:08,122 --> 00:01:15,236
+Bảng lượt đặt gần đây hiển thị mã, khách hàng, nội dung tour, số khách, tổng tiền, trạng thái, nhân viên phụ trách và ngày tạo.
+
+12
+00:01:15,286 --> 00:01:21,849
+Nhờ bốn chỉ số nổi bật này, quản lý nắm được hôm nay còn bao nhiêu đoàn chờ xác nhận chỉ trong vài giây.
+
+13
+00:01:22,399 --> 00:01:37,056
+Khu vực danh mục giới thiệu hai mươi mục tour và trải nghiệm đang được nông trại quản lý, từ thu hoạch rau sạch, trồng cây cùng nông dân, làm bánh quê, chăm sóc dê và gà, hái trái cây theo mùa, tour gia đình cuối tuần tới tour trường học.
+
+14
+00:01:37,106 --> 00:01:43,689
+Mỗi thẻ ghi rõ nhóm, mô tả, giá, trạng thái và chỗ trống còn lại để nhân viên chọn nhanh đúng trải nghiệm.
+
+15
+00:01:43,739 --> 00:01:49,745
+Nhờ danh mục rõ ràng, khách được hướng dẫn đúng tour ngay từ lần đăng ký đầu tiên tại nông trại.
+
+16
+00:01:50,295 --> 00:01:57,587
+Danh sách khách hàng lưu hai mươi bốn hồ sơ với họ tên, số điện thoại liên hệ, thư điện tử, địa chỉ và ghi chú riêng.
+
+17
+00:01:57,637 --> 00:02:05,201
+Nhờ thông tin tập trung, nhân viên dễ dàng liên hệ xác nhận đoàn, nhắc giờ đón khách và theo dõi những gia đình cần hỗ trợ thêm.
+
+18
+00:02:05,251 --> 00:02:10,367
+Việc rà soát theo từng hàng giúp nông trại không bỏ sót ai trong đợt đón khách cuối tuần.
+
+19
+00:02:10,417 --> 00:02:16,077
+Khi khách đăng ký tour tiếp theo, nhân viên chỉ cần mở lại hồ sơ cũ để tiếp tục theo dõi.
+
+20
+00:02:16,627 --> 00:02:27,017
+Bây giờ, quản lý tạo một lượt đặt tour mới cho khách Trần Thu Hà với trải nghiệm thu hoạch rau sạch, số khách hai người, kèm ghi chú gia đình xác nhận đến vào buổi sáng cuối tuần.
+
+21
+00:02:27,067 --> 00:02:35,582
+Hệ thống ghi nhận tổng tiền một trăm ba mươi tám nghìn đồng và trừ hai chỗ trống tương ứng ngay khi tạo lượt đặt, tránh nhận vượt chỗ trống của tour.
+
+22
+00:02:35,632 --> 00:02:42,007
+Lượt đặt mới nằm ở đầu danh sách với trạng thái mới tiếp nhận, sẵn sàng cho bước lọc và cập nhật trạng thái.
+
+23
+00:02:42,557 --> 00:02:47,798
+Để kiểm tra các lượt vừa tiếp nhận, quản lý lọc danh sách theo trạng thái mới tiếp nhận.
+
+24
+00:02:47,848 --> 00:02:52,533
+Lượt thu hoạch rau sạch vừa tạo xuất hiện ngay đầu bảng với đầy đủ thông tin.
+
+25
+00:02:52,583 --> 00:02:58,381
+Sau khi liên hệ xác nhận với gia đình, quản lý chuyển trạng thái sang đang xử lý rồi bấm lưu.
+
+26
+00:02:58,431 --> 00:03:08,129
+Nếu lượt đặt bị hủy trước khi thu tiền, chỗ trống được hoàn lại đúng một lần; lượt đã hủy hoặc đã hoàn thành là trạng thái cuối, không thể chuyển ngược gây lệch sổ.
+
+27
+00:03:08,679 --> 00:03:16,349
+Lịch xử lý sắp xếp các lượt đặt tour theo ngày tạo để quản lý nhìn rõ thứ tự công việc và những đoàn cần xác nhận trước.
+
+28
+00:03:16,399 --> 00:03:23,241
+Từ đây, nông trại chủ động phân công hướng dẫn viên Sơn, điều phối tour Hà và nhân viên đón khách Linh cho từng đoàn.
+
+29
+00:03:23,291 --> 00:03:33,994
+Cách trình bày theo bảng giúp việc rà soát cuối tuần diễn ra nhanh, hạn chế chồng chéo giữa các khung giờ cao điểm buổi sáng và buổi chiều, đồng thời cân đối số đoàn giữa các nhân viên.
+
+30
+00:03:34,544 --> 00:03:41,197
+Khu vực chỗ tour còn trống cho biết chỗ trống còn lại của từng mục tour bằng thẻ thông tin và thanh tỉ lệ trực quan.
+
+31
+00:03:41,247 --> 00:03:47,642
+Chỗ được trừ khi tạo lượt đặt và hoàn lại khi hủy, nên số chỗ hiển thị luôn khớp với các đoàn đang giữ chỗ.
+
+32
+00:03:47,692 --> 00:03:56,408
+Những tour sắp hết chỗ được nhận diện sớm để nông trại ngừng nhận thêm hoặc mở thêm khung giờ mới cho khách, giúp mỗi đoàn đều được xếp hợp lý và an toàn.
+
+33
+00:03:56,958 --> 00:04:04,904
+Màn hình thanh toán tổng hợp bảy khoản thu đã ghi nhận từ các lượt đặt hoàn thành, với mã lượt, số tiền, phương thức và ngày thanh toán.
+
+34
+00:04:04,954 --> 00:04:11,246
+Khi một lượt đặt chuyển sang hoàn thành, hệ thống ghi đúng một phiếu thu, không ghi trùng dù thao tác lặp lại.
+
+35
+00:04:11,296 --> 00:04:18,415
+Tổng số tiền đã ghi nhận khớp với doanh thu hoàn thành ba triệu ba trăm sáu mươi ba nghìn đồng trên màn hình tổng quan.
+
+36
+00:04:18,465 --> 00:04:21,724
+Sổ thanh toán rõ ràng giúp đối chiếu cuối ngày minh bạch.
+
+37
+00:04:22,274 --> 00:04:32,439
+Báo cáo thống kê số lượt đặt tour theo từng trạng thái, gồm tám lượt mới tiếp nhận, tám lượt đang xử lý, bảy lượt chờ xác nhận, bảy lượt đã hoàn thành và bảy lượt đã hủy.
+
+38
+00:04:32,489 --> 00:04:38,621
+Các thanh tỉ lệ giúp quản lý nhận biết khâu nào đang tồn đọng để nhắc nhân viên xác nhận đoàn kịp thời.
+
+39
+00:04:38,671 --> 00:04:47,492
+Khi cần lưu trữ hoặc chia sẻ nội bộ, nông trại có thể xuất toàn bộ danh sách ba mươi bảy lượt đặt tour ra tệp dữ liệu ngay từ màn hình này.
+
+40
+00:04:48,042 --> 00:04:53,539
+Màn hình cài đặt giới thiệu thông tin Farm Day Trip cùng đội phụ trách vận hành tour nông trại.
+
+41
+00:04:53,589 --> 00:05:01,584
+Hệ thống ghi nhận ba nhóm vai trò gồm quản lý, nhân viên và khách hàng, phù hợp với cách tổ chức của một nông trại đón khách nhỏ.
+
+42
+00:05:01,634 --> 00:05:06,299
+Quyền của từng vai được chặn ngay tại máy chủ, không chỉ ẩn nút trên giao diện.
+
+43
+00:05:06,349 --> 00:05:12,679
+Đây là nơi quản lý kiểm tra nhanh thông tin nền tảng trước khi bàn giao ca hoặc hướng dẫn nhân viên mới.
+
+44
+00:05:13,229 --> 00:05:20,314
+Quay lại màn hình tổng quan, toàn bộ hoạt động của nông trại vẫn được cập nhật rõ ràng sau các thao tác vừa thực hiện.
+
+45
+00:05:20,364 --> 00:05:29,097
+Farm Day Trip giúp ghi nhận lượt đặt tour, quản lý hồ sơ khách, theo dõi chỗ trống, sắp xếp lịch xử lý và kiểm tra thanh toán gọn gàng, minh bạch.
+
+46
+00:05:29,147 --> 00:05:34,311
+Hệ thống chưa nối cổng thanh toán thật, lịch ngoài và nhắc tự động, dữ liệu lưu cục bộ.
+
+47
+00:05:34,361 --> 00:05:35,574
+Đã kiểm chứng.
+
+48
+00:05:35,885 --> 00:05:37,867
+Cảm ơn bạn đã theo dõi phần giới thiệu này.

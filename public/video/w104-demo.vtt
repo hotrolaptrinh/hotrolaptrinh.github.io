@@ -1,0 +1,175 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:10.285
+MeetRoom Hub là website quản lý phòng họp theo giờ dành cho đơn vị cho thuê phòng họp và đội vận hành, gom phòng nhỏ, phòng vừa, phòng lớn, gói combo, khách hàng, lịch xử lý, khung giờ trống, thanh toán và báo cáo trong một nơi.
+
+00:00:10.285 --> 00:00:17.287
+Trang đăng nhập chia hai cột, bên trái là ảnh phòng họp thật, bên phải là ô email và mật khẩu để trống, không lộ tài khoản khởi tạo trên màn hình.
+
+00:00:17.287 --> 00:00:24.071
+Hệ thống chạy bằng Python và cơ sở dữ liệu SQLite, lần đầu tự tạo hai mươi bốn khách hàng, hai mươi phòng và gói, ba mươi sáu lượt đặt phòng.
+
+00:00:24.071 --> 00:00:26.916
+Giới hạn ghi rõ: chưa nối lịch ngoài hay khóa cửa thông minh.
+
+00:00:26.916 --> 00:00:27.572
+Đã kiểm chứng.
+
+00:00:27.572 --> 00:00:39.098
+Bảng tổng quan là màn hình đầu tiên sau đăng nhập, hiển thị ngay ba mươi sáu lượt đặt phòng, hai mươi hai lượt đang xử lý, hai mươi bốn khách hàng và doanh thu hoàn thành mười ba triệu bảy trăm nghìn đồng tính từ bảy lượt đã hoàn thành.
+
+00:00:39.098 --> 00:00:47.913
+Bên dưới là mười lượt đặt phòng gần đây kèm mã đặt phòng, khách hàng, phòng đã chọn, số giờ thuê, tổng tiền, trạng thái, người phụ trách và ngày tạo theo định dạng ngày tháng năm Việt Nam.
+
+00:00:47.913 --> 00:00:54.467
+Nhân viên điều phối mở đầu ngày chỉ cần nhìn một màn hình là biết còn bao nhiêu lượt chờ xếp phòng và tiền thuê đã chốt tới đâu.
+
+00:00:54.467 --> 00:00:55.145
+Đã kiểm chứng.
+
+00:00:55.145 --> 00:01:03.929
+Trang đặt phòng là nơi điều phối làm việc nhiều nhất, liệt kê toàn bộ lượt đặt phòng với mã, khách, phòng đã chọn, số giờ thuê, tổng tiền, trạng thái, phụ trách và ngày tạo.
+
+00:01:03.929 --> 00:01:13.201
+Nhân viên lọc nhanh theo từ khóa mã đặt phòng, tên khách hoặc tên phòng, đồng thời lọc theo năm trạng thái gồm mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+00:01:13.201 --> 00:01:19.789
+Lọc trạng thái đã hoàn thành cho đúng bảy lượt khớp với bảy phiếu thu trong trang thanh toán, giúp đối chiếu cuối ngày không lệch số.
+
+00:01:19.789 --> 00:01:21.985
+Mọi con số đều tính từ dữ liệu thật.
+
+00:01:21.985 --> 00:01:22.717
+Đã kiểm chứng.
+
+00:01:22.717 --> 00:01:32.150
+Tạo lượt đặt phòng mới chỉ gồm chọn khách hàng, chọn phòng nhỏ, phòng vừa, phòng lớn hoặc gói combo, nhập số giờ thuê từ một tới chín mươi chín và ghi chú khung giờ cùng yêu cầu phòng.
+
+00:01:32.150 --> 00:01:44.968
+Trong thao tác quay thật này, nhân viên tạo lượt combo phòng họp nửa ngày cho khách đầu tiên với hai lượt thuê, hệ thống tự tính tổng hai triệu bốn trăm nghìn đồng theo giá một triệu hai trăm nghìn đồng và giảm khung giờ combo từ mười hai xuống còn mười.
+
+00:01:44.968 --> 00:01:49.564
+Số giờ thuê vượt khung giờ trống, bằng không hoặc khách không tồn tại đều bị máy chủ chặn.
+
+00:01:49.564 --> 00:01:50.289
+Đã kiểm chứng.
+
+00:01:50.289 --> 00:02:13.567
+Danh mục gồm hai mươi phòng và gói chia bốn loại rõ ràng: năm phòng nhỏ từ phòng họp bốn người một trăm năm mươi nghìn đồng một giờ, phòng sáu, tám, mười người tới phòng phỏng vấn riêng; năm phòng vừa như phòng mười hai, mười lăm, hai mươi người, phòng đào tạo và workshop; năm phòng lớn gồm phòng ba mươi người, hội thảo bốn mươi, sự kiện năm mươi và hai hội trường tám mươi, một trăm hai mươi người; cùng năm gói combo nửa ngày, cả ngày, đào tạo cuối tuần, hội thảo teabreak và sự kiện trọn gói.
+
+00:02:13.567 --> 00:02:17.184
+Mỗi thẻ hiển thị mô tả, giá thuê, trạng thái nhận đặt và khung giờ trống.
+
+00:02:17.184 --> 00:02:17.862
+Đã kiểm chứng.
+
+00:02:17.862 --> 00:02:32.247
+Lọc danh mục theo loại gói combo giúp điều phối báo nhanh các lựa chọn tiết kiệm cho khách thuê dài, từ combo phòng họp nửa ngày một triệu hai trăm nghìn đồng, combo cả ngày một triệu tám trăm nghìn, combo đào tạo cuối tuần, combo hội thảo và teabreak tới combo sự kiện trọn gói ba triệu đồng.
+
+00:02:32.247 --> 00:02:39.680
+Sau lượt đặt phòng vừa tạo, khung giờ combo phòng họp nửa ngày còn mười, con số cập nhật ngay trên thẻ phòng nên nhân viên không nhận vượt lịch phòng.
+
+00:02:39.680 --> 00:02:44.715
+Giá thuê và khung giờ trống luôn hiển thị cùng nhau để báo khách chính xác trước khi chốt lịch họp.
+
+00:02:44.715 --> 00:02:45.434
+Đã kiểm chứng.
+
+00:02:45.434 --> 00:02:54.543
+Trang khách hàng lưu hai mươi bốn hồ sơ gồm họ tên, điện thoại, email, địa chỉ và ghi chú khách quen, phục vụ cá nhân đặt một phòng lẫn doanh nghiệp đặt nhiều phòng cùng lúc.
+
+00:02:54.543 --> 00:03:00.943
+Nhân viên tìm nhanh theo tên, số điện thoại hoặc email thay vì dò từng dòng trong sổ tay khi khách gọi hỏi lịch phòng trống.
+
+00:03:00.943 --> 00:03:06.852
+Danh sách khách chỉ quản lý và nhân viên xem được, khách hàng đăng nhập không thấy thông tin liên hệ của người khác.
+
+00:03:06.852 --> 00:03:12.268
+Hồ sơ gắn với từng lượt đặt phòng nên lịch sử thuê của mỗi khách truy vết được theo mã đặt phòng.
+
+00:03:12.268 --> 00:03:13.006
+Đã kiểm chứng.
+
+00:03:13.006 --> 00:03:21.726
+Ví dụ gõ Thu Hà vào ô tìm kiếm là ra đúng hồ sơ Trần Thu Hà kèm điện thoại, email và địa chỉ, giúp điều phối gọi lại xác nhận khung giờ họp trong vài giây.
+
+00:03:21.726 --> 00:03:30.681
+Ba vai trò đăng nhập riêng gồm quản lý, nhân viên và khách hàng, mật khẩu lưu dạng băm SHA-256 trong cơ sở dữ liệu, mật khẩu khởi tạo chỉ ghi trong tài liệu hướng dẫn cài đặt.
+
+00:03:30.681 --> 00:03:36.101
+Khi quay giới thiệu, ô đăng nhập được làm mờ trước khi điền để không lộ thông tin tài khoản trên khung hình.
+
+00:03:36.101 --> 00:03:39.871
+Đăng nhập sai báo lỗi rõ ràng, đăng xuất xong không vào lại được trang cũ.
+
+00:03:39.871 --> 00:03:40.578
+Đã kiểm chứng.
+
+00:03:40.578 --> 00:03:50.362
+Lịch xử lý xếp các lượt đặt phòng theo ngày tạo mới nhất trước, hiển thị hai mươi bốn lượt gần nhất để điều phối nắm lượt đang chờ xếp phòng, lượt chờ xác nhận và việc cần chốt trước buổi họp sắp tới.
+
+00:03:50.362 --> 00:03:57.033
+Ba nhân sự gồm điều phối Mai, kỹ thuật Tuấn và chăm sóc Lan được ghi rõ ở cột phụ trách, tránh cảnh lượt đặt phòng treo không ai nhận.
+
+00:03:57.033 --> 00:04:03.037
+Khách hàng đăng nhập chỉ thấy lượt đặt phòng của chính mình, còn nhân viên và quản lý thấy toàn bộ lượt đặt phòng của đơn vị.
+
+00:04:03.037 --> 00:04:07.484
+Lịch dùng chung dữ liệu với trang đặt phòng nên cập nhật trạng thái ở đâu cũng đồng bộ ngay.
+
+00:04:07.484 --> 00:04:08.151
+Đã kiểm chứng.
+
+00:04:08.151 --> 00:04:18.999
+Trang khung giờ trống theo dõi lịch còn trống của từng phòng bằng thanh tiến trình trực quan, phòng còn từ năm khung giờ trở xuống được gắn cảnh báo sắp kín lịch để điều phối chủ động mở thêm khung giờ hoặc xếp lịch chờ cho khách.
+
+00:04:18.999 --> 00:04:25.553
+Hội trường tám mươi người, hội trường một trăm hai mươi người và combo sự kiện trọn gói là các mục sắp kín lịch trong dữ liệu khởi tạo.
+
+00:04:25.553 --> 00:04:35.045
+Khi tạo lượt đặt phòng mới, khung giờ trống giảm tương ứng ngay lập tức, và hệ thống chặn tạo lượt nếu số giờ thuê vượt khung giờ còn lại, tránh nhận trùng lịch khiến hai đoàn khách đến cùng một phòng.
+
+00:04:35.045 --> 00:04:35.723
+Đã kiểm chứng.
+
+00:04:35.723 --> 00:04:42.955
+Mỗi lượt đặt phòng được cập nhật trạng thái ngay trên dòng của nó, đi qua mới tiếp nhận, đang xử lý, chờ xác nhận rồi đã hoàn thành hoặc đã hủy.
+
+00:04:42.955 --> 00:04:50.639
+Khi lượt combo vừa tạo chuyển sang đã hoàn thành, hệ thống tự ghi một phiếu thu tiền mặt hai triệu bốn trăm nghìn đồng, đưa tổng số phiếu thu từ bảy lên tám.
+
+00:04:50.639 --> 00:04:55.385
+Hoàn thành lại lần nữa cũng không ghi trùng phiếu, tránh doanh thu bị nhân đôi khi nhân viên bấm nhầm.
+
+00:04:55.385 --> 00:05:02.617
+Trạng thái lạ ngoài danh sách năm trạng thái chuẩn bị chặn ngay ở máy chủ, bảo đảm dữ liệu báo cáo luôn sạch và khớp với sổ thu tiền thuê phòng.
+
+00:05:02.617 --> 00:05:03.295
+Đã kiểm chứng.
+
+00:05:03.295 --> 00:05:12.563
+Trang báo cáo tổng hợp doanh thu hoàn thành mười ba triệu bảy trăm nghìn đồng, tổng đã thu, số lượt đặt phòng theo từng trạng thái và cho xuất CSV tiếng Việt để đối chiếu sổ sách cuối tháng.
+
+00:05:12.563 --> 00:05:22.526
+Bảy phiếu thu khởi tạo gồm tiền mặt mười triệu một trăm tám mươi nghìn đồng, chuyển khoản hai triệu hai trăm hai mươi nghìn và thẻ một triệu ba trăm nghìn đồng, cộng đúng doanh thu hoàn thành trên bảng tổng quan.
+
+00:05:22.526 --> 00:05:30.173
+Trang thanh toán liệt kê từng phiếu thu gắn với mã đặt phòng, số tiền, phương thức và ngày thu để kế toán rà soát nhanh khi khách hỏi lại tiền thuê phòng.
+
+00:05:30.173 --> 00:05:30.868
+Đã kiểm chứng.
+
+00:05:30.868 --> 00:05:47.411
+Trang cài đặt chỉ quản lý truy cập được, ghi rõ đội vận hành gồm điều phối Mai, kỹ thuật Tuấn và chăm sóc Lan cùng quy tắc phân quyền ba vai kiểm tra ở máy chủ: quản lý vào mọi trang, nhân viên vận hành lượt đặt phòng, khung giờ trống, thanh toán và báo cáo nhưng không vào cài đặt, khách hàng chỉ xem lượt đặt phòng của chính mình.
+
+00:05:47.411 --> 00:05:54.304
+Giới hạn được ghi rõ trong hệ thống: chưa nối lịch ngoài, khóa cửa thông minh hay cổng thanh toán trực tuyến, hủy đặt phòng không tự hoàn khung giờ.
+
+00:05:54.304 --> 00:05:55.000
+MeetRoom Hub sẵn sàng vận hành phòng họp theo giờ ngay sau khi cài đặt.
+
+00:05:55.000 --> 00:05:56.600
+Đã kiểm chứng.
+
+00:05:56.600 --> 00:05:58.440
+Cảm ơn bạn đã theo dõi phần giới thiệu MeetRoom Hub.

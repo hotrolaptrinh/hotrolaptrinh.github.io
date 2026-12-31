@@ -1,0 +1,135 @@
+1
+00:00:04,400 --> 00:00:08,961
+Chào bạn, đây là phần mềm quản lý phòng khám thú cưng An Bình.
+
+2
+00:00:08,961 --> 00:00:17,757
+Phần mềm gom chủ nuôi, thú cưng, lịch hẹn khám, hồ sơ khám, đơn thuốc, tiêm phòng, hóa đơn, kho thuốc và báo cáo vào một nơi.
+
+3
+00:00:17,757 --> 00:00:26,553
+Trang đăng nhập dùng ảnh bác sĩ thú y thật, hai ô tài khoản và mật khẩu để trống, không hiện sẵn thông tin đăng nhập mẫu.
+
+4
+00:00:33,053 --> 00:00:36,241
+Tôi đăng nhập bằng tài khoản quản trị của phòng khám.
+
+5
+00:00:36,241 --> 00:00:40,299
+Hệ thống có ba vai trò gồm quản trị, bác sĩ và lễ tân.
+
+6
+00:00:40,299 --> 00:00:47,255
+Quyền được chặn ngay tại máy chủ, nên bác sĩ không thu tiền hóa đơn được và lễ tân không mở được báo cáo.
+
+7
+00:00:47,255 --> 00:00:51,892
+Mật khẩu được băm kèm muối ngẫu nhiên trước khi lưu vào cơ sở dữ liệu.
+
+8
+00:00:58,392 --> 00:01:04,260
+Trang tổng quan cho thấy hôm nay có năm lịch hẹn, trong đó bốn lịch đang chờ khám.
+
+9
+00:01:04,260 --> 00:01:17,951
+Phòng khám đang theo dõi mười hai thú cưng của mười chủ nuôi, doanh thu tháng này là năm triệu năm trăm ba mươi bảy nghìn đồng, còn hai hóa đơn chưa thu với tổng năm trăm bảy mươi lăm nghìn đồng.
+
+10
+00:01:24,451 --> 00:01:31,871
+Ở trang chủ nuôi, tôi thêm hồ sơ chị Nguyễn Khánh Vy với số điện thoại, thư điện tử và địa chỉ tại Hà Nội.
+
+11
+00:01:31,871 --> 00:01:36,027
+Số điện thoại phải gồm mười chữ số và bắt đầu bằng số không.
+
+12
+00:01:36,027 --> 00:01:42,854
+Danh sách chủ nuôi có ô tìm kiếm nhanh theo tên hoặc số điện thoại để lễ tân tra cứu khi khách đến.
+
+13
+00:01:49,354 --> 00:01:57,025
+Tiếp theo, tôi thêm bé Mochi, mèo Anh lông ngắn, lông xám xanh, nặng ba phẩy sáu ki lô gam, gắn với chủ nuôi vừa tạo.
+
+14
+00:01:57,025 --> 00:02:06,172
+Hồ sơ từng bé lưu loài, giống, giới tính, ngày sinh, cân nặng, màu lông và ghi chú chăm sóc, giúp bác sĩ nắm nhanh tình trạng trước mỗi lần khám.
+
+15
+00:02:12,672 --> 00:02:19,226
+Giờ tôi đặt lịch tiêm vắc xin bốn bệnh cho bé Mochi với bác sĩ Trần Ngọc Lan vào sáng mai.
+
+16
+00:02:19,226 --> 00:02:23,907
+Hệ thống tự động chặn trùng giờ của bác sĩ và của từng thú cưng.
+
+17
+00:02:23,907 --> 00:02:30,773
+Lịch đã hoàn thành, đã hủy hoặc khách không đến là trạng thái cuối, không chuyển ngược và không sửa được nữa.
+
+18
+00:02:37,273 --> 00:02:48,093
+Ở trang hồ sơ khám, tôi ghi triệu chứng hắt hơi, chẩn đoán viêm đường hô hấp trên mức độ nhẹ, hướng điều trị, cân nặng, nhiệt độ và hẹn tái khám cho bé Mochi.
+
+19
+00:02:48,093 --> 00:02:55,822
+Tôi kê thêm bảy gói men tiêu hóa, kho thuốc trừ tồn ngay khi lưu và không cho kê vượt số lượng còn trong kho.
+
+20
+00:03:02,322 --> 00:03:10,375
+Trang tiêm phòng ghi nhận mũi vắc xin bốn bệnh cho mèo của bé Mochi, kèm số lô vắc xin và ngày nhắc tiêm lại sau một năm.
+
+21
+00:03:10,375 --> 00:03:19,291
+Danh sách nhắc lịch cho thấy các bé sắp đến hạn cùng số điện thoại chủ nuôi, trong đó có mũi đã quá hạn cần liên hệ ngay để hẹn lại.
+
+22
+00:03:25,791 --> 00:03:35,496
+Ở trang hóa đơn, tôi lập hóa đơn cho chị Nguyễn Khánh Vy gồm dịch vụ tiêm vắc xin bốn bệnh và bảy gói men tiêu hóa, giảm giá hai mươi nghìn đồng.
+
+23
+00:03:35,496 --> 00:03:44,908
+Dòng thu chọn từ kho trừ tồn ngay khi lập, hóa đơn chưa thu hủy được để hoàn kho đúng một lần, đã thu thì không hủy và không thu hai lần.
+
+24
+00:03:51,408 --> 00:03:58,433
+Trang kho thuốc cho thấy tồn kho, mức cảnh báo sắp hết và hạn sử dụng của từng thuốc, vắc xin và vật tư.
+
+25
+00:03:58,433 --> 00:04:01,946
+Tôi nhập bổ sung mười liều vắc xin bốn bệnh cho mèo.
+
+26
+00:04:01,946 --> 00:04:08,093
+Hệ thống chặn bán hoặc kê thuốc đã hết hạn, và điều chỉnh sau kiểm kê phải ghi rõ lý do.
+
+27
+00:04:14,593 --> 00:04:24,673
+Trang dịch vụ là bảng giá của phòng khám với mười hai dịch vụ thuộc các nhóm khám bệnh, tiêm phòng, phẫu thuật, nha khoa, chẩn đoán hình ảnh, xét nghiệm và chăm sóc.
+
+28
+00:04:24,673 --> 00:04:31,492
+Mỗi dịch vụ có giá và thời lượng dự kiến, lễ tân chọn nhanh khi đặt lịch hoặc lập hóa đơn cho khách.
+
+29
+00:04:37,992 --> 00:04:47,506
+Trang báo cáo tổng hợp doanh thu và lượt khám theo tháng, biểu đồ doanh thu theo ngày, nội dung thu nhiều nhất và lượt khám theo bác sĩ.
+
+30
+00:04:47,506 --> 00:04:58,003
+Nhờ đó quản trị nhìn rõ ngày nào đông khách, dịch vụ nào được chọn nhiều và hóa đơn nào còn chờ thu, thay vì đối chiếu thủ công nhiều sổ rời.
+
+31
+00:05:04,503 --> 00:05:15,550
+Tổng kết lại, phần mềm đã kiểm chứng các nghiệp vụ chính trên bản chạy thật, từ đăng nhập phân quyền, đặt lịch, khám và kê đơn, tiêm phòng, hóa đơn đến kho thuốc và báo cáo.
+
+32
+00:05:15,550 --> 00:05:23,910
+Giới hạn hiện tại là chưa nhắn tin hay gửi thư điện tử tự động thật, chưa thanh toán trực tuyến và chưa đồng bộ nhiều chi nhánh.
+
+33
+00:05:25,000 --> 00:05:26,500
+Đã kiểm chứng.
+
+34
+00:05:26,870 --> 00:05:30,500
+Cảm ơn các bạn đã theo dõi phần mềm quản lý phòng khám thú cưng An Bình.

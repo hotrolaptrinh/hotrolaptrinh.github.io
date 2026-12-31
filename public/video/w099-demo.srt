@@ -1,0 +1,203 @@
+1
+00:00:00,000 --> 00:00:07,504
+Chào mừng bạn đến với SplitMate, ứng dụng quản lý chi tiêu nhóm dành cho bạn bè và đồng nghiệp thường xuyên chia tiền ăn uống, đi lại, giải trí và sinh hoạt chung.
+
+2
+00:00:07,504 --> 00:00:13,442
+Hệ thống tập trung danh mục chi, thành viên, khoản chi, lịch xử lý, quỹ nhóm, thanh toán hoàn tiền và báo cáo trong cùng một nơi.
+
+3
+00:00:13,442 --> 00:00:17,908
+Ngay sau khung mở đầu, màn hình đăng nhập hiện ra với ảnh chia sẻ thật, hai ô nhập đang để trống.
+
+4
+00:00:17,908 --> 00:00:22,465
+Giao diện sáng rõ, chữ lớn dễ đọc, phù hợp để thủ quỹ ghi nhận khoản chi ngay sau mỗi buổi gặp mặt.
+
+5
+00:00:23,465 --> 00:00:28,895
+Quản lý nhập thông tin tài khoản của mình vào hai ô đăng nhập, nội dung nhập được che kín để bảo vệ thông tin cá nhân.
+
+6
+00:00:28,895 --> 00:00:33,128
+Sau khi bấm nút đăng nhập, hệ thống kiểm tra vai trò và chuyển thẳng vào màn hình tổng quan.
+
+7
+00:00:33,128 --> 00:00:40,443
+Thanh điều hướng bên trái liệt kê đầy đủ các khu vực làm việc, từ khoản chi, danh mục, thành viên, lịch xử lý, quỹ nhóm cho tới thanh toán, báo cáo và cài đặt.
+
+8
+00:00:40,443 --> 00:00:45,873
+Toàn bộ thao tác diễn ra gọn gàng trên trình duyệt, không cần cài thêm phần mềm phụ trợ cho máy tính của thủ quỹ nhóm.
+
+9
+00:00:46,873 --> 00:00:50,010
+Màn hình tổng quan cho thấy ngay bức tranh chi tiêu chung của nhóm.
+
+10
+00:00:50,010 --> 00:00:57,782
+Hiện có ba mươi sáu khoản chi, hai mươi hai khoản đang trong quá trình xử lý, hai mươi bốn thành viên và tổng tiền hoàn thành ba triệu ba trăm sáu mươi ba nghìn đồng.
+
+11
+00:00:57,782 --> 00:01:03,962
+Bảng khoản chi gần đây hiển thị mã, thành viên ứng tiền, nội dung, số phần, tổng tiền, trạng thái, người phụ trách và ngày ghi nhận.
+
+12
+00:01:03,962 --> 00:01:09,675
+Nhờ bốn chỉ số nổi bật này, thủ quỹ nắm được quỹ nhóm còn bao nhiêu khoản chờ đối soát chỉ trong vài giây khi mở ứng dụng.
+
+13
+00:01:10,675 --> 00:01:21,251
+Khu vực danh mục giới thiệu hai mươi mục chi đang được nhóm theo dõi, từ ăn trưa văn phòng, taxi đi sân bay, thuê sân cầu lông, mua đồ picnic, cà phê họp nhóm, vé xem phim, thuê phòng họp, đặt đồ ăn tối, quà sinh nhật tới chi phí du lịch.
+
+14
+00:01:21,251 --> 00:01:26,095
+Mỗi thẻ ghi rõ nhóm, mô tả, đơn giá, trạng thái và số dư quỹ còn lại để thủ quỹ chọn nhanh đúng loại chi.
+
+15
+00:01:26,095 --> 00:01:30,539
+Nhờ danh mục rõ ràng, các khoản chi chung không bị ghi lẫn với chi tiêu cá nhân của từng thành viên.
+
+16
+00:01:31,539 --> 00:01:36,844
+Danh sách thành viên lưu hai mươi bốn hồ sơ thành viên với họ tên, số điện thoại, email, địa chỉ và ghi chú riêng.
+
+17
+00:01:36,844 --> 00:01:43,546
+Nhờ thông tin tập trung, thủ quỹ dễ dàng liên hệ nhắc hoàn tiền, xác nhận phần chia của từng người và theo dõi những thành viên cần hỗ trợ thêm.
+
+18
+00:01:43,546 --> 00:01:47,408
+Việc rà soát theo từng hàng giúp nhóm không bỏ sót ai trong đợt đối soát cuối tuần.
+
+19
+00:01:47,408 --> 00:01:53,784
+Khi thành viên tham gia hoạt động tiếp theo, thủ quỹ chỉ cần mở lại hồ sơ cũ để tiếp tục ghi nhận mà không phải hỏi lại thông tin từ đầu.
+
+20
+00:01:54,784 --> 00:02:02,427
+Bây giờ, quản lý tạo một khoản chi mới cho chị Trần Thu Hà với nội dung ăn trưa văn phòng, số phần một, kèm ghi chú chị Hà ứng tiền và chia đều cho sáu người trong nhóm.
+
+21
+00:02:02,427 --> 00:02:12,015
+Hệ thống kiểm tra số dư quỹ, tự trừ một phần quỹ của mục ăn trưa và ghi nhận tổng tiền sáu mươi chín nghìn đồng, đưa khoản chi vào danh sách với trạng thái mới tiếp nhận để thủ quỹ xác nhận và đối soát phần chia.
+
+22
+00:02:12,015 --> 00:02:17,714
+Khoản mới nằm ở đầu danh sách, sẵn sàng cho bước lọc và cập nhật trạng thái ngay khi các thành viên xác nhận số tiền của mình.
+
+23
+00:02:18,714 --> 00:02:22,665
+Để kiểm tra các khoản vừa tiếp nhận, quản lý lọc danh sách theo trạng thái mới tiếp nhận.
+
+24
+00:02:22,665 --> 00:02:28,704
+Khoản ăn trưa văn phòng vừa tạo xuất hiện ngay đầu bảng với đầy đủ thành viên ứng tiền, nội dung, số phần, tổng tiền và người phụ trách.
+
+25
+00:02:28,704 --> 00:02:35,497
+Sau khi liên hệ xác nhận với nhóm, quản lý chuyển trạng thái sang đang xử lý rồi bấm lưu, giúp cả nhóm cùng nắm tiến độ và tránh ghi trùng một khoản chi.
+
+26
+00:02:35,497 --> 00:02:40,204
+Trạng thái rõ ràng theo từng nhãn giúp bất kỳ thành viên nào cũng biết khoản chi đang ở bước đối soát nào.
+
+27
+00:02:41,204 --> 00:02:46,828
+Lịch xử lý sắp xếp các khoản chi theo ngày ghi nhận để thủ quỹ nhìn rõ thứ tự công việc và những khoản cần đối soát trước.
+
+28
+00:02:46,828 --> 00:02:51,623
+Từ đây, nhóm chủ động phân công trưởng nhóm An, thủ quỹ Mai và thành viên Tuấn cho từng khoản chi chung.
+
+29
+00:02:51,623 --> 00:02:57,432
+Cách trình bày theo bảng giúp việc rà soát cuối tuần diễn ra nhanh, hạn chế chồng chéo giữa khoản ăn uống, đi lại và giải trí.
+
+30
+00:02:57,432 --> 00:03:03,425
+Nhờ lịch xử lý tập trung, thủ quỹ cân đối được số khoản cần nhắc hoàn tiền giữa các ngày, tránh dồn quá nhiều việc vào cuối tháng.
+
+31
+00:03:04,425 --> 00:03:09,317
+Khu vực quỹ nhóm cho biết số dư quỹ còn lại của từng mục chi bằng thẻ thông tin và thanh tỉ lệ trực quan.
+
+32
+00:03:09,317 --> 00:03:14,534
+Những mục sắp hết quỹ được nhận diện sớm để nhóm ngừng chi thêm hoặc đóng góp bổ sung trước hoạt động tiếp theo.
+
+33
+00:03:14,534 --> 00:03:20,264
+Nhờ theo dõi số dư thường xuyên, mỗi khoản chi đều được cân nhắc hợp lý, thành viên biết trước phần tiền mình cần hoàn lại.
+
+34
+00:03:20,264 --> 00:03:30,374
+Thanh tỉ lệ càng đầy càng cho thấy mục chi đang còn nhiều quỹ; khoản chi vượt số dư quỹ sẽ bị chặn ngay khi tạo, còn khoản bị hủy sẽ hoàn quỹ đúng một lần, là tín hiệu để yên tâm tổ chức thêm hoạt động chung cho nhóm.
+
+35
+00:03:31,374 --> 00:03:38,367
+Màn hình thanh toán tổng hợp bảy khoản hoàn tiền đã ghi nhận từ các khoản chi hoàn thành, với mã khoản chi, số tiền, phương thức và ngày thanh toán.
+
+36
+00:03:38,367 --> 00:03:43,376
+Thành viên có thể hoàn tiền bằng tiền mặt, chuyển khoản hoặc thẻ, còn thủ quỹ dễ dàng đối chiếu cuối ngày.
+
+37
+00:03:43,376 --> 00:03:49,802
+Tổng số tiền đã ghi nhận khớp với tổng tiền hoàn thành ba triệu ba trăm sáu mươi ba nghìn đồng hiển thị trên màn hình tổng quan ban đầu.
+
+38
+00:03:49,802 --> 00:03:54,292
+Sổ thanh toán rõ ràng giúp kiểm tra cuối tuần minh bạch, hạn chế sai sót khi tổng kết quỹ nhóm.
+
+39
+00:03:55,292 --> 00:04:03,104
+Báo cáo thống kê số khoản chi theo từng trạng thái, gồm tám khoản mới tiếp nhận, tám khoản đang xử lý, bảy khoản chờ xác nhận, bảy khoản đã hoàn thành và bảy khoản đã hủy.
+
+40
+00:04:03,104 --> 00:04:07,672
+Các thanh tỉ lệ giúp thủ quỹ nhận biết khâu nào đang tồn đọng để nhắc thành viên hoàn tiền kịp thời.
+
+41
+00:04:07,672 --> 00:04:13,428
+Khi cần lưu trữ hoặc chia sẻ nội bộ, nhóm có thể xuất toàn bộ danh sách ba mươi bảy khoản chi ra tệp CSV ngay từ màn hình này.
+
+42
+00:04:13,428 --> 00:04:16,352
+Biểu đồ này đủ để đánh giá hiệu quả đối soát chi tiêu theo tuần.
+
+43
+00:04:17,352 --> 00:04:21,204
+Màn hình cài đặt giới thiệu thông tin SplitMate cùng đội phụ trách vận hành quỹ nhóm.
+
+44
+00:04:21,204 --> 00:04:30,858
+Hệ thống ghi nhận ba nhóm vai trò gồm quản lý, nhân viên và thành viên, thành viên chỉ xem, không tạo hay sửa khoản chi và không vào được cài đặt, phù hợp với cách tổ chức của một nhóm bạn bè hoặc đồng nghiệp nhỏ.
+
+45
+00:04:30,858 --> 00:04:36,206
+Đây là nơi quản lý kiểm tra nhanh thông tin nền tảng trước khi bàn giao vai trò thủ quỹ hoặc hướng dẫn thành viên mới.
+
+46
+00:04:36,206 --> 00:04:43,231
+Thông tin nhân sự hiển thị ngay tại đây giúp thành viên nhanh chóng làm quen với người phụ trách và phân công công việc trong những ngày đầu tham gia nhóm.
+
+47
+00:04:44,231 --> 00:04:49,361
+Quay lại màn hình tổng quan, toàn bộ hoạt động chi tiêu nhóm vẫn được cập nhật rõ ràng sau các thao tác vừa thực hiện.
+
+48
+00:04:49,361 --> 00:04:55,534
+SplitMate giúp việc ghi nhận khoản chi, chia tiền, theo dõi quỹ nhóm, sắp xếp lịch đối soát và kiểm tra hoàn tiền trở nên gọn gàng, minh bạch.
+
+49
+00:04:55,534 --> 00:05:00,837
+Mỗi màn hình đều phục vụ một khâu cụ thể trong hành trình chi tiêu chung, từ lúc ứng tiền cho tới khi hoàn thành đối soát.
+
+50
+00:05:02,350 --> 00:05:03,836
+Đã kiểm chứng.
+
+51
+00:05:03,968 --> 00:05:05,837
+Cảm ơn bạn đã theo dõi phần giới thiệu này.

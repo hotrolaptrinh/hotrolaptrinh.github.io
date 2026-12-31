@@ -1,0 +1,243 @@
+1
+00:00:05,000 --> 00:00:09,557
+Xin chào bạn, đây là BabyVax Care, hệ thống quản lý tiêm chủng trẻ em dành cho phòng tiêm quy mô nhỏ.
+
+2
+00:00:09,557 --> 00:00:13,888
+Trang đăng nhập chia hai phần, bên trái là ảnh quầy lễ tân và phòng chờ sáng sủa tại cơ sở y tế,
+
+3
+00:00:13,888 --> 00:00:21,196
+bên phải là biểu mẫu đăng nhập gọn gàng với hai ô trống. Hệ thống quản lý hồ sơ trẻ gắn phụ huynh, danh mục vắc xin, lịch hẹn tiêm theo ngày hẹn riêng, lịch tuần,
+
+4
+00:00:21,196 --> 00:00:23,993
+suất tiêm còn trống, thanh toán và báo cáo trong cùng một nơi.
+
+5
+00:00:23,993 --> 00:00:28,053
+Nhờ vậy lễ tân không còn phải đối chiếu lịch hẹn trong tin nhắn với sổ thu tiền riêng nữa.
+
+6
+00:00:29,453 --> 00:00:33,847
+Tôi đăng nhập bằng tài khoản quản lý. Email và mật khẩu được nhập trực tiếp trên biểu mẫu,
+
+7
+00:00:33,847 --> 00:00:37,069
+mật khẩu luôn hiển thị dạng dấu chấm và không đọc trong video này.
+
+8
+00:00:37,069 --> 00:00:44,001
+Máy chủ kiểm tra thông tin với băm mật khẩu đã lưu, đúng thông tin mới tạo phiên đăng nhập phía máy chủ và đặt cookie an toàn cho trình duyệt.
+
+9
+00:00:44,001 --> 00:00:49,712
+Hệ thống có ba vai trò gồm quản lý, nhân viên và phụ huynh, mỗi vai trò chỉ mở được những trang thuộc quyền của mình,
+
+10
+00:00:49,712 --> 00:00:52,739
+kiểm tra ngay tại máy chủ chứ không chỉ ẩn nút trên giao diện.
+
+11
+00:00:54,139 --> 00:01:00,364
+Đây là trang tổng quan sau khi đăng nhập. Bốn thẻ số liệu cho thấy hai mươi bốn hồ sơ trẻ, hai mươi hai lịch hẹn đang xử lý,
+
+12
+00:01:00,364 --> 00:01:04,732
+hai mươi bốn phụ huynh và doanh thu hoàn thành chín triệu hai trăm năm mươi nghìn đồng.
+
+13
+00:01:04,732 --> 00:01:10,154
+Phía dưới là các lịch hẹn sắp tới xếp theo ngày hẹn tiêm, mỗi dòng ghi rõ tên trẻ, phụ huynh, nội dung tiêm,
+
+14
+00:01:10,154 --> 00:01:19,642
+ngày hẹn, số mũi, tổng tiền, trạng thái và người phụ trách. Đầu mỗi ca làm việc, lễ tân chỉ cần mở trang này là biết hôm nay và những ngày tới có bé nào đến tiêm, lịch nào còn chờ xác nhận.
+
+15
+00:01:21,042 --> 00:01:26,839
+Trang hồ sơ trẻ là phần cốt lõi của phòng tiêm. Mỗi hồ sơ ghi họ tên trẻ, ngày sinh, tuổi tự tính theo tháng, giới tính,
+
+16
+00:01:26,839 --> 00:01:30,075
+phụ huynh đi kèm và ghi chú quan trọng như dị ứng hay tiền sử tiêm.
+
+17
+00:01:30,075 --> 00:01:33,311
+Tôi tìm nhanh theo tên trẻ để mở đúng hồ sơ khi phụ huynh gọi điện.
+
+18
+00:01:33,311 --> 00:01:37,804
+Nhờ gắn trẻ với phụ huynh ngay từ hồ sơ, mọi lịch hẹn sau này đều lấy đúng thông tin liên hệ,
+
+19
+00:01:37,804 --> 00:01:43,069
+tránh nhầm lẫn giữa các bé trùng tên. Phụ huynh đăng nhập vào cũng chỉ nhìn thấy hồ sơ trẻ của gia đình mình.
+
+20
+00:01:44,469 --> 00:01:52,867
+Bây giờ tôi thêm một hồ sơ trẻ mới ngay trên trang này. Tôi nhập họ tên bé, chọn ngày sinh, giới tính, chọn phụ huynh trong danh sách và ghi chú thêm về tình trạng của bé.
+
+21
+00:01:52,867 --> 00:01:58,270
+Bấm nút thêm hồ sơ trẻ, hệ thống kiểm tra dữ liệu hợp lệ rồi ghi vào cơ sở dữ liệu và hiển thị ngay trong danh
+
+22
+00:01:58,270 --> 00:02:03,869
+sách. Nếu ngày sinh không hợp lệ hoặc thiếu phụ huynh, máy chủ sẽ chặn và báo lỗi rõ ràng thay vì ghi dữ liệu sai.
+
+23
+00:02:03,869 --> 00:02:07,110
+Hồ sơ mới này sẵn sàng để đặt lịch hẹn tiêm ngay ở bước tiếp theo.
+
+24
+00:02:08,510 --> 00:02:17,464
+Trang danh mục gồm hai mươi vắc xin và dịch vụ riêng biệt. Nhóm sơ sinh có vắc xin BCG phòng lao và viêm gan B sơ sinh. Nhóm nhũ nhi có sáu trong một, phế cầu, rota và Hib.
+
+25
+00:02:17,464 --> 00:02:22,305
+Nhóm mầm non có cúm mùa, sởi, sởi quai bị rubella, thủy đậu, viêm não Nhật Bản và viêm gan A.
+
+26
+00:02:22,305 --> 00:02:27,563
+Ngoài ra còn thương hàn, phòng dại, HPV cho thiếu niên, khám sàng lọc, xét nghiệm, tư vấn dinh dưỡng,
+
+27
+00:02:27,563 --> 00:02:33,341
+nhắc lịch và sổ tiêm điện tử. Mỗi mục có mô tả riêng, giá riêng và suất còn trống riêng để tư vấn đúng độ tuổi.
+
+28
+00:02:34,741 --> 00:02:40,232
+Tôi tạo lịch hẹn tiêm mới cho bé vừa thêm hồ sơ. Trước hết chọn hồ sơ trẻ, phụ huynh tự động đi kèm theo hồ sơ.
+
+29
+00:02:40,232 --> 00:02:45,822
+Tiếp theo chọn nội dung tiêm, chọn ngày hẹn tiêm riêng khác với ngày tạo lịch, nhập số mũi và ghi chú cho lễ tân.
+
+30
+00:02:45,822 --> 00:02:53,489
+Khi bấm tạo lịch hẹn, máy chủ kiểm tra suất tiêm còn đủ, kiểm tra bé chưa đặt trùng cùng nội dung trong cùng ngày hẹn và ngày hẹn chưa đủ hai mươi bốn mũi.
+
+31
+00:02:53,489 --> 00:02:59,623
+Đạt mọi điều kiện, hệ thống trừ suất ngay, tính tổng tiền theo đơn giá và đưa lịch vào danh sách ở trạng thái mới tiếp nhận.
+
+32
+00:03:01,023 --> 00:03:04,549
+Danh sách lịch tiêm lọc được theo từ khóa, trạng thái và ngày hẹn cụ thể.
+
+33
+00:03:04,549 --> 00:03:10,538
+Tôi lọc các lịch mới tiếp nhận để xử lý trước, sau đó chuyển một lịch sang đang xử lý và bấm lưu ngay trên dòng của lịch đó.
+
+34
+00:03:10,538 --> 00:03:14,595
+Năm trạng thái gồm mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+35
+00:03:14,595 --> 00:03:20,294
+Lịch đã hoàn thành hoặc đã hủy là trạng thái cuối, hệ thống chặn chuyển tiếp để tránh sai lệch suất tiêm và phiếu thu.
+
+36
+00:03:20,294 --> 00:03:23,723
+Nếu hủy một lịch chưa hoàn thành, suất tiêm được hoàn lại đúng một lần.
+
+37
+00:03:25,123 --> 00:03:29,503
+Trang lịch tuần hiển thị bảy cột ngày xếp theo ngày hẹn tiêm chứ không theo ngày tạo lịch.
+
+38
+00:03:29,503 --> 00:03:33,396
+Mỗi ô ngày ghi tên trẻ, nội dung tiêm, trạng thái và tổng số mũi hẹn trong ngày.
+
+39
+00:03:33,396 --> 00:03:38,311
+Lễ tân nhìn một lượt là biết ngày nào đông, ngày nào còn trống để tư vấn phụ huynh chọn ngày phù hợp,
+
+40
+00:03:38,311 --> 00:03:42,010
+đồng thời không nhận vượt sức chứa hai mươi bốn mũi mỗi ngày của phòng tiêm.
+
+41
+00:03:42,010 --> 00:03:46,876
+Nút tuần trước và tuần sau giúp xem nhanh lịch hẹn của các tuần kế tiếp khi phụ huynh muốn dời lịch.
+
+42
+00:03:48,276 --> 00:03:52,784
+Trang phụ huynh lưu họ tên, điện thoại, email, địa chỉ và ghi chú liên hệ của hai mươi bốn phụ huynh,
+
+43
+00:03:52,784 --> 00:03:59,257
+thêm mới có kiểm tra số điện thoại mười số và trùng số. Trang suất tiêm còn trống dùng thanh tiến trình cho thấy từng vắc xin còn bao nhiêu suất,
+
+44
+00:03:59,257 --> 00:04:05,015
+mục sắp hết suất được đánh dấu rõ để chủ động nhập thêm. Trước khi xác nhận lịch với phụ huynh, nhân viên đối chiếu suất tại đây,
+
+45
+00:04:05,015 --> 00:04:09,210
+vì tạo lịch tự trừ suất và hủy lịch hoàn suất một lần nên số liệu luôn khớp với lịch hẹn thật.
+
+46
+00:04:10,610 --> 00:04:15,084
+Trang thanh toán liệt kê mười hai phiếu thu của các lịch đã hoàn thành, gồm mã lịch, số tiền,
+
+47
+00:04:15,084 --> 00:04:21,579
+phương thức và ngày thu. Khi một lịch chuyển sang đã hoàn thành, hệ thống tự ghi đúng một phiếu thu và không ghi trùng nếu bấm lưu lại.
+
+48
+00:04:21,579 --> 00:04:27,063
+Trang báo cáo tổng hợp doanh thu chín triệu hai trăm năm mươi nghìn đồng, phân bố năm trạng thái và số liệu hồ sơ.
+
+49
+00:04:27,063 --> 00:04:31,441
+Quản lý xuất được tệp CSV gồm mã lịch, tên trẻ, phụ huynh, nội dung tiêm, ngày hẹn, số mũi,
+
+50
+00:04:31,441 --> 00:04:33,943
+tổng tiền và trạng thái để đối chiếu bằng bảng tính.
+
+51
+00:04:35,343 --> 00:04:39,558
+Trang cài đặt chỉ quản lý mới mở được, nhân viên và phụ huynh mở sẽ bị máy chủ chặn.
+
+52
+00:04:39,558 --> 00:04:43,923
+Tại đây ghi rõ nhân sự phụ trách, ba vai trò và sức chứa hai mươi bốn mũi mỗi ngày hẹn.
+
+53
+00:04:43,923 --> 00:04:48,389
+Cần lưu ý hệ thống là lịch quản lý của phòng tiêm, chưa nối hệ thống tiêm chủng quốc gia,
+
+54
+00:04:48,389 --> 00:04:53,709
+chưa có cổng thanh toán trực tuyến và thông báo đẩy, việc nhắc lịch hiện do lễ tân gọi điện cho phụ huynh.
+
+55
+00:04:53,709 --> 00:04:57,874
+Dữ liệu lưu trong SQLite cục bộ, phù hợp một phòng tiêm nhỏ và cần sao lưu định kỳ.
+
+56
+00:04:59,274 --> 00:05:03,835
+Quay lại trang tổng quan, toàn bộ hồ sơ trẻ, lịch hẹn theo ngày hẹn, lịch tuần, suất tiêm,
+
+57
+00:05:03,835 --> 00:05:09,409
+thanh toán và báo cáo đã nằm trong một hệ thống gọn nhẹ chạy bằng Python và SQLite, cài đặt chỉ bằng một lệnh.
+
+58
+00:05:09,409 --> 00:05:12,602
+BabyVax Care giúp phòng tiêm tiếp nhận nhanh, tránh trùng lịch,
+
+59
+00:05:12,602 --> 00:05:17,900
+cân đối sức chứa từng ngày và đối chiếu tiền thu rõ ràng, trong khi quyết định y tế vẫn thuộc về bác sĩ và điều dưỡng.
+
+60
+00:05:17,900 --> 00:05:19,380
+Đã kiểm chứng.
+
+61
+00:05:19,380 --> 00:05:21,572
+Cảm ơn bạn đã theo dõi phần giới thiệu này.

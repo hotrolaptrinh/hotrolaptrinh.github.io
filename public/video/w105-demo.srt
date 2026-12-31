@@ -1,0 +1,211 @@
+1
+00:00:04,400 --> 00:00:09,724
+FlashAI Study là hệ thống quản lý bộ thẻ flashcard học tập cho học sinh, sinh viên và người tự học.
+
+2
+00:00:09,724 --> 00:00:15,554
+Dữ liệu mẫu gồm hai mươi bốn người học, hai mươi mục bộ thẻ, cùng ba mươi sáu bộ thẻ đã ghi nhận.
+
+3
+00:00:15,554 --> 00:00:21,385
+Biên tập viên Lan soạn nội dung thẻ, giáo viên Sơn phụ trách ôn thi, hỗ trợ Vy tiếp nhận đăng ký học.
+
+4
+00:00:21,385 --> 00:00:27,976
+Video này đi qua đăng nhập, tổng quan, danh mục bộ thẻ, hồ sơ người học, bộ thẻ, lịch, sức chứa, thanh toán và báo cáo.
+
+5
+00:00:31,176 --> 00:00:36,295
+Trang đăng nhập dùng ảnh thật thư viện lớn nhiều sách, đúng bối cảnh học tập và tra cứu kiến thức.
+
+6
+00:00:36,295 --> 00:00:43,120
+Ba vai quản lý, nhân viên và khách hàng đăng nhập riêng bằng phiên thật, ô email và mật khẩu để trống, không hiển thị tài khoản mẫu.
+
+7
+00:00:43,120 --> 00:00:47,264
+Chưa đăng nhập thì mọi trang và thao tác đều bị chặn, đăng xuất sẽ hủy phiên.
+
+8
+00:00:47,264 --> 00:00:52,871
+Sau đăng nhập, biên tập viên Lan vào màn hình tổng quan để xem bộ thẻ gần đây và doanh thu hoàn thành.
+
+9
+00:00:56,071 --> 00:01:02,155
+Màn hình tổng quan hiển thị số người học, số bộ thẻ, bộ đang hoạt động và doanh thu từ bộ đã hoàn thành.
+
+10
+00:01:02,155 --> 00:01:07,225
+Danh sách gần đây cho thấy người học, bộ thẻ đã chọn, người phụ trách, trạng thái và tổng tiền.
+
+11
+00:01:07,225 --> 00:01:13,056
+Hỗ trợ Vy nhận ra ngay bộ mới tiếp nhận cần xác nhận mục tiêu IELTS hay ôn thi trung học phổ thông.
+
+12
+00:01:13,056 --> 00:01:18,126
+Quản lý dùng các con số này để quyết định mở thêm bộ lập trình Python cho học viên mới.
+
+13
+00:01:21,326 --> 00:01:27,385
+Danh mục gồm hai mươi mục khác nhau thuộc sáu nhóm ngôn ngữ, khoa học, xã hội, công nghệ, kinh tế và ôn thi.
+
+14
+00:01:27,385 --> 00:01:32,687
+Bộ tiếng Anh giao tiếp, bộ IELTS và bộ ôn thi trung học phổ thông là lựa chọn phổ biến nhất.
+
+15
+00:01:32,687 --> 00:01:37,989
+Mỗi mục có ba thẻ mẫu mặt trước và mặt sau, người học mở mặt sau rồi đánh dấu đã thuộc.
+
+16
+00:01:37,989 --> 00:01:44,554
+Bộ lập trình Python, SQL, an toàn thông tin, y học cơ bản và kinh tế phục vụ sinh viên và người đi làm tự học.
+
+17
+00:01:47,754 --> 00:01:52,937
+Hồ sơ người học lưu tên, số điện thoại, email, địa chỉ và ghi chú cho hai mươi bốn hồ sơ mẫu.
+
+18
+00:01:52,937 --> 00:01:57,649
+Nhân viên tìm nhanh theo tên, điện thoại hoặc email, và thêm người học mới ngay trên cùng màn hình.
+
+19
+00:01:57,649 --> 00:02:02,597
+Học viên yếu từ vựng IELTS được đánh dấu trong ghi chú để giáo viên Sơn tăng buổi ôn tập riêng.
+
+20
+00:02:02,597 --> 00:02:07,545
+Số điện thoại rõ ràng giúp hỗ trợ Vy nhắc lịch học và gửi tiến độ bộ thẻ cho người học.
+
+21
+00:02:10,745 --> 00:02:16,607
+Tạo bộ thẻ mới bắt đầu bằng chọn người học, chọn mục bộ thẻ, nhập số lượng, ngày, người phụ trách và ghi chú.
+
+22
+00:02:16,607 --> 00:02:21,493
+Tổng tiền tính theo giá gói nhân số lượng, hiển thị ngay trên danh sách bộ thẻ của hệ thống.
+
+23
+00:02:21,493 --> 00:02:27,600
+Bộ mới mang trạng thái mới tiếp nhận để biên tập viên Lan xác nhận trình độ và mục tiêu học với người đăng ký.
+
+24
+00:02:27,600 --> 00:02:32,730
+Ghi chú là nơi ghi chủ đề cần ôn, mốc thi quan trọng hoặc từ vựng hay sai cần luyện thêm.
+
+25
+00:02:35,930 --> 00:02:41,629
+Danh sách bộ thẻ lọc được theo năm trạng thái mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+26
+00:02:41,629 --> 00:02:47,100
+Nhân viên cập nhật trạng thái ngay trên từng dòng khi người học xác nhận, khi đang học hoặc khi đăng ký bị hủy.
+
+27
+00:02:47,100 --> 00:02:52,571
+Bộ lọc giúp giáo viên Sơn tách bộ chờ xác nhận khỏi bộ đã hoàn thành để chuẩn bị nội dung đúng thứ tự.
+
+28
+00:02:52,571 --> 00:02:57,358
+Ba mươi sáu bộ mẫu trải đều các trạng thái để người xem thấy rõ quy trình quản lý học tập.
+
+29
+00:03:00,558 --> 00:03:06,460
+Màn hình lịch gom bộ thẻ theo ngày để giáo viên Sơn biết ngày nào nhiều học viên ôn thi trung học phổ thông.
+
+30
+00:03:06,460 --> 00:03:11,379
+Buổi ôn IELTS và lập trình Python nên xếp cố định trong tuần để người học duy trì thói quen.
+
+31
+00:03:11,379 --> 00:03:16,297
+Hỗ trợ Vy dựa vào lịch để tránh xếp hai lớp cùng một giáo viên trong một khung giờ học.
+
+32
+00:03:16,297 --> 00:03:21,708
+Lịch ngoài và nhắc tự động chưa được nối, hệ thống ghi nhận lịch nội bộ trong ứng dụng cho trung tâm.
+
+33
+00:03:24,908 --> 00:03:29,829
+Màn hình kho và sức chứa cho thấy số lượng còn của từng bộ thẻ trong danh mục hai mươi mục.
+
+34
+00:03:29,829 --> 00:03:34,517
+Mục sắp hết được đánh dấu để quản lý cân nhắc giới hạn bộ IELTS giờ cao điểm cuối tuần.
+
+35
+00:03:34,517 --> 00:03:40,142
+Số lượng còn giúp hỗ trợ Vy không nhận thêm học viên vượt khả năng của biên tập viên và giáo viên hiện tại.
+
+36
+00:03:40,142 --> 00:03:45,767
+Đây là quản lý số lượng trong ứng dụng, không phải kết nối kho học liệu hay nền tảng học trực tuyến bên ngoài.
+
+37
+00:03:48,967 --> 00:03:54,767
+Thanh toán ghi nhận từng phần theo từng bộ thẻ với số tiền, phương thức và ngày thanh toán của người học.
+
+38
+00:03:54,767 --> 00:04:00,567
+Hệ thống kiểm tra số còn phải thu, không ghi vượt tổng tiền, thu đủ thì bộ thẻ chuyển đã hoàn thành.
+
+39
+00:04:00,567 --> 00:04:05,840
+Hỗ trợ Vy đối chiếu các khoản đã thu với tổng tiền gói học để tránh thiếu sót cuối tháng.
+
+40
+00:04:05,840 --> 00:04:11,904
+Cổng thanh toán trực tuyến thật chưa được nối, nhân viên ghi nhận tiền mặt hoặc chuyển khoản thủ công vào hệ thống.
+
+41
+00:04:15,104 --> 00:04:21,275
+Báo cáo tổng hợp doanh thu hoàn thành, số bộ thẻ và danh sách giao dịch để quản lý đánh giá hiệu quả lớp học.
+
+42
+00:04:21,275 --> 00:04:26,212
+Bộ IELTS và bộ ôn thi trung học phổ thông thường là mục được chọn nhiều trong dữ liệu mẫu.
+
+43
+00:04:26,212 --> 00:04:30,901
+Nút xuất CSV tải dữ liệu bộ thẻ về máy để kế toán đối chiếu doanh thu theo tháng.
+
+44
+00:04:30,901 --> 00:04:36,579
+Báo cáo trong ứng dụng không thay thế phần mềm kế toán, nhưng đủ cho vận hành hằng ngày của trung tâm nhỏ.
+
+45
+00:04:39,779 --> 00:04:45,234
+Về kỹ thuật, hệ thống chạy bằng Python với cơ sở dữ liệu SQLite tự tạo dữ liệu mẫu ở lần chạy đầu tiên.
+
+46
+00:04:45,234 --> 00:04:52,053
+Phiên đăng nhập lưu trong cơ sở dữ liệu, khách hàng chỉ xem tổng quan, danh mục và học thẻ, không xem hồ sơ người học hay xuất dữ liệu.
+
+47
+00:04:52,053 --> 00:04:55,235
+Màn hình cài đặt hiển thị nhân sự và giới hạn của sản phẩm.
+
+48
+00:04:55,235 --> 00:05:02,054
+AI tạo thẻ chưa được kiểm chứng, bản này quản lý bộ thẻ mẫu và chưa nối model AI thật, nội dung do biên tập viên soạn và kiểm tra.
+
+49
+00:05:05,254 --> 00:05:11,151
+Để đưa vào sử dụng, trung tâm nhập bộ thẻ thật, học phí từng gói và lịch lớp thay cho dữ liệu mẫu.
+
+50
+00:05:11,151 --> 00:05:16,792
+Tiếp theo là tạo tài khoản cho biên tập viên và giáo viên, rồi nhập hồ sơ học viên đang theo học.
+
+51
+00:05:16,792 --> 00:05:23,459
+Quy trình mỗi ngày bắt đầu từ tổng quan, xác nhận bộ mới, học theo lịch và ghi thanh toán khi học viên đóng học phí.
+
+52
+00:05:23,459 --> 00:05:25,766
+Đã kiểm chứng.
+
+53
+00:05:25,766 --> 00:05:30,125
+Cảm ơn bạn đã theo dõi phần giới thiệu hệ thống flashcard học tập FlashAI Study này.

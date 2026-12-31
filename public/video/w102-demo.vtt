@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.130
+Chào mừng bạn đến với FitCoach PT, phần mềm quản lý phòng gym và huấn luyện viên cá nhân dành cho phòng tập nhỏ.
+
+00:00:04.130 --> 00:00:08.998
+Hệ thống tập trung danh mục gói tập, khách hàng, lịch tập, suất huấn luyện viên còn trống, thanh toán và báo cáo trong cùng một nơi.
+
+00:00:08.998 --> 00:00:14.087
+Ngay sau khung mở đầu là màn hình đăng nhập với ảnh tập luyện thật, hai ô nhập đang để trống, giao diện sáng rõ và dễ đọc tại quầy lễ tân.
+
+00:00:14.087 --> 00:00:22.052
+Cách bố trí này phù hợp với phòng tập vận hành theo ca, nơi lễ tân cần mở nhanh danh sách lịch trong ngày, tư vấn viên cần tra gói tập đang còn suất, còn huấn luyện viên cần biết khách nào sắp tới buổi tập tiếp theo.
+
+00:00:22.052 --> 00:00:27.952
+Mọi số liệu đều lấy từ cùng một cơ sở dữ liệu nên màn hình tổng quan, thanh toán và báo cáo luôn khớp nhau, không phải đối chiếu nhiều sổ rời rạc vào cuối ngày.
+
+00:00:28.452 --> 00:00:32.115
+Quản lý nhập thông tin tài khoản của mình, nội dung nhập được che kín để bảo vệ thông tin cá nhân.
+
+00:00:32.115 --> 00:00:36.263
+Sau khi bấm đăng nhập, hệ thống kiểm tra vai trò, tạo phiên đăng nhập an toàn và chuyển vào màn hình tổng quan.
+
+00:00:36.263 --> 00:00:40.935
+Thanh điều hướng bên trái liệt kê lịch tập, danh mục, khách hàng, lịch xử lý, suất còn trống, thanh toán, báo cáo và cài đặt.
+
+00:00:40.935 --> 00:00:43.626
+Khách hàng đăng nhập chỉ xem được lịch tập và thanh toán của chính mình.
+
+00:00:43.626 --> 00:00:47.886
+Phiên đăng nhập được lưu phía máy chủ và trình duyệt chỉ giữ cookie phiên, khi đăng xuất phiên sẽ bị loại bỏ ngay.
+
+00:00:47.886 --> 00:00:52.259
+Nhân viên và huấn luyện viên được tạo lịch, cập nhật trạng thái, tìm và thêm khách hàng, xem báo cáo và xuất dữ liệu.
+
+00:00:52.259 --> 00:00:57.005
+Riêng trang cài đặt chỉ dành cho quản lý, giúp tránh thay đổi thông tin vận hành ngoài ý muốn trong giờ cao điểm của phòng tập.
+
+00:00:57.505 --> 00:00:59.907
+Màn hình tổng quan cho thấy ngay bức tranh vận hành của phòng tập.
+
+00:00:59.907 --> 00:01:05.257
+Hiện có ba mươi sáu lịch tập, hai mươi hai lịch đang xử lý, hai mươi bốn khách hàng và doanh thu hoàn thành hai mươi bảy triệu hai trăm nghìn đồng.
+
+00:01:05.257 --> 00:01:11.589
+Bảng lịch tập gần đây hiển thị mã, khách hàng, gói tập, số suất, tổng tiền, trạng thái, huấn luyện viên phụ trách và ngày tập, giúp quản lý nắm việc cần xử lý trong vài giây.
+
+00:01:11.589 --> 00:01:20.069
+Bốn chỉ số nổi bật ở đầu trang giúp quản lý trả lời nhanh ba câu hỏi quan trọng nhất mỗi buổi sáng: hôm nay có bao nhiêu lịch đang chờ, đội huấn luyện viên còn nhận thêm được bao nhiêu suất, và doanh thu đã hoàn thành đang ở mức nào.
+
+00:01:20.069 --> 00:01:25.418
+Các lịch ở trạng thái cuối hiển thị nhãn đã khóa ngay trên bảng, nên người vận hành không bấm nhầm chuyển ngược một lịch đã hoàn thành hoặc đã hủy.
+
+00:01:25.918 --> 00:01:34.748
+Khu vực danh mục giới thiệu hai mươi gói tập, từ giảm cân mười hai buổi, tăng cơ hai mươi bốn buổi, đo chỉ số cơ thể, giáo án dinh dưỡng, sức bền, phục hồi vận động, yoga cá nhân, boxing, kiểm tra thể lực tới gói đôi bạn tập và huấn luyện tại nhà.
+
+00:01:34.748 --> 00:01:39.145
+Mỗi thẻ ghi rõ nhóm, mô tả, đơn giá, trạng thái nhận lịch và suất còn trống để tư vấn viên chọn đúng gói cho từng mục tiêu.
+
+00:01:39.145 --> 00:01:48.081
+Đơn giá từng gói được ghi rõ theo đúng mặt bằng dịch vụ huấn luyện cá nhân, ví dụ gói giảm cân mười hai buổi có giá ba triệu sáu trăm nghìn đồng, gói tăng cơ hai mươi bốn buổi có giá bảy triệu đồng, còn đo chỉ số cơ thể một lần là ba trăm nghìn đồng.
+
+00:01:48.081 --> 00:01:52.621
+Nhờ giá và suất còn trống hiển thị cùng một thẻ, tư vấn viên báo giá chính xác ngay khi khách hỏi, không cần mở bảng giá riêng.
+
+00:01:53.121 --> 00:01:56.821
+Danh sách khách hàng lưu hai mươi bốn hồ sơ hội viên với họ tên, điện thoại, email, địa chỉ và ghi chú.
+
+00:01:56.821 --> 00:02:02.747
+Quản lý có thể tìm khách theo tên, điện thoại hoặc email, và thêm khách mới với kiểm tra điện thoại mười số, định dạng email và trùng số điện thoại ngay tại máy chủ.
+
+00:02:02.747 --> 00:02:06.051
+Hồ sơ tập trung giúp huấn luyện viên liên hệ nhắc lịch và theo dõi hội viên cần hỗ trợ thêm.
+
+00:02:06.051 --> 00:02:11.618
+Ghi chú trong hồ sơ giúp lưu mục tiêu tập luyện, tình trạng cần lưu ý và thói quen sinh hoạt của từng hội viên để huấn luyện viên chuẩn bị bài tập phù hợp.
+
+00:02:11.618 --> 00:02:19.519
+Khi khách đăng ký gói tiếp theo, đội ngũ chỉ cần mở lại hồ sơ cũ, xem lịch sử lịch tập và thanh toán, rồi tiếp tục theo dõi tiến độ mà không phải hỏi lại thông tin từ đầu, tạo trải nghiệm chăm sóc liền mạch cho hội viên.
+
+00:02:20.019 --> 00:02:26.771
+Bây giờ quản lý tạo một lịch tập mới cho chị Trần Thu Hà với gói huấn luyện giảm cân mười hai buổi, một suất đăng ký, huấn luyện viên Lan phụ trách và ghi chú mục tiêu giảm ba kilôgam.
+
+00:02:26.771 --> 00:02:33.303
+Hệ thống kiểm tra suất còn trống, tự trừ một suất, tính tổng tiền ba triệu sáu trăm nghìn đồng và đưa lịch vào trạng thái mới tiếp nhận để huấn luyện viên xác nhận buổi đầu tiên.
+
+00:02:33.303 --> 00:02:37.596
+Ngày tập được chọn ngay trong biểu mẫu tạo lịch, vì vậy lịch mới sẽ xuất hiện đúng vị trí trong lịch xử lý theo ngày.
+
+00:02:37.596 --> 00:02:45.669
+Nếu số suất đăng ký vượt quá suất còn trống, hoặc khách hàng và gói tập không tồn tại, hệ thống chặn ngay và không ghi dữ liệu, tránh tạo lịch ảo làm sai lệch suất còn trống của đội huấn luyện viên trong những ngày đông khách.
+
+00:02:46.169 --> 00:02:49.370
+Để kiểm tra các lịch vừa tiếp nhận, quản lý lọc danh sách theo trạng thái mới tiếp nhận.
+
+00:02:49.370 --> 00:02:53.226
+Lịch giảm cân vừa tạo xuất hiện với đầy đủ khách hàng, gói tập, số suất, tổng tiền, phụ trách và ngày tập.
+
+00:02:53.226 --> 00:02:56.136
+Sau khi liên hệ xác nhận, quản lý chuyển trạng thái sang đang xử lý rồi bấm lưu.
+
+00:02:56.136 --> 00:03:00.429
+Hệ thống chỉ cho chuyển trạng thái theo quy trình, lịch đã hoàn thành hoặc đã hủy sẽ bị khóa, không chuyển ngược được.
+
+00:03:00.429 --> 00:03:03.702
+Quy trình trạng thái gồm mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+00:03:03.702 --> 00:03:09.050
+Lịch mới có thể chuyển sang đang xử lý hoặc chờ xác nhận, lịch đang xử lý có thể chờ khách xác nhận lại, còn hai trạng thái cuối bị khóa hoàn toàn.
+
+00:03:09.050 --> 00:03:13.669
+Cách khóa này bảo vệ sổ thu và suất huấn luyện viên, vì một lịch đã hoàn thành không thể bị hủy ngược làm mất phiếu thu đã ghi.
+
+00:03:14.169 --> 00:03:18.304
+Lịch xử lý sắp xếp các lịch tập theo ngày tập để quản lý nhìn rõ thứ tự công việc và những lịch cần xác nhận trước.
+
+00:03:18.304 --> 00:03:25.387
+Mỗi lịch ghi rõ huấn luyện viên Hùng, huấn luyện viên Lan hoặc tư vấn viên Vy phụ trách, giúp cân đối số lịch giữa các huấn luyện viên và hạn chế dồn quá nhiều ca vào một người trong cùng một ngày.
+
+00:03:25.387 --> 00:03:30.708
+Nhìn vào lịch xử lý, quản lý biết ngày nào nhiều lịch nhất để chủ động sắp xếp ca, nhắc khách xác nhận sớm hoặc chuyển bớt lịch sang ngày còn trống.
+
+00:03:30.708 --> 00:03:34.628
+Phụ trách của từng lịch được chọn ngay khi tạo lịch, không còn tình trạng lịch mới mặc định dồn về một người.
+
+00:03:34.628 --> 00:03:37.468
+Đây là màn hình đội ngũ mở đầu mỗi ca làm việc để rà soát toàn bộ lịch sắp tới.
+
+00:03:37.968 --> 00:03:42.707
+Khu vực suất còn trống cho biết số suất huấn luyện viên còn nhận được của từng gói bằng thẻ thông tin và thanh tỉ lệ trực quan.
+
+00:03:42.707 --> 00:03:45.095
+Khi tạo lịch, hệ thống trừ suất và chặn tạo vượt suất còn trống.
+
+00:03:45.095 --> 00:03:47.483
+Khi hủy một lịch chưa thu tiền, suất được hoàn lại đúng một lần.
+
+00:03:47.483 --> 00:03:50.431
+Nhờ vậy phòng tập không nhận quá số lịch mà đội huấn luyện viên có thể phục vụ.
+
+00:03:50.431 --> 00:03:56.103
+Thanh tỉ lệ càng đầy càng cho thấy gói tập còn nhiều suất, gói sắp hết suất được gắn nhãn riêng để phòng tập ngừng nhận thêm hoặc mở thêm khung giờ mới.
+
+00:03:56.103 --> 00:04:03.343
+Suất còn trống ở đây là số lịch huấn luyện viên còn nhận được cho từng gói, được trừ khi tạo lịch và hoàn lại khi hủy lịch chưa thu tiền, giúp con số luôn phản ánh đúng khả năng phục vụ thực tế.
+
+00:04:03.843 --> 00:04:09.704
+Màn hình thanh toán tổng hợp bảy khoản thu từ các lịch tập đã hoàn thành, với mã lịch, số tiền, phương thức tiền mặt, chuyển khoản hoặc thẻ và ngày thanh toán.
+
+00:04:09.704 --> 00:04:13.574
+Tổng đã thu khớp với doanh thu hoàn thành hai mươi bảy triệu hai trăm nghìn đồng trên màn hình tổng quan.
+
+00:04:13.574 --> 00:04:17.260
+Khi một lịch chuyển sang đã hoàn thành, hệ thống tự ghi đúng một phiếu thu, tránh ghi trùng sổ sách.
+
+00:04:17.260 --> 00:04:21.499
+Lễ tân đối chiếu màn hình thanh toán vào cuối ngày với tiền mặt trong két, chuyển khoản ngân hàng và giao dịch thẻ.
+
+00:04:21.499 --> 00:04:26.697
+Mỗi phiếu thu gắn với một mã lịch cụ thể nên khi khách hỏi lại khoản đã đóng, nhân viên tra cứu nhanh theo mã lịch mà không phải lục sổ giấy.
+
+00:04:26.697 --> 00:04:29.867
+Lịch đã ghi phiếu thu sẽ không hủy trực tiếp được, tránh lệch giữa lịch tập và sổ thu.
+
+00:04:30.367 --> 00:04:37.421
+Báo cáo thống kê số lịch theo từng trạng thái, gồm tám lịch mới tiếp nhận, tám lịch đang xử lý, bảy lịch chờ xác nhận, bảy lịch đã hoàn thành và bảy lịch đã hủy sau các thao tác vừa thực hiện.
+
+00:04:37.421 --> 00:04:43.777
+Quản lý có thể xuất toàn bộ danh sách ba mươi bảy lịch tập ra tệp CSV gồm mã, khách hàng, gói tập, số suất, tổng tiền, trạng thái, phụ trách và ngày tập để đối chiếu nội bộ.
+
+00:04:43.777 --> 00:04:49.031
+Tệp dữ liệu xuất ra mở được bằng bảng tính thông dụng, phục vụ lưu trữ nội bộ hoặc gửi cho kế toán đối chiếu doanh thu theo tuần và theo tháng.
+
+00:04:49.031 --> 00:04:56.489
+Các thanh tỉ lệ theo trạng thái cũng giúp quản lý nhận biết khâu nào đang tồn đọng, ví dụ nhiều lịch chờ xác nhận thì cần nhắc đội tư vấn liên hệ khách sớm hơn, thay vì để lịch trôi qua ngày tập dự kiến.
+
+00:04:56.989 --> 00:05:01.262
+Màn hình cài đặt giới thiệu thông tin FitCoach PT cùng đội phụ trách và ba nhóm vai trò quản lý, nhân viên, khách hàng.
+
+00:05:01.262 --> 00:05:04.637
+Chỉ quản lý mở được cài đặt, khách hàng không tạo lịch và không xem được hồ sơ của người khác.
+
+00:05:04.637 --> 00:05:09.771
+Hệ thống ghi rõ giới hạn: chỉ số cơ thể ghi nhận thủ công, chưa nối thiết bị đeo hay máy đo InBody thật, và chưa có cổng thanh toán trực tuyến.
+
+00:05:09.771 --> 00:05:19.251
+Việc ghi rõ giới hạn ngay trong phần mềm giúp phòng tập tư vấn trung thực với hội viên: kết quả đo chỉ số được nhân viên ghi nhận thủ công sau khi đo, hệ thống chưa tự đồng bộ từ thiết bị đeo, và tiền thu được ghi sổ nội bộ chứ chưa qua cổng thanh toán trực tuyến.
+
+00:05:19.251 --> 00:05:23.200
+Khi cần mở rộng các kết nối này, dữ liệu lịch tập và thanh toán hiện có là nền tảng sẵn sàng để tích hợp tiếp.
+
+00:05:23.700 --> 00:05:27.870
+Quay lại màn hình tổng quan, toàn bộ hoạt động của phòng tập được cập nhật rõ ràng sau các thao tác vừa thực hiện.
+
+00:05:27.870 --> 00:05:33.102
+FitCoach PT giúp ghi nhận lịch tập, tư vấn gói tập, theo dõi suất còn trống, sắp xếp lịch theo ngày và kiểm tra thanh toán gọn gàng, minh bạch.
+
+00:05:33.102 --> 00:05:40.534
+Từ đăng ký gói, xếp lịch, theo dõi suất còn trống, cập nhật trạng thái tới ghi phiếu thu và báo cáo, mọi khâu đều nằm trong một website chạy gọn trên máy tính tại phòng tập, không cần cài thêm phần mềm phụ trợ.
+
+00:05:40.534 --> 00:05:46.229
+FitCoach PT phù hợp cho phòng gym nhỏ và đội huấn luyện viên cá nhân muốn vận hành minh bạch, giảm thất thoát lịch và chăm sóc hội viên chu đáo hơn mỗi ngày.
+
+00:05:46.229 --> 00:05:47.354
+Đã kiểm chứng.
+
+00:05:47.354 --> 00:05:48.727
+Cảm ơn bạn đã theo dõi phần giới thiệu này.

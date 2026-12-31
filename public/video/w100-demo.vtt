@@ -1,0 +1,173 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.548
+VoltBike Service là website quản lý sửa xe đạp điện dành cho xưởng sửa xe và đội kỹ thuật, gom dịch vụ pin, điện, cơ khí, bảo dưỡng, khách hàng, lịch xử lý, kho suất sửa, thanh toán và báo cáo trong một nơi.
+
+00:00:09.548 --> 00:00:16.709
+Trang đăng nhập chia hai cột, bên trái là ảnh xưởng sửa xe thật, bên phải là ô email và mật khẩu để trống, không lộ tài khoản khởi tạo trên màn hình.
+
+00:00:16.709 --> 00:00:23.436
+Hệ thống chạy bằng Python và cơ sở dữ liệu SQLite, lần đầu tự tạo hai mươi bốn khách hàng, hai mươi dịch vụ sửa và ba mươi sáu phiếu sửa.
+
+00:00:23.436 --> 00:00:26.691
+Giới hạn ghi rõ: chưa nối thanh toán trực tuyến hay nhắc lịch tự động.
+
+00:00:26.691 --> 00:00:27.342
+Đã kiểm chứng.
+
+00:00:27.342 --> 00:00:38.695
+Bảng tổng quan là màn hình đầu tiên sau đăng nhập, hiển thị ngay ba mươi sáu phiếu sửa, hai mươi hai phiếu đang xử lý, hai mươi bốn khách hàng và doanh thu hoàn thành bốn triệu bốn trăm nghìn đồng tính từ bảy phiếu đã hoàn thành.
+
+00:00:38.695 --> 00:00:47.500
+Bên dưới là mười phiếu sửa gần đây kèm mã phiếu, khách hàng, dịch vụ đã chọn, số xe sửa, tổng tiền, trạng thái, người phụ trách và ngày tạo theo định dạng ngày tháng năm Việt Nam.
+
+00:00:47.500 --> 00:00:53.988
+Cố vấn dịch vụ mở đầu ngày chỉ cần nhìn một màn hình là biết còn bao nhiêu xe chờ sửa và tiền sửa đã chốt tới đâu.
+
+00:00:53.988 --> 00:00:54.683
+Đã kiểm chứng.
+
+00:00:54.683 --> 00:01:03.394
+Trang phiếu sửa là nơi đội kỹ thuật làm việc nhiều nhất, liệt kê toàn bộ phiếu với mã, khách, dịch vụ đã chọn, số xe sửa, tổng tiền, trạng thái, phụ trách và ngày tạo.
+
+00:01:03.394 --> 00:01:12.588
+Nhân viên lọc nhanh theo từ khóa mã phiếu, tên khách hoặc tên dịch vụ, đồng thời lọc theo năm trạng thái gồm mới tiếp nhận, đang xử lý, chờ xác nhận, đã hoàn thành và đã hủy.
+
+00:01:12.588 --> 00:01:19.121
+Lọc trạng thái đã hoàn thành cho đúng bảy phiếu khớp với bảy phiếu thu trong trang thanh toán, giúp đối chiếu cuối ngày không lệch số.
+
+00:01:19.121 --> 00:01:21.299
+Mọi con số đều tính từ dữ liệu thật.
+
+00:01:21.299 --> 00:01:22.025
+Đã kiểm chứng.
+
+00:01:22.025 --> 00:01:30.646
+Tạo phiếu sửa mới chỉ gồm chọn khách hàng, chọn dịch vụ pin, điện, cơ khí hoặc bảo dưỡng, nhập số xe sửa từ một tới chín mươi chín và ghi chú tình trạng xe.
+
+00:01:30.646 --> 00:01:43.701
+Trong thao tác quay thật này, nhân viên tạo phiếu bảo dưỡng toàn diện cho khách đầu tiên với hai xe, hệ thống tự tính tổng chín trăm nghìn đồng theo giá bốn trăm năm mươi nghìn đồng một xe và giảm suất bảo dưỡng toàn diện từ mười hai xuống còn mười.
+
+00:01:43.701 --> 00:01:48.627
+Số xe vượt suất sửa còn lại, bằng không hoặc khách không tồn tại đều bị máy chủ chặn ngay.
+
+00:01:48.627 --> 00:01:49.366
+Đã kiểm chứng.
+
+00:01:49.366 --> 00:02:12.069
+Danh mục gồm hai mươi dịch vụ sửa chia bốn loại rõ ràng: năm dịch vụ pin từ thay pin lithium bốn mươi tám vôn một triệu tám trăm chín mươi nghìn đồng, thay pin ba mươi sáu vôn, kiểm tra dung lượng, cân bằng cell tới thay mạch BMS; năm dịch vụ điện như kiểm tra và thay bộ điều khiển, tay ga, hệ thống đèn, cảm biến phanh; năm dịch vụ cơ khí gồm thay lốp, cân vành phanh đĩa, má phanh, xích líp, săm lốp; cùng năm gói bảo dưỡng.
+
+00:02:12.069 --> 00:02:15.975
+Mỗi thẻ hiển thị mô tả, giá sửa, trạng thái nhận sửa và suất còn lại.
+
+00:02:15.975 --> 00:02:16.708
+Đã kiểm chứng.
+
+00:02:16.708 --> 00:02:31.642
+Lọc danh mục theo loại bảo dưỡng giúp cố vấn dịch vụ báo nhanh các gói chăm sóc định kỳ cho khách, từ vệ sinh động cơ hub hai trăm năm mươi nghìn đồng, bảo dưỡng toàn diện bốn trăm năm mươi nghìn, bảo dưỡng phanh và vành, kiểm tra an toàn tổng thể tới gói chăm sóc pin định kỳ ba trăm nghìn đồng.
+
+00:02:31.642 --> 00:02:38.765
+Sau phiếu sửa vừa tạo, suất bảo dưỡng toàn diện còn mười, con số cập nhật ngay trên thẻ dịch vụ nên nhân viên không nhận xe vượt khả năng xưởng.
+
+00:02:38.765 --> 00:02:43.360
+Giá sửa và suất còn lại luôn hiển thị cùng nhau để báo khách chính xác trước khi nhận xe.
+
+00:02:43.360 --> 00:02:44.049
+Đã kiểm chứng.
+
+00:02:44.049 --> 00:02:53.163
+Trang khách hàng lưu hai mươi bốn hồ sơ gồm họ tên, điện thoại, email, địa chỉ và ghi chú khách quen, phục vụ khách lẻ sửa một xe lẫn đội xe sửa nhiều chiếc cùng lúc.
+
+00:02:53.163 --> 00:02:59.567
+Nhân viên tìm nhanh theo tên, số điện thoại hoặc email thay vì dò từng dòng trong sổ tay khi khách gọi hỏi tình trạng xe.
+
+00:02:59.567 --> 00:03:05.479
+Danh sách khách chỉ quản lý và nhân viên xem được, khách hàng đăng nhập không thấy thông tin liên hệ của người khác.
+
+00:03:05.479 --> 00:03:10.652
+Hồ sơ gắn với từng phiếu sửa nên lịch sử sửa xe của mỗi khách truy vết được theo mã phiếu.
+
+00:03:10.652 --> 00:03:11.391
+Đã kiểm chứng.
+
+00:03:11.391 --> 00:03:20.196
+Ví dụ gõ Thu Hà vào ô tìm kiếm là ra đúng hồ sơ Trần Thu Hà kèm điện thoại, email và địa chỉ, giúp cố vấn dịch vụ gọi lại báo tình trạng xe trong vài giây.
+
+00:03:20.196 --> 00:03:29.001
+Ba vai trò đăng nhập riêng gồm quản lý, nhân viên và khách hàng, mật khẩu lưu dạng băm SHA-256 trong cơ sở dữ liệu, mật khẩu khởi tạo chỉ ghi trong tài liệu hướng dẫn cài đặt.
+
+00:03:29.001 --> 00:03:34.330
+Khi quay giới thiệu, ô đăng nhập được làm mờ trước khi điền để không lộ thông tin tài khoản trên khung hình.
+
+00:03:34.330 --> 00:03:38.037
+Đăng nhập sai báo lỗi rõ ràng, đăng xuất xong không vào lại được trang cũ.
+
+00:03:38.037 --> 00:03:38.732
+Đã kiểm chứng.
+
+00:03:38.732 --> 00:03:48.655
+Lịch xử lý xếp các phiếu sửa theo ngày tạo mới nhất trước, hiển thị hai mươi bốn phiếu gần nhất để đội kỹ thuật nắm xe đang chờ sửa, phiếu chờ khách xác nhận báo giá và việc cần chốt trước giờ trả xe.
+
+00:03:48.655 --> 00:03:55.931
+Ba nhân sự gồm kỹ thuật viên Tuấn, kỹ thuật viên Hùng và cố vấn dịch vụ Mai được ghi rõ ở cột phụ trách, tránh cảnh phiếu sửa treo không ai nhận.
+
+00:03:55.931 --> 00:04:01.002
+Khách hàng đăng nhập chỉ thấy phiếu sửa của chính mình, còn nhân viên và quản lý thấy toàn bộ phiếu của xưởng.
+
+00:04:01.002 --> 00:04:05.412
+Lịch dùng chung dữ liệu với trang phiếu sửa nên cập nhật trạng thái ở đâu cũng đồng bộ ngay.
+
+00:04:05.412 --> 00:04:06.074
+Đã kiểm chứng.
+
+00:04:06.074 --> 00:04:17.992
+Trang kho suất sửa theo dõi suất còn lại của từng dịch vụ bằng thanh tiến trình trực quan, dịch vụ còn từ năm suất trở xuống được gắn cảnh báo sắp hết suất để cố vấn dịch vụ chủ động nhập thêm linh kiện hoặc xếp lịch chờ cho khách.
+
+00:04:17.992 --> 00:04:24.535
+Thay cảm biến phanh còn năm suất và gói chăm sóc pin định kỳ còn bốn suất là các mục sắp hết suất trong dữ liệu khởi tạo.
+
+00:04:24.535 --> 00:04:32.714
+Khi tạo phiếu sửa mới, suất sửa giảm tương ứng ngay lập tức, và hệ thống chặn tạo phiếu nếu số xe vượt suất còn lại, tránh nhận xe khi xưởng đã hết linh kiện.
+
+00:04:32.714 --> 00:04:33.415
+Đã kiểm chứng.
+
+00:04:33.415 --> 00:04:40.363
+Mỗi phiếu sửa được cập nhật trạng thái ngay trên dòng của nó, đi qua mới tiếp nhận, đang xử lý, chờ xác nhận rồi đã hoàn thành hoặc đã hủy.
+
+00:04:40.363 --> 00:04:48.207
+Khi phiếu bảo dưỡng toàn diện vừa tạo chuyển sang đã hoàn thành, hệ thống tự ghi một phiếu thu tiền mặt chín trăm nghìn đồng, đưa tổng số phiếu thu từ bảy lên tám.
+
+00:04:48.207 --> 00:04:52.913
+Hoàn thành lại lần nữa cũng không ghi trùng phiếu, tránh doanh thu bị nhân đôi khi nhân viên bấm nhầm.
+
+00:04:52.913 --> 00:05:00.085
+Trạng thái lạ ngoài danh sách năm trạng thái chuẩn bị chặn ngay ở máy chủ, bảo đảm dữ liệu báo cáo luôn sạch và khớp với sổ thu tiền sửa xe.
+
+00:05:00.085 --> 00:05:00.757
+Đã kiểm chứng.
+
+00:05:00.757 --> 00:05:10.011
+Trang báo cáo tổng hợp doanh thu hoàn thành năm triệu ba trăm nghìn đồng sau phiếu bảo dưỡng vừa chốt, tổng đã thu, số phiếu sửa theo từng trạng thái và cho xuất CSV tiếng Việt để đối chiếu sổ sách cuối tháng.
+
+00:05:10.011 --> 00:05:20.527
+Tám phiếu thu gồm tiền mặt ba triệu một trăm sáu mươi nghìn đồng, chuyển khoản sáu trăm năm mươi nghìn và thẻ một triệu bốn trăm chín mươi nghìn đồng, cộng đúng doanh thu hoàn thành; riêng bảy phiếu thu khởi tạo là bốn triệu bốn trăm nghìn đồng.
+
+00:05:20.527 --> 00:05:27.468
+Trang thanh toán liệt kê từng phiếu thu gắn với mã phiếu sửa, số tiền, phương thức và ngày thu để kế toán rà soát nhanh khi khách hỏi lại tiền sửa xe.
+
+00:05:27.468 --> 00:05:28.098
+Đã kiểm chứng.
+
+00:05:28.098 --> 00:05:44.156
+Trang cài đặt chỉ quản lý truy cập được, ghi rõ đội kỹ thuật gồm kỹ thuật viên Tuấn, kỹ thuật viên Hùng và cố vấn dịch vụ Mai cùng quy tắc phân quyền ba vai kiểm tra ở máy chủ: quản lý vào mọi trang, nhân viên vận hành phiếu sửa, kho suất sửa, thanh toán và báo cáo nhưng không vào cài đặt, khách hàng chỉ xem phiếu sửa của chính mình.
+
+00:05:44.156 --> 00:05:51.317
+Giới hạn được ghi rõ trong hệ thống: chưa nối cổng thanh toán trực tuyến, nhắc lịch tự động hay tra cứu bảo hành trực tuyến, hủy phiếu không tự hoàn suất sửa.
+
+00:05:51.317 --> 00:05:54.789
+VoltBike Service sẵn sàng vận hành xưởng sửa xe đạp điện ngay sau khi cài đặt.
+
+00:05:54.789 --> 00:05:55.440
+Đã kiểm chứng.
+
